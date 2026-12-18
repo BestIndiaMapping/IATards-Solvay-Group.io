@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <head>
+    
+<style>
+.top-container {
+  background-color: #f1f1f1;
+  padding: 30px;
+  text-align: left;
+  height: 130%;
+  font-family: "Latin Modern Roman", serif;
+  animation: animat 0.35s ease-in;
+}
+@keyframes animat{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+
+.header {
+  padding: 10px 16px;
+  background: #5182ad;
+  color: #f1f1f1;
+  height: fit-content;
+  min-height: 14%;
+  z-index: 999999;
+  box-shadow: 0px 0px 12px black;
+}
+.SM2[open].header{
+    height: 30%;
+}
+.content{
+      background: rgba(36, 124, 239, 0.646);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+}
+
+
+
+.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.sticky + .content {
+  padding-top: 102px;
+}
+.tests{
+    font-size: 3.5vh;  width: 75%; height: 12vh; display: flex; flex-direction: row;border: 1px solid rgb(148, 148, 148); padding-top: 3.5vh; padding-left: 3vh;border-radius: 4px;
+    transition: border 0.1s ease-in-out;
+}
+.tests:hover{
+border:2px solid white ;box-shadow: 0 6px 16px rgba(0, 0, 0, 0.393);
+}
+@keyframes Anim
+{
+    0%
+    {
+        background: transparent;
+        opacity: 0;
+        left:-10000px;
+        top:0px;
+    }
+    100%
+    {
+        background-color:rgba(23, 23, 23, 0);
+        left:0px;
+        top:0px;
+        opacity: 1;
+    }
+}
+</style>
+<style>
+body{
+    overscroll-behavior: none;scroll-behavior: smooth;font-family: "Latin Modern Roman", serif;
+}
+html{
+    
+    background-size: 400% 400%;overscroll-behavior: none;
+}
+   .P1:hover, .P2:hover{
+    box-shadow: 0 1px 8px #ffffff;
+    transform: translateY(-10px)
+
+}
+.D{
+    Margin-left: 0%;
+    margin-right: 60%; 
+    margin-top: 0%;
+    padding: 2%;
+    background-color: rgba(255, 255, 255, 0);
+    border-left: 0px solid #58585877;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    flex-shrink: 0;
+        opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.25s ease, transform 0.35s ease;
+    }
+.SM{
+    color: black;
+      text-decoration: none;
+      border-radius: 6px;
+      background-color: aliceblue;
+      display: flex;
+      width: 250px;
+      align-items: center;
+      justify-content: space-evenly;
+}
+.SM2[open] .D {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.P1{
+    border: 0px solid rgb(91, 170, 202);
+    margin-left: 2%;
+    min-height: 150px;
+    border-radius: 10px;
+    background: linear-gradient(180deg,rgb(243, 253, 255) 85%, rgb(255, 251, 229) 100%);
+    font-family: "Latin Modern Roman", serif;
+    font-size: 35px;
+    font-weight: 200;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 5px 0 #26758d;
+    width: 75%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+.SM:hover{
+border-color: 2px rgb(250, 249, 188);
+text-shadow: 0 0 3px rgb(134, 178, 255);
+box-shadow:0 0 3px rgb(134, 178, 255) ;
+}
+.SM2
+{
+    list-style: none;
+    position: relative;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    margin-left: 20px; 
+    width: 150px;
+    height: 100%;
+    overflow: auto;
+
+    border-radius: 0 10px 10px 0;
+    transition: width 0.25s ease-in-out;
+}
+.SM2 summary {
+    list-style: none;
+}
+
+.SM2 summary::-webkit-details-marker {
+    display: none;
+}
+
+.SM2 summary::marker {
+    content: "";
+}
+.Menu{
+    color: white; 
+    transition: width 0.35s ease;
+    min-width: 130px;
+    cursor: pointer;
+    margin-top: 6%;
+    position: sticky;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+}
+.Menu3{
+    color: white; 
+    min-width: 130px;
+    cursor: pointer;
+    
+    position: sticky;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+}
+.Menu:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+
+}
+
+.SM2[open]{
+width: 350px;
+background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
+border-right: 8px solid #58585877;
+margin-left: 0px;
+margin-top: 0%;
+color: black;
+box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
+position: fixed;
+}
+.SM2[open] .Menu{
+    border: none;
+    margin-top: 0;
+}
+.Detanim{interpolate-size: allow-keywords;}
+.Detanim::details-content{
+    block-size: 0;
+  opacity: 0;
+  overflow-y: clip;
+  transition: 
+    block-size 0.35s ease-in-out,
+    opacity 0.35s ease,
+    content-visibility 0.35s allow-discrete;
+}
+.Detanim[open]::details-content{
+
+    block-size: auto;
+  opacity: 1;
+}
+
+.SM2[open] .Menu{
+     color: rgb(0, 0, 0); border-radius: 6px;
+     margin-top: 0%;
+     
+}
+.A::backdrop{
+    background-color: rgba(0, 0, 0, 0.54);
+    backdrop-filter: blur(8px) saturate(120%);
+    animation: animati 0.35s ease-in-out;
+}
+.A{
+    overflow-y: auto;
+}
+@keyframes animati{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+button{
+    cursor: pointer;
+}
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }}
+
+@keyframes details{
+    0%{
+        size: 0%;opacity: 0;
+    }
+    100%{
+        size: 100%;opacity: 1;
+    }
+}
+.opacity{
+    opacity: 0.5;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 100%;
+    }
+    100% {
+        background-position: 0% 0%;
+    }
+}
+.glass {
+  position: relative;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 2rem;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+              font-family: "Latin Modern Roman", serif;
+}
+.glass2 {
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);font-size: 4vh; color: aliceblue;
+height: 20%;max-height: 40%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:fixed;top: 0%;box-shadow: 0 0 9px black;
+}
+.Tests{
+    display: flex; gap: 180px;
+}
+ @media (max-width: 767px) {
+.SM{
+    color: black !important;}
+     
+.SM2[open]{
+width: 350px;
+background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
+border-right: 8px solid #58585877;
+margin-left: 0px;
+margin-top: 0%;
+color: black;
+box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);color:white;}
+.Menu{
+    color: white; 
+    transition: width 0.35s ease-in-out;
+    min-width: 130px;
+    align-self: center;
+    margin-top: 20px;
+    position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+
+font-size: 30px;
+} 
+.glass2 {
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+max-height: 60%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:relative;top: 0%;box-shadow: 0 0 9px black;
+font-size: 3vh; color: aliceblue;
+}
+ }
+
+.Menu2{
+    color: white; 
+    cursor: pointer;
+  background: rgba(164, 164, 164, 0.4);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+  width: 60px; height: 7%; position: relative; font-size: 30px; margin-left: 30%;margin-top: -0.3%;
+  padding-bottom: 0;
+ 
+}
+.Menu2:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+}
+
+</style>
+</head>
+<body>
+<div class="top-container glass" style="background: linear-gradient(-45deg, #1a48ff84, #42a1ff8e, #805ed688, #126e5971); background-size: 400% 400%;animation: gradient 120s ease infinite; border-radius: 0;"><p style="margin-top: 20%;font-family: Latin Modern Roman; animation: animat 0.25s ease-in;">
+    <h1 style="font-family: Latin Modern Roman, serif; font-size: 80px; animation: animat 0.8s ease-in;">IAT- Previous Year Papers</h1>
+    <h2 style="font-family: Latin Modern Roman, serif; font-size: 55px; animation: animat 0.8s 0.4s both ease-in;">As free CBT Mock tests</h2>
+    <p style="padding-right: 35%; animation: animat 0.8s 0.8s both ease-in">Providing students with free practice of IAT papers, in a highly simulated TCS iON Interface, complete with detailed solutions for each answer, and accessability features, with no login required or no money to be paid.</p></p>
+    <br><br><br><br><br><br><br></div>
+<div class="header" id="myHeader"><div style="display: flex; flex-direction: row; align-items:first baseline;">
+<details class="SM2" style="list-style: none; background-color: transparent;"> <summary><div style="padding: 5px;" class="Menu">☰ Menu</div></summary><br><br>
+    <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
+    <br>
+    <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
+   
+   
+   <img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center; color:black !important;"><p> View our reddit: r/IATards</p></a><br>
+   <a href="https://discord.gg/mQGPjVYQgf"
+   target="_blank"
+   class="SM" style="color:black !important;">
+   <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png"
+        style="width: 55px;
+               height: 55px;">
+
+   Join Our Discord: r/IATards
+
+</a><br>
+    </div>
+    <br>
+<div class="D"><details style="list-style: none;" class="Detanim">
+    
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Credits where due</summary>
+     <ul>
+        <li>u/Profprac for leading and organising</li>
+        <li>u/ASClasher for designing the websites and CBT's (Hey thats me!)</li>
+        <li>u/Image_Similar for allowing association of the project as the official portal for Solvay</li>
+     </ul>
+    </details></div>
+    <br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;"><a href="https://www.reddit.com/r/IATtards/wiki/resources/solvay-group/" style="text-decoration: none;color: black;" target="_blank">About Solvay</a></summary>
+    </details>
+</div>
+<br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">
+        <a href="https://github.com/BestIndiaMapping/Solvay-IAT-Mocks---CBT-interface.io" target="_blank" style="text-decoration: none;color: black;" >Github Repository</a>
+    </summary>
+
+    </details>
+</div><br>
+<div class="D">
+    <details style="list-style: none; text-decoration:none; color:black;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Usefull Links</summary><br>
+        <p style="margin-left:15px;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="text-decoration:none; color:black;">Preview of Exam Interface</a></p><br>
+        <p style="margin-left:15px;"><a href="https://www.tcsion.com/OnlineAssessment/ScientificCalculator/Calculator.html" target="_blank" style="text-decoration:none; color:black;">Preview of calculator</a></p>
+        
+    </details>
+</div>
+<br>
+</details><p style="align-self: center; margin-left: 25%; font-size: x-large;">
+IAT PYQ Mock Test - CBT</p>
+<div class="Menu2" style="text-align: center; z-index: 9999999; align-self: center;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/">
+	🏠︎</a>
+</div>
+
+</div>
+
+</div>
+<div class="content" style="">
+<p style="font-size: 35px;">Check out all of our IAT Mock tests! <a href="#Gen">Generate your own mock test from PYQ's!</a></p>
+<div  style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; gap: 25px;">
+<a href="IAT 2026 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2026</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Difficulty level - 6.</span></div></a>
+<a href="IAT 2025 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2025</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Difficulty level - 7.</span></div></a>
+<a href="IAT 2024 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2024</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Difficulty level - 6.5.</span></div></a>
+<a href="IAT 2023 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2023</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+<a href="IAT 2022 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2022</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+<a href="IAT 2021 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2021</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+
+<a href="IAT 2020 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2020</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+<a href="IAT 2019 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2019</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+<a href="IAT 2018 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2018</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+<a href="IAT 2017 CBT(3).html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2017</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+</div>
+<div>
+    <p style="width: 60%;background-color: #194dae85 ; margin-inline: 20%; margin-right: 20%; font-size: 5vh; padding: 40px;border-radius: 24px; align-content: center;text-align: center;" class="glass">Generate your own Mock test! <br><button command="show-modal" commandfor="my-dialog" class="glass">Try Now</button>
+
+<dialog id="my-dialog" style="width: 80%; height: 70%; position: fixed; animation: animati 0.45s ease-in-out;" class="glass A ">
+    <button commandfor="my-dialog" command="close" style="margin-left: 90%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;" class="glass"> X Close</button>
+    <h1 style="font-family: Latin Modern Roman, serif;">Select mock generator question bank:</h1>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 75%, rgba(254, 239, 151, 0.731) 100%);"><a href="IAT-Random-Mock-Generator.html">IAT PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from only IAT Papers</span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 122, 212, 0.7) 75%, rgba(151, 230, 254, 0.731) 100%);"><a href="KVPY Mock generator.html">KVPY PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from only KVPY Papers <button command="show-modal" commandfor="my-dialog2" class="glass"> ⓘ What is KVPY</button></span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 0%, rgba(151, 220, 254, 0.731) 50%,rgba(151, 154, 254, 0.731)  100%);"><a href="IAT+KVPY Mock generator.html">Combined PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from both KVPY and IAT Papers</span></p>
+
+<dialog id="my-dialog2">
+  <p id="mwDw"><b id="mwEA">Kishore Vaigyanik Protsahan Yojana</b> (English: <i id="mwEQ">Young Scientist Incentive Plan</i>) (<b id="mwEg">KVPY</b>) used to be a scholarship programme funded by the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Department_of_Science_and_Technology_(India)" title="Department of Science and Technology (India)" id="mwEw">Department of Science and Technology</a> of the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Government_of_India" title="Government of India" id="mwFA">Government of India</a>, aimed at encouraging students to take up research careers in the areas of basic sciences. It offered scholarships and contingency grants up to the pre-PhD level to selected students. Begun in 1999, it was administered by the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Indian_Institute_of_Science" title="Indian Institute of Science" id="mwFQ">Indian Institute of Science</a>.
+The students who qualified in the KVPY Exam were eligible for a fellowship as well as admissions into institutes like the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/IISc" title="IISc" class="mw-redirect" id="mwFg">IISc</a> and the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/IISER" title="IISER" class="mw-redirect" id="mwFw">IISER</a> based on additional criteria. This exam had 3 Streams: SA (Class 11), SX (Class 12), and SB (First year BSc). Streams SP Basic Sciences (Class 11, 12 and First-year BSc, BTech) and SP Medicine (First-year MBBS) were discontinued since 2012–13.<sup about="#mwt18" class="mw-ref reference" id="cite_ref-2" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-2"}}'><a href="#cite_note-2" class="mw-selflink-fragment" id="mwGA"><span class="mw-reflink-text" id="mwGQ"><span class="cite-bracket" id="mwGg">[</span>2<span class="cite-bracket" id="mwGw">]</span></span></a></sup> On 18 July 2022, the KVPY website announced the decision of DST to subsume <b id="mwHA">KVPY</b> with <b id="mwHQ">INSPIRE</b>. KVPY Aptitude test will not be conducted from the year 2022 onwards.<sup about="#mwt21" class="mw-ref reference" id="cite_ref-3" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-3"}}'><a href="#cite_note-3" class="mw-selflink-fragment" id="mwHg"><span class="mw-reflink-text" id="mwHw"><span class="cite-bracket" id="mwIA">[</span>3<span class="cite-bracket" id="mwIQ">]</span></span></a></sup> Ongoing KVPY fellows will continue to receive fellowship as per norms from DST.</p>
+  <button commandfor="my-dialog2" command="close">Close</button>
+</dialog>
+  
+</dialog></p>
+</div>
+</div>
+
+
+
+
+
+
+
+<script>
+window.onscroll = function() {myFunction()};
+
+var header = document.getElementById("myHeader");
+var sticky = header.offsetTop;
+
+function myFunction() {
+  if (window.pageYOffset > sticky) {
+    header.classList.add("sticky");
+  } else {
+    header.classList.remove("sticky");
+  }
+}
+</script>
+    </body>
+</html>
