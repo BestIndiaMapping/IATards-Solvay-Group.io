@@ -1088,7 +1088,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','const
 }, { passive: false });
 const SESSION_STORAGE_KEY='solvay_exam_1_session_v2';
 function clearSavedSession(){try{localStorage.removeItem(SESSION_STORAGE_KEY);}catch(e){}}
-function saveSession(){if(!sessionStarted||finished||!examDeadline)return;try{localStorage.setItem(SESSION_STORAGE_KEY,JSON.stringify({version:2,deadline:examDeadline,order:Q.map(q=>q.n),current,answers,visited:[...visited],marked:[...marked],questionTimeMs,tabAwaySince,tabAwayCount,misconductDeduction,examForfeited}));}catch(e){}}
+function saveSession(){if(!sessionStarted||finished||!examDeadline)return;try{const times={...questionTimeMs};if(typeof timeTrackingQuestion!=='undefined'&&timeTrackingQuestion!==null&&typeof timeTrackingStart!=='undefined'&&timeTrackingStart){times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);}localStorage.setItem(SESSION_STORAGE_KEY,JSON.stringify({version:2,deadline:examDeadline,order:Q.map(q=>q.n),current,answers,visited:[...visited],marked:[...marked],questionTimeMs:times,tabAwaySince,tabAwayCount,misconductDeduction,examForfeited}));}catch(e){}}
 function restoreSavedSession(){
  let saved;try{saved=JSON.parse(localStorage.getItem(SESSION_STORAGE_KEY)||'null');}catch(e){clearSavedSession();return;}if(!saved)return;
  const ids=Q.map(q=>q.n),order=saved.order,valid=saved.version===2&&Number.isFinite(saved.deadline)&&Array.isArray(order)&&order.length===ids.length&&new Set(order).size===ids.length&&order.every(n=>ids.includes(n))&&Number.isInteger(saved.current)&&saved.current>=0&&saved.current<ids.length&&saved.answers&&typeof saved.answers==='object'&&!Array.isArray(saved.answers);
