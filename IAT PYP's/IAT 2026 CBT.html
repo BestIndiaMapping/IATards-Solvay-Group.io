@@ -1163,10 +1163,14 @@ document.querySelectorAll('input[name="interfaceMode"]').forEach(radio=>{
 });
 $('preexamInstructions').querySelector('.preexam-footer .preexam-next').addEventListener('click',showExamOverview);
 $('preexamOverview').querySelector('.preexam-footer .preexam-next:not(#beginExamButton)').addEventListener('click',showGeneralInstructions);
-$('preexamAgree').addEventListener('change',e=>{$('beginExamButton').disabled=!e.target.checked;});
+function updateBeginButtonState(){
+ $('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value;
+}
+$('preexamAgree').addEventListener('change',updateBeginButtonState);
+$('preexamLanguage').addEventListener('change',updateBeginButtonState);
 $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
- if(!$('preexamAgree').checked)return;
+ if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
  clearSavedSession();
  tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;
  sessionStarted=true;
