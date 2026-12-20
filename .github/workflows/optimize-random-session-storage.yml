@@ -51,7 +51,7 @@ jobs:
           node - <<'JS'
           const fs=require('fs');
           const files=["IAT PYP's/IAT-Random-Mock-Generator.html","IAT PYP's/KVPY Mock generator.html","IAT PYP's/IAT+KVPY Mock generator.html"];
-          for(const file of files){const html=fs.readFileSync(file,'utf8');const scripts=[...html.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)].filter(m=>!/\\bsrc\\s*=/.test(m[1]));scripts.forEach(m=>new Function(m[2]));console.log('Syntax PASS:',file,scripts.length);}
+          for(const file of files){const html=fs.readFileSync(file,'utf8');const scripts=[...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].filter(m=>!/\bsrc\s*=/.test(m[1]));scripts.forEach(m=>new Function(m[2]));console.log('Syntax PASS:',file,scripts.length);}
           JS
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
