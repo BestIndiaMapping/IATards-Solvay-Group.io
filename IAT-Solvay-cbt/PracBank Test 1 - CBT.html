@@ -967,7 +967,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','const
   examForfeited=saved.examForfeited===true;examDeadline=saved.deadline;sessionStarted=true;
   seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
   $('preexamInstructions').classList.remove('active');$('preexamOverview').classList.remove('active');
-  render();if(seconds<=0){finishTest(true);return}startExamClock();processTabReturn();
+  if(seconds<=0){clearSavedSession();sessionStarted=false;alert('A previous saved attempt has expired and was cleared. You can start a fresh attempt.');return}render();startExamClock();processTabReturn();
  }
  function updateTimer(){const h=String(Math.floor(seconds/3600)).padStart(2,'0'),m=String(Math.floor(seconds%3600/60)).padStart(2,'0'),ss=String(seconds%60).padStart(2,'0');$('timer').textContent=h+':'+m+':'+ss}
  function processTabReturn(){
