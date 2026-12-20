@@ -24,7 +24,7 @@ jobs:
           ]
           for index, path in enumerate(paths):
               html = pathlib.Path(path).read_text(encoding="utf-8")
-              scripts = re.findall(r"<script\\b[^>]*>([\\s\\S]*?)</script\\s*>", html, re.I)
+              scripts = re.findall(r"<script\b[^>]*>([\s\\S]*?)</script\s*>", html, re.I)
               if not scripts:
                   raise SystemExit(f"No inline scripts found: {path}")
               for number, script in enumerate(scripts):
