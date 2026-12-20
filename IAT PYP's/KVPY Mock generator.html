@@ -723,7 +723,8 @@ Test and/or to disciplinary action, which may include ban from future Tests / Ex
 <tr><td>1 ångström</td><td>Å</td><td>1 × 10⁻¹⁰</td><td>m</td></tr>
 </tbody></table></div><div class="constant-note">Some values are exact by SI definition; others are rounded reference values. Approximate quantities such as g, water density and speed of sound depend on local conditions. For numerical problems, follow any value or approximation explicitly supplied in the question.</div><div class="constant-modal-actions"><button class="btn primary" onclick="toggleConstants()">Close</button></div></div></div></div>
 <div class="modal image-modal" id="imageModal" onclick="this.classList.remove('open')"><img id="zoomImage" alt="Enlarged question figure"></div>
-<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and worked solution notes are revealed after submission. Options have been reshuffled from the official paper; the key shown here refers to the shuffled options.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div></div></div>
+<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and worked solution notes are revealed after submission. Options have been reshuffled from the official paper; the key shown here refers to the shuffled options.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div><section style="margin-top:20px;padding-top:14px;border-top:1px solid var(--border)"><h3>Feedback (optional)</h3><p class="result-note">Help improve this mock by sharing feedback. This form is optional.</p><iframe title="Solvay CBT feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSdazfNsBZYGhaILLYUCzHhuKckf5tlDfUBeyz9giV6_AWO82Q/viewform?embedded=true" width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0" style="border:0;border-radius:5px;background:#fff">Loading…</iframe></section></div></div>
+<div class="modal" id="submitReviewModal" onclick="if(event.target===this)closeSubmitReview()"><div class="modal-card" style="max-width:760px;max-height:90vh;overflow:auto"><h2>Review before submission</h2><div id="submitReviewContent"></div><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSubmitReview()">Return to Exam</button><button class="btn primary" onclick="confirmSubmitTest()">Submit Test</button></div></div></div>
 <div class="modal" id="instructionsModal" onclick="if(event.target===this)showInstructions(false)"><div class="modal-card instructions-modal-card"><div><p align="left" style="
     width: 100%;
     border-collapse: collapse;
@@ -960,7 +961,7 @@ let simulationMode = false;
 let simRenderTimer = null;
 let simRenderToken = 0;
 function render(){
-  if(!simulationMode){renderCore();return;}
+  if(!simulationMode){renderCore();saveSession();return;}
   const token=++simRenderToken;
   const overlay=$('simTransitionOverlay');
   if(overlay)overlay.classList.add('active');
@@ -968,6 +969,7 @@ function render(){
   simRenderTimer=setTimeout(()=>{
     if(token!==simRenderToken)return;
     renderCore();
+    saveSession();
     if(overlay)overlay.classList.remove('active');
     simRenderTimer=null;
   },400+Math.floor(Math.random()*2201));
@@ -985,7 +987,7 @@ function goTo(n){current=Math.max(0,Math.min(Q.length-1,n));render()}function ne
 function markAndNext(){if(finished)return;marked.add(Q[current].n);if(current<Q.length-1)current++;render()}
 function finishTest(auto=false){
  if(finished){$('summaryModal').classList.add('open');return;}
- if(!auto && !confirm('Submit and evaluate your answers now? Your responses will be locked after submission.'))return;
+ if(!auto){showSubmitReview();return;}
   accrueQuestionTime();timeTrackingQuestion=null;timeTrackingStart=0;
  const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
  const excluded=Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n));
@@ -993,8 +995,8 @@ function finishTest(auto=false){
  const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
  const wrong=scorable.filter(q=>answers[q.n] && !isAnswerCorrect(q.n,answers[q.n])).length;
  const unanswered=scorable.length-correct-wrong;
- const score=correct*4-wrong+bonus.length*4, maximum=(scorable.length+bonus.length)*4;
- finished=true;
+ const rawScore=correct*4-wrong+bonus.length*4,score=rawScore-misconductDeduction,maximum=(scorable.length+bonus.length)*4;
+ finished=true;sessionStarted=false;clearSavedSession();
  render();
  $('summaryText').innerHTML=`<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) = ${score} marks.</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of ${Q.length} · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
  clearMathTypeset($('resultRows'));$('resultRows').innerHTML=Q.map((q,i)=>{
@@ -1140,32 +1142,37 @@ document.querySelectorAll('input[name="interfaceMode"]').forEach(radio=>{
 });
 $('preexamInstructions').querySelector('.preexam-footer .preexam-next').addEventListener('click',showExamOverview);
 $('preexamOverview').querySelector('.preexam-footer .preexam-next:not(#beginExamButton)').addEventListener('click',showGeneralInstructions);
-$('preexamAgree').addEventListener('change',e=>{$('beginExamButton').disabled=!e.target.checked;});
+function updateBeginButtonState(){$('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value;}
+$('preexamAgree').addEventListener('change',updateBeginButtonState);
+$('preexamLanguage').addEventListener('change',updateBeginButtonState);
 $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
- if(!$('preexamAgree').checked)return;
+ if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
+ clearSavedSession();tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;sessionStarted=true;examDeadline=Date.now()+seconds*1000;
  $('preexamInstructions').classList.remove('active');
  $('preexamOverview').classList.remove('active');
  render();
  startExamClock();
 }
-function startExamClock(){
- if(examClock)return;
- examClock=setInterval(()=>{
-  if(!finished&&seconds>0){
-   seconds--;
-   const h=String(Math.floor(seconds/3600)).padStart(2,'0');
-   const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
-   const ss=String(seconds%60).padStart(2,'0');
-   $('timer').textContent=`${h}:${m}:${ss}`;
-  }else if(!finished){
-   $('timer').textContent='00:00:00';
-   clearInterval(examClock);
-   finishTest(true);
-  }
- },1000);
-}
+function startExamClock(){if(examClock)return;updateExamTimer();let saveTick=0;examClock=setInterval(()=>{if(finished){clearInterval(examClock);examClock=null;return;}seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));updateExamTimer();if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}if(++saveTick%5===0)saveSession();},1000);}
 
+
+const SESSION_DB_NAME='solvay_kvpy_random_session_v1';
+let sessionDbPromise=null,sessionStarted=false,examDeadline=null,tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false,restoreCheckComplete=false;
+function openSessionDB(){if(!window.indexedDB)return Promise.reject(new Error('IndexedDB unavailable'));if(!sessionDbPromise)sessionDbPromise=new Promise((resolve,reject)=>{const request=indexedDB.open(SESSION_DB_NAME,1);request.onupgradeneeded=()=>{if(!request.result.objectStoreNames.contains('attempts'))request.result.createObjectStore('attempts');};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error||new Error('Could not open session storage'));});return sessionDbPromise;}
+function idbRequest(mode,action){return openSessionDB().then(db=>new Promise((resolve,reject)=>{const tx=db.transaction('attempts',mode),req=action(tx.objectStore('attempts'));req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error('Session storage request failed'));}));}
+function clearSavedSession(){return idbRequest('readwrite',store=>store.delete('active')).catch(()=>{});}
+function saveSession(){if(!sessionStarted||finished||!examDeadline)return;const times={...questionTimeMs};if(timeTrackingQuestion!==null&&timeTrackingStart)times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);const paper={Q,ranges,ANSWER_KEY,KEY_NOTES,EXCLUDED_QUESTIONS,BONUS_QUESTIONS};if(typeof SOLUTION_HTML!=='undefined')paper.SOLUTION_HTML=SOLUTION_HTML;const snapshot={version:1,started:true,deadline:examDeadline,seconds,current,paper,answers,visited:[...visited],marked:[...marked],questionTimeMs:times,tabAwaySince,tabAwayCount,misconductDeduction,examForfeited,candidate:$('mockCandidate')?$('mockCandidate').value:''};idbRequest('readwrite',store=>store.put(snapshot,'active')).catch(error=>console.warn('Could not save this mock attempt:',error));}
+async function restoreSavedSession(){try{const saved=await idbRequest('readonly',store=>store.get('active'));if(!saved)return;if(saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||!saved.paper||!Array.isArray(saved.paper.Q)||!Array.isArray(saved.paper.ranges)){await clearSavedSession();return;}if(!confirm('An unfinished random mock attempt was found on this device. Resume the saved attempt?\n\nYour original timer will continue from when you left.')){await clearSavedSession();return;}const p=saved.paper;Q.splice(0,Q.length,...p.Q);ranges.splice(0,ranges.length,...p.ranges);for(const [target,source] of [[ANSWER_KEY,p.ANSWER_KEY],[KEY_NOTES,p.KEY_NOTES],[EXCLUDED_QUESTIONS,p.EXCLUDED_QUESTIONS],[BONUS_QUESTIONS,p.BONUS_QUESTIONS]]){Object.keys(target).forEach(k=>delete target[k]);Object.assign(target,source||{});}if(typeof SOLUTION_HTML!=='undefined'&&p.SOLUTION_HTML){Object.keys(SOLUTION_HTML).forEach(k=>delete SOLUTION_HTML[k]);Object.assign(SOLUTION_HTML,p.SOLUTION_HTML);}current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;answers=saved.answers&&typeof saved.answers==='object'?saved.answers:{};visited=new Set(Array.isArray(saved.visited)?saved.visited:[]);marked=new Set(Array.isArray(saved.marked)?saved.marked:[]);Object.keys(questionTimeMs).forEach(k=>delete questionTimeMs[k]);for(const [n,ms] of Object.entries(saved.questionTimeMs||{}))if(Number.isFinite(ms)&&ms>=0)questionTimeMs[n]=ms;sessionStarted=true;tabAwaySince=Number.isFinite(saved.tabAwaySince)?saved.tabAwaySince:null;tabAwayCount=Number.isInteger(saved.tabAwayCount)?Math.max(0,Math.min(4,saved.tabAwayCount)):0;misconductDeduction=Number.isFinite(saved.misconductDeduction)?Math.max(0,saved.misconductDeduction):0;examForfeited=saved.examForfeited===true;examDeadline=saved.deadline;seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));if($('mockCandidate')&&saved.candidate)$('mockCandidate').value=saved.candidate;document.querySelectorAll('.preexam-candidate').forEach(el=>el.textContent=saved.candidate||'Candidate');if($('generatorSetup'))$('generatorSetup').classList.remove('active');$('preexamInstructions').classList.remove('active');$('preexamOverview').classList.remove('active');render();if(seconds<=0){finishTest(true);return;}startExamClock();processTabReturn();}catch(error){console.warn('Saved mock attempt could not be restored:',error);}}
+function showSubmitReview(){const counts={'answered':0,'not-answered':0,'not-visited':0,'marked':0,'marked-answered':0};Q.forEach(q=>counts[status(q.n)]++);const attempted=counts.answered+counts['marked-answered'];const sections=ranges.map(r=>{const qs=Q.filter(q=>q.subj===r.name),done=qs.filter(q=>!!answers[q.n]).length,review=qs.filter(q=>marked.has(q.n)).length;return '<tr><td>'+esc(r.name)+'</td><td>'+done+' / '+qs.length+'</td><td>'+review+'</td></tr>';}).join('');$('submitReviewContent').innerHTML='<div class="result-summary" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))"><div class="result-stat"><strong>'+attempted+'</strong><span>Attempted</span></div><div class="result-stat"><strong>'+counts['not-answered']+'</strong><span>Visited, not answered</span></div><div class="result-stat"><strong>'+counts['not-visited']+'</strong><span>Not visited</span></div><div class="result-stat"><strong>'+counts.marked+'</strong><span>Marked for review</span></div><div class="result-stat"><strong>'+counts['marked-answered']+'</strong><span>Answered &amp; marked</span></div></div><h3>Section-wise review</h3><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid var(--border)">Section</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--border)">Attempted / Total</th><th style="text-align:left;padding:8px;border-bottom:1px solid var(--border)">Marked</th></tr></thead><tbody>'+sections+'</tbody></table>';$('submitReviewModal').classList.add('open');}
+function closeSubmitReview(){$('submitReviewModal').classList.remove('open');}function confirmSubmitTest(){closeSubmitReview();finishTest(true);}
+function processTabReturn(){if(!sessionStarted||finished||tabAwaySince===null)return;const awayDuration=Date.now()-tabAwaySince;tabAwaySince=null;if(awayDuration<120000){saveSession();return;}tabAwayCount=Math.min(4,tabAwayCount+1);if(tabAwayCount===1)alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');else if(tabAwayCount===2){misconductDeduction+=2;alert('TAB-AWAY PENALTY: This is your second incident. 2 marks have been deducted. One more incident deducts another 2 marks; a fourth incident cancels the exam.');}else if(tabAwayCount===3){misconductDeduction+=2;alert('TAB-AWAY PENALTY: This is your third incident. Another 2 marks have been deducted (4 marks total). Your next qualifying incident will cancel the exam.');}else{examForfeited=true;saveSession();alert('EXAM CANCELLED: This is your fourth qualifying tab-away incident. Your attempt has been forfeited.');finishTest(true);return;}saveSession();}
+document.addEventListener('visibilitychange',()=>{if(!sessionStarted||finished)return;if(document.visibilityState==='hidden'){if(tabAwaySince===null)tabAwaySince=Date.now();saveSession();}else if(document.visibilityState==='visible')processTabReturn();});window.addEventListener('beforeunload',saveSession);
+function updateExamTimer(){const h=String(Math.floor(seconds/3600)).padStart(2,'0'),m=String(Math.floor(seconds%3600/60)).padStart(2,'0'),ss=String(seconds%60).padStart(2,'0');$('timer').textContent=h+':'+m+':'+ss;}
+function startExamClock(){if(examClock)return;updateExamTimer();let saveTick=0;examClock=setInterval(()=>{if(finished){clearInterval(examClock);examClock=null;return;}seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));updateExamTimer();if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}if(++saveTick%5===0)saveSession();},1000);}
+
+const setupGenerateButton=$('generateMockButton');if(setupGenerateButton)setupGenerateButton.disabled=true;
+restoreSavedSession().finally(()=>{restoreCheckComplete=true;if(setupGenerateButton&&!sessionStarted)setupGenerateButton.disabled=false;});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
 
 // -------- KVPY random paper setup --------
@@ -1216,6 +1223,8 @@ $('generateMockButton').addEventListener('click',generateRandomPaper);
 updateSetupYearChoices();
 </script>
 <script>window.addEventListener('wheel', function(event) {
+  const resultsCard=document.querySelector('#summaryModal .results-modal-card');
+  if(resultsCard&&resultsCard.contains(event.target))return;
   event.preventDefault();
 }, { passive: false });</script>
 </body></html>
