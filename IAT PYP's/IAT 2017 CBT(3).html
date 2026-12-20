@@ -844,6 +844,7 @@ function formatTimeMs(ms){const s=Math.floor((ms||0)/1000),m=Math.floor(s/60),r=
 function questionTime(n){return questionTimeMs[n]||0;}
 const SESSION_KEY="solvay_session_iat_2017_cbt_3_html_v1";
 const PAPER_KEY=SESSION_KEY+'_paper';
+function updateExamTimer(){const h=String(Math.floor(seconds/3600)).padStart(2,'0');const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');const ss=String(seconds%60).padStart(2,'0');$('timer').textContent=`${h}:${m}:${ss}`;}
 function savePaper(){try{localStorage.setItem(PAPER_KEY,JSON.stringify(Q));}catch(error){console.warn('Question paper could not be saved for reload recovery.',error);}}
 function saveSession(){
  if(!sessionStarted||finished||!examDeadline)return;
