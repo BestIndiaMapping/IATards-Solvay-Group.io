@@ -1164,8 +1164,8 @@ function beginExam(){
 function processTabReturn(){
  if(!sessionStarted||finished||tabAwaySince===null)return;
  const awayDuration=Date.now()-tabAwaySince;
- if(awayDuration<120000)return;
  tabAwaySince=null;
+ if(awayDuration<120000){saveSession();return;}
  tabAwayCount=Math.min(4,tabAwayCount+1);
  if(tabAwayCount===1){
   alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');
