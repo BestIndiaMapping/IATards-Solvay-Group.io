@@ -913,7 +913,7 @@ function finishTest(auto=false){
  const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
  const wrong=scorable.filter(q=>answers[q.n] && !isAnswerCorrect(q.n,answers[q.n])).length;
  const unanswered=scorable.length-correct-wrong;
- const score=correct*4-wrong+bonus.length*4, maximum=(scorable.length+bonus.length)*4;
+ const score=correct*4-wrong+bonus.length*4-misconductDeduction, maximum=(scorable.length+bonus.length)*4;
  finished=true;
  render();
  $('summaryText').innerHTML=`<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) = ${score} marks.</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
@@ -1080,9 +1080,115 @@ function startExamClock(){
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
 </script>
-<script>window.addEventListener('wheel', function(event) {
-  event.preventDefault();
-}, { passive: false });</script>
+<script>window.addEventListener('wheel', function(event) { const card=document.querySelector('#summaryModal .results-modal-card'); if(card&&card.contains(event.target)) return; event.preventDefault(); }, { passive: false });</script>
+
+<style>
+.results-modal-card{max-height:calc(100vh - 30px);overflow-y:auto;overscroll-behavior:contain}
+#submitReviewModal{z-index:10050}
+#submitReviewModal .modal-card{max-width:760px;width:calc(100vw - 30px);max-height:calc(100vh - 30px);overflow-y:auto}
+.submit-review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.submit-review-stat{padding:10px 12px;border:1px solid var(--border);border-radius:5px;background:var(--bg)}
+.submit-review-stat strong{display:block;font-size:20px;color:var(--tcs-navy)}
+.submit-review-sections{width:100%;border-collapse:collapse;margin:12px 0}
+.submit-review-sections th,.submit-review-sections td{padding:7px 9px;border:1px solid var(--border);text-align:left}
+.submit-review-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin-top:16px}
+.feedback-section{margin:22px 0 14px;padding-top:14px;border-top:1px solid var(--border)}
+.feedback-embed{width:100%;height:680px;border:1px solid var(--border);border-radius:6px;background:#fff}
+@media(max-width:600px){.submit-review-grid{grid-template-columns:1fr}.feedback-embed{height:650px}}
+</style>
+<div class="modal" id="submitReviewModal" onclick="if(event.target===this)closeSubmitReview()">
+ <div class="modal-card">
+  <h2>Review before submission</h2>
+  <p>Check your responses before submitting. You can return to the test without losing your answers.</p>
+  <div id="submitReviewStats" class="submit-review-grid"></div>
+  <div id="submitReviewSections"></div>
+  <div class="submit-review-actions">
+   <button class="btn" type="button" onclick="closeSubmitReview()">Return to Exam</button>
+   <button class="btn primary" type="button" onclick="confirmSubmitTest()">Submit Test</button>
+  </div>
+ </div>
+</div>
+<script>
+(function(){
+ const SESSION_KEY='solvay_mock_test_2_session_v1';
+ let sessionStarted=false,examDeadline=0,tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
+ function clearSavedSession(){try{localStorage.removeItem(SESSION_KEY)}catch(e){}}
+ function saveSession(){
+  if(!sessionStarted||finished||!examDeadline)return;
+  try{localStorage.setItem(SESSION_KEY,JSON.stringify({
+   version:1,started:true,deadline:examDeadline,order:Q.map(q=>q.n),current,
+   answers,visited:[...visited],marked:[...marked],tabAwaySince,tabAwayCount,misconductDeduction,examForfeited
+  }))}catch(e){console.warn('Could not save this exam attempt in this browser.',e)}
+ }
+ function restoreSavedSession(){
+  let saved;try{const raw=localStorage.getItem(SESSION_KEY);if(!raw)return;saved=JSON.parse(raw)}catch(e){clearSavedSession();return}
+  const ids=Q.map(q=>String(q.n)),idSet=new Set(ids);
+  if(!saved||saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||!Array.isArray(saved.order)||saved.order.length!==ids.length||new Set(saved.order.map(String)).size!==ids.length||saved.order.some(n=>!idSet.has(String(n)))||!saved.answers||typeof saved.answers!=='object'||Array.isArray(saved.answers)){clearSavedSession();return}
+  if(!confirm('An unfinished attempt was found on this device. Resume your saved attempt?\n\nThe original exam timer will continue from when you left.')){clearSavedSession();return}
+  const byId=new Map(Q.map(q=>[String(q.n),q]));
+  Q.splice(0,Q.length,...saved.order.map(n=>byId.get(String(n))));
+  current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;
+  answers={};for(const [n,a] of Object.entries(saved.answers)){if(idSet.has(String(n))&&['A','B','C','D'].includes(a))answers[n]=a}
+  visited=new Set(Array.isArray(saved.visited)?saved.visited.filter(n=>idSet.has(String(n))).map(n=>byId.get(String(n)).n):[]);
+  marked=new Set(Array.isArray(saved.marked)?saved.marked.filter(n=>idSet.has(String(n))).map(n=>byId.get(String(n)).n):[]);
+  tabAwaySince=Number.isFinite(saved.tabAwaySince)?saved.tabAwaySince:null;
+  tabAwayCount=Number.isInteger(saved.tabAwayCount)?Math.max(0,Math.min(4,saved.tabAwayCount)):0;
+  misconductDeduction=Number.isFinite(saved.misconductDeduction)?Math.max(0,saved.misconductDeduction):0;
+  examForfeited=saved.examForfeited===true;examDeadline=saved.deadline;sessionStarted=true;
+  seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+  $('preexamInstructions').classList.remove('active');$('preexamOverview').classList.remove('active');
+  render();if(seconds<=0){finishTest(true);return}startExamClock();processTabReturn();
+ }
+ function updateTimer(){const h=String(Math.floor(seconds/3600)).padStart(2,'0'),m=String(Math.floor(seconds%3600/60)).padStart(2,'0'),ss=String(seconds%60).padStart(2,'0');$('timer').textContent=h+':'+m+':'+ss}
+ function processTabReturn(){
+  if(!sessionStarted||finished||tabAwaySince===null)return;
+  const away=Date.now()-tabAwaySince;tabAwaySince=null;if(away<120000){saveSession();return}
+  tabAwayCount=Math.min(4,tabAwayCount+1);
+  if(tabAwayCount===1)alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');
+  else if(tabAwayCount===2){misconductDeduction+=2;alert('TAB-AWAY PENALTY: This is your second incident. 2 marks have been deducted. One more incident deducts another 2 marks; a fourth incident cancels the exam.')}
+  else if(tabAwayCount===3){misconductDeduction+=2;alert('TAB-AWAY PENALTY: This is your third incident. Another 2 marks have been deducted (4 marks total). Your next qualifying incident will cancel the exam.')}
+  else{examForfeited=true;saveSession();alert('EXAM CANCELLED: This is your fourth qualifying tab-away incident. Your attempt has been forfeited.');finishTest(true);return}
+  saveSession();
+ }
+ function showSubmitReview(){
+  const answered=Q.filter(q=>!!answers[q.n]).length;
+  const visitedUnanswered=Q.filter(q=>visited.has(q.n)&&!answers[q.n]).length;
+  const notVisited=Q.filter(q=>!visited.has(q.n)).length;
+  const markedCount=Q.filter(q=>marked.has(q.n)).length;
+  const answeredMarked=Q.filter(q=>marked.has(q.n)&&!!answers[q.n]).length;
+  const stats=[['Attempted',answered],['Visited, unanswered',visitedUnanswered],['Not visited',notVisited],['Marked for review',markedCount],['Answered & marked',answeredMarked]];
+  $('submitReviewStats').innerHTML=stats.map(([label,value])=>'<div class="submit-review-stat"><strong>'+value+'</strong><span>'+label+'</span></div>').join('');
+  $('submitReviewSections').innerHTML='<h3>Section-wise progress</h3><table class="submit-review-sections"><thead><tr><th>Section</th><th>Attempted</th><th>Total</th><th>Marked</th></tr></thead><tbody>'+ranges.map(r=>{const qs=Q.filter(q=>q.subj===r.name);return '<tr><td>'+esc(r.name)+'</td><td>'+qs.filter(q=>!!answers[q.n]).length+'</td><td>'+qs.length+'</td><td>'+qs.filter(q=>marked.has(q.n)).length+'</td></tr>'}).join('')+'</tbody></table>';
+  $('submitReviewModal').classList.add('open');
+ }
+ window.closeSubmitReview=()=> $('submitReviewModal').classList.remove('open');
+ window.confirmSubmitTest=()=>{$('submitReviewModal').classList.remove('open');finishTest(true)};
+ const baseFinishTest=finishTest;
+ finishTest=function(auto=false){if(finished){$('summaryModal').classList.add('open');return}if(!auto){showSubmitReview();return}baseFinishTest(true);sessionStarted=false;clearSavedSession();if($('summaryText')){$('summaryText').innerHTML+='<p><b>Tab-away incidents:</b> '+tabAwayCount+' · <b>Penalty:</b> −'+misconductDeduction+' marks'+(examForfeited?' · <b>Status:</b> CANCELLED':'')+'</p>'} };
+ const baseBeginExam=beginExam;
+ beginExam=function(){if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();alert('Please select your default exam language and accept the declaration before beginning.');return}clearSavedSession();tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;sessionStarted=true;examDeadline=Date.now()+seconds*1000;baseBeginExam();saveSession()};
+ window.updateBeginButtonState=function(){$('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value};
+ $('preexamAgree').addEventListener('change',updateBeginButtonState);$('preexamLanguage').addEventListener('change',updateBeginButtonState);updateBeginButtonState();
+ const baseStartExamClock=startExamClock;
+ startExamClock=function(){if(examClock)clearInterval(examClock);examClock=null;updateTimer();examClock=setInterval(()=>{if(finished){clearInterval(examClock);examClock=null;return}seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));updateTimer();if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return}saveSession()},1000)};
+ const baseRender=render;
+ render=function(){baseRender();if(sessionStarted)saveSession()};
+ document.addEventListener('visibilitychange',()=>{if(!sessionStarted||finished)return;if(document.visibilityState==='hidden'){if(tabAwaySince===null)tabAwaySince=Date.now();saveSession()}else if(document.visibilityState==='visible')processTabReturn()});
+ window.addEventListener('beforeunload',saveSession);
+ const existingWheelHandler=document.querySelector('script[data-results-wheel-fix]');
+ if(!existingWheelHandler){window.addEventListener('wheel',function(event){const card=document.querySelector('#summaryModal .results-modal-card');if(card&&card.contains(event.target))return;event.preventDefault()},{passive:false})}
+ const summary=$('summaryModal');
+ if(summary&&!summary.querySelector('.feedback-section')){
+  const nav=summary.querySelector('.navgroup');
+  if(nav){const section=document.createElement('section');section.className='feedback-section';section.innerHTML='<h3>Feedback on this mock test</h3><p class="result-note">Feedback is optional. Share corrections, issues, or suggestions for improving the test.</p><iframe class="feedback-embed" title="Mock test feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSdazfNsBZYGhaILLYUCzHhuKckf5tlDfUBeyz9giV6_AWO82Q/viewform?embedded=true" loading="lazy"></iframe>';nav.parentNode.insertBefore(section,nav)}
+ }
+ if(!$('sectionSummary')){const el=document.createElement('div');el.id='sectionSummary';$('summaryText').after(el)}
+ const baseFinishForSections=finishTest;
+ finishTest=function(auto=false){baseFinishForSections(auto);if(finished&&$('sectionSummary')){$('sectionSummary').innerHTML='<h3>Section-wise performance</h3>'+ranges.map(r=>{const qs=Q.filter(q=>q.subj===r.name),correct=qs.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)&&isAnswerCorrect(q.n,answers[q.n])).length,wrong=qs.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)&&answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])).length;return '<p><b>'+esc(r.name)+':</b> '+correct+' correct · '+wrong+' incorrect · '+qs.filter(q=>!answers[q.n]).length+' unanswered</p>'}).join('')}}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')$('submitReviewModal').classList.remove('open')});
+ restoreSavedSession();
+})();
+</script>
 </body></html>
 
 
