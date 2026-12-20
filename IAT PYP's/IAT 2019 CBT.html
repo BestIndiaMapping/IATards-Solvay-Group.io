@@ -1157,6 +1157,8 @@ function startExamClock(){
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
 </script>
 <script>window.addEventListener('wheel', function(event) {
+  // Keep the exam page fixed, but allow scrolling inside the results modal.
+  if (event.target.closest && event.target.closest('#summaryModal .results-modal-card')) return;
   event.preventDefault();
 }, { passive: false });
 document.addEventListener('visibilitychange',()=>{if(!sessionStarted||finished)return;if(document.visibilityState==='hidden'){if(tabAwaySince===null)tabAwaySince=Date.now();saveSession();}else if(document.visibilityState==='visible')processTabReturn();});
