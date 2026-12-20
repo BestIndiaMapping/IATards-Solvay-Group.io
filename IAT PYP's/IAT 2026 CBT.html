@@ -823,9 +823,62 @@ function shuffleWithinSections(){
  Q.splice(0,Q.length,...reordered);
 }
 shuffleWithinSections();
-let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false;
+let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false,sessionStarted=false,examDeadline=null;
+const IAT2026_SESSION_KEY='solvay_iat_2026_session_v1';
 const questionTimeMs={};let timeTrackingQuestion=null,timeTrackingStart=0;
 function accrueQuestionTime(){if(timeTrackingQuestion!==null&&timeTrackingStart){questionTimeMs[timeTrackingQuestion]=(questionTimeMs[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);}timeTrackingQuestion=Q[current]?.n??null;timeTrackingStart=Date.now();}
+
+function saveSession(){
+ if(!sessionStarted||finished||!examDeadline)return;
+ try{
+  const times={...questionTimeMs};
+  if(timeTrackingQuestion!==null&&timeTrackingStart){
+   times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);
+  }
+  localStorage.setItem(IAT2026_SESSION_KEY,JSON.stringify({
+   version:1,started:true,deadline:examDeadline,seconds,current,
+   order:Q.map(q=>q.n),answers,visited:[...visited],marked:[...marked],questionTimeMs:times
+  }));
+ }catch(error){console.warn('IAT 2026 session could not be saved in this browser.',error);}
+}
+function clearSavedSession(){
+ try{localStorage.removeItem(IAT2026_SESSION_KEY);}catch(error){}
+}
+function restoreSavedSession(){
+ let saved;
+ try{const raw=localStorage.getItem(IAT2026_SESSION_KEY);if(!raw)return;saved=JSON.parse(raw);}
+ catch(error){clearSavedSession();return;}
+ const ids=Q.map(q=>q.n);
+ if(!saved||saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||
+    !Array.isArray(saved.order)||saved.order.length!==ids.length||
+    new Set(saved.order).size!==ids.length||saved.order.some(n=>!ids.includes(n))||
+    !saved.answers||typeof saved.answers!=='object'||Array.isArray(saved.answers)){
+  clearSavedSession();return;
+ }
+ const resume=confirm('An unfinished IAT 2026 attempt was found on this device. Resume your saved attempt?\\n\\nYour original timer will continue from when you left.');
+ if(!resume){clearSavedSession();return;}
+ const byId=new Map(Q.map(q=>[q.n,q]));
+ Q.splice(0,Q.length,...saved.order.map(n=>byId.get(n)));
+ current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;
+ answers={};
+ for(const [n,a] of Object.entries(saved.answers)){
+  if(ids.includes(Number(n))&&['A','B','C','D'].includes(a))answers[n]=a;
+ }
+ visited=new Set(Array.isArray(saved.visited)?saved.visited.filter(n=>ids.includes(n)):[]);
+ marked=new Set(Array.isArray(saved.marked)?saved.marked.filter(n=>ids.includes(n)):[]);
+ for(const [n,ms] of Object.entries(saved.questionTimeMs||{})){
+  if(ids.includes(Number(n))&&Number.isFinite(ms)&&ms>=0)questionTimeMs[n]=ms;
+ }
+ sessionStarted=true;
+ examDeadline=saved.deadline;
+ seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+ $('preexamInstructions').classList.remove('active');
+ $('preexamOverview').classList.remove('active');
+ render();
+ if(seconds<=0){finishTest(true);return;}
+ startExamClock();
+}
+
 function formatTimeMs(ms){const s=Math.floor((ms||0)/1000),m=Math.floor(s/60),r=s%60;return `${m}:${String(r).padStart(2,'0')}`;}
 function questionTime(n){return questionTimeMs[n]||0;}
 const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
@@ -930,7 +983,7 @@ function renderCore(){accrueQuestionTime();clearMathTypeset($('question'));let q
 stem=`<div class="latex-question">${stem}</div>`;
  let media='',inlineOptionImages={};if(q.media&&q.media.length){const optionFromLabel=m=>m.option||(m.label.match(/(?:structure set in option|diagram, option)\s*([A-D])/i)||[])[1];const optionMedia=q.media.filter(m=>optionFromLabel(m));const questionMedia=q.media.filter(m=>!optionFromLabel(m));optionMedia.forEach(m=>{const letter=optionFromLabel(m);inlineOptionImages[letter]=`<span class="choice-media"><img src="${m.data}" alt="${esc(m.label||('Option '+letter))}" onclick="zoomImage(event,this.src)" loading="eager"></span>`});media=questionMedia.map(m=>`<div class="inline-figure"><img src="${m.data}" alt="${esc(m.label||'Question figure')}" onclick="zoomImage(event,this.src)" loading="eager"></div>`).join('')}
  let opts=q.opts.map(([letter,text])=>{const correct=finished&&isAnswerCorrect(q.n,letter),selected=answers[q.n]===letter;const cls=finished?(correct?'review-correct-option':selected&&!correct?'review-wrong-option':''):'';const tag=finished?(correct?' <span class="review-option-tag" style="color:#218a4c">✓ Correct</span>':selected&&!correct?' <span class="review-option-tag" style="color:#c0392b">✗ Your answer</span>':''):'';return `<label class="choice ${selected?'selected':''} ${text===''?'image-option':''} ${cls}"><input type="radio" name="q${q.n}" value="${esc(letter)}" ${selected?'checked':''} ${finished?'disabled':''} onchange="setAnswer(${q.n},'${esc(letter)}')"><span class="letter">${esc(letter)}</span><span class="option-text">${text===''?'':formatOptionText(text)}${inlineOptionImages[letter]||''}${tag}</span></label>`;}).join('');
- $('question').innerHTML=`<div class="inline-question-down"><button type="button" onclick="jumpQuestionScroll('bottom')" title="Scroll down through question" aria-label="Scroll down"><img alt="" src="data:image/png;base64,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"></button></div><article class="card ${q.n===22?'q22-card':''}"><div class="qheader"><span class="qnumber">Question ${current+1}</span><span class="subject-pill">${esc(q.subj)}</span></div><div class="qbody"><div class="stem">${stem}${media}</div><div class="choices-title">Select one response</div><div class="choices">${opts}</div>${finished?`<div class="review-note-box"><b>Solution / note:</b><br>${formatSolutionNote(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'No solution note available.',q.n)}</div>`:''}</div></article>`;typesetMath($('question'));renderPalette();renderCounts();}
+ $('question').innerHTML=`<div class="inline-question-down"><button type="button" onclick="jumpQuestionScroll('bottom')" title="Scroll down through question" aria-label="Scroll down"><img alt="" src="data:image/png;base64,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"></button></div><article class="card ${q.n===22?'q22-card':''}"><div class="qheader"><span class="qnumber">Question ${current+1}</span><span class="subject-pill">${esc(q.subj)}</span></div><div class="qbody"><div class="stem">${stem}${media}</div><div class="choices-title">Select one response</div><div class="choices">${opts}</div>${finished?`<div class="review-note-box"><b>Solution / note:</b><br>${formatSolutionNote(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'No solution note available.',q.n)}</div>`:''}</div></article>`;typesetMath($('question'));renderPalette();renderCounts();saveSession();}
 function renderPalette(){let sec=section();$('paletteHeading').textContent=`${sec.name} · Questions ${sec.a}–${sec.b}`;$('palette').innerHTML=Array.from({length:sec.b-sec.a+1},(_,i)=>{let index=sec.a-1+i,q=Q[index],displayNumber=index+1;return `<button title="Question ${displayNumber}: ${statusLabel(q.n)}" aria-label="Question ${displayNumber}: ${statusLabel(q.n)}" class="palette-badge ${status(q.n)} ${index===current?'current':''}" onclick="goTo(${index})">${displayNumber}</button>`}).join('')}
 function renderCounts(){let counts={'not-visited':0,'not-answered':0,'answered':0,'marked':0,'marked-answered':0};Q.forEach(q=>counts[status(q.n)]++);$('responseCounts').innerHTML=`<div class="ref-status-item"><span class="preexam-symbol ans">${counts.answered}</span><span>Answered</span></div><div class="ref-status-item"><span class="preexam-symbol na">${counts['not-answered']}</span><span>Not Answered</span></div><div class="ref-status-item"><span class="ref-status-count not-visited">${counts['not-visited']}</span><span>Not Visited</span></div><div class="ref-status-item"><span class="preexam-symbol mark">${counts.marked}</span><span>Marked for Review</span></div><div class="ref-status-item wide"><span class="preexam-symbol markans">${counts['marked-answered']}</span><span>Answered &amp; Marked for Review</span></div>`}
 function setAnswer(n,letter){if(finished)return;answers[n]=letter;render()}
@@ -948,6 +1001,7 @@ function finishTest(auto=false){
  const unanswered=scorable.length-correct-wrong;
  const score=correct*4-wrong+bonus.length*4, maximum=(scorable.length+bonus.length)*4;
  finished=true;
+ sessionStarted=false;clearSavedSession();
  render();
  $('summaryText').innerHTML=`<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) = ${score} marks.</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
  clearMathTypeset($('resultRows'));$('resultRows').innerHTML=Q.map((q,i)=>{
@@ -1089,29 +1143,37 @@ $('preexamAgree').addEventListener('change',e=>{$('beginExamButton').disabled=!e
 $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
  if(!$('preexamAgree').checked)return;
+ clearSavedSession();
+ sessionStarted=true;
+ examDeadline=Date.now()+seconds*1000;
  $('preexamInstructions').classList.remove('active');
  $('preexamOverview').classList.remove('active');
+ saveSession();
  render();
  startExamClock();
 }
+function updateExamTimer(){
+ const h=String(Math.floor(seconds/3600)).padStart(2,'0');
+ const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
+ const ss=String(seconds%60).padStart(2,'0');
+ $('timer').textContent=`${h}:${m}:${ss}`;
+}
 function startExamClock(){
  if(examClock)return;
+ updateExamTimer();
+ let saveTick=0;
  examClock=setInterval(()=>{
-  if(!finished&&seconds>0){
-   seconds--;
-   const h=String(Math.floor(seconds/3600)).padStart(2,'0');
-   const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
-   const ss=String(seconds%60).padStart(2,'0');
-   $('timer').textContent=`${h}:${m}:${ss}`;
-  }else if(!finished){
-   $('timer').textContent='00:00:00';
-   clearInterval(examClock);
-   finishTest(true);
-  }
+  if(finished){clearInterval(examClock);examClock=null;return;}
+  seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+  updateExamTimer();
+  if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}
+  if(++saveTick%5===0)saveSession();
  },1000);
 }
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
+window.addEventListener('beforeunload',saveSession);
+restoreSavedSession();
 </script>
 <script>window.addEventListener('wheel', function(event) {
   event.preventDefault();
