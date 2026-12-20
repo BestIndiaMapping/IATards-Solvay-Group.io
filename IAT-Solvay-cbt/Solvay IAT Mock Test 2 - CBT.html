@@ -1111,7 +1111,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','const
 <script>
 (function(){
  const SESSION_KEY='solvay_mock_test_2_session_v1';
- let sessionStarted=false,examDeadline=0,tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
+ let sessionStarted=false,examDeadline=0,tabAwaySince=null,tabAwayCount=0,examForfeited=false; window.misconductDeduction=0;
  function clearSavedSession(){try{localStorage.removeItem(SESSION_KEY)}catch(e){}}
  function saveSession(){
   if(!sessionStarted||finished||!examDeadline)return;
