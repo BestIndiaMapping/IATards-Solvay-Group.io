@@ -63,9 +63,9 @@ except where permitted by applicable authority.
   #instructionsModal .instructions-modal-card{width:96vw;height:92vh;max-height:92vh;padding:13px}
   #instructionsModal .instructions-modal-content{padding-right:5px}
   #instructionsModal .preexam-table{font-size:12px}
-}.modal-card.results-card{max-width:1180px;max-height:92vh;overflow:auto}.modal-card h2{margin:0 0 10px;font-size:19px}.results-modal-card{max-width:1180px;max-height:93vh;overflow:auto}.result-summary{display:grid;grid-template-columns:repeat(5,minmax(100px,1fr));gap:8px;margin:12px 0 16px}.result-stat{border:1px solid var(--border);border-radius:5px;padding:10px;background:var(--bg)}.result-stat strong{display:block;font-size:22px;color:var(--tcs-navy);font-variant-numeric:tabular-nums}.result-stat span{font-size:12px;color:var(--muted)}.result-table-wrap{overflow:auto;max-height:48vh;border:1px solid var(--border);border-radius:5px}.result-table{border-collapse:collapse;width:100%;min-width:850px;font-size:12px}.result-table th,.result-table td{border-bottom:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}.result-table th{background:#edf2f7;position:sticky;top:0;z-index:1;color:#263f5e}.result-table tr.correct{background:#eff9f2}.result-table tr.incorrect{background:#fff2f1}.result-table tr.excluded{background:#f5f2fa}.result-table .mark{font-weight:700;white-space:nowrap}
+}.modal-card.results-card{max-width:1180px;max-height:92vh;overflow:auto}.modal-card h2{margin:0 0 10px;font-size:19px}.results-modal-card{width:min(1600px,calc(100vw - 30px));max-width:1600px;height:calc(100vh - 30px);max-height:calc(100vh - 30px);display:flex;flex-direction:column;overflow:hidden;min-height:0}.results-modal-content{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding-right:8px;scrollbar-gutter:stable}.feedback-embed{width:100%;height:720px;border:1px solid var(--border);border-radius:6px;background:#fff}.feedback-section{margin:22px 0 14px;padding-top:14px;border-top:1px solid var(--border)}.feedback-section h3{margin:0 0 6px}.result-summary{display:grid;grid-template-columns:repeat(5,minmax(100px,1fr));gap:8px;margin:12px 0 16px}.result-stat{border:1px solid var(--border);border-radius:5px;padding:10px;background:var(--bg)}.result-stat strong{display:block;font-size:22px;color:var(--tcs-navy);font-variant-numeric:tabular-nums}.result-stat span{font-size:12px;color:var(--muted)}.result-table-wrap{overflow:auto;max-height:48vh;border:1px solid var(--border);border-radius:5px}.result-table{border-collapse:collapse;width:100%;min-width:850px;font-size:12px}.result-table th,.result-table td{border-bottom:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}.result-table th{background:#edf2f7;position:sticky;top:0;z-index:1;color:#263f5e}.result-table tr.correct{background:#eff9f2}.result-table tr.incorrect{background:#fff2f1}.result-table tr.excluded{background:#f5f2fa}.result-table .mark{font-weight:700;white-space:nowrap}
 .result-table td.solution-note{font-family:Latin Modern Roman,Georgia,serif;font-size:14px;line-height:1.65;white-space:normal}.result-table td.solution-note sup,.result-table td.solution-note sub{font-size:.72em;line-height:0;position:relative;vertical-align:baseline}.result-table td.solution-note sup{top:-.5em}.result-table td.solution-note sub{bottom:-.2em}.result-table td.solution-note .root-value{font-size:.92em}
-.result-note{font-size:12px;color:var(--muted);margin:10px 0}.result-total{font-size:14px;font-weight:700;margin:8px 0 12px} @media(max-width:760px){.result-summary{grid-template-columns:repeat(2,minmax(110px,1fr))}.results-modal-card{padding:12px}}.modal-card p{margin:8px 0 15px}/* Full scientific calculator */
+.result-note{font-size:12px;color:var(--muted);margin:10px 0}.result-total{font-size:14px;font-weight:700;margin:8px 0 12px} @media(max-width:760px){.result-summary{grid-template-columns:repeat(2,minmax(110px,1fr))}.results-modal-card{width:calc(100vw - 30px);height:calc(100vh - 30px);max-height:calc(100vh - 30px);padding:12px}.results-modal-content{padding-right:3px}.feedback-embed{height:680px}}.modal-card p{margin:8px 0 15px}/* Full scientific calculator */
 .calc-overlay{align-items:center;justify-content:center;padding:14px;background:#0007}
 .calc-window{width:min(680px,96vw);background:#d8d8d8;border:2px solid #aaa;border-radius:5px;box-shadow:0 12px 38px #0006;color:#111;overflow:hidden;font-family:Arial,sans-serif}
 .calc-titlebar{height:56px;background:#4285ed;color:white;display:flex;align-items:center;padding:0 14px;gap:12px;font-size:23px}
@@ -673,7 +673,8 @@ Test and/or to disciplinary action, which may include ban from future Tests / Ex
 <tr><td>1 ångström</td><td>Å</td><td>1 × 10⁻¹⁰</td><td>m</td></tr>
 </tbody></table></div><div class="constant-note">Some values are exact by SI definition; others are rounded reference values. Approximate quantities such as g, water density and speed of sound depend on local conditions. For numerical problems, follow any value or approximation explicitly supplied in the question.</div><div class="constant-modal-actions"><button class="btn primary" onclick="toggleConstants()">Close</button></div></div></div></div>
 <div class="modal image-modal" id="imageModal" onclick="this.classList.remove('open')"><img id="zoomImage" alt="Enlarged question figure"></div>
-<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and contributor solution notes are revealed after submission. INC OPT questions are excluded from automatic scoring; DROPPED questions receive the +4 award specified in the source solutions.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div></div></div>
+<div class="modal" id="submitReviewModal" onclick="if(event.target===this)closeSubmitReview()"><div class="modal-card" style="max-width:760px;max-height:90vh;overflow:auto"><h2>Submit Examination</h2><p style="color:var(--muted)">Please review your response status before final submission.</p><div id="submitReviewContent"></div><div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px"><button class="btn" type="button" onclick="closeSubmitReview()">Return to Exam</button><button class="btn primary" type="button" onclick="confirmSubmitTest()">Submit Test</button></div></div></div>
+<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div class="results-modal-content"><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and contributor solution notes are revealed after submission. INC OPT questions are excluded from automatic scoring; DROPPED questions receive the +4 award specified in the source solutions.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div><section class="feedback-section"><h3>Share your feedback</h3><p class="result-note">Help improve this mock test. Feedback is optional.</p><iframe class="feedback-embed" title="Solvay Group feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSdazfNsBZYGhaILLYUCzHhuKckf5tlDfUBeyz9giV6_AWO82Q/viewform?embedded=true" loading="lazy">Loading feedback form…</iframe></section></div></div></div>
 <div class="modal" id="instructionsModal" onclick="if(event.target===this)showInstructions(false)"><div class="modal-card instructions-modal-card"><div><p align="left" style="
     width: 100%;
     border-collapse: collapse;
@@ -823,9 +824,69 @@ function shuffleWithinSections(){
  Q.splice(0,Q.length,...reordered);
 }
 shuffleWithinSections();
-let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false;
+let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false,sessionStarted=false,examDeadline=null;
+let tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
+const IAT2026_SESSION_KEY='solvay_iat_2026_session_v1';
 const questionTimeMs={};let timeTrackingQuestion=null,timeTrackingStart=0;
 function accrueQuestionTime(){if(timeTrackingQuestion!==null&&timeTrackingStart){questionTimeMs[timeTrackingQuestion]=(questionTimeMs[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);}timeTrackingQuestion=Q[current]?.n??null;timeTrackingStart=Date.now();}
+
+function saveSession(){
+ if(!sessionStarted||finished||!examDeadline)return;
+ try{
+  const times={...questionTimeMs};
+  if(timeTrackingQuestion!==null&&timeTrackingStart){
+   times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);
+  }
+  localStorage.setItem(IAT2026_SESSION_KEY,JSON.stringify({
+   version:1,started:true,deadline:examDeadline,seconds,current,
+   order:Q.map(q=>q.n),answers,visited:[...visited],marked:[...marked],questionTimeMs:times,
+   tabAwaySince,tabAwayCount,misconductDeduction,examForfeited
+  }));
+ }catch(error){console.warn('IAT 2026 session could not be saved in this browser.',error);}
+}
+function clearSavedSession(){
+ try{localStorage.removeItem(IAT2026_SESSION_KEY);}catch(error){}
+}
+function restoreSavedSession(){
+ let saved;
+ try{const raw=localStorage.getItem(IAT2026_SESSION_KEY);if(!raw)return;saved=JSON.parse(raw);}
+ catch(error){clearSavedSession();return;}
+ const ids=Q.map(q=>q.n);
+ if(!saved||saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||
+    !Array.isArray(saved.order)||saved.order.length!==ids.length||
+    new Set(saved.order).size!==ids.length||saved.order.some(n=>!ids.includes(n))||
+    !saved.answers||typeof saved.answers!=='object'||Array.isArray(saved.answers)){
+  clearSavedSession();return;
+ }
+ const resume=confirm('An unfinished IAT 2026 attempt was found on this device. Resume your saved attempt?\\n\\nYour original timer will continue from when you left.');
+ if(!resume){clearSavedSession();return;}
+ const byId=new Map(Q.map(q=>[q.n,q]));
+ Q.splice(0,Q.length,...saved.order.map(n=>byId.get(n)));
+ current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;
+ answers={};
+ for(const [n,a] of Object.entries(saved.answers)){
+  if(ids.includes(Number(n))&&['A','B','C','D'].includes(a))answers[n]=a;
+ }
+ visited=new Set(Array.isArray(saved.visited)?saved.visited.filter(n=>ids.includes(n)):[]);
+ marked=new Set(Array.isArray(saved.marked)?saved.marked.filter(n=>ids.includes(n)):[]);
+ for(const [n,ms] of Object.entries(saved.questionTimeMs||{})){
+  if(ids.includes(Number(n))&&Number.isFinite(ms)&&ms>=0)questionTimeMs[n]=ms;
+ }
+ sessionStarted=true;
+ tabAwaySince=Number.isFinite(saved.tabAwaySince)?saved.tabAwaySince:null;
+ tabAwayCount=Number.isInteger(saved.tabAwayCount)?Math.max(0,Math.min(4,saved.tabAwayCount)):0;
+ misconductDeduction=Number.isFinite(saved.misconductDeduction)?Math.max(0,saved.misconductDeduction):0;
+ examForfeited=saved.examForfeited===true;
+ examDeadline=saved.deadline;
+ seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+ $('preexamInstructions').classList.remove('active');
+ $('preexamOverview').classList.remove('active');
+ render();
+ if(seconds<=0){finishTest(true);return;}
+ startExamClock();
+ processTabReturn();
+}
+
 function formatTimeMs(ms){const s=Math.floor((ms||0)/1000),m=Math.floor(s/60),r=s%60;return `${m}:${String(r).padStart(2,'0')}`;}
 function questionTime(n){return questionTimeMs[n]||0;}
 const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
@@ -930,15 +991,30 @@ function renderCore(){accrueQuestionTime();clearMathTypeset($('question'));let q
 stem=`<div class="latex-question">${stem}</div>`;
  let media='',inlineOptionImages={};if(q.media&&q.media.length){const optionFromLabel=m=>m.option||(m.label.match(/(?:structure set in option|diagram, option)\s*([A-D])/i)||[])[1];const optionMedia=q.media.filter(m=>optionFromLabel(m));const questionMedia=q.media.filter(m=>!optionFromLabel(m));optionMedia.forEach(m=>{const letter=optionFromLabel(m);inlineOptionImages[letter]=`<span class="choice-media"><img src="${m.data}" alt="${esc(m.label||('Option '+letter))}" onclick="zoomImage(event,this.src)" loading="eager"></span>`});media=questionMedia.map(m=>`<div class="inline-figure"><img src="${m.data}" alt="${esc(m.label||'Question figure')}" onclick="zoomImage(event,this.src)" loading="eager"></div>`).join('')}
  let opts=q.opts.map(([letter,text])=>{const correct=finished&&isAnswerCorrect(q.n,letter),selected=answers[q.n]===letter;const cls=finished?(correct?'review-correct-option':selected&&!correct?'review-wrong-option':''):'';const tag=finished?(correct?' <span class="review-option-tag" style="color:#218a4c">✓ Correct</span>':selected&&!correct?' <span class="review-option-tag" style="color:#c0392b">✗ Your answer</span>':''):'';return `<label class="choice ${selected?'selected':''} ${text===''?'image-option':''} ${cls}"><input type="radio" name="q${q.n}" value="${esc(letter)}" ${selected?'checked':''} ${finished?'disabled':''} onchange="setAnswer(${q.n},'${esc(letter)}')"><span class="letter">${esc(letter)}</span><span class="option-text">${text===''?'':formatOptionText(text)}${inlineOptionImages[letter]||''}${tag}</span></label>`;}).join('');
- $('question').innerHTML=`<div class="inline-question-down"><button type="button" onclick="jumpQuestionScroll('bottom')" title="Scroll down through question" aria-label="Scroll down"><img alt="" src="data:image/png;base64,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"></button></div><article class="card ${q.n===22?'q22-card':''}"><div class="qheader"><span class="qnumber">Question ${current+1}</span><span class="subject-pill">${esc(q.subj)}</span></div><div class="qbody"><div class="stem">${stem}${media}</div><div class="choices-title">Select one response</div><div class="choices">${opts}</div>${finished?`<div class="review-note-box"><b>Solution / note:</b><br>${formatSolutionNote(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'No solution note available.',q.n)}</div>`:''}</div></article>`;typesetMath($('question'));renderPalette();renderCounts();}
+ $('question').innerHTML=`<div class="inline-question-down"><button type="button" onclick="jumpQuestionScroll('bottom')" title="Scroll down through question" aria-label="Scroll down"><img alt="" src="data:image/png;base64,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"></button></div><article class="card ${q.n===22?'q22-card':''}"><div class="qheader"><span class="qnumber">Question ${current+1}</span><span class="subject-pill">${esc(q.subj)}</span></div><div class="qbody"><div class="stem">${stem}${media}</div><div class="choices-title">Select one response</div><div class="choices">${opts}</div>${finished?`<div class="review-note-box"><b>Solution / note:</b><br>${formatSolutionNote(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'No solution note available.',q.n)}</div>`:''}</div></article>`;typesetMath($('question'));renderPalette();renderCounts();saveSession();}
 function renderPalette(){let sec=section();$('paletteHeading').textContent=`${sec.name} · Questions ${sec.a}–${sec.b}`;$('palette').innerHTML=Array.from({length:sec.b-sec.a+1},(_,i)=>{let index=sec.a-1+i,q=Q[index],displayNumber=index+1;return `<button title="Question ${displayNumber}: ${statusLabel(q.n)}" aria-label="Question ${displayNumber}: ${statusLabel(q.n)}" class="palette-badge ${status(q.n)} ${index===current?'current':''}" onclick="goTo(${index})">${displayNumber}</button>`}).join('')}
 function renderCounts(){let counts={'not-visited':0,'not-answered':0,'answered':0,'marked':0,'marked-answered':0};Q.forEach(q=>counts[status(q.n)]++);$('responseCounts').innerHTML=`<div class="ref-status-item"><span class="preexam-symbol ans">${counts.answered}</span><span>Answered</span></div><div class="ref-status-item"><span class="preexam-symbol na">${counts['not-answered']}</span><span>Not Answered</span></div><div class="ref-status-item"><span class="ref-status-count not-visited">${counts['not-visited']}</span><span>Not Visited</span></div><div class="ref-status-item"><span class="preexam-symbol mark">${counts.marked}</span><span>Marked for Review</span></div><div class="ref-status-item wide"><span class="preexam-symbol markans">${counts['marked-answered']}</span><span>Answered &amp; Marked for Review</span></div>`}
 function setAnswer(n,letter){if(finished)return;answers[n]=letter;render()}
 function goTo(n){current=Math.max(0,Math.min(Q.length-1,n));render()}function nextQ(){if(finished)return;if(current<Q.length-1){current++;render()}else finishTest()}function prevQ(){if(current>0){current--;render()}}function clearAns(){if(finished)return;delete answers[Q[current].n];render()}
 function markAndNext(){if(finished)return;marked.add(Q[current].n);if(current<Q.length-1)current++;render()}
+function showSubmitReview(){
+ const counts={'answered':0,'not-answered':0,'not-visited':0,'marked':0,'marked-answered':0};
+ Q.forEach(q=>counts[status(q.n)]++);
+ const attempted=counts.answered+counts['marked-answered'];
+ const sections=ranges.map(r=>{
+  const qs=Q.filter(q=>q.subj===r.name);
+  const done=qs.filter(q=>!!answers[q.n]).length;
+  const review=qs.filter(q=>marked.has(q.n)).length;
+  return '<tr><td>'+esc(r.name)+'</td><td>'+done+' / '+qs.length+'</td><td>'+review+'</td></tr>';
+ }).join('');
+ $('submitReviewContent').innerHTML='<div class="result-summary" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))"><div class="result-stat"><strong>'+attempted+'</strong><span>Attempted</span></div><div class="result-stat"><strong>'+counts['not-answered']+'</strong><span>Visited, not answered</span></div><div class="result-stat"><strong>'+counts['not-visited']+'</strong><span>Not visited</span></div><div class="result-stat"><strong>'+counts.marked+'</strong><span>Marked for review</span></div><div class="result-stat"><strong>'+counts['marked-answered']+'</strong><span>Answered &amp; marked</span></div></div><h3 style="margin:16px 0 8px">Section-wise summary</h3><div style="overflow:auto"><table class="result-table" style="min-width:0"><thead><tr><th>Subject</th><th>Attempted</th><th>Marked for review</th></tr></thead><tbody>'+sections+'</tbody></table></div><p class="result-note">Attempted includes questions with a selected answer, including those also marked for review. You can return to the exam without submitting.</p>';
+ $('submitReviewModal').classList.add('open');
+}
+function closeSubmitReview(){$('submitReviewModal').classList.remove('open')}
+function confirmSubmitTest(){closeSubmitReview();finishTest(true)}
 function finishTest(auto=false){
  if(finished){$('summaryModal').classList.add('open');return;}
- if(!auto && !confirm('Submit and evaluate your answers now? Your responses will be locked after submission.'))return;
+ if(!auto){showSubmitReview();return;}
   accrueQuestionTime();timeTrackingQuestion=null;timeTrackingStart=0;
  const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
  const excluded=Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n));
@@ -946,10 +1022,12 @@ function finishTest(auto=false){
  const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
  const wrong=scorable.filter(q=>answers[q.n] && !isAnswerCorrect(q.n,answers[q.n])).length;
  const unanswered=scorable.length-correct-wrong;
- const score=correct*4-wrong+bonus.length*4, maximum=(scorable.length+bonus.length)*4;
+ const rawScore=correct*4-wrong+bonus.length*4;
+ const score=rawScore-misconductDeduction, maximum=(scorable.length+bonus.length)*4;
  finished=true;
+ sessionStarted=false;clearSavedSession();
  render();
- $('summaryText').innerHTML=`<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) = ${score} marks.</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
+ $('summaryText').innerHTML=`${examForfeited?'<p class="result-total" style="color:#b42318;font-weight:800">EXAM CANCELLED — fourth tab-away violation.</p>':''}<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) − ${misconductDeduction} (tab-away penalties) = ${score} marks.</p><p><b>Tab-away incidents:</b> ${tabAwayCount} · <b>Penalty:</b> −${misconductDeduction} marks${examForfeited?' · <b>Status:</b> CANCELLED':''}</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
  clearMathTypeset($('resultRows'));$('resultRows').innerHTML=Q.map((q,i)=>{
   const key=answerKeyLabel(q.n); const choice=answers[q.n]||'';
   const isBonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
@@ -1085,35 +1163,83 @@ document.querySelectorAll('input[name="interfaceMode"]').forEach(radio=>{
 });
 $('preexamInstructions').querySelector('.preexam-footer .preexam-next').addEventListener('click',showExamOverview);
 $('preexamOverview').querySelector('.preexam-footer .preexam-next:not(#beginExamButton)').addEventListener('click',showGeneralInstructions);
-$('preexamAgree').addEventListener('change',e=>{$('beginExamButton').disabled=!e.target.checked;});
+function updateBeginButtonState(){
+ $('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value;
+}
+$('preexamAgree').addEventListener('change',updateBeginButtonState);
+$('preexamLanguage').addEventListener('change',updateBeginButtonState);
 $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
- if(!$('preexamAgree').checked)return;
+ if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
+ clearSavedSession();
+ tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;
+ sessionStarted=true;
+ examDeadline=Date.now()+seconds*1000;
  $('preexamInstructions').classList.remove('active');
  $('preexamOverview').classList.remove('active');
+ saveSession();
  render();
  startExamClock();
 }
+function processTabReturn(){
+ if(!sessionStarted||finished||tabAwaySince===null)return;
+ const awayDuration=Date.now()-tabAwaySince;
+ tabAwaySince=null;
+ if(awayDuration<120000){saveSession();return;}
+ tabAwayCount=Math.min(4,tabAwayCount+1);
+ if(tabAwayCount===1){
+  alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');
+ }else if(tabAwayCount===2){
+  misconductDeduction+=2;
+  alert('TAB-AWAY PENALTY: This is your second incident. 2 marks have been deducted. One more incident deducts another 2 marks; a fourth incident cancels the exam.');
+ }else if(tabAwayCount===3){
+  misconductDeduction+=2;
+  alert('TAB-AWAY PENALTY: This is your third incident. Another 2 marks have been deducted (4 marks total). Your next qualifying incident will cancel the exam.');
+ }else{
+  examForfeited=true;
+  saveSession();
+  alert('EXAM CANCELLED: This is your fourth qualifying tab-away incident. Your attempt has been forfeited.');
+  finishTest(true);
+  return;
+ }
+ saveSession();
+}
+document.addEventListener('visibilitychange',()=>{
+ if(!sessionStarted||finished)return;
+ if(document.visibilityState==='hidden'){
+  if(tabAwaySince===null)tabAwaySince=Date.now();
+  saveSession();
+ }else if(document.visibilityState==='visible'){
+  processTabReturn();
+ }
+});
+
+function updateExamTimer(){
+ const h=String(Math.floor(seconds/3600)).padStart(2,'0');
+ const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
+ const ss=String(seconds%60).padStart(2,'0');
+ $('timer').textContent=`${h}:${m}:${ss}`;
+}
 function startExamClock(){
  if(examClock)return;
+ updateExamTimer();
+ let saveTick=0;
  examClock=setInterval(()=>{
-  if(!finished&&seconds>0){
-   seconds--;
-   const h=String(Math.floor(seconds/3600)).padStart(2,'0');
-   const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
-   const ss=String(seconds%60).padStart(2,'0');
-   $('timer').textContent=`${h}:${m}:${ss}`;
-  }else if(!finished){
-   $('timer').textContent='00:00:00';
-   clearInterval(examClock);
-   finishTest(true);
-  }
+  if(finished){clearInterval(examClock);examClock=null;return;}
+  seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+  updateExamTimer();
+  if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}
+  if(++saveTick%5===0)saveSession();
  },1000);
 }
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
+window.addEventListener('beforeunload',saveSession);
+restoreSavedSession();
 </script>
 <script>window.addEventListener('wheel', function(event) {
+  const resultsCard = document.querySelector('#summaryModal .results-modal-card');
+  if (resultsCard && resultsCard.contains(event.target)) return;
   event.preventDefault();
 }, { passive: false });</script>
 </body></html>
