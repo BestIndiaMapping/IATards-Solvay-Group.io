@@ -944,18 +944,18 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+function csvCell(value){return '"'+String(value??'').replace(/"/g,'""')+'"';}
 function exportAnswers(){
- const qs=activeQuestions();
- const rows=[['Exam Position','Original Question','Section','Question Type','Your Response','Marked for Review','Status'],...qs.map((q,i)=>{
-  const a=answers[q.n];
-  const response=Array.isArray(a)?a.join('; '):(a||'');
-  return [i+1,q.label,q.subj,q.multi?'Multiple correct':'Single correct',response,marked.has(q.n)?'Yes':'No',response?'Answered':'Unanswered'];
- })];
- const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- const a=document.createElement('a');
- a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
- a.download='nest_2013_set_a_responses.csv';a.click();
- setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ const id=window.__solvayCsvAttemptId||(window.__solvayCsvAttemptId='NEST-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase()),now=Date.now();
+ const rows=[],add=(...v)=>rows.push(v),times=(typeof questionTimeMs!=='undefined'&&questionTimeMs)?{...questionTimeMs}:{};
+ if(typeof timeTrackingQuestion!=='undefined'&&timeTrackingQuestion!==null&&typeof timeTrackingStart!=='undefined'&&timeTrackingStart)times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,now-timeTrackingStart);
+ const fmt=v=>v?new Date(v).toLocaleString():'Not recorded',vs=typeof visited!=='undefined'&&visited?visited:new Set(),ms=typeof marked!=='undefined'&&marked?marked:new Set(),answered=Q.filter(q=>{const x=answers[q.n];return Array.isArray(x)?x.length>0:!!x;}).length,vc=Q.filter(q=>vs.has(q.n)).length;
+ add('NEST — ATTEMPT REPORT');add('ATTEMPT DETAILS');add('Attempt ID',id);add('Exam',document.title||'NEST CBT');add('Status',finished?'Completed':'In Progress');add('Exported at',fmt(now));add('');
+ add('SESSION ACTIVITY');add('Total questions',Q.length);add('Questions visited',vc);add('Questions not visited',Q.length-vc);add('Questions answered',answered);add('Questions unanswered',Q.length-answered);add('Marked for review',Q.filter(q=>ms.has(q.n)).length);add('Tab-away incidents',typeof tabAwayCount!=='undefined'?tabAwayCount:'Not recorded');add('Tab-away penalty (marks)',typeof misconductDeduction!=='undefined'?misconductDeduction:'Not recorded');add('Exam forfeited',typeof examForfeited!=='undefined'?(examForfeited?'Yes':'No'):'Not recorded');
+ if(finished){const b=typeof BONUS_QUESTIONS!=='undefined'?Q.filter(q=>Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)).length:0,e=typeof EXCLUDED_QUESTIONS!=='undefined'?Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)).length:0,valid=Q.filter(q=>typeof ANSWER_KEY==='undefined'||Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)),c=valid.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length,w=valid.filter(q=>answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])).length,score=c*4-w+b*4-(typeof misconductDeduction!=='undefined'?misconductDeduction:0);add('');add('SCORING SUMMARY');add('Correct answers',c);add('Incorrect answers',w);add('Unanswered',Math.max(0,valid.length-c-w));add('Bonus / dropped questions',b);add('Excluded questions',e);add('Estimated score',score);}
+ add('');add('QUESTION-BY-QUESTION RESPONSE LOG');add('Attempt ID','Display position','Original question','Subject','Your answer','Correct answer','Result','Marks','Time spent (seconds)','Visited','Marked for review','Explanation / note');
+ Q.forEach((q,i)=>{const x=answers[q.n]||'',key=answerKeyLabel(q.n),b=typeof BONUS_QUESTIONS!=='undefined'&&Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n),e=typeof EXCLUDED_QUESTIONS!=='undefined'&&Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n),c=!!x&&isAnswerCorrect(q.n,x),result=b?'Dropped — '+"+4"+' award':e?'Excluded — not auto-scored':!x?'Unanswered':c?'Correct':'Incorrect',marks=b?"+4":e?'':!x?0:c?4:-1,note=(typeof KEY_NOTES!=='undefined'&&KEY_NOTES[q.n])||(e?EXCLUDED_QUESTIONS[q.n]:'')||'';add(id,i+1,q.orig||q.n,q.subj,Array.isArray(x)?x.join('; '):x,key,result,marks,Math.round((times[q.n]||0)/100)/10,vs.has(q.n)?'Yes':'No',ms.has(q.n)?'Yes':'No',note);});
+ const csv='\uFEFF'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),blob=new Blob([csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='NEST_'+id+'_attempt-report.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
 function toggleConstants(){ $('constantsModal').classList.toggle('open') }

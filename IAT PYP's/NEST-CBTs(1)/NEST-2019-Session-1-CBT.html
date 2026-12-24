@@ -844,18 +844,13 @@ window.addEventListener('pagehide',persistAttempt);
 
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+function csvCell(value){return '"'+String(value??'').replace(/"/g,'""')+'"';}
 function exportAnswers(){
- const qs=activeQuestions();
- const rows=[['Exam Position','Original Question','Section','Question Type','Your Response','Marked for Review','Status'],...qs.map((q,i)=>{
-  const a=answers[q.n];
-  const response=Array.isArray(a)?a.join('; '):(a||'');
-  return [i+1,q.label,q.subj,q.multi?'Multiple correct':'Single correct',response,marked.has(q.n)?'Yes':'No',response?'Answered':'Unanswered'];
- })];
- const csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- const a=document.createElement('a');
- a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
- a.download='nest_2019_session_1_responses.csv';a.click();
- setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+ const id=window.__solvayCsvAttemptId||(window.__solvayCsvAttemptId='NEST-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase()),now=Date.now(),qs=activeQuestions(),rows=[],add=(...v)=>rows.push(v),times=typeof questionTimeMs!=='undefined'?{...questionTimeMs}:{},vs=typeof visited!=='undefined'?visited:new Set();
+ add('NEST 2019 — ATTEMPT REPORT');add('ATTEMPT DETAILS');add('Attempt ID',id);add('Exam',document.title);add('Status',finished?'Completed':'In Progress');add('Exported at',new Date(now).toLocaleString());add('');add('SESSION ACTIVITY');add('Questions in this attempt',qs.length);add('Answered',qs.filter(q=>{const a=answers[q.n];return Array.isArray(a)?a.length>0:!!a;}).length);add('Visited',qs.filter(q=>vs.has(q.n)).length);add('Marked for review',qs.filter(q=>marked.has(q.n)).length);
+ add('');add('QUESTION-BY-QUESTION RESPONSE LOG');add('Attempt ID','Display position','Question label','Section','Question type','Your response','Status','Time spent (seconds)','Visited','Marked for review');
+ qs.forEach((q,i)=>{const a=answers[q.n],response=Array.isArray(a)?a.join('; '):(a||''),t=Math.round((times[q.n]||0)/100)/10;add(id,i+1,q.label,q.subj,q.multi?'Multiple correct':'Single correct',response,response?'Answered':'Unanswered',t,vs.has(q.n)?'Yes':'No',marked.has(q.n)?'Yes':'No');});
+ const csv='\uFEFF'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),blob=new Blob([csv],{type:'text/csv;charset=utf-8;'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='NEST-2019-'+id+'_attempt-report.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 // Exam rendering and countdown are started only after the candidate accepts the declaration.
 
