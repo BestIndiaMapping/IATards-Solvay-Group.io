@@ -1,0 +1,232 @@
+{
+ "paper": "2016",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> \\(H\\) is the projection matrix onto the column space of \\(A\\). Projecting twice is the same as projecting once.</p>\n<p>(\\(A^TA\\) is a \\(2\\times2\\) matrix; the formula assumes it is invertible, i.e. the columns of \\(A\\) are independent.) Multiply out:</p>\n\\[H^2 = A(A^TA)^{-1}\\underbrace{A^TA\\,(A^TA)^{-1}}_{=\\,I_2}A^T = A(A^TA)^{-1}A^T = H.\\]\n<p>So \\(H\\) is idempotent. (A) fails: \\(H\\) has rank at most 2, so \\(H^2\\) is a singular \\(3\\times3\\) matrix and cannot be \\(I\\). (B) fails: \\(H\\) is symmetric, so \\(x^TH^2x=|Hx|^2\\ge0\\) for every \\(x\\), while \\(x^T(-I)x\\lt0\\). (D) fails: combined with \\(H^2=H\\) it would give \\(H=0\\), but \\(HA=A\\neq0\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>General term:</b></p>\n\\[T_{r+1}=\\binom{35}{r}\\left(\\sqrt7\\right)^{35-r}\\left(5^{1/3}\\right)^{r}=\\binom{35}{r}\\,7^{(35-r)/2}\\,5^{r/3},\\qquad r=0,1,\\dots,35.\\]\n<p>The term is an integer exactly when both exponents are non-negative integers:</p>\n<ul><li>\\(35-r\\) even \\(\\Rightarrow\\) \\(r\\) odd;</li><li>\\(r\\) divisible by 3.</li></ul>\n<p>So \\(r\\) must be an odd multiple of 3 between 0 and 35: \\(r=3,9,15,21,27,33\\). That is 6 values (odd multiples of 3 are spaced 6 apart).</p>\n<p>Counting all multiples of 3 (12 values, giving 12) or forgetting that \\(r=0\\) gives \\(7^{35/2}\\), which is irrational, are the usual slips.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Idea:</b> use the substitution \\(x\\to\\pi-x\\), which leaves \\(\\sin x\\) unchanged.</p>\n\\[I=\\int_0^{\\pi}f(x)\\sin x\\,dx=\\int_0^{\\pi}f(\\pi-x)\\sin(\\pi-x)\\,dx=\\int_0^{\\pi}f(\\pi-x)\\sin x\\,dx.\\]\n<p>Add the two forms and use \\(f(x)+f(\\pi-x)=1\\):</p>\n\\[2I=\\int_0^{\\pi}\\big[f(x)+f(\\pi-x)\\big]\\sin x\\,dx=\\int_0^{\\pi}\\sin x\\,dx=\\big[-\\cos x\\big]_0^{\\pi}=2.\\]\n<p>So \\(I=1\\). A quick check: \\(f(x)=\\tfrac12\\) satisfies the condition and gives \\(\\tfrac12\\cdot2=1\\). Option (B) \\(1/2\\) is what you get by forgetting that \\(\\int_0^\\pi\\sin x\\,dx=2\\), not 1.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> inscribed angle theorem: an angle at the circumference is half the angle the same chord subtends at the centre.</p>\n<p>Both points are on the circle of radius 5: \\(|OB|=\\sqrt{9+16}=5\\), \\(|OC|=\\sqrt{16+9}=5\\). The angle \\(BOC\\):</p>\n\\[\\vec{OB}\\cdot\\vec{OC}=3(-4)+4(3)=0\\ \\Rightarrow\\ \\angle BOC=\\frac{\\pi}{2}.\\]\n<p>Because the triangle is acute, the centre lies inside it, so \\(A\\) is on the major arc and</p>\n\\[\\angle BAC=\\tfrac12\\angle BOC=\\frac{\\pi}{4}.\\]\n<p>(If \\(A\\) were on the minor arc, the angle would be \\(\\pi-\\pi/4=3\\pi/4\\), obtuse, which is ruled out.) Option (D) \\(\\pi/2\\) confuses the central angle with the inscribed angle.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> AM–GM with the constraint split into seven equal-looking pieces: three copies of \\(x\\) and four copies of \\(y\\).</p>\n\\[\\frac{x+x+x+y+y+y+y}{7}\\ \\ge\\ \\sqrt[7]{x^3y^4}\\quad\\Rightarrow\\quad\\frac{3x+4y}{7}=\\frac{14}{7}=2\\ \\ge\\ \\sqrt[7]{x^3y^4}.\\]\n<p>Hence \\(x^3y^4\\le 2^7=128\\), with equality when all seven pieces are equal: \\(x=y\\), so \\(7x=14\\), \\(x=y=2\\). Check: \\(3(2)+4(2)=14\\) and \\(2^3\\cdot2^4=128\\).</p>\n<p>(Calculus gives the same: maximise \\(3\\ln x+4\\ln y\\) on the line; Lagrange gives \\(3/x=3\\lambda\\), \\(4/y=4\\lambda\\), so \\(x=y\\).) The larger options 216 and 432 are not attainable on the line.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Key fact:</b> for two positive numbers \\(a,b\\): \\(A=\\frac{a+b}{2}\\), \\(G=\\sqrt{ab}\\), \\(H=\\frac{2ab}{a+b}\\), so</p>\n\\[AH=\\frac{a+b}{2}\\cdot\\frac{2ab}{a+b}=ab=G^2.\\]\n<p>Discriminant of \\(Ax^2-2Gx+H=0\\):</p>\n\\[\\Delta=4G^2-4AH=4(G^2-AH)=0.\\]\n<p>So the equation has a repeated real root</p>\n\\[x=\\frac{2G}{2A}=\\frac{G}{A}.\\]\n<p>For distinct positive numbers, AM–GM is strict: \\(0\\lt G\\lt A\\), so \\(0\\lt G/A\\lt 1\\). Both (equal) roots lie in \\((0,1)\\). Example: \\(a=1,b=4\\): \\(A=2.5\\), \\(G=2\\), \\(H=1.6\\); \\(2.5x^2-4x+1.6=0\\) gives \\(x=0.8\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Idea:</b> compare the graphs of \\(y=e^x\\) and \\(y=1+\\sin x\\).</p>\n<ul>\n<li>\\(x=0\\) is a solution: \\(e^0=1=1+\\sin0\\).</li>\n<li>For \\(x\\gt0\\): \\(e^x\\gt1+x\\ge1+\\sin x\\) (since \\(\\sin x\\le x\\) there), so no solutions.</li>\n<li>For \\(x\\lt0\\): \\(e^x\\) is a small positive number that tends to 0, while \\(1+\\sin x\\) oscillates between 0 and 2 forever. In every period it rises from 0 (at \\(x=-\\pi/2+2k\\pi\\)) up to 2 and back to 0, so it crosses the curve \\(y=e^x\\) (which lies strictly between 0 and 1 there) at least twice per period.</li>\n</ul>\n<p>For example, \\(1+\\sin x=0\\lt e^x\\) at \\(x=-\\pi/2-2k\\pi\\), but \\(1+\\sin x=2\\gt e^x\\) at \\(x=\\pi/2-2k\\pi\\); the intermediate value theorem gives a root in between, for every \\(k\\ge1\\). There are infinitely many solutions.</p>\n<p>Options (B) and (C) count only the roots near the origin and miss the ones in each negative period.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Set up the probabilities</b> (S = has scooter, C = has car):</p>\n\\[P(S)=0.30,\\quad P(C)=0.25,\\quad P(\\bar C\\mid S)=0.90\\Rightarrow P(C\\mid S)=0.10.\\]\n\\[P(C\\cap S)=P(S)P(C\\mid S)=0.30\\times0.10=0.03.\\]\n\\[P(C\\cap\\bar S)=P(C)-P(C\\cap S)=0.25-0.03=0.22,\\qquad P(\\bar S)=0.70.\\]\n<p><b>Conditional probability:</b></p>\n\\[P(C\\mid\\bar S)=\\frac{P(C\\cap\\bar S)}{P(\\bar S)}=\\frac{0.22}{0.70}=\\frac{11}{35}.\\]\n<p>(C) \\(11/50=0.22\\) is the joint probability \\(P(C\\cap\\bar S)\\), not the conditional one; (D) \\(9/10\\) is a number from the data, not the answer.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Continuity</b> can only fail at \\(x=2\\) (each piece is continuous on its own interval).</p>\n\\[\\lim_{x\\to2^-}f(x)=|2-a|-1=(2-a)-1=1-a\\quad(\\text{since }a\\lt2),\\qquad f(2)=b(0)^2=0.\\]\n<p>So \\(f\\) is continuous iff \\(1-a=0\\), i.e. \\(a=1\\), whatever \\(b\\) is.</p>\n<ul>\n<li><b>(A) True:</b> exactly one value, \\(a=1\\).</li>\n<li><b>(B) False:</b> continuity does not depend on \\(b\\).</li>\n<li><b>(C) False:</b> \\(a+b=1\\) with \\(a=1\\) would force \\(b=0\\), which is excluded; and other pairs with \\(a+b=1\\) give \\(a\\neq1\\).</li>\n<li><b>(D) False:</b> \\(f\\) has a corner at \\(x=a\\) (from \\(|x-a|\\)). At \\(x=2\\) it is either discontinuous (\\(a\\ne1\\)) or, for \\(a=1\\), has left derivative \\(+1\\) and right derivative \\(2b(x-2)\\big|_{2}=0\\). So it is non-differentiable at two points, not one.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Read off features of the graph</b> and test each candidate:</p>\n<ul>\n<li>Near \\(x=0\\) the curve oscillates faster and faster with amplitude shrinking to 0. That needs a factor \\(x\\) times a trig function of \\(\\pi/x\\). Options (C), (D) fail: \\(\\frac{\\sin\\pi x}{x}\\to\\pi\\) and \\(\\frac{\\cos\\pi x}{x}\\to\\infty\\) as \\(x\\to0\\), with no oscillation.</li>\n<li>Peak \\(y\\approx0.5\\) at \\(x=0.5\\): \\(x\\cos\\frac{\\pi}{x}=0.5\\cos2\\pi=0.5\\) ✓, but \\(x\\sin\\frac{\\pi}{x}=0.5\\sin2\\pi=0\\) ✗.</li>\n<li>Zero at \\(x\\approx0.67\\): \\(\\cos\\frac{3\\pi}{2}=0\\) ✓.</li>\n<li>Value at \\(x=1.1\\): \\(1.1\\cos\\frac{\\pi}{1.1}=1.1\\cos(2.856)\\approx-1.06\\) ✓ (the graph ends near \\(-1.05\\)).</li>\n</ul>\n<p>Also \\(x\\sin(\\pi/x)\\) would be 0 at \\(x=1\\), while the plotted curve is near \\(-1\\) there (\\(1\\cdot\\cos\\pi=-1\\)). The graph is \\(y=x\\cos(\\pi/x)\\). (The plot runs slightly past \\(x=1\\), beyond the stated domain, which does not affect the choice.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p>Since \\(a\\gt b\\), the major axis is along \\(x\\). For \\(E_k\\): \\(A^2=a^2+k\\), \\(B^2=b^2+k\\).</p>\n\\[c^2=A^2-B^2=(a^2+k)-(b^2+k)=a^2-b^2\\quad(\\text{independent of }k).\\]\n<ul>\n<li><b>(A) True.</b> Foci at \\((\\pm\\sqrt{a^2-b^2},0)\\) for every \\(k\\): the family is confocal.</li>\n<li><b>(B) False.</b> \\(e=\\dfrac{c}{A}=\\sqrt{\\dfrac{a^2-b^2}{a^2+k}}\\) decreases as \\(k\\) grows.</li>\n<li><b>(C) False.</b> Directrices \\(x=\\pm\\dfrac{A}{e}=\\pm\\dfrac{A^2}{c}=\\pm\\dfrac{a^2+k}{\\sqrt{a^2-b^2}}\\) move outward with \\(k\\).</li>\n<li><b>(D) True.</b> Every member is centred at the origin.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p>Let \\(\\theta\\) be the angle between the unit vectors, so \\(\\vec a\\cdot\\vec b=\\cos\\theta\\) and \\(|\\vec a\\times\\vec b|=\\sin\\theta\\) (\\(0\\lt\\theta\\lt\\pi\\), non-collinear). \\(\\vec U\\) is the component of \\(\\vec a\\) perpendicular to \\(\\vec b\\).</p>\n\\[\\vec U\\cdot\\vec a=|\\vec a|^2-(\\vec a\\cdot\\vec b)^2=1-\\cos^2\\theta=\\sin^2\\theta\\ \\Rightarrow\\ \\sqrt{\\vec U\\cdot\\vec a}=\\sin\\theta.\\]\n<ul>\n<li><b>(A) True.</b> \\(|\\vec a\\times\\vec b|=\\sin\\theta\\).</li>\n<li><b>(B) True.</b> \\(|\\vec U|^2=1-2\\cos^2\\theta+\\cos^2\\theta\\,|\\vec b|^2=1-\\cos^2\\theta\\), so \\(|\\vec U|=\\sin\\theta\\).</li>\n<li><b>(C) False.</b> \\(\\vec U\\times\\vec a=-\\cos\\theta\\,(\\vec b\\times\\vec a)\\), so \\(|\\vec U\\times\\vec a|=|\\cos\\theta|\\sin\\theta\\), which equals \\(\\sin\\theta\\) only if \\(|\\cos\\theta|=1\\) (collinear, excluded).</li>\n<li><b>(D) True.</b> \\(\\vec U\\times\\vec b=\\vec a\\times\\vec b-\\cos\\theta\\,(\\vec b\\times\\vec b)=\\vec a\\times\\vec b\\), magnitude \\(\\sin\\theta\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Square roots of \\(i\\):</b> write \\(i=e^{i\\pi/2}\\). Its two square roots are \\(e^{i\\pi/4}\\) and \\(e^{i5\\pi/4}\\):</p>\n\\[\\sqrt{i}=\\pm\\frac{1+i}{\\sqrt2}.\\]\n<p>Check: \\(\\left(\\frac{1+i}{\\sqrt2}\\right)^2=\\frac{1+2i-1}{2}=i\\). Hence</p>\n\\[1+\\sqrt i=\\Big(1+\\tfrac{1}{\\sqrt2}\\Big)+\\tfrac{1}{\\sqrt2}\\,i\\quad\\text{or}\\quad\\Big(1-\\tfrac{1}{\\sqrt2}\\Big)-\\tfrac{1}{\\sqrt2}\\,i.\\]\n<ul>\n<li><b>(A) True:</b> the root \\(-\\frac{1+i}{\\sqrt2}\\).</li>\n<li><b>(B) False:</b> real part \\(1-\\frac1{\\sqrt2}\\) needs the root \\(-\\frac{1+i}{\\sqrt2}\\), whose imaginary part is negative.</li>\n<li><b>(C) True:</b> the root \\(+\\frac{1+i}{\\sqrt2}\\).</li>\n<li><b>(D) False:</b> mixed signs, \\(\\frac{1-i}{\\sqrt2}\\) squares to \\(-i\\), not \\(i\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Inclusion–exclusion.</b> 10 study none, so \\(|M\\cup P\\cup C|=100-10=90\\).</p>\n\\[90=60+45+35-20-15-25+|M\\cap P\\cap C|=80+|M\\cap P\\cap C|\\ \\Rightarrow\\ |M\\cap P\\cap C|=10.\\]\n<ul>\n<li><b>(A) False:</b> 90 study at least one subject, not 95.</li>\n<li><b>(B) True:</b> 10 study all three.</li>\n<li><b>(C) True:</b> \\(|M\\cup C|=60+35-25=70\\).</li>\n<li><b>(D) True:</b> \\(|M\\cap(P\\cup C)|=|M\\cap P|+|M\\cap C|-|M\\cap P\\cap C|=20+25-10=35\\).</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p><b>Derivative:</b></p>\n\\[f'(x)=nx^{n-1}\\ln x+x^{n}\\cdot\\frac1x=x^{n-1}\\,(n\\ln x+1).\\]\n<p>Since \\(x^{n-1}\\gt0\\), the sign of \\(f'\\) is that of \\(n\\ln x+1\\): negative for \\(x\\lt e^{-1/n}\\), positive after.</p>\n<ul>\n<li><b>(A) False:</b> \\(f\\) decreases on \\((0,e^{-1/n})\\).</li>\n<li><b>(B) True:</b> \\(x^n\\gt0\\), so \\(f(x)=0\\iff\\ln x=0\\iff x=1\\).</li>\n<li><b>(C) True:</b> \\(f'\\) changes from negative to positive at \\(x=e^{-1/n}=1/\\sqrt[n]{e}\\), a (global) minimum, value \\(-\\frac{1}{ne}\\).</li>\n<li><b>(D) True:</b> \\(f(1)=0\\) and \\(f'(1)=1\\cdot(0+1)=1\\), so the tangent at \\((1,0)\\) is \\(y=x-1\\), for every \\(n\\).</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Forces on one small star</b> (towards the centre supplies the centripetal force; the tangential parts from the two neighbours cancel by symmetry).</p>\n<ul>\n<li>From the central star: \\(\\dfrac{GMm}{r^2}\\).</li>\n<li>Each of the other two small stars is 120° away round the orbit, at chord distance \\(2r\\sin60^\\circ=\\sqrt3\\,r\\). Force \\(\\dfrac{Gm^2}{3r^2}\\), directed along the chord, which makes 30° with the line to the centre.</li>\n</ul>\n\\[F_{\\text{net}}=\\frac{GMm}{r^2}+2\\cdot\\frac{Gm^2}{3r^2}\\cos30^\\circ=\\frac{GMm}{r^2}+\\frac{Gm^2}{\\sqrt3\\,r^2}=\\frac{Gm}{r^2}\\Big(M+\\frac{m}{\\sqrt3}\\Big).\\]\n<p>Set equal to \\(m\\omega^2 r=m\\frac{4\\pi^2}{T^2}r\\):</p>\n\\[T=2\\pi\\sqrt{\\frac{r^3}{G\\left(M+\\frac{m}{\\sqrt3}\\right)}}.\\]\n<p>(A) adds the full mass \\(m\\) as in a two-body problem, but each small star is pulled by two neighbours \\(\\sqrt3\\,r\\) away, not by a partner at the centre. (C) has the neighbours pulling outward, but they pull inward (towards the centre side of the chord). (B) puts the \\(1/\\sqrt3\\) on the wrong mass.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Find \\(\\mu\\) from the given case.</b> Pulling with force \\(F\\) at angle \\(\\theta\\) above the horizontal: normal reaction \\(N=mg-F\\sin\\theta\\), and the block starts to slide when \\(F\\cos\\theta=\\mu N\\). With \\(F=mg\\), \\(\\theta=45^\\circ\\):</p>\n\\[\\cos45^\\circ=\\mu(1-\\sin45^\\circ)\\ \\Rightarrow\\ \\mu=\\frac{1/\\sqrt2}{1-1/\\sqrt2}=\\frac{1}{\\sqrt2-1}=\\sqrt2+1\\approx2.41.\\]\n<p><b>Test each option</b> (force \\(mg\\); moves if driving component \\(\\ge\\mu N\\)):</p>\n<table><tr><th>Case</th><th>\\(\\cos\\theta\\)</th><th>\\(\\mu N/mg\\)</th><th>Moves?</th></tr>\n<tr><td>(A) pull, 0°</td><td>1</td><td>\\(2.41\\times1=2.41\\)</td><td>No</td></tr>\n<tr><td>(B) pull, 30°</td><td>0.866</td><td>\\(2.41\\times0.5=1.21\\)</td><td>No</td></tr>\n<tr><td>(C) push, 45° (down)</td><td>0.707</td><td>\\(2.41\\times1.707=4.12\\)</td><td>No</td></tr>\n<tr><td>(D) pull, 60°</td><td>0.5</td><td>\\(2.41\\times0.134=0.32\\)</td><td>Yes</td></tr></table>\n<p>With this large \\(\\mu\\), lifting the block (reducing \\(N\\)) matters more than the horizontal component, so a steeper pull works. Pushing downward increases \\(N\\) and is worst.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Constant power</b> means the rotational kinetic energy grows linearly: \\(\\tfrac12I\\omega^2=Pt\\) (starting from rest).</p>\n\\[\\omega=\\sqrt{\\frac{2Pt}{I}}\\propto t^{1/2},\\qquad \\alpha=\\frac{d\\omega}{dt}=\\sqrt{\\frac{P}{2It}}\\propto t^{-1/2},\\qquad \\theta=\\int_0^t\\omega\\,dt=\\frac23\\sqrt{\\frac{2P}{I}}\\,t^{3/2}\\propto t^{3/2}.\\]\n<p>Torque: \\(\\tau=I\\alpha=\\sqrt{\\dfrac{PI}{2t}}\\propto t^{-1/2}\\). (Equivalently \\(\\tau=P/\\omega\\).)</p>\n<ul><li>(A) wrong: \\(\\omega\\propto t^{1/2}\\), not \\(t\\).</li><li>(B) wrong: \\(\\alpha\\) falls as \\(t^{-1/2}\\); constant \\(\\alpha\\) would be constant torque.</li><li>(C) wrong: \\(\\theta\\propto t^{3/2}\\); \\(t^2\\) is again the constant-torque result.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Idea:</b> a <i>shehnai</i> is a wind instrument, an air column. For pipes of the same type (both open, or both closed at one end) the fundamental is</p>\n\\[f_0=\\frac{v}{2L}\\ \\ \\text{or}\\ \\ \\frac{v}{4L}\\qquad\\Rightarrow\\qquad f_0\\propto\\frac1L,\\]\n<p>with the same speed of sound \\(v\\) in air for both.</p>\n\\[\\frac{f_0^{(I)}}{f_0^{(II)}}=\\frac{L_{II}}{L_I}=\\frac{1}{1.5}=\\frac23\\ \\Rightarrow\\ 3f_0^{(I)}=2f_0^{(II)}.\\]\n<p>The longer instrument plays the lower note. (B) has the ratio upside down; (A) and (D) use a factor 3 that does not come from a length ratio of 1.5. The material of the instrument does not enter.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> a hole in a heated sheet expands exactly as if it were filled with the same metal. Its radius obeys linear expansion.</p>\n\\[\\Delta r=r\\,\\alpha\\,\\Delta T=2.12\\times(1.7\\times10^{-5})\\times200=7.21\\times10^{-3}\\ \\text{cm}.\\]\n\\[\\Delta A\\approx 2\\pi r\\,\\Delta r=2\\pi(2.12)(7.21\\times10^{-3})\\approx9.6\\times10^{-2}\\ \\text{cm}^2\\ \\ (\\text{an increase}).\\]\n<ul>\n<li>(A) wrong: the hole grows, it does not shrink (and its area is about 14 cm², not \\(10^{-2}\\) cm²).</li>\n<li>(C) wrong: the increase is about \\(9.6\\times10^{-2}\\) cm², not \\(6.65\\times10^{-2}\\) cm².</li>\n<li>(D) wrong: \\(5.00\\times10^{-3}\\) cm is far from \\(7.21\\times10^{-3}\\) cm.</li>\n<li>(B) is the closest: \\(7.00\\times10^{-3}\\) cm against the computed \\(7.21\\times10^{-3}\\) cm.</li>\n</ul>\n<p><b>Note on the official key:</b> the data give \\(\\Delta r=7.21\\times10^{-3}\\) cm, not exactly the printed \\(7.00\\times10^{-3}\\) cm (about 3% off). (B) is still clearly the intended option, being the only one with the right direction and nearly the right size; the official key (B) is used for scoring.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> all three are conductors (\"same material\", charge on the surface), and just outside a charged conducting surface \\(E=\\sigma/\\varepsilon_0\\). So the fields are in the ratio of the surface charge densities \\(\\sigma=Q/(\\text{total area})\\). Let the sphere's radius be \\(r\\); then cylinder radius \\(2r\\) (height \\(2r\\)), disk radius \\(3r\\).</p>\n<table><tr><th>Body</th><th>Total area</th><th>\\(\\sigma\\)</th></tr>\n<tr><td>Sphere</td><td>\\(4\\pi r^2\\)</td><td>\\(\\dfrac{Q}{4\\pi r^2}\\)</td></tr>\n<tr><td>Cylinder</td><td>\\(2\\pi(2r)(2r)+2\\pi(2r)^2=16\\pi r^2\\)</td><td>\\(\\dfrac{Q}{16\\pi r^2}\\)</td></tr>\n<tr><td>Thin disk (two faces)</td><td>\\(2\\pi(3r)^2=18\\pi r^2\\)</td><td>\\(\\dfrac{Q}{18\\pi r^2}\\)</td></tr></table>\n\\[E_I:E_{II}:E_{III}=\\frac14:\\frac1{16}:\\frac1{18}=1:\\frac14:\\frac{4}{18}=1:\\frac14:\\frac29.\\]\n<p>The question says \"approximately\" because charge is not exactly uniform on a cylinder or disk; points away from edges are chosen so the local-sheet result applies. The common trap is to forget the flat ends of the cylinder or the second face of the disk; (D) 1:4:9 grows with the squares of the radii, the opposite of the inverse-area dependence, and (C) 1:2:3 grows with the radii.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Peak current in a series LCR circuit</b> with peak voltage \\(V_0\\):</p>\n\\[I_m=\\frac{V_0}{\\sqrt{R^2+X^2}},\\qquad X=\\omega L-\\frac{1}{\\omega C},\\quad X=0\\ \\text{at}\\ \\omega=\\omega_0.\\]\n<ul>\n<li><b>I:</b> \\(I_m\\) shoots up as \\(R\\to0\\) and falls like \\(1/R\\). That needs \\(X=0\\): \\(I_m=V_0/R\\), so \\(\\omega=\\omega_0\\).</li>\n<li><b>II:</b> finite at \\(R=0\\) (\\(I_m=V_0/|X|\\)) and falling noticeably once \\(R\\) is comparable to \\(|X|\\). So \\(|X|\\) is small but non-zero: \\(\\omega\\approx\\omega_0\\).</li>\n<li><b>III:</b> flat over the whole range of \\(R\\): \\(|X|\\gg R\\), so \\(I_m\\approx V_0/|X|\\) independent of \\(R\\). That happens far from resonance, e.g. \\(\\omega\\gg\\omega_0\\) (\\(X\\approx\\omega L\\) large).</li>\n</ul>\n<p>(B) and (C) swap I and II, but \\(\\omega=\\omega_0\\) cannot give a finite current at \\(R=0\\). (D) gives II as \\(\\omega\\ll\\omega_0\\), which makes \\(|X|=1/\\omega C\\) large and the curve flat like III, not II.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Circuit:</b> the four ideal diodes form a bridge (full-wave) rectifier. In either half-cycle one pair conducts, so node 3 is always positive with respect to node 4, and the load sees \\(|V_{in}|=10|\\sin100\\pi t|\\) V, smoothed somewhat by the 100 nF capacitor.</p>\n<p><b>DC (average) output</b> of a full-wave rectified sine of peak \\(V_m=10\\) V:</p>\n\\[\\bar V=\\frac{1}{\\pi}\\int_0^{\\pi}V_m\\sin\\theta\\,d\\theta=\\frac{2V_m}{\\pi}=\\frac{20}{\\pi}\\approx6.4\\ \\text{V}.\\]\n<p><b>Is the capacitor enough to hold the peak?</b> \\(RC=33\\times10^{3}\\times100\\times10^{-9}=3.3\\) ms, while the rectified ripple period is \\(1/(2\\times50)=10\\) ms. Since \\(RC\\lt\\) ripple period, the capacitor discharges a lot between peaks, so the output is nowhere near a steady 10 V (rules out B). (A) ignores rectification; (D) 3.2 V \\(=V_m/\\pi\\) is the half-wave average.</p>\n<p><b>Note on the official key:</b> 6.4 V is the average with no filtering at all. A step-by-step simulation including the capacitor gives an average of about 6.8 V (the capacitor holds the voltage up for part of each cycle). 6.4 V is still clearly the nearest and intended option; the official key (C) is used for scoring.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Refraction at a single spherical surface</b> (light goes from the fish in water, \\(n_1=4/3\\), into air, \\(n_2=1\\), towards P):</p>\n\\[\\frac{n_2}{v}-\\frac{n_1}{u}=\\frac{n_2-n_1}{R}.\\]\n<p>Take the vertex (front surface) as origin and the direction of the light (towards P) as positive. Fish: \\(u=-10.0\\) cm. The centre of curvature is inside the bowl, on the incoming side: \\(R=-20.0\\) cm.</p>\n\\[\\frac{1}{v}=\\frac{4/3}{-10}+\\frac{1-4/3}{-20}=-\\frac{2}{15}+\\frac{1}{60}=-\\frac{7}{60}\\ \\Rightarrow\\ v=-8.57\\ \\text{cm}.\\]\n<p>The image is virtual, 8.6 cm behind the front surface (inside the water).</p>\n<p><b>Lateral magnification:</b></p>\n\\[m=\\frac{n_1v}{n_2u}=\\frac{(4/3)(-8.57)}{(1)(-10)}=+1.14.\\]\n<p>Upright and magnified. A flat surface would give \\(10/(4/3)=7.5\\) cm with \\(m=1\\); the curvature pushes the image out to 8.6 cm and enlarges it. (C) and (D) wrongly say diminished; (A) 6.7 cm comes from a sign error in \\(R\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Photoelectric equation:</b> photon energy \\(E=\\dfrac{hc}{\\lambda}\\).</p>\n\\[E=\\frac{6.63\\times10^{-34}\\times3.00\\times10^{8}}{300\\times10^{-9}\\times1.60\\times10^{-19}}\\ \\text{eV}=4.14\\ \\text{eV}.\\]\n\\[K_{\\max}=E-\\phi=4.14-2.25=1.89\\ \\text{eV}.\\]\n<p><b>Hydrogen transitions</b>, \\(\\Delta E=13.6\\left(\\frac1{n_f^2}-\\frac1{n_i^2}\\right)\\) eV:</p>\n<table><tr><th>Transition</th><th>\\(\\Delta E\\) (eV)</th></tr>\n<tr><td>2 → 1</td><td>10.2</td></tr><tr><td>3 → 1</td><td>12.1</td></tr><tr><td>3 → 2</td><td>\\(13.6\\left(\\frac14-\\frac19\\right)=1.89\\)</td></tr><tr><td>4 → 3</td><td>0.66</td></tr></table>\n<p>The 3 → 2 transition (the red Balmer H-α line, 656 nm) matches 1.89 eV.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p>The angular speed about a point P is \\(\\omega_P=\\dfrac{v_\\perp}{d}\\), where \\(d\\) is the distance from P to the particle and \\(v_\\perp\\) the velocity component perpendicular to that line.</p>\n<ul>\n<li><b>(A) True.</b> About the centre, \\(d=R\\) and the velocity is always perpendicular to the radius: \\(\\omega=v/R\\).</li>\n<li><b>(B) True.</b> For P inside, close to the circle, the particle passes very close to P (distance \\(R-|OP|\\), small) moving perpendicular to the line from P. Then \\(\\omega_P=v/(R-|OP|)\\), very large, while for most of the orbit \\(d\\sim R\\) to \\(2R\\). So \\(\\omega_P\\) has a sharp peak once per revolution.</li>\n<li><b>(C) False.</b> For P on the circle, the angle at P subtended by an arc is half the central angle (inscribed angle theorem), so \\(\\omega_P=\\tfrac12\\cdot\\dfrac vR=\\dfrac{v}{2R}\\), constant, not \\(2v/R\\).</li>\n<li><b>(D) True.</b> For P outside, \\(\\omega_P=0\\) when the velocity points along the line from P, i.e. when that line is tangent to the circle. There are exactly two tangents from an external point, so two instants per revolution (there the line from P to the particle reverses its sense of rotation).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Reversible engine</b> ⇒ total entropy change of the bodies (engine works in cycles) is zero:</p>\n\\[MC\\ln\\frac{T_f}{400}+MC\\ln\\frac{T_f}{100}=0\\ \\Rightarrow\\ T_f^2=400\\times100\\ \\Rightarrow\\ T_f=200\\ \\text{K}.\\]\n<p><b>Energy:</b></p>\n\\[Q_{\\text{hot}}=MC(400-200)=200\\,MC,\\qquad Q_{\\text{cold}}=MC(200-100)=100\\,MC,\\qquad W=Q_{\\text{hot}}-Q_{\\text{cold}}=100\\,MC.\\]\n<ul>\n<li><b>(A) False:</b> 250 K (the arithmetic mean) is the final temperature for direct contact with no work extracted, an irreversible process. Here \\(T_f\\) is the geometric mean, 200 K.</li>\n<li><b>(B) True:</b> \\(W=100\\,MC\\).</li>\n<li><b>(C) True:</b> reversibility means zero total entropy change; that is exactly the condition used above.</li>\n<li><b>(D) False:</b> heat extracted from the hot body is \\(200\\,MC\\).</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Flux counting for (B).</b> Near a point charge \\(q\\), field lines leave uniformly in all directions, so a cone of half-angle \\(\\theta\\) carries a fraction \\(\\frac{1-\\cos\\theta}{2}\\) of its flux \\(q/\\varepsilon_0\\). The lines leaving \\(q_1\\) within angle \\(\\alpha\\) of the axis (towards \\(q_2\\)) form a tube bounded by the drawn line; by symmetry about the axis they all end on \\(-q_2\\) within angle \\(\\beta\\) of the axis (measured towards \\(q_1\\)). Equate the flux:</p>\n\\[q_1\\,\\frac{1-\\cos\\alpha}{2}=q_2\\,\\frac{1-\\cos\\beta}{2}\\ \\Rightarrow\\ 2q_2\\left(1-\\tfrac12\\right)=q_2(1-\\cos\\beta)\\ \\Rightarrow\\ \\cos\\beta=0,\\ \\beta=90^\\circ.\\]\n<ul>\n<li><b>(A) False.</b> At O the field of \\(+q_1\\) points away from \\(q_1\\) (towards \\(q_2\\)) and the field of \\(-q_2\\) points towards \\(q_2\\). They add; the field at O is not zero.</li>\n<li><b>(B) True</b>, as shown.</li>\n<li><b>(C) True.</b> Far away the pair looks like a point charge \\(q_1-q_2=q_2\\): \\(E\\approx\\dfrac{q_2}{4\\pi\\varepsilon_0r^2}\\).</li>\n<li><b>(D) True.</b> The potential is high (positive) near \\(+q_1\\) and low (negative) near \\(-q_2\\). For a negative test charge \\(U=qV\\) with \\(q\\lt0\\), so \\(U\\) is lower near \\(q_1\\).</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Young's modulus</b> \\(Y=\\dfrac{F/A}{\\Delta l/L}=\\dfrac{4FL}{\\pi d^2\\,\\Delta l}\\).</p>\n\\[A=\\pi\\left(\\tfrac{0.04\\times10^{-3}}{2}\\right)^2=1.26\\times10^{-9}\\ \\text{m}^2,\\qquad \\text{stress}=\\frac{0.32}{1.26\\times10^{-9}}=2.55\\times10^{8}\\ \\text{Pa}=0.25\\ \\text{GPa}.\\]\n\\[\\text{strain}=\\frac{95}{1994}=0.0476,\\qquad Y=\\frac{2.55\\times10^{8}}{0.0476}=5.3\\times10^{9}\\ \\text{Pa}\\approx5\\ \\text{GPa}.\\]\n<p><b>Relative uncertainty</b> (add fractional errors; \\(d\\) enters squared):</p>\n\\[\\frac{\\Delta Y}{Y}=\\frac{0.01}{0.32}+\\frac{1}{1994}+\\frac{1}{95}+2\\times\\frac{0.01}{0.04}=3.1\\%+0.05\\%+1.05\\%+50\\%\\approx54\\%.\\]\n<ul>\n<li><b>(A) True:</b> about 5 GPa.</li>\n<li><b>(B) True:</b> 54%, dominated by the diameter (a 0.04 mm thread measured with a 0.01 mm vernier).</li>\n<li><b>(C) True:</b> with 0.1 mm least count the extension term becomes \\(0.1/95=0.105\\%\\), an improvement of \\(1.05-0.105\\approx0.95\\%\\), i.e. at most 1%.</li>\n<li><b>(D) False:</b> the stress is 0.25 GPa, not 1.8 GPa.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p><b>Path difference.</b> Let the observer be at horizontal distance \\(x\\) from the pole, level with the lower speaker. Distances: \\(x\\) to the lower speaker, \\(\\sqrt{x^2+d^2}\\) to the upper one.</p>\n\\[\\Delta(x)=\\sqrt{x^2+d^2}-x,\\]\n<p>which falls steadily from \\(d\\) (at \\(x=0\\)) to 0 (as \\(x\\to\\infty\\)). As the observer walks in from far away, \\(\\Delta\\) rises from 0 to \\(d\\).</p>\n<p><b>Minima</b> occur at \\(\\Delta=\\left(m+\\tfrac12\\right)\\lambda\\), \\(m=0,1,2,\\dots\\), and only those with \\(\\left(m+\\tfrac12\\right)\\lambda\\le d\\) are reached. Solving \\(\\sqrt{x^2+d^2}=x+\\Delta\\):</p>\n\\[x=\\frac{d^2-\\Delta^2}{2\\Delta}.\\]\n<ul>\n<li><b>(A) True.</b> The allowed \\(m\\) satisfy \\(m\\le d/\\lambda-\\tfrac12\\), so their number is \\(n_{\\max}=\\lfloor d/\\lambda-\\tfrac12\\rfloor+1\\le d/\\lambda+\\tfrac12\\).</li>\n<li><b>(B) False.</b> For \\(\\Delta=\\tfrac32\\lambda\\): \\(x=\\dfrac{d^2-\\frac94\\lambda^2}{3\\lambda}=\\dfrac{4d^2-9\\lambda^2}{12\\lambda}\\). The option has \\(+9\\lambda^2\\), which corresponds to no minimum.</li>\n<li><b>(C) False in general.</b> E.g. \\(d=\\lambda\\): one minimum (\\(m=0\\)), but \\(d/\\lambda-0.5=0.5\\lt1\\).</li>\n<li><b>(D) True.</b> For \\(\\Delta=\\tfrac12\\lambda\\): \\(x=\\dfrac{d^2-\\frac14\\lambda^2}{\\lambda}=\\dfrac{4d^2-\\lambda^2}{4\\lambda}\\) (the farthest minimum).</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

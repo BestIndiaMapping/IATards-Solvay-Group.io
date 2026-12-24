@@ -1,0 +1,2580 @@
+{
+ "id": "2020-1",
+ "title": "NEST 2020 (Session 1)",
+ "set": null,
+ "mode": "CBT",
+ "duration_min": 210,
+ "total_marks": 230,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<p>NEST 2020, Session 1 (computer-based test), 29 September 2020, 9:00 AM to 12:30 PM. The paper has five sections: General (10 questions) and Biology, Chemistry, Mathematics and Physics (15 questions each: 10 MCQ with one correct option and 5 MSQ with one or more correct options).</p><p><i>No general instructions or marking scheme are printed on the response sheet from which this paper is reconstructed; the marks shown in this test are provisional.</i></p>",
+ "constants_html": "",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 180,
+  "source": "Provisional. The merit rule is NOT printed on the NEST 2020 response sheet, and nestexam.in no longer hosts the NEST 2020 brochure. Rule taken from the last NEST papers with a General section that print it: NEST 2014 and NEST 2016 booklets, General instructions: 'Attempt the General section and any three of the four subject sections.' Max = General 30 + 3 x 50 = 180 (section marks as in the official NEST 2018 CBT paper, which has the identical 10 + 4x15 structure: General 30 marks, each subject 50 marks, total 230). Needs confirmation from the NEST 2020 information brochure."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 10,
+   "marks": 30,
+   "instructions_html": "<p>Questions 1 to 10: multiple choice questions (MCQ), only one option correct.</p><p><i>Marking scheme (not printed on the NEST 2020 response sheet; taken from the official NEST 2018 CBT paper of identical format, so to be treated as provisional): +3 for a correct answer, no negative marking.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Questions 1 to 10: multiple choice questions (MCQ), only one option correct. Questions 11 to 15: multiple select questions (MSQ), one or more options correct.</p><p><i>Marking scheme (not printed on the NEST 2020 response sheet; taken from the official NEST 2018 CBT paper of identical format, so to be treated as provisional): MCQ +3 correct, &minus;1 wrong; MSQ +4 only if exactly all correct options are chosen, otherwise 0 (no partial or negative marks).</i></p>",
+   "scale": 1,
+   "scale_note": "Q.12 (MSQ, 4 marks) is ignored for all candidates per the note printed on the sheet; no mark is awarded to anyone for it, so the Biology section is effectively out of 46. No official statement of any rescaling was found, so scale is left at 1."
+  },
+  {
+   "name": "Chemistry",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Questions 1 to 10: multiple choice questions (MCQ), only one option correct. Questions 11 to 15: multiple select questions (MSQ), one or more options correct.</p><p><i>Marking scheme (not printed on the NEST 2020 response sheet; taken from the official NEST 2018 CBT paper of identical format, so to be treated as provisional): MCQ +3 correct, &minus;1 wrong; MSQ +4 only if exactly all correct options are chosen, otherwise 0 (no partial or negative marks).</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Questions 1 to 10: multiple choice questions (MCQ), only one option correct. Questions 11 to 15: multiple select questions (MSQ), one or more options correct.</p><p><i>Marking scheme (not printed on the NEST 2020 response sheet; taken from the official NEST 2018 CBT paper of identical format, so to be treated as provisional): MCQ +3 correct, &minus;1 wrong; MSQ +4 only if exactly all correct options are chosen, otherwise 0 (no partial or negative marks).</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Questions 1 to 10: multiple choice questions (MCQ), only one option correct. Questions 11 to 15: multiple select questions (MSQ), one or more options correct.</p><p><i>Marking scheme (not printed on the NEST 2020 response sheet; taken from the official NEST 2018 CBT paper of identical format, so to be treated as provisional): MCQ +3 correct, &minus;1 wrong; MSQ +4 only if exactly all correct options are chosen, otherwise 0 (no partial or negative marks).</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><b>Comprehension:</b></p><p>Sunglasses are a common accessory used in sunlight. It would be interesting to know their chemical constituents and their properties which protect our eyes from the suns ultraviolet (UV) radiation. Sunglass manufacturers usually make lenses out of either glass or plastics. The plastic lenses are made of organic polymer containing carbonate functional groups. The commonly used carbonate polymers are organic materials such as Polycarbonate-1 and Polycarbonate-2. Polycarbonate-2 is also known as polyallyl diglycol carbonate (PADC) or CR-39. The chemical structure of polycarbonates are given as follows:</p><p style=\"text-align:center\"><img src=\"img/P1_polycarbonates.png\" alt=\"Repeat-unit structures of Polycarbonate-1 and Polycarbonate-2 (PADC)\"></p><p>The glass lenses are coated with aluminium or silver that give a mirrored look. The lenses are also coated with metal oxide that reduces the amount of UV radiation transmitted through the sunglasses, and protects the eyes. Various metal oxides (SiO, TiOx, Fe2O3, MnO2) are used to lower UV radiation transmission. The metal oxides can also provide a colored tint to the lenses. A different class of sunglasses use photochromatic glass lenses which usually use copper-doped silver halides salts that produce elemental silver in UV light as per the following reaction:</p>\\[\\ce{AgCl <=>[+UV] Ag + Cl}\\]<p>After the occurrence of this UV reaction, the silver forms clusters which absorb UV and visible light and cause the darkening. Further, the doped copper ion (Cu+) ion of glass lenses reduces the newly formed elemental Cl under UV-light and prevents the escaping of elemental Cl from glass lenses. However, the plastic lenses rely on organic compounds that isomerize reversibly in UV light to produce dark tints. For example, Napthopyran compound isomerize to coloured Napthopyran isomers as <b>Isomer-1</b> and <b>Isomer-2</b> as per given equation in below:</p><p style=\"text-align:center\"><img src=\"img/P1_napthopyran.png\" alt=\"Napthopyran (substituents R1 to R7) isomerizing reversibly under UV to coloured Isomer 1 and Isomer-2\"></p>",
+  "P2": "<p><b>Comprehension:</b></p><p>The ancient Egyptian hieroglyphs form a pictographic script, i.e. each sound was denoted by picture of an object. Thus, you will typically find each letter (consonant or vowel) as a separate hieroglyph. The only exception is joint consonants like &lsquo;kh&rsquo;, &lsquo;nh&rsquo;, &lsquo;sh&rsquo; etc., where &lsquo;h&rsquo; merely symbolises a different way of pronouncing &lsquo;k&rsquo;, &lsquo;n&rsquo; or &lsquo;s&rsquo;. You will find below names of five Egyptian royals, namely &lsquo;Tutankhamun&rsquo;, &lsquo;Hatshepsut&rsquo;, &lsquo;Cleopatra&rsquo;, &lsquo;Amenhotep&rsquo; and &lsquo;Nefertiti&rsquo;, in some random order. Match the names with appropriate lines of hieroglyphs and answer the following questions.</p><p style=\"text-align:center\"><img src=\"img/P2_hieroglyphs.png\" alt=\"Five lines of Egyptian hieroglyphs, one per royal name, with the source credit printed below\"></p>"
+ },
+ "questions": [
+  {
+   "num": "G.1",
+   "printed_num": "1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.1 (PDF page 1)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Anwara, Babita and Cathy were carrying an unequal number of marbles with them when they decided to play a game. Anwara challenged Babita that if Babita had less marbles than herself (Anwara), only then they would exchange their marbles. After this transaction was complete, Cathy challenged Babita that if Babita had less marbles than herself (Cathy), only then they would exchange their marbles. After that, Anwara challenged Cathy that if Cathy had less marbles than herself (Anwara), only then they would exchange the marbles.</p><p>At the end, suppose that Anwara, Babita and Cathy have \\(m_A\\), \\(m_B\\) and \\(m_C\\) numbers of marbles respectively, then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(m_A  \\lt  m_B  \\lt  m_C\\)."
+    ],
+    [
+     "B",
+     "\\(m_A  \\lt  m_C  \\lt  m_B\\)."
+    ],
+    [
+     "C",
+     "\\(m_B  \\lt  m_A  \\lt  m_C\\)."
+    ],
+    [
+     "D",
+     "\\(m_C  \\lt  m_B  \\lt  m_A\\)."
+    ]
+   ],
+   "flags": [
+    "Marks per question are provisional (General: +3/0): no marking scheme is printed on the 2020 response sheet and no NEST 2020 brochure is on nestexam.in; values taken from the official NEST 2018 CBT paper (same 10 + 4x15 format, same question types). See audit.md."
+   ]
+  },
+  {
+   "num": "G.2",
+   "printed_num": "2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.2 (PDF page 2)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the following table, some diseases are given on the left and the list of pathogens on the right. Match each disease with respective pathogen:</p><table><thead><tr><th>Disease</th><th>Causal Agent</th></tr></thead><tbody><tr><td>p. Encephalitis</td><td>i . Bacteria</td></tr><tr><td>q. Malaria</td><td>ii . Virus</td></tr><tr><td>r. Filariasis</td><td>iii . Protozoan parasite</td></tr><tr><td>s. Typhoid</td><td>iv . Parasitic nematode</td></tr></tbody></table>",
+   "opts": [
+    [
+     "A",
+     "q - iii ; p - ii ; s - iv ; r - i."
+    ],
+    [
+     "B",
+     "r - ii ; s - i ; q - iv ; p - iii."
+    ],
+    [
+     "C",
+     "s - ii ; p - iii ; r - iv ; q - i."
+    ],
+    [
+     "D",
+     "p - ii ; q - iii ; r - iv ; s - i."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "G.3",
+   "printed_num": "3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.3 (PDF page 2)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A satellite located above the equator receives electromagnetic (say, radio) signals from various sources on the earth. Every signal is emitted at the same universal time (UTC) and reaches the satellite at the same time. The sources are either located on the surface of the ground all at the same altitude or on the sea bed at the same depth. Then,</p>",
+   "opts": [
+    [
+     "A",
+     "all the sources will be either on ground, or else all the sources will be distributed over the sea bed."
+    ],
+    [
+     "B",
+     "all the sources on ground will be located along the same latitude while all the sources on sea bed will be located at a higher latitude (nearer to the poles)."
+    ],
+    [
+     "C",
+     "all the sources on ground will be located along the same latitude while all the sources on sea bed will be located at a lower latitude (nearer to the equator)."
+    ],
+    [
+     "D",
+     "the sources are distributed over circular arcs, with the on ground sources having a larger radius of the circular arc compared to that of the sources on the sea bed."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "G.4",
+   "printed_num": "4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.4 (PDF page 3)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following set of four cards lying on a table, the other side of the card not visible until you turn them. Each card has a letter from the English alphabet on one side and a single digit number on the other side.</p><p style=\"text-align:center\"><img src=\"img/G_4_cards.png\" alt=\"Four cards showing A, D, 4 and 7\"></p><p>You need to choose the minimum number of cards to turn to test whether the following hypothesis is true:<br><b>If there is a vowel on one side of the card, then there will be an even number on the other side of the card.</b></p><p>Choose among the following options which cards need to be turned.</p>",
+   "opts": [
+    [
+     "A",
+     "A and 4."
+    ],
+    [
+     "B",
+     "D and A."
+    ],
+    [
+     "C",
+     "A only."
+    ],
+    [
+     "D",
+     "A and 7."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "G.5",
+   "printed_num": "5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.5 (PDF page 3)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Most printing machines use the CMYK colour scheme where four basic colours are used in different combinations to get the whole colour palette. The colour which does NOT belong to this set of basic colours is,</p>",
+   "opts": [
+    [
+     "A",
+     "Black."
+    ],
+    [
+     "B",
+     "Yellow."
+    ],
+    [
+     "C",
+     "Maroon."
+    ],
+    [
+     "D",
+     "Cyan."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "G.6",
+   "printed_num": "6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.6 (PDF page 4)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Polycarbonates derivatives are being used in making sunglass lenses. Choose the INCORRECT statement.</p>",
+   "opts": [
+    [
+     "A",
+     "Both polycarbonates are aromatic polymers."
+    ],
+    [
+     "B",
+     "The carbonate groups of both polymers are bonded covalently."
+    ],
+    [
+     "C",
+     "The oxygen contents of both polycarbonates are unequal."
+    ],
+    [
+     "D",
+     "Both polycarbonates are non-reactive with sunlight."
+    ]
+   ],
+   "flags": [],
+   "passage": "P1"
+  },
+  {
+   "num": "G.7",
+   "printed_num": "7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.7 (PDF page 5)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The chromophore (Napthopyran) of plastic lenses are isomerized into two different organic compounds (Isomer-1 &amp; Isomer -2) with UV-light by the simple chemical reaction. Choose the INCORRECT statement.</p>",
+   "opts": [
+    [
+     "A",
+     "Napthopyran is more aromatic than other isomers."
+    ],
+    [
+     "B",
+     "Both isomers have an equal number of double bonds."
+    ],
+    [
+     "C",
+     "The rotation of bonds is irrelevant for the formation of Isomer-1 &amp; Isomer-2"
+    ],
+    [
+     "D",
+     "The cleavage of C-O bond occurs in Napthopyran."
+    ]
+   ],
+   "flags": [],
+   "passage": "P1"
+  },
+  {
+   "num": "G.8",
+   "printed_num": "8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.8 (PDF page 7)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The glass photochromic lenses contain copper-doped silver halides salts that produce elemental silver in UV light which causes the darkening along with other important reactions with copper ions. Choose the INCORRECT statement.</p>",
+   "opts": [
+    [
+     "A",
+     "Copper ions are unaffected with Chlorine atoms."
+    ],
+    [
+     "B",
+     "Silver atoms absorb UV and visible light"
+    ],
+    [
+     "C",
+     "Copper-doped-silver halides contain their ionic form."
+    ],
+    [
+     "D",
+     "Silver Chloride salt reacts with UV light."
+    ]
+   ],
+   "flags": [],
+   "passage": "P1"
+  },
+  {
+   "num": "G.9",
+   "printed_num": "9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.9 (PDF page 8)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The lion symbol denotes the letter</p>",
+   "opts": [
+    [
+     "A",
+     "f."
+    ],
+    [
+     "B",
+     "m."
+    ],
+    [
+     "C",
+     "p."
+    ],
+    [
+     "D",
+     "l."
+    ]
+   ],
+   "flags": [],
+   "passage": "P2"
+  },
+  {
+   "num": "G.10",
+   "printed_num": "10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, General Q.10 (PDF page 9)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The two letters which have the same symbol are</p>",
+   "opts": [
+    [
+     "A",
+     "s &amp; t."
+    ],
+    [
+     "B",
+     "m &amp; n."
+    ],
+    [
+     "C",
+     "o &amp; u."
+    ],
+    [
+     "D",
+     "e &amp; i."
+    ]
+   ],
+   "flags": [],
+   "passage": "P2"
+  },
+  {
+   "num": "B.1",
+   "printed_num": "1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.1 (PDF page 10)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three given polypeptides (P, Q and R ), of same size and same pI (7.2), have a single aspartic acid in each of them. In polypeptide P, the aspartic acid residue is on the surface. In polypeptide Q, it is surrounded by negatively charged residues, whereas in polypeptide R it is deeply buried in a hydrophobic core. pKa of the side chain carboxylate of free (in solution) aspartic acid is 3.65. The polypeptides are in a buffer of pH 7.4. The change in pKa of the aspartic acid side chain carboxylate in the polypeptides P, Q and R is likely to ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "remain the same in P, modest increase in Q and greater increase in R"
+    ],
+    [
+     "B",
+     "remain the same in all the three polypeptides"
+    ],
+    [
+     "C",
+     "increase in P, decrease in Q and remain the same in R"
+    ],
+    [
+     "D",
+     "remain the same in P, increase Q and decrease in R"
+    ]
+   ],
+   "flags": [
+    "Marks per question are provisional (MCQ +3/-1): no marking scheme is printed on the 2020 response sheet and no NEST 2020 brochure is on nestexam.in; values taken from the official NEST 2018 CBT paper (same 10 + 4x15 format, same question types). See audit.md."
+   ]
+  },
+  {
+   "num": "B.2",
+   "printed_num": "2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.2 (PDF page 10)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>You are provided with a bacterial culture (generation time of 30 min) in exponential (logarithmic) growth phase. You transferred an aliquot of this culture to a fresh medium, which now contains 3.2 x 10<sup>6</sup> cells/millilitre. Considering that this culture does not exhibit a lag phase, and growth conditions remain unchanged, the cells/millilitre that you would obtain after 1.5 hours of incubation is ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "10.5 X 10<sup>7</sup>"
+    ],
+    [
+     "B",
+     "2.56 X 10<sup>7</sup>"
+    ],
+    [
+     "C",
+     "1.28 X 10<sup>7</sup>"
+    ],
+    [
+     "D",
+     "3.20 X 10<sup>7</sup>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.3",
+   "printed_num": "3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.3 (PDF page 11)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Given is a diagram representing the annual mean temperature and the annual mean precipitation in three biomes P, Q and R on the planet. All the animals living in these biomes together can be largely grouped into two major classes &lsquo;Regulators&rsquo; and &lsquo;Conformers&rsquo;. Regulators are the animals that can regulate their body temperature and Conformers are those animals whose body temperature changes as per the environmental temperature. Assuming that these animals do not have any specialised adaptations, the correct statement would be ____________.</p><p style=\"text-align:center\"><img src=\"img/B_3_fig.png\" alt=\"Plot of mean annual temperature (degrees C) against mean annual precipitation (cm) showing regions P, Q and R\"></p>",
+   "opts": [
+    [
+     "A",
+     "Regulators tend to have a large body size in P, whereas they tend to have a small body size in R"
+    ],
+    [
+     "B",
+     "Regulators with both large and small body size can be found in P, but only those with large body size can be found in R"
+    ],
+    [
+     "C",
+     "Conformers with large body size do not survive in P, but can only do so in Q"
+    ],
+    [
+     "D",
+     "Conformers with large body size do not survive in Q, but can only do so in R"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.4",
+   "printed_num": "4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.4 (PDF page 12)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A student was given three unlabelled permanent slides. In an effort to identify these specimens, she places the slides under the microscope and marks the following features:</p><p>slide 1: Unicellular, two well-defined nuclei, ciliated, without a cell wall<br>slide 2: Unicellular, chloroplast, one nucleus, biflagellated, with a cell wall<br>slide 3: Unicellular, one nucleus, non-flagellate, with a cell wall</p><p>The organisms likely to be present on the slides 1, 2 and 3 respectively, are ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "<i>Chlamydomonas</i>, <i>Paramoecium</i>, <i>Saccharomyces</i>"
+    ],
+    [
+     "B",
+     "<i>Paramoecium</i>, <i>Chlamydomonas</i>, <i>Saccharomyces</i>"
+    ],
+    [
+     "C",
+     "<i>Amoeba</i>, <i>Euglena</i>, <i>Candida</i>"
+    ],
+    [
+     "D",
+     "<i>Amoeba</i>, <i>Spirogyra</i>, <i>Aspergillus</i>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.5",
+   "printed_num": "5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.5 (PDF page 12)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If the mature egg cell of a diploid organism has 6 chromosomes, then the total number of chromatids in the Anaphase I of meiosis would be ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "6"
+    ],
+    [
+     "B",
+     "24"
+    ],
+    [
+     "C",
+     "12"
+    ],
+    [
+     "D",
+     "3"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.6",
+   "printed_num": "6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.6 (PDF page 13)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A cross was performed between two parent plants of unknown genotypes. The offspring were segregated based on two flower characteristics <i>i.e.</i> flower colour [magenta (\\(M\\)) or white] and flower position [axillary (\\(A\\)) or terminal] and counted. The two genes responsible for these characters are not linked and segregate independently. Based on the information given in the table, predict the genotypes of the parents.</p><table><tbody><tr><td>phenotype</td><td>magenta and axillary</td><td>magenta and terminal</td><td>white and axillary</td><td>white and terminal</td></tr><tr><td>number of offspring</td><td>615</td><td>198</td><td>605</td><td>211</td></tr></tbody></table>",
+   "opts": [
+    [
+     "A",
+     "\\(MMaa\\) X \\(mmAA\\)"
+    ],
+    [
+     "B",
+     "\\(MmAa\\) X \\(mmAa\\)"
+    ],
+    [
+     "C",
+     "\\(MmAa\\) X \\(MmAa\\)"
+    ],
+    [
+     "D",
+     "\\(mmAa\\) X \\(MMaa\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.7",
+   "printed_num": "7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.7 (PDF page 13)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A bird species <b>X</b> is restricted to Narcondam island (NI) in Andaman and bird species <b>Y</b> is restricted to Middle Andaman Islands (MAI). NI has an area of 8 km<sup>2</sup> and MAI has an area of 1500 km<sup>2</sup>. Based on the fossil record, a researcher found a common ancestor of species <b>X</b> and <b>Y</b> in Myanmar, which had a long and pointed beak. Almost all members of the population of species <b>X</b> have a long and pointed beak that is specialized to feed larvae of the beetle <i>Wallacea</i>, found only on coconut trees in NI. Most population of species <b>Y</b> either have a very short and blunt beak to break open nuts or long and blunt beak to feed on small lizards. Very rarely members of species <b>Y</b> are found with long pointed beaks. Given this scenario, choose the correct statement from the following.</p>",
+   "opts": [
+    [
+     "A",
+     "Species <b>X</b> has undergone directional selection in NI."
+    ],
+    [
+     "B",
+     "Species <b>Y</b> has undergone directional selection in MAI."
+    ],
+    [
+     "C",
+     "Species <b>Y</b> has undergone stabilizing selection in MAI."
+    ],
+    [
+     "D",
+     "Species <b>X</b> has undergone stabilizing selection in NI."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.8",
+   "printed_num": "8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.8 (PDF page 14)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>During fertilisation in plants the male and female gametes unite, triggering the process of cell division followed by seed formation. A gene <i>BBM1</i>, expressed only in the male gamete, is responsible for eliciting rapid cell division. A researcher over-expressed the <i>BBM1</i> gene in the female gamete that resulted in the multiplication of the female gamete into an embryo and then the seed. The plants obtained from these seeds were genetically identical to the parent. This phenomenon is commonly seen in a few select plants naturally, and is known as ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "Aneuploidy"
+    ],
+    [
+     "B",
+     "Polyembryony"
+    ],
+    [
+     "C",
+     "Autogamy"
+    ],
+    [
+     "D",
+     "Apomixis"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.9",
+   "printed_num": "9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.9 (PDF page 14)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An epidemic of milk-borne gastroenteritis caused by <i>Salmonella</i> was reported in an Indian city in 1985. Faecal samples from suspected individuals were inoculated into Selenite broth (high Selenium concentration) and incubated. After a thorough investigation, it was found that only <i>Salmonella</i>, and not the common gut bacterium <i>Escherichia coli</i> could grow in this medium. The basis of growth of <i>Salmonella</i> in Selenite broth is____________.</p>",
+   "opts": [
+    [
+     "A",
+     "Amensalism"
+    ],
+    [
+     "B",
+     "Synergism"
+    ],
+    [
+     "C",
+     "Adaptation"
+    ],
+    [
+     "D",
+     "Selection"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.10",
+   "printed_num": "10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.10 (PDF page 15)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A pure culture of <i>Escherichia coli</i> was streaked on a plate to get single isolated colonies. The plasmid DNA from two such colonies was individually isolated. The DNA were then individually treated with <i>Eco</i>RI (<b>P</b> and <b>Q</b>) or double digested with <i>Eco</i>RI + <i>Hind</i>III (<b>P&rsquo;</b> and <b>Q&rsquo;</b>). The digested DNA were electrophoresed on an agarose gel and the pattern of the linear DNA so obtained is depicted in the figure below. Patterns <b>P</b> and <b>P&rsquo;</b> are obtained for DNA from colony 1 and are as expected for the original DNA sequence of the plasmid. The best reason for the differing pattern in <b>Q&rsquo;</b> is because the plasmid DNA from colony 2 has a mutation ____________.</p><p style=\"text-align:center\"><img src=\"img/B_10_gel.png\" alt=\"Agarose gel: lanes P (EcoRI), P' (EcoRI + HindIII), Q (EcoRI), Q' (EcoRI + HindIII), with marker positions 12.5, 9.5, 5.5, 4.0 and 3.0 kb\"></p>",
+   "opts": [
+    [
+     "A",
+     "resulting in another <i>Hind</i>III site"
+    ],
+    [
+     "B",
+     "at its original <i>Eco</i>RI site"
+    ],
+    [
+     "C",
+     "at its original <i>Hind</i>III site"
+    ],
+    [
+     "D",
+     "resulting in another <i>Eco</i>RI site"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.11",
+   "printed_num": "11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.11 (PDF page 16)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Gibberellins (GA) are hormones required for stem elongation and thereby the overall height of the plant. Bioactive GA binds to its receptor and subsequently activates the gene expression leading to stem growth. In the absence of GA, the SLR1 repressor blocks transcription of GA-inducible genes. GA binds to a receptor GID1 in the nucleus and the GA-GID1 complex then binds to the SLR1 repressor. Formation of GA-GID1-SLR1 complex leads to degradation of SLR1. This event unlocks the transcriptional activator allowing it to transcribe the GA-inducible genes. Based on this information, the correct statement(s) is(are) ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "<i>SLR1</i> RNAi plants are tall in the presence of bioactive GA"
+    ],
+    [
+     "B",
+     "Mutation of transcriptional activator binding site on SLR1 will result in short plants even in the presence of bioactive GA"
+    ],
+    [
+     "C",
+     "In absence of bioactive GA, SLR1 remains bound to the transcriptional activator resulting in growth of plants"
+    ],
+    [
+     "D",
+     "Plants mutant for <i>GID1</i> gene result in dwarf plants even in presence of bioactive GA"
+    ]
+   ],
+   "flags": [
+    "MSQ marking is provisional: encoded as all-or-nothing +4/0 (no partial or negative marks). Taken from the NEST 2018 CBT paper (MSQ: Correct Marks 4, Wrong Marks 0; no partial marking mentioned); not confirmed for 2020. See audit.md."
+   ]
+  },
+  {
+   "num": "B.12",
+   "printed_num": "12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [],
+   "key_source": "none: no option is ticked on the response sheet (question ignored for all candidates)",
+   "status": "dropped",
+   "status_note": "The response sheet prints, under this question: \"Note: For this question, discrepancy is found in question/answer. So, This question is ignored for all candidates.\" No option is marked correct on the sheet.",
+   "dropped_award": 0,
+   "stem": "<p>Genotypes along with their corresponding phenotypes for flower colour is given below.</p><table><thead><tr><th>Genotype</th><th>Phenotype</th></tr></thead><tbody><tr><td>\\(C^{\\mathrm{B}}C^{\\mathrm{B}}\\)</td><td>Blue color</td></tr><tr><td>\\(C^{\\mathrm{B}}c\\)</td><td>Blue color</td></tr><tr><td>\\(C^{\\mathrm{R}}c\\)</td><td>Red color</td></tr><tr><td>\\(C^{\\mathrm{R}}C^{\\mathrm{R}}\\)</td><td>Red color</td></tr><tr><td>\\(C^{\\mathrm{B}}C^{\\mathrm{R}}\\)</td><td>Blue color</td></tr><tr><td>\\(cc\\)</td><td>White color</td></tr></tbody></table><p>Considering the inheritance is Mendelian, the correct statement(s) is(are) ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "A cross between \\(C^{\\mathrm{B}}C^{\\mathrm{B}}\\) and \\(C^{\\mathrm{B}}C^{\\mathrm{R}}\\) will result in offspring with all blue color flowers."
+    ],
+    [
+     "B",
+     "A cross between \\(C^{\\mathrm{B}}C^{\\mathrm{R}}\\) and \\(C^{\\mathrm{B}}C^{\\mathrm{R}}\\) will result in 75% blue color flowers."
+    ],
+    [
+     "C",
+     "A cross between \\(C^{\\mathrm{R}}c\\) and \\(C^{\\mathrm{B}}c\\) will give at least 25% red color flowers."
+    ],
+    [
+     "D",
+     "A cross between \\(C^{\\mathrm{B}}C^{\\mathrm{R}}\\) and \\(cc\\) will result in 50% red and 50% blue color flowers."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.13",
+   "printed_num": "13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.13 (PDF page 17)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Scientists find a gene \\(P\\) that helps human peripheral neurons to sense temperature less than 13&deg;C and induce a physiological signal of avoidance. This gene is present in almost all vertebrates. Considering that gene \\(P\\) has role only in detection of low temperature, the correct statement(s) is(are) ____________.</p>",
+   "opts": [
+    [
+     "A",
+     "Gene \\(P\\) is beneficial for humans as it warns the body against low temperature."
+    ],
+    [
+     "B",
+     "Loss-of-function mutant of gene \\(P\\) most likely survive in ambient temperature in laboratory conditions."
+    ],
+    [
+     "C",
+     "Gene \\(P\\) may be lost in fish that live in cold waters."
+    ],
+    [
+     "D",
+     "Gene \\(P\\) must be hyperactivated in fish that live in cold water."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.14",
+   "printed_num": "14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.14 (PDF page 17)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Monomeric subunits of proteins can sometimes assemble into higher order assemblies. Two such related human proteins P and Q assemble into hexamers by sequential assembly of their subunits. However, while P assembles into a hexameric ring, Q assembles into a linear hexameric arrangement as shown in the figure. Only hexameric assemblies of the proteins are functional.</p><p style=\"text-align:center\"><img src=\"img/B_14_fig.png\" alt=\"P: six subunits in a ring; Q: six subunits in a line\"></p><p>The equilibrium constants for association (\\(K_1\\), \\(K_2\\), \\(K_3\\), and \\(K_4\\)) of subunits at each step until pentamers are assembled, both for P and Q, are the same (10<sup>5</sup>). However, the equilibrium association constant of the final step of assembly into a hexamer is drastically different, 10<sup>10</sup> for P and 10<sup>5</sup> for Q. Based on this information, choose the statement(s) that is(are) likely to be true.</p>",
+   "opts": [
+    [
+     "A",
+     "For Q, \\(\\Delta G^\\circ\\) at the final step of assembly is half as much as the earlier step."
+    ],
+    [
+     "B",
+     "Cellular concentration of Q must be higher than that of P."
+    ],
+    [
+     "C",
+     "For all steps in assembling P and Q, \\(\\Delta G^\\circ\\) remains the same."
+    ],
+    [
+     "D",
+     "For P, \\(\\Delta G^\\circ\\) at the final step of assembly is twice that of the earlier step."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "B.15",
+   "printed_num": "15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Biology Q.15 (PDF page 18)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>SARS-CoV-2 is a novel corona virus that causes COVID-19. The disease, in most cases, starts with mild symptoms such as fever and cough that may aggravate to pneumonia and severe acute respiratory distress (breathing difficulty). In majority of the infected, the disease is limited to only mild symptoms and the virus is cleared (negative in viral diagnostic test) in 6-8 days after symptoms appear. In such cases, the most likely immune mechanism(s) responsible for clearance of the viral infection is(are) ____________</p>",
+   "opts": [
+    [
+     "A",
+     "Cellular barriers such as macrophages and natural killer cells."
+    ],
+    [
+     "B",
+     "Specific antibodies against the virus developed by humoral immune response."
+    ],
+    [
+     "C",
+     "Physiological barriers such as saliva and tears, and physical barriers such as mucus in nasal passage."
+    ],
+    [
+     "D",
+     "Cytokine response such as interferon production."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.1",
+   "printed_num": "1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.1 (PDF page 18)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A certain gaseous reaction, carried out in an insulated sealed container results in an increase in temperature from 200 K to 400 K, with the pressure remaining constant. The correct equation that describes the reaction is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{2XY (g) + Y2 (g) -> 2XY2 (g)}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{2XY2 (g) -> X2 (g) + 2Y2 (g)}\\)."
+    ],
+    [
+     "C",
+     "\\(\\ce{X (g) + Y2 (g) -> XY2 (g)}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{X2 (g) + Y2 (g) -> 2XY (g)}\\)"
+    ]
+   ],
+   "flags": [
+    "Marks per question are provisional (MCQ +3/-1): no marking scheme is printed on the 2020 response sheet and no NEST 2020 brochure is on nestexam.in; values taken from the official NEST 2018 CBT paper (same 10 + 4x15 format, same question types). See audit.md."
+   ]
+  },
+  {
+   "num": "C.2",
+   "printed_num": "2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.2 (PDF page 19)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p style=\"text-align:center\"><img src=\"img/C_2_scheme.png\" alt=\"Reaction sequence: R (an alkyne, skeletal structure) with H2 / Lindlar's catalyst gives X; X with Br2 gives Y; Y with alcoholic KOH gives Z; Z with NaNH2 gives P\"></p><p>For the above reaction sequence, <b>R</b> and <b>P</b> are</p>",
+   "opts": [
+    [
+     "A",
+     "geometrical isomers"
+    ],
+    [
+     "B",
+     "the same compound"
+    ],
+    [
+     "C",
+     "positional isomers"
+    ],
+    [
+     "D",
+     "non-isomeric different compounds"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.3",
+   "printed_num": "3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.3 (PDF page 19)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Aldehydes and ketones react with hydrogen cyanide to form cyanohydrins. It is an addition reaction catalysed by a base. The correct statement with respect to this reaction is:</p>",
+   "opts": [
+    [
+     "A",
+     "The base reacts with hydrogen cyanide to form a conjugate base that is the nucleophile."
+    ],
+    [
+     "B",
+     "Pure hydrogen cyanide alone can react completely with the carbonyl group."
+    ],
+    [
+     "C",
+     "The base is also a nucleophile and attacks the carbonyl group."
+    ],
+    [
+     "D",
+     "Hydrogen cyanide first protonates the carbonyl group to form the conjugate acid which reacts further."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.4",
+   "printed_num": "4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.4 (PDF page 20,21)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The equivalent conductance (\\(\\Lambda\\)) of an aqueous solution of a strong electrolyte of concentration [X] is given by \\(\\Lambda=\\Lambda_\\circ - Ac^{1/2}\\), where A is a constant and \\(c\\) is the concentration of the electrolyte. The specific conductance \\(\\kappa\\) (with \\(\\Lambda = 1000\\kappa/c\\)) of NaCl and KCl salt solutions (aqueous) are plotted against \\(c\\). The correct figure is: (The plots are not drawn not to scale.)</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/C_4_optA.png\" alt=\"Plot of kappa against c: NaCl curve above KCl curve\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/C_4_optB.png\" alt=\"Plot of kappa against c: NaCl curve above KCl curve\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/C_4_optC.png\" alt=\"Plot of kappa against c: KCl curve above NaCl curve\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/C_4_optD.png\" alt=\"Plot of kappa against c: KCl curve above NaCl curve\">"
+    ]
+   ],
+   "flags": [
+    "Stem text reproduced verbatim, including the printed wording \"(The plots are not drawn not to scale.)\"."
+   ]
+  },
+  {
+   "num": "C.5",
+   "printed_num": "5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.5 (PDF page 21)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The Lyman series corresponds to the emission lines of hydrogen atom due to the transitions of the type \\(n \\to 1\\) (\\(2\\to 1, 3\\to 1, 4\\to 1\\), etc) where \\(n\\) is the principal quantum number of the excited state. The ionization energy of the hydrogen atom can be determined by plotting:</p>",
+   "opts": [
+    [
+     "A",
+     "Frequency differences between successive emission lines vs emission frequencies"
+    ],
+    [
+     "B",
+     "Emission frequency vs \\(n^2\\)"
+    ],
+    [
+     "C",
+     "Emission frequency vs \\(1/n^2\\)"
+    ],
+    [
+     "D",
+     "Frequency differences between successive emission lines vs \\(n\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.6",
+   "printed_num": "6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.6 (PDF page 22)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three types of potential energy due to attractive interaction between two species <b>X</b> and <b>Y</b> are represented by the curves I, II, and III in the figure below.</p><p style=\"text-align:center\"><img src=\"img/C_6_fig.png\" alt=\"Potential energy against distance between species (angstrom) for curves I, II and III\"></p><p>Consider the dominating interaction between non-rotating species (<b>X...Y</b>) for <b>X</b> = Na<sup>+</sup>, (CH<sub>3</sub>)<sub>2</sub>CO, C<sub>6</sub>H<sub>6</sub>, CH<sub>4</sub> and <b>Y</b> = (CH<sub>3</sub>)<sub>2</sub>CO, Cl<sup>&minus;</sup>, C<sub>2</sub>H<sub>6</sub>, CHCl<sub>3</sub>. The correct assignment of the <b>X...Y</b> interactions to the types I, II, and III is:</p>",
+   "opts": [
+    [
+     "A",
+     "Na<sup>+</sup>&hellip;Cl<sup>&minus;</sup> = III; (C<sub>6</sub>H<sub>6</sub>)...(CH<sub>3</sub>)<sub>2</sub>CO = I; (CH<sub>4</sub>)...(C<sub>2</sub>H<sub>6</sub>) = II; (CH<sub>3</sub>)<sub>2</sub>CO&hellip;CHCl<sub>3</sub> = III."
+    ],
+    [
+     "B",
+     "Na<sup>+</sup>&hellip;Cl<sup>&minus;</sup> = III; (C<sub>6</sub>H<sub>6</sub>)&hellip;(CH<sub>3</sub>)<sub>2</sub>CO = I; (CH<sub>4</sub>)&hellip;(C<sub>2</sub>H<sub>6</sub>) = I; (CH<sub>3</sub>)<sub>2</sub>CO&hellip;CHCl<sub>3</sub> = II."
+    ],
+    [
+     "C",
+     "Na<sup>+</sup>&hellip;Cl<sup>&minus;</sup> = II; (C<sub>6</sub>H<sub>6</sub>)...(CH<sub>3</sub>)<sub>2</sub>CO = II; (CH<sub>4</sub>)...(C<sub>2</sub>H<sub>6</sub>) = III; (CH<sub>3</sub>)<sub>2</sub>CO&hellip;CHCl<sub>3</sub> = I."
+    ],
+    [
+     "D",
+     "Na<sup>+</sup>&hellip;Cl<sup>&minus;</sup> = I; (C<sub>6</sub>H<sub>6</sub>)...(CH<sub>3</sub>)<sub>2</sub>CO = III; (CH<sub>4</sub>)...(C<sub>2</sub>H<sub>6</sub>) = II; (CH<sub>3</sub>)<sub>2</sub>CO&hellip;CHCl<sub>3</sub> = II."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.7",
+   "printed_num": "7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.7 (PDF page 22)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The pair of species having trigonal pyramidal geometry is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{ClF3}\\) and \\(\\ce{NO3^-}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{AsF3}\\) and \\(\\ce{SO3^{2-}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{ClF3}\\) and \\(\\ce{SO3^{2-}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{SO3^{2-}}\\) and \\(\\ce{NO3^-}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.8",
+   "printed_num": "8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.8 (PDF page 23)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For the synthesis of the compound <i>n</i>-propyl <i>tert</i>-butyl ether, the most suitable method is the reaction of</p>",
+   "opts": [
+    [
+     "A",
+     "<i>tert</i>-butanol with sodium followed by 1-bromopropane"
+    ],
+    [
+     "B",
+     "<i>tert</i>-butanol with 1-propene in the presence of conc. sulphuric acid."
+    ],
+    [
+     "C",
+     "1-propanol with sodium followed by <i>tert</i>-butyl bromide"
+    ],
+    [
+     "D",
+     "<i>tert</i>-butanol and 1-propanol at high temperature in the presence of conc. sulphuric acid"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.9",
+   "printed_num": "9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.9 (PDF page 23)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Alkali metals are highly reactive towards air and water and are generally kept in kerosene oil. Glove box is a sealed container filled with nitrogen gas used to handle such chemicals that are air sensitive and hazardous. Of the four pure metals - lithium, sodium, potassium, and rubidium the ones that can be stored in a glove box are:</p>",
+   "opts": [
+    [
+     "A",
+     "Sodium, potassium, and rubidium"
+    ],
+    [
+     "B",
+     "Lithium, sodium, and rubidium"
+    ],
+    [
+     "C",
+     "Lithium, sodium, and potassium"
+    ],
+    [
+     "D",
+     "Lithium, potassium, and rubidium"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.10",
+   "printed_num": "10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.10 (PDF page 23)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The species which possesses the highest spin angular momentum (\\(S\\)) is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{[Ni(NH3)6]Cl2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{[Co(NH3)6]Cl2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{[Fe(NH3)6]Cl2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{[Cu(NH3)6]Cl2}\\)"
+    ]
+   ],
+   "flags": [
+    "Key (A, [Ni(NH3)6]Cl2, S = 1) holds only if all four ammine complexes are taken as low-spin; with the usual high-spin assignment for [Fe(NH3)6]2+ (S = 2) or [Co(NH3)6]2+ (S = 3/2) another option would have higher S. Official key kept."
+   ]
+  },
+  {
+   "num": "C.11",
+   "printed_num": "11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.11 (PDF page 24)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a hydrogenic quantum system, the probability of finding the electron \\(D_{n,l}(r)dr\\) in a spherical shell of radius \\(r\\) (with nucleus at its center) and thickness \\(dr\\), is plotted against \\(r\\) (in units of \\(a_0\\)) for three sets of values of \\(n\\) and \\(l\\) (plots I, II, and III). The principal quantum number (\\(n\\)), azimuthal quantum number (\\(l\\)) and area under the curve (\\(A\\)) corresponding to the three plots are denoted by subscripts I, II and III respectively. (The plots are not drawn to scale.)</p><p style=\"text-align:center\"><img src=\"img/C_11_fig.png\" alt=\"Radial distribution D(r) against r for plots I, II and III; III peaks nearest the nucleus, then II, then I\"></p><p>The correct statement(s) is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "\\(l_{\\mathrm{I}} > l_{\\mathrm{II}} > l_{\\mathrm{III}}\\)"
+    ],
+    [
+     "B",
+     "Energy of the system corresponding to each plot depends on the respective \\(l\\) value."
+    ],
+    [
+     "C",
+     "\\(A_{\\mathrm{I}} = A_{\\mathrm{II}} = A_{\\mathrm{III}}\\)"
+    ],
+    [
+     "D",
+     "\\(l_{\\mathrm{I}} + l_{\\mathrm{II}} + l_{\\mathrm{III}} \\geq 3\\)"
+    ]
+   ],
+   "flags": [
+    "All four options carry the green tick on the sheet. Option B (energy depends on l) is true only because the node-less curves imply l = n - 1; for a hydrogenic system energy depends on n alone. Official key kept."
+   ]
+  },
+  {
+   "num": "C.12",
+   "printed_num": "12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.12 (PDF page 25)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Carbanions derived from aldehydes/ketones are called enolates, as they represent anions (conjugate bases) of the enol forms. Enol ethers can be prepared and are synthetically important. These anions react with an alkyl halide at the carbon or oxygen atom.</p><p style=\"text-align:center\"><img src=\"img/C_12_fig1.png\" alt=\"Butanone with base in equilibrium with its carbanion, which is in resonance with the enolate\"></p><p>Trimethylsilylchloride (Me<sub>3</sub>SiCl) reacts almost exclusively with enolates. One such reaction is shown below, where ketone <b>I</b> is treated with LDA, followed by Me<sub>3</sub>SiCl to obtain trimethylsilyl derivative of <b>I</b>. The possible intermediate carbanions (<b>II</b> and <b>III</b>) and the possible products (<b>IV</b> to <b>VII</b>) are shown. [LDA = lithium diisopropylamide (Li N(isoC<sub>3</sub>H<sub>7</sub>)<sub>2</sub>), is a strong base but a very poor nucleophile].</p><p style=\"text-align:center\"><img src=\"img/C_12_fig2.png\" alt=\"2-Methylcyclohexanone I with LDA gives carbanions II and III; with (CH3)3SiCl the possible products are silyl enol ethers IV and V and C-silylated ketones VI and VII; IV with CH3Li gives lithium enolate VIII and (CH3)4Si\"></p><p>The correct statement(s) is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "III is more stable than II."
+    ],
+    [
+     "B",
+     "The activation energy for the formation of IV is lower than that of VI."
+    ],
+    [
+     "C",
+     "In the conversion of IV to VIII, \\(\\ce{CH3Li}\\) function as a nucleophile."
+    ],
+    [
+     "D",
+     "The activation energy for the formation of II is lower than that of III."
+    ]
+   ],
+   "flags": [
+    "All four options carry the green tick on the sheet. Official key kept."
+   ]
+  },
+  {
+   "num": "C.13",
+   "printed_num": "13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.13 (PDF page 26)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Potassium dichromate is a very important chemical used in industry and extensively used as an oxidizing agent in organic chemistry. Dichromates are generally prepared from chromate, which in turn is obtained from chromite ore (FeCr<sub>2</sub>O<sub>4</sub>). Reaction of potassium dichromate with concentrated HCl and zinc powder forms octahedral CrCl<sub>3</sub>.<i>n</i>H<sub>2</sub>O (<b>Y</b>). <b>Y</b> on reaction with concentrated NH<sub>3</sub> solution forms a compound <b>Z</b> having a color different from that of <b>Y</b>. Compounds <b>Y</b> and <b>Z</b> on reaction with AgNO<sub>3</sub> yields one and three equivalents of silver chloride respectively.<br>The correct statement is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "ZnCl<sub>2</sub> is formed during the reaction of potassium dichromate with con. HCl."
+    ],
+    [
+     "B",
+     "The oxidation number of Cr in potassium dichromate and in the chromite ore are +6 and +3 respectively."
+    ],
+    [
+     "C",
+     "<b>Y</b> and <b>Z</b> exhibit geometrical isomerism."
+    ],
+    [
+     "D",
+     "<b>Z</b> absorbs light at shorter wavelength compared to <b>Y</b>."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.14",
+   "printed_num": "14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.14 (PDF page 26)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A patient receives a drug X, 100 mg, intravenously. The concentration of the drug in the blood measured at 1 and 8 hours after the dose are 9 mg/L and 3 mg/L respectively. If the decrease in the concentration of the drug follows</p>",
+   "opts": [
+    [
+     "A",
+     "first-order kinetics, the rate constant is \\(0.156\\,\\mathrm{h^{-1}}\\)."
+    ],
+    [
+     "B",
+     "first-order kinetics, and the next dose of the drug is to be administered when [X] = 1 mg/L, then the next dose of the drug should be given at 14 hours."
+    ],
+    [
+     "C",
+     "zeroth-order kinetics, and if the next dose of the drug is to be administered when [X] = 1 mg/L and after 12 hours, then the initial dose to be administered is 11.3 mg."
+    ],
+    [
+     "D",
+     "first-order kinetics, the half-life of the drug is ~ 4 hours."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "C.15",
+   "printed_num": "15",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Chemistry Q.15 (PDF page 27)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An alkyl halide with &beta;-hydrogen atom, when treated with a nucleophile/base, undergoes a substitution reaction or an elimination reaction, depending on the strength and size of the nucleophile/base and the reaction conditions.</p><p style=\"text-align:center\"><img src=\"img/C_15_scheme.png\" alt=\"Alkyl bromide X heated with A / B gives alkene Y and ether/ester Z (OR in place of Br)\"></p><p>For the above reaction, the correct statement(s) is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "When A = CH<sub>3</sub>ONa and B = HOH, Z with R = -CH<sub>3</sub> is the major product."
+    ],
+    [
+     "B",
+     "When A = (CH<sub>3</sub>)<sub>3</sub>CONa and B = (CH<sub>3</sub>)<sub>3</sub>COH, Y is the major product."
+    ],
+    [
+     "C",
+     "When A = CH<sub>3</sub>COONa and B = CH<sub>3</sub>COOH, Z with R = -COCH<sub>3</sub> is the major product."
+    ],
+    [
+     "D",
+     "When A = CH<sub>3</sub>ONa and B = CH<sub>3</sub>OH, Y is the major product."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.1",
+   "printed_num": "1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.1 (PDF page 27)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(T\\) be a set of \\(n\\) elements. It is defined that</p><ul><li>a relation \\(R\\) on \\(T\\) is symmetric if \\((a,b)\\in R\\) then \\((b,a)\\in R\\) for \\(a,b\\in T\\);</li><li>a relation \\(R\\) on \\(T\\) is antisymmetric if \\((a,b),(b,a)\\in R\\) then \\(a=b\\) for \\(a,b\\in T\\).</li></ul><p>Let \\(\\mathcal{S}\\) and \\(\\mathcal{A}\\) be the set of all symmetric and antisymmetric relations on \\(T\\) respectively. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathcal{S}\\cap\\mathcal{A}=\\emptyset\\)"
+    ],
+    [
+     "B",
+     "\\(|\\mathcal{S}\\cap\\mathcal{A}|=2^n\\)"
+    ],
+    [
+     "C",
+     "\\(|\\mathcal{S}|=|\\mathcal{A}|\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathcal{S}\\cup\\mathcal{A}=T\\times T\\)"
+    ]
+   ],
+   "flags": [
+    "Marks per question are provisional (MCQ +3/-1): no marking scheme is printed on the 2020 response sheet and no NEST 2020 brochure is on nestexam.in; values taken from the official NEST 2018 CBT paper (same 10 + 4x15 format, same question types). See audit.md."
+   ]
+  },
+  {
+   "num": "M.2",
+   "printed_num": "2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.2 (PDF page 28)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(M\\) be the set of all \\(2\\times 2\\) matrices with integer entries. The function \\(f\\colon M\\to M\\) given by \\(f(x)=x^2\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "neither injective nor surjective"
+    ],
+    [
+     "B",
+     "injective but not surjective"
+    ],
+    [
+     "C",
+     "bijective"
+    ],
+    [
+     "D",
+     "surjective but not injective"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.3",
+   "printed_num": "3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.3 (PDF page 28)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(X\\) be a regular \\(n\\)-gon with vertices \\(A_1, A_2, \\cdots, A_n\\) for \\(n>6\\). Suppose the sides \\(A_1A_2\\) and \\(A_5A_4\\) are extended externally to meet at a point \\(P\\), outside \\(X\\). If \\(\\angle A_2PA_4=\\dfrac{2\\pi}{3}\\), the value of \\(n\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "12"
+    ],
+    [
+     "B",
+     "20"
+    ],
+    [
+     "C",
+     "24"
+    ],
+    [
+     "D",
+     "18"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.4",
+   "printed_num": "4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.4 (PDF page 29)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(n\\in\\mathbb{N}\\), let</p>\\[f(n)=\\begin{cases}3n+1 & \\text{if } n \\text{ is odd}\\\\ \\frac{n}{2} & \\text{if } n \\text{ is even.}\\end{cases}\\]<p>Define \\(f^{(1)}(n)=f(n)\\) and \\(f^{(i)}(n)=f(f^{(i-1)}(n))\\) for \\(i>1\\). Suppose \\(l\\) is an even number greater than or equal to 2020. Then the least value of \\(i\\) for which</p>\\[f^{(i)}\\Big(\\frac{2^\\ell(2^\\ell-1)}{3}\\Big)=1\\]<p>is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2\\ell-1\\)"
+    ],
+    [
+     "B",
+     "\\(2\\ell+2\\)"
+    ],
+    [
+     "C",
+     "\\(2\\ell+1\\)"
+    ],
+    [
+     "D",
+     "\\(2\\ell\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.5",
+   "printed_num": "5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.5 (PDF page 29)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\alpha\\) and \\(\\beta\\) be two nonzero complex numbers. For \\(z\\in\\mathbb{C}\\), \\(\\overline{z}\\) denotes the complex conjugate of \\(z\\). If the lines \\(\\alpha\\overline{z}+\\overline{\\alpha}z=-1\\) and \\(\\beta\\overline{z}+\\overline{\\beta}z=1\\) are mutually perpendicular then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\overline{\\alpha}\\beta-\\alpha\\overline{\\beta}=0\\)"
+    ],
+    [
+     "B",
+     "\\(\\alpha\\beta-\\overline{\\alpha}\\overline{\\beta}=0\\)"
+    ],
+    [
+     "C",
+     "\\(\\overline{\\alpha}\\beta+\\alpha\\overline{\\beta}=0\\)"
+    ],
+    [
+     "D",
+     "\\(\\alpha\\beta+\\overline{\\alpha}\\overline{\\beta}=0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.6",
+   "printed_num": "6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.6 (PDF page 30)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(A\\) be a \\(2\\times 2\\) matrix with real entries such that zero is the only solution of the equation \\(\\det(A-x\\mathrm{I})=0\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(A^2=0\\)"
+    ],
+    [
+     "B",
+     "\\(A=\\mathrm{I}\\)"
+    ],
+    [
+     "C",
+     "\\(A^2=A\\)"
+    ],
+    [
+     "D",
+     "\\(A=0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.7",
+   "printed_num": "7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.7 (PDF page 30)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(a,b\\in\\{0,1,\\cdots,9\\}\\), a two digit number \\(ab\\) is defined for \\(10a+b\\). A two digit number \\(ab\\) is called a special prime if both \\(ab\\) and \\(ba\\) are primes. Then the total number of special primes is</p>",
+   "opts": [
+    [
+     "A",
+     "8"
+    ],
+    [
+     "B",
+     "7"
+    ],
+    [
+     "C",
+     "6"
+    ],
+    [
+     "D",
+     "9"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.8",
+   "printed_num": "8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.8 (PDF page 30)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f\\colon[-1,1]\\to\\mathbb{R}\\) be a function such that \\(|f(x)|\\le x^2\\) for all \\(x\\in[-1,1]\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f'(0)\\) exists and \\(f'(0) \\lt 0\\)"
+    ],
+    [
+     "B",
+     "\\(f'(0)\\) does not exist"
+    ],
+    [
+     "C",
+     "\\(f'(0)\\) exists and \\(f'(0)=0\\)"
+    ],
+    [
+     "D",
+     "\\(f'(0)\\) exists and \\(f'(0)>0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.9",
+   "printed_num": "9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.9 (PDF page 31)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(\\mathbf{x}=(x_1,x_2,x_3)\\in\\mathbb{R}^3\\), define \\(|\\mathbf{x}|=\\sqrt{x_1^2+x_2^2+x_3^2}\\). For \\(\\mathbf{a}=(1,4,4)\\) and \\(\\mathbf{b}=(1,0,1)\\), the maximum value of \\(|\\mathbf{x}|\\) satisfying \\(|\\mathbf{x}-\\mathbf{a}|=2|\\mathbf{x}-\\mathbf{b}|\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{5}{3}\\)"
+    ],
+    [
+     "B",
+     "5"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{\\sqrt{13}}{3}+5\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{2\\sqrt{13}}{3}+5\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.10",
+   "printed_num": "10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.10 (PDF page 31)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f\\colon\\mathbb{R}\\to\\mathbb{R}\\) be a nonconstant differentiable function such that \\(\\lim\\limits_{x\\to\\infty}f(x)=1\\) and \\(\\lim\\limits_{x\\to\\infty}f'(x)=\\alpha\\) for some \\(\\alpha\\in\\mathbb{R}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha>1\\)"
+    ],
+    [
+     "B",
+     "\\(\\alpha \\lt -1\\)"
+    ],
+    [
+     "C",
+     "\\(\\alpha\\ne 0\\) but \\(|\\alpha| \\lt 1\\)"
+    ],
+    [
+     "D",
+     "\\(\\alpha=0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.11",
+   "printed_num": "11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.11 (PDF page 32)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f\\) be a twice differentiable function on \\(\\mathbb{R}\\) such that</p>\\[f(0)=1,\\ f(1)=2,\\ f'(0)=-1,\\ f'(1)=5 \\text{ and } f''(x)\\ge 0 \\text{ for } x\\in[0,1].\\]<p>Here, \\(f'(x)\\) and \\(f''(x)\\) denote the first and second order derivative of \\(f\\) at \\(x\\) respectively. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)\\ge -x+1\\) for \\(x\\in[0,1]\\)"
+    ],
+    [
+     "B",
+     "\\(f(x)\\ge\\dfrac{1}{3}\\) for \\(x\\in[0,1]\\)"
+    ],
+    [
+     "C",
+     "\\(f'(x_1)\\le f'(x_2)\\) if \\(x_1 \\lt x_2\\) for \\(x_1,x_2\\in[0,1]\\)"
+    ],
+    [
+     "D",
+     "\\(f(x)\\ge 5x-3\\) for \\(x\\in[0,1]\\)"
+    ]
+   ],
+   "flags": [
+    "All four options carry the green tick on the sheet (consistent with convexity: the bound in B is the minimum, 1/3 at x = 2/3, of max(1 - x, 5x - 3))."
+   ]
+  },
+  {
+   "num": "M.12",
+   "printed_num": "12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.12 (PDF page 32)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a positive integer \\(k\\), let \\(\\mathsf{P}_k\\) be the parabola given by</p>\\[y=\\frac{x^2}{k}-5\\]<p>and let \\(\\mathsf{C}\\) be the circle given by</p>\\[x^2+y^2=25.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "there is a \\(k\\) such that \\(\\mathsf{P}_k\\) and \\(\\mathsf{C}\\) intersect each other at three distinct points"
+    ],
+    [
+     "B",
+     "\\(\\mathsf{P}_k\\) and \\(\\mathsf{C}\\) intersect each other at least once for all \\(k\\)"
+    ],
+    [
+     "C",
+     "there are infinitely many values of \\(k\\) such that \\(\\mathsf{P}_k\\) and \\(\\mathsf{C}\\) intersect each other at more than one point"
+    ],
+    [
+     "D",
+     "there is a \\(k\\) such that \\(\\mathsf{P}_k\\) and \\(\\mathsf{C}\\) intersect each other exactly once"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.13",
+   "printed_num": "13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.13 (PDF page 33)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Denote \\(\\mathtt{Area}(\\triangle\\mathtt{XYZ}), \\mathtt{P}(\\triangle\\mathtt{XYZ})\\) and \\(|\\mathtt{XY}|\\) by area of the triangle \\(\\triangle\\mathtt{XYZ}\\), perimeter of the triangle \\(\\triangle\\mathtt{XYZ}\\) and length of the line segment \\(\\mathtt{XY}\\) respectively.<br>Let \\(\\mathtt{ABCD}\\) be a convex quadrangle and the diagonals \\(\\mathtt{AC}\\) and \\(\\mathtt{BD}\\) intersect at \\(\\mathtt{O}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathtt{Area}(\\triangle\\mathtt{ABO})\\times\\mathtt{Area}(\\triangle\\mathtt{CDO})=\\mathtt{Area}(\\triangle\\mathtt{BCO})\\times\\mathtt{Area}(\\triangle\\mathtt{ADO})\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathtt{P}(\\triangle\\mathtt{ABO})+\\mathtt{P}(\\triangle\\mathtt{CDO})=\\mathtt{P}(\\triangle\\mathtt{BCO})+\\mathtt{P}(\\triangle\\mathtt{ADO})\\) if \\(|\\mathtt{AB}|+|\\mathtt{CD}|=|\\mathtt{BC}|+\\mathtt{AD}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathtt{P}(\\triangle\\mathtt{ABO})\\times\\mathtt{P}(\\triangle\\mathtt{CDO})=\\mathtt{P}(\\triangle\\mathtt{BCO})\\times\\mathtt{P}(\\triangle\\mathtt{ADO})\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathtt{Area}(\\triangle\\mathtt{ABO})+\\mathtt{Area}(\\triangle\\mathtt{CDO})=\\mathtt{Area}(\\triangle\\mathtt{BCO})+\\mathtt{Area}(\\triangle\\mathtt{ADO})\\) if one diagonal is bisected by the other diagonal"
+    ]
+   ],
+   "flags": [
+    "Option B reproduced as printed: the last term is printed as AD without the |...| bars (evidently |AD|)."
+   ]
+  },
+  {
+   "num": "M.14",
+   "printed_num": "14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.14 (PDF page 33)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P\\) be a polynomial whose coefficients are real numbers. Suppose the roots of \\(P(x)=0\\) are real. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the repeated roots of \\(P(x)=0\\) are also roots of \\(P(x)+P'(x)=0\\)"
+    ],
+    [
+     "B",
+     "the roots of \\(P(x)+P'(x)=0\\) are real and distinct"
+    ],
+    [
+     "C",
+     "the roots of \\(P(x)+P'(x)=0\\) are distinct if the roots of \\(P(x)=0\\) are distinct"
+    ],
+    [
+     "D",
+     "the roots of \\(P(x)+P'(x)=0\\) are real"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "M.15",
+   "printed_num": "15",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Mathematics Q.15 (PDF page 34)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\mathtt{A},\\mathtt{B}\\) and \\(\\mathtt{C}\\) be three events with non-zero probabilities. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{B})=\\mathtt{P}(\\mathtt{B}\\mid\\mathtt{A})\\) if and only if \\(\\mathtt{P}(\\mathtt{A})=\\mathtt{P}(\\mathtt{B})\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathtt{P}(\\mathtt{A}^c\\mid\\mathtt{B})=1-\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{B})\\) where \\(\\mathtt{A}^c\\) is the complement of \\(\\mathtt{A}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathtt{P}(\\mathtt{A})=\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{B})+\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{B}^c)\\) where \\(\\mathtt{B}^c\\) is the complement of \\(\\mathtt{B}\\) with non-zero probability"
+    ],
+    [
+     "D",
+     "\\(\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{B})\\mathtt{P}(\\mathtt{B}\\mid\\mathtt{C})\\mathtt{P}(\\mathtt{C}\\mid\\mathtt{A})=\\mathtt{P}(\\mathtt{B}\\mid\\mathtt{A})\\mathtt{P}(\\mathtt{C}\\mid\\mathtt{B})\\mathtt{P}(\\mathtt{A}\\mid\\mathtt{C})\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.1",
+   "printed_num": "1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.1 (PDF page 34)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle of mass \\(m\\) moves under the influence of the potential \\(V(x)=P/x^2-Q/x\\). Here \\(P,Q\\) are real positive constants.The angular frequency of small oscillations of the particle around the equilibrium point is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{\\dfrac{4Q^4}{mP^3}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\sqrt{\\dfrac{Q^4}{mP^3}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{\\dfrac{Q^4}{16mP^3}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\sqrt{\\dfrac{Q^4}{8mP^3}}\\)"
+    ]
+   ],
+   "flags": [
+    "Marks per question are provisional (MCQ +3/-1): no marking scheme is printed on the 2020 response sheet and no NEST 2020 brochure is on nestexam.in; values taken from the official NEST 2018 CBT paper (same 10 + 4x15 format, same question types). See audit.md."
+   ]
+  },
+  {
+   "num": "P.2",
+   "printed_num": "2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.2 (PDF page 35)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The refractive index (\\(\\eta\\)) of certain material is given by \\(\\eta=\\sqrt{1-\\frac{\\rho}{\\rho_c}}\\) where \\(\\rho\\) represents density of the material such that \\(\\rho \\lt \\rho_c\\) and \\(\\rho_c\\) is a constant. A planar wavefront of light propagating along z direction enters this material from left whereas the density of the material increases in the radial distance (r) in the plane perpendicular to the propagation axis. Select the wavefront that correctly describes the propagation of light in this medium.</p><p style=\"text-align:center\"><img src=\"img/P_2_wavefronts.png\" alt=\"Four wavefront sketches labelled 1 to 4, with axes r (up) and z (right): 1 is a straight vertical wavefront, 2 a straight tilted one, 3 and 4 are curved\"></p>",
+   "opts": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "3"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "4"
+    ]
+   ],
+   "flags": [
+    "The four options are the numbers of the wavefront sketches in the figure (option order as on the sheet: 1, 3, 2, 4)."
+   ]
+  },
+  {
+   "num": "P.3",
+   "printed_num": "3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.3 (PDF page 35)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>One can express power in terms of the fundamental constants \\(\\{G,c,h\\}\\) using dimensional analysis. Assuming that the associated dimensionless constant is unity, the magnitude of the power so obtained is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(10^{26}\\,\\mathrm{W}\\)"
+    ],
+    [
+     "B",
+     "\\(10^{10}\\,\\mathrm{W}\\)"
+    ],
+    [
+     "C",
+     "\\(10^{70}\\,\\mathrm{W}\\)"
+    ],
+    [
+     "D",
+     "\\(10^{52}\\,\\mathrm{W}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.4",
+   "printed_num": "4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.4 (PDF page 36)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure shows the emission spectra recorded for three different light sources a, b and c using a spectrometer (note that the intensities are not to scale). Select the most appropriate statement regarding the identity of the source.</p><p style=\"text-align:center\"><img src=\"img/P_4_spectra.png\" alt=\"Intensity (arbitrary units) against wavelength (nm), 400 to 1000 nm, for sources a (dashed), b (dotted) and c (solid)\"></p>",
+   "opts": [
+    [
+     "A",
+     "a: Blue LED, b: Incandescent bulb, and c: Atomic Hydrogen gas."
+    ],
+    [
+     "B",
+     "a: Incandescent bulb, b: Blue LED, and c: Atomic Hydrogen gas ."
+    ],
+    [
+     "C",
+     "a: Atomic Hydrogen gas, b: Blue LED, and c: Incandescent bulb."
+    ],
+    [
+     "D",
+     "a: Blue LED, b: Atomic Hydrogen gas, and c: Incandescent bulb."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.5",
+   "printed_num": "5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.5 (PDF page 37)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A spherical bob hangs from a light inextensible string and moves in a horizontal circle with string making angle \\(\\theta\\) with the vertical. The length \\(l\\) of the string is then very slowly increased so that the motion is circular at all times to a good approximation. If \\(h\\) is the height from center of the circle to the pivot and \\(r\\) is the radius of the circle then \\(h\\propto r^a\\). The value of \\(a\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "3"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.6",
+   "printed_num": "6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.6 (PDF page 37)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Standing waves of frequency 225 Hz are set up in a monoatomic gas kept in a cylindrical chamber closed at both ends and at temperature 27<sup>0</sup>C. The distance between the adjacent anti-nodes of the wave is 1 m. The atomic weight of the gas in kg&middot;mol<sup>&minus;1</sup> is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "0.01"
+    ],
+    [
+     "B",
+     "0.04"
+    ],
+    [
+     "C",
+     "0.06"
+    ],
+    [
+     "D",
+     "0.02"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.7",
+   "printed_num": "7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.7 (PDF page 38)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two circular coils, each having 1000 turns and radius R=0.25 m, are placed co-axially. Each coil is separated by a distance 1.0 m from the point P as shown in the figure. The coils carry equal currents 2.0 A in the same direction. An identical configuration of coils is placed perpendicular to the previous arrangement as shown in the figure. The magnitude of magnetic field at point P is closest to</p><p style=\"text-align:center\"><img src=\"img/P_7_coils.png\" alt=\"Two coaxial coils 1 m to the left and right of P and two more coaxial coils 1 m above and below P, each of radius R carrying current I\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(1.4\\times10^{-4}\\,\\mathrm{T}\\)."
+    ],
+    [
+     "B",
+     "\\(3.0\\times10^{-4}\\,\\mathrm{T}\\)."
+    ],
+    [
+     "C",
+     "\\(1.7\\times10^{-4}\\,\\mathrm{T}\\)."
+    ],
+    [
+     "D",
+     "\\(0.7\\times10^{-4}\\,\\mathrm{T}\\)."
+    ]
+   ],
+   "flags": [
+    "Key looks doubtful: taking 1.0 m as the axial distance from each coil centre to P, each coil gives \\(\\mu_0NIR^2/2(R^2+x^2)^{3/2}\\approx 7.2\\times10^{-5}\\) T, each co-axial pair (currents in the same sense) \\(\\approx1.43\\times10^{-4}\\) T, and the two perpendicular pairs combine to \\(\\sqrt{2}\\times1.43\\times10^{-4}\\approx 2.0\\times10^{-4}\\) T; the keyed 1.7 \\(\\times10^{-4}\\) T is not reproduced. Official key (C) kept."
+   ]
+  },
+  {
+   "num": "P.8",
+   "printed_num": "8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.8 (PDF page 38)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A free particle with initial kinetic energy \\(E\\) and de Broglie wavelength \\(\\lambda\\) enters a region in which it has potential energy \\(-V\\). The new de Broglie wavelength of the particle is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\lambda\\,(1+V/E)^{-1/2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\lambda\\,(1-V/E)^{1/2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\lambda\\,(1+V/E)^{1/2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\lambda\\,(1-V/E)^{-1/2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.9",
+   "printed_num": "9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.9 (PDF page 39)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two metal rods made of steel and copper have coefficients of linear expansion \\(1.1\\times10^{-5}K^{-1}\\) and \\(1.7\\times10^{-5}K^{-1}\\)respectively. At room temperature (300 K), the steel rod is 4 cm longer than the copper rod. If the difference in their lengths remains same at all temperatures, then the lengths of the steel and copper rods respectively (at 300 K) are</p>",
+   "opts": [
+    [
+     "A",
+     "11.33 cm and 7.33 cm"
+    ],
+    [
+     "B",
+     "9.10 cm and 5.22 cm"
+    ],
+    [
+     "C",
+     "15.66 cm and 11.66 cm"
+    ],
+    [
+     "D",
+     "12.56 cm and 8.53 cm"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.10",
+   "printed_num": "10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.10 (PDF page 39)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a parallel plate capacitor filled with a dielectric of relative permittivity 2. One of the plates has charge density \\(+\\sigma\\) while other has charge density -\\(\\sigma\\). Assume that the points are not too near the edges of the plates.The magnitudes of the electric field at points \\(P_1\\) and \\(P_2\\) respectively are</p><p style=\"text-align:center\"><img src=\"img/P_10_capacitor.png\" alt=\"Parallel plate capacitor with dielectric between the plates; point P1 between the plates and point P2 outside to the right\"></p>",
+   "opts": [
+    [
+     "A",
+     "0, \\(\\sigma/2\\epsilon_0\\)"
+    ],
+    [
+     "B",
+     "\\(\\sigma/\\epsilon_0\\),0"
+    ],
+    [
+     "C",
+     "\\(\\sigma/2\\epsilon_0\\), -\\(\\sigma/\\epsilon_0\\)"
+    ],
+    [
+     "D",
+     "\\(\\sigma/2\\epsilon_0\\), 0"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.11",
+   "printed_num": "11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.11 (PDF page 40)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An element of atomic number \\(Z\\) is in the ionized hydrogenic ground state. The largest wavelength that can convert it to a fully ionized state is 3.65 nm. Select the correct statement(s). (1 nm = 10<sup>&minus;9</sup> m and take the ionization energy of the hydrogen atom to be 13.60 eV.)</p>",
+   "opts": [
+    [
+     "A",
+     "Its potential energy is 680 eV."
+    ],
+    [
+     "B",
+     "\\(Z=5\\)"
+    ],
+    [
+     "C",
+     "Its kinetic energy is 340 eV."
+    ],
+    [
+     "D",
+     "Its Bohr radius is 0.1 nm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.12",
+   "printed_num": "12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.12 (PDF page 40)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A small source of sound is in uniform circular motion of radius \\(R\\) and angular speed \\(\\pi/10\\) rad&middot;s<sup>&minus;1</sup>. It emits continuous sound of fixed frequency \\(f_0\\). A detector placed at a distance \\(\\sqrt{2}R\\) from the centre and in the plane of the circle records frequencies with maximum value 1200 Hz and minimum value 800 Hz. Take the speed of sound to be 330 m.s<sup>&minus;1</sup>. Select the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "\\(R=240\\,\\mathrm{m}\\)"
+    ],
+    [
+     "B",
+     "\\(f_0=960\\,\\mathrm{Hz}\\)."
+    ],
+    [
+     "C",
+     "The distance of the source from the detector when it emits the signal which is detected to be 800 Hz is 210 m."
+    ],
+    [
+     "D",
+     "The speed of source is 66 m&middot;s<sup>&minus;1</sup>."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.13",
+   "printed_num": "13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.13 (PDF page 41)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The electric field due to an extended charge distribution spread over all space is given by</p>\\[\\vec{E}=\\frac{q}{4\\pi\\epsilon_0r^2}\\left(1+\\frac{r}{\\lambda}\\right)e^{-\\frac{r}{\\lambda}}\\hat{r}\\]<p>Here \\(\\lambda\\) and \\(q\\) are positive constants and the electrostatic potential is taken to be zero at infinity. Select the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The electrostatic potential is \\(qe^{-\\frac{r}{\\lambda}}/4\\pi\\epsilon_0r\\)."
+    ],
+    [
+     "B",
+     "The total charge is zero."
+    ],
+    [
+     "C",
+     "The flux through a Gaussian sphere centred at the origin and of radius \\(R\\) decreases as we decrease \\(R\\)."
+    ],
+    [
+     "D",
+     "There is a positive charge at the origin."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.14",
+   "printed_num": "14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.14 (PDF page 41)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The coefficient of static friction between a small block and the surface of a horizontal turntable is 0.09. The block is placed at a distance of 0.1 m from the centre of the turntable. At time \\(t=0\\) s the turntable starts rotating from rest with a constant angular acceleration of 0.5 rad&middot;s<sup>&minus;2</sup>. The time at which the block starts sliding is \\(t_s\\). Select the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The angle between the net linear acceleration and radial vector is \\(\\pi/4\\) radians."
+    ],
+    [
+     "B",
+     "\\(t_s\\) is 6 s."
+    ],
+    [
+     "C",
+     "At \\(t_s\\) the angular speed of the turntable is 6 rad&middot;\\(s^{-1}\\)."
+    ],
+    [
+     "D",
+     "The turntable has rotated through 9 radians."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "P.15",
+   "printed_num": "15",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick on the NEST 2020 Session 1 response sheet, Physics Q.15 (PDF page 42)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An ice cube of mass 30 g at 0<sup>0</sup> C is left sitting on the kitchen table where it gradually melts and reaches the kitchen temperature of 25<sup>0</sup> C. The latent heat of fusion for ice is 333 J&middot;g<sup>&minus;1</sup> and the specific heat of water is 4.2 J&middot;g<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>. Select the correct statement(s) about this process. (All numerical values in the answers are rounded to the closest integer.)</p>",
+   "opts": [
+    [
+     "A",
+     "The entropy of the kitchen does not change."
+    ],
+    [
+     "B",
+     "When the ice at 0<sup>0</sup>C melts to water at 0<sup>0</sup>C its entropy change is 37J&middot;K<sup>&minus;1</sup>."
+    ],
+    [
+     "C",
+     "The entropy change of the kitchen is -48 J&middot;K<sup>&minus;1</sup>."
+    ],
+    [
+     "D",
+     "The entropy of ice increases."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

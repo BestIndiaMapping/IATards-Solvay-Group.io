@@ -1,0 +1,231 @@
+{
+ "paper": "2020-2",
+ "part": "B",
+ "solutions": {
+  "M.1": {
+   "html": "<p>All three expressions are values of one function, \\(g(t)=\\dfrac{\\ln t}{t}\\):</p>\n\\[\\frac{x}{e^x}=g(e^x),\\qquad \\frac{\\ln x}{x}=g(x),\\qquad \\frac{\\ln\\ln x}{\\ln x}=g(\\ln x).\\]\n<p>Since \\(g'(t)=\\dfrac{1-\\ln t}{t^2}\\lt 0\\) for \\(t\\gt e\\), \\(g\\) is decreasing on \\((e,\\infty)\\). For \\(x\\ge 10^{100}\\) we have \\(e\\lt \\ln x\\lt x\\lt e^x\\) (here \\(\\ln x\\ge 100\\ln 10\\approx 230\\)), so</p>\n\\[g(e^x)\\lt g(x)\\lt g(\\ln x)\\;\\Longrightarrow\\;\\frac{x}{e^x}\\lt\\frac{\\ln x}{x}\\lt\\frac{\\ln\\ln x}{\\ln x}.\\]\n<p>Intuitively, \\(x/e^x\\) is astronomically small, and \\(\\ln x/x\\approx 230/10^{100}\\) is far smaller than \\(\\ln\\ln x/\\ln x\\approx 5.4/230\\). Options (A), (B) and (D) each put a pair in the wrong order.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.2": {
+   "html": "<p>There are \\(999-100+1=900\\) equally likely integers. Write \\(n\\) with digits \\(a,b,c\\), where \\(1\\le a\\le 9\\) and \\(0\\le b,c\\le 9\\), and we need \\(a+b+c=24\\).</p>\n<p>Put \\(a'=9-a,\\ b'=9-b,\\ c'=9-c\\) (each \\(\\ge 0\\)). Then \\(a'+b'+c'=27-24=3\\). The upper limits (\\(a'\\le 8\\), \\(b',c'\\le 9\\)) cannot be broken when the total is only 3, so the count is the number of non-negative solutions:</p>\n\\[\\binom{3+2}{2}=10.\\]\n<p>(These are 699, 789, 798, 879, 888, 897, 969, 978, 987, 996.)</p>\n\\[P=\\frac{10}{900}=\\frac{1}{90}.\\]\n<p>The other options have denominators 89 or 87, which cannot come from a sample space of 900 numbers.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.3": {
+   "html": "<p>For an \\(n\\times n\\) matrix, \\(A\\,\\mathrm{adj}A=(\\det A)I\\), so \\(\\mathrm{adj}A=(\\det A)A^{-1}\\) and \\(\\det(\\mathrm{adj}A)=(\\det A)^{n-1}\\).</p>\n<p>Apply the first formula to \\(\\mathrm{adj}A\\):</p>\n\\[\\mathrm{adj}(\\mathrm{adj}A)=\\det(\\mathrm{adj}A)\\,(\\mathrm{adj}A)^{-1}=(\\det A)^{n-1}\\cdot\\frac{1}{\\det A}A=(\\det A)^{n-2}A.\\]\n<p>For \\(n=3\\) and \\(\\det A=k\\): \\(\\mathrm{adj}(\\mathrm{adj}A)=kA\\).</p>\n<p>Check with \\(A=2I\\) (so \\(k=8\\)): \\(\\mathrm{adj}A=4I\\), \\(\\mathrm{adj}(4I)=16I=8\\cdot 2I=kA\\). The options with \\(A^{-1}\\) or \\(1/k\\) fail this check.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.4": {
+   "html": "<p>Factorise: \\(79200=792\\times 100=(2^3\\cdot 3^2\\cdot 11)(2^2\\cdot 5^2)=2^5\\cdot 3^2\\cdot 5^2\\cdot 11\\).</p>\n<p>A divisor is \\(2^a3^b5^c11^d\\). It is not divisible by 4 exactly when \\(a\\in\\{0,1\\}\\). The choices are 2 for \\(a\\), 3 for \\(b\\), 3 for \\(c\\) and 2 for \\(d\\):</p>\n\\[2\\times3\\times3\\times2=36.\\]\n<p>As a check, the total number of divisors is \\(6\\cdot3\\cdot3\\cdot2=108\\). The divisors divisible by 4 have \\(a\\ge 2\\), giving \\(4\\cdot3\\cdot3\\cdot2=72\\) of them (option D), and \\(108-72=36\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.5": {
+   "html": "<p>Equate the two expressions for \\(y\\):</p>\n\\[x^3-x^2+3x-4=\\alpha x^2-x-4\\;\\Longrightarrow\\;x^3-(1+\\alpha)x^2+4x=0\\;\\Longrightarrow\\;x\\,\\bigl(x^2-(1+\\alpha)x+4\\bigr)=0.\\]\n<p>The root \\(x=0\\) always gives one intersection point. The quadratic has constant term 4, so 0 is never one of its roots. That leaves three cases:</p>\n<ul><li>two distinct real roots: 3 intersection points;</li><li>no real roots: 1 point;</li><li>a repeated (non-zero) root: exactly 2 points.</li></ul>\n<p>So we need a zero discriminant: \\((1+\\alpha)^2-16=0\\), giving \\(1+\\alpha=\\pm4\\), so \\(\\alpha=3\\) or \\(\\alpha=-5\\). The double roots are then \\(x=2\\) and \\(x=-2\\).</p>\n<p>So there are exactly 2 values of \\(\\alpha\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.6": {
+   "html": "<p>Check the three properties one at a time.</p>\n<ul><li><b>Reflexive:</b> \\(a-a=0\\) is divisible by 3, so \\((a,a)\\in\\mathcal R\\) for every \\(a\\).</li>\n<li><b>Symmetric:</b> \\(3\\mid(a-b)\\iff 3\\mid(b-a)\\), and \\(a+b=b+a\\). So \\((a,b)\\in\\mathcal R\\Rightarrow(b,a)\\in\\mathcal R\\).</li>\n<li><b>Transitive: fails.</b> Take \\((1,4)\\): \\(3\\mid -3\\), so it is in \\(\\mathcal R\\). Take \\((4,2)\\): \\(2\\mid 6\\), so it is in \\(\\mathcal R\\). But for \\((1,2)\\), \\(1-2=-1\\) is not divisible by 3 and \\(1+2=3\\) is odd, so \\((1,2)\\notin\\mathcal R\\).</li></ul>\n<p>The \"or\" lets the chain switch from one condition to the other, and that is what breaks transitivity. So \\(\\mathcal R\\) is reflexive and symmetric but not transitive. It is not an equivalence relation, which rules out (D), and (A) and (C) are wrong about reflexivity or symmetry.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.7": {
+   "html": "<p>Since \\(AB\\parallel CD\\) and \\(AB\\perp BC\\), the side \\(BC\\) is perpendicular to both parallel sides, and \\(A\\) and \\(D\\) lie on the same side of line \\(BC\\).</p>\n<p><b>Reflection principle:</b> reflect \\(A\\) in line \\(BC\\) to get \\(A'\\). Then \\(AE+DE=A'E+DE\\), which is smallest when \\(E\\) lies on the straight segment \\(A'D\\).</p>\n<p>The right triangles \\(A'BE\\) and \\(DCE\\) are then similar (equal vertical angles at \\(E\\), right angles at \\(B\\) and \\(C\\)), so</p>\n\\[\\frac{BE}{EC}=\\frac{A'B}{DC}=\\frac{AB}{CD}=\\frac{3}{5}.\\]\n<p>So \\(E\\) divides \\(BC\\) internally in the ratio \\(3:5\\):</p>\n\\[E=B+\\tfrac38(C-B)=(2,5)+\\tfrac38(1,2)=\\left(\\tfrac{19}{8},\\tfrac{46}{8}\\right).\\]\n<p>The midpoint (A) would be right only if \\(AB=CD\\). The point \\(C\\) itself (B) is not a minimiser.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.8": {
+   "html": "<p>Write \\(f\\) piecewise:</p>\n\\[f(x)=\\begin{cases}3x,& x\\ge 0\\\\ x,& x\\lt 0\\end{cases}\\]\n<p>Each piece is strictly increasing, and the pieces meet at \\(f(0)=0\\). The first piece maps \\([0,\\infty)\\) onto \\([0,\\infty)\\) and the second maps \\((-\\infty,0)\\) onto \\((-\\infty,0)\\). So \\(f\\) is one-to-one and onto, hence invertible, which rules out (A) and (C). The inverse is</p>\n\\[f^{-1}(y)=\\begin{cases}y/3,& y\\ge 0\\\\ y,& y\\lt 0\\end{cases}\\]\n<p>Check (D), \\(-\\frac{|x|}{3}+\\frac{2x}{3}\\): for \\(x\\ge0\\) it gives \\(-\\frac x3+\\frac{2x}3=\\frac x3\\) ✓, and for \\(x\\lt0\\) it gives \\(\\frac x3+\\frac{2x}{3}=x\\) ✓.</p>\n<p>Check (B), \\(-|x|+\\frac x2\\): for \\(x\\ge 0\\) it gives \\(-\\frac x2\\), which is negative, so it is wrong.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.9": {
+   "html": "<p>Write \\(x=\\dfrac{1}{p+y}\\), where \\(y=\\dfrac{1}{q+z}\\) and \\(z=\\dfrac{1}{r+1/s}\\). Each level flips the direction of the optimisation:</p>\n<ul><li>To maximise \\(x\\), minimise \\(p+y\\). Since \\(0\\lt y\\lt 1\\), the integer part dominates, so take \\(p=1\\), then make \\(y\\) as small as possible.</li>\n<li>To minimise \\(y\\), maximise \\(q+z\\). Take \\(q=4\\) (the largest value left, and \\(z\\lt1\\)).</li>\n<li>To maximise \\(z\\), minimise \\(r+\\frac1s\\) using \\(\\{2,3\\}\\): \\(2+\\frac13=\\frac73\\) beats \\(3+\\frac12=\\frac72\\). So \\(r=2\\), \\(s=3\\).</li></ul>\n<p>Then \\(x=\\cfrac{1}{1+\\cfrac{1}{4+\\cfrac{1}{2+\\frac13}}}=\\dfrac{31}{38}\\approx0.816\\). Checking all 24 permutations confirms this is the maximum. So \\(s=3\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.10": {
+   "html": "<p>The given limit is the <i>symmetric derivative</i>. It can exist even when \\(f'(\\alpha)\\) does not.</p>\n<p><b>Counterexample:</b> \\(f(x)=|x|\\), \\(\\alpha=0\\). Then \\(\\dfrac{|h|-|-h|}{h}=0\\) for every \\(h\\ne0\\), so \\(p=0\\). But \\(|x|\\) is not differentiable at 0: its left and right derivatives are \\(-1\\) and \\(+1\\).</p>\n<p>This example also disposes of the other options. In it, both one-sided derivatives exist, yet \\(f\\) is not differentiable, so (A) fails. (B) and (C) claim differentiability, so they fail too.</p>\n<p>If \\(f\\) <i>is</i> differentiable at \\(\\alpha\\), the limit equals \\(f'(\\alpha)+f'(\\alpha)=2f'(\\alpha)\\), so then \\(f'(\\alpha)=p/2\\). That is why (C) is the tempting option, but differentiability is not guaranteed. So \\(f\\) may not be differentiable at \\(\\alpha\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.11": {
+   "html": "<p>Let the roots be \\(\\dfrac{a}{r},\\,a,\\,ar\\) with \\(a\\gt0\\), \\(r\\gt0\\) and \\(r\\ne1\\) (the roots are distinct). Vieta's formulas for \\(x^3+bx^2+cx-1\\):</p>\n\\[\\text{product}=a^3=1,\\quad \\text{sum}=-b,\\quad \\text{sum of pairwise products}=c.\\]\n<ul><li><b>(B) True.</b> \\(a^3=1\\) gives \\(a=1\\), so 1 is a root.</li>\n<li><b>(C) True.</b> The other roots are \\(1/r\\) and \\(r\\) with \\(r\\ne1\\), \\(r\\gt0\\). One of them is below 1 and the other above 1.</li>\n<li><b>(A) True.</b> \\(-b=\\frac1r+1+r\\). By AM–GM, \\(r+\\frac1r\\gt2\\) for \\(r\\ne1\\), so \\(-b\\gt3\\), that is, \\(b\\lt-3\\). Every \\(b\\lt -3\\) is attained.</li>\n<li><b>(D) True.</b> Since \\(x=1\\) is a root, \\(1+b+c-1=0\\), so \\(b+c=0\\). Directly: \\(c=\\frac1r\\cdot1+1\\cdot r+\\frac1r\\cdot r=\\frac1r+r+1=-b\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.12": {
+   "html": "<p>We are given \\(f(x)/x\\to0\\) as \\(x\\to\\infty\\). Judge each option.</p>\n<ul><li><b>(A) False.</b> Take \\(f(x)=\\sin(x^2)\\). Then \\(|f(x)/x|\\le 1/x\\to0\\), but \\(f'(x)=2x\\cos(x^2)\\) is unbounded on \\([0,\\infty)\\).</li>\n<li><b>(B) True.</b> \\(F'=f\\) and the denominator \\(x^2\\to\\infty\\), so L'Hôpital's rule (the \\(\\cdot/\\infty\\) form) gives \\(\\displaystyle\\lim\\frac{F(x)}{x^2}=\\lim\\frac{f(x)}{2x}=0\\). Hence \\(|F(x)|/x^2\\to0\\).</li>\n<li><b>(C) False.</b> \\(f\\equiv0\\) satisfies the hypothesis and has \\(f'\\to0\\).</li>\n<li><b>(D) True.</b> Suppose \\(f'(x)\\to L\\). By L'Hôpital (or the mean value theorem), \\(\\displaystyle\\lim\\frac{f(x)}{x}=\\lim\\frac{f'(x)}{1}=L\\). That limit is 0, so \\(L=0\\).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.13": {
+   "html": "<p><b>Key identity:</b> \\(\\left(\\sum a_i\\right)^2=\\sum a_i^2+2S(a)\\), so</p>\n\\[S(a)=\\frac{\\left(\\sum a_i\\right)^2-\\sum a_i^2}{2}.\\]\n<ul><li><b>(A) False.</b> Joining the sequences adds the cross terms: \\(S(a\\star b)=S(a)+S(b)+\\left(\\sum a_i\\right)\\left(\\sum b_j\\right)\\). Example: \\(a=b=(1,1)\\) gives \\(S(a\\star b)=6\\) but \\(S(a)+S(b)=2\\).</li>\n<li><b>(B) True.</b> Here \\(\\sum a_i=m-k\\) and \\(\\sum a_i^2=m+k\\), so\n\\[S=\\frac{(m-k)^2-(m+k)}{2}=\\frac{m(m-1)}{2}+\\frac{k(k-1)}{2}-mk.\\]</li>\n<li><b>(C) True.</b> For \\((2,3,x,2x)\\): \\(S=6+2x+4x+3x+6x+2x^2=2x^2+15x+6\\). Setting \\(S=-7\\) gives \\(2x^2+15x+13=0\\), so \\((2x+13)(x+1)=0\\) and \\(x=-1\\), an integer.</li>\n<li><b>(D) False.</b> With \\(p\\) twos and \\(100-p\\) minus-ones: \\(\\sum=3p-100\\) and \\(\\sum a^2=3p+100\\), so \\(S=\\frac{(3p-100)^2-3p-100}{2}\\). The square is smallest near \\(p=33,34\\), giving \\(S=-99\\) for both (\\(p=32\\) or \\(35\\) gives \\(-90\\)). The minimum is \\(-99\\), which is not less than \\(-100\\).</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.14": {
+   "html": "<p>Write \\(x=n+t\\), where \\(n=[x]\\) and \\(t\\in[0,1)\\). Then \\(f(x)=n+\\sqrt t\\).</p>\n<ul><li><b>(B) True, (D) False.</b> Inside each interval \\((n,n+1)\\), \\(f\\) is continuous. At an integer \\(n\\), the right limit is \\(f(n)=n\\) and the left limit is \\((n-1)+\\sqrt{1}=n\\). So \\(f\\) is continuous everywhere, including at integers.</li>\n<li><b>(A) False.</b> At an integer, the right-hand difference quotient is \\(\\dfrac{\\sqrt h}{h}=\\dfrac1{\\sqrt h}\\to\\infty\\), so \\(f\\) is not differentiable there.</li>\n<li><b>(C) True.</b> On each \\([n,n+1)\\), \\(t\\mapsto n+\\sqrt t\\) is strictly increasing and maps onto \\([n,n+1)\\). These pieces tile \\(\\mathbb R\\) without overlap, so \\(f\\) is strictly increasing and onto, hence bijective.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.15": {
+   "html": "<ul><li><b>(A) False.</b> Square \\(\\vec a+\\vec b+\\vec c=\\vec 0\\): \\(0=|\\vec a|^2+|\\vec b|^2+|\\vec c|^2+2(\\vec a\\cdot\\vec b+\\vec b\\cdot\\vec c+\\vec c\\cdot\\vec a)=3+2\\Sigma\\). So \\(\\Sigma=-\\frac32\\), not 0.</li>\n<li><b>(B) True.</b> \\([\\vec a+\\vec b,\\ \\vec b+\\vec c,\\ \\vec c+\\vec a]=2[\\vec a,\\vec b,\\vec c]\\). This is zero when \\(\\vec a,\\vec b,\\vec c\\) are coplanar. Geometrically, sums of vectors in a plane stay in that plane.</li>\n<li><b>(C) True.</b> \\((\\vec a+\\vec b)\\cdot(\\vec a-\\vec b)=|\\vec a|^2-|\\vec b|^2\\) (the cross terms cancel). If it is 0, then \\(|\\vec a|=|\\vec b|\\).</li>\n<li><b>(D) False.</b> \\(\\hat i\\) and \\(\\hat j\\) have equal lengths and \\(\\hat i\\cdot\\hat j=0\\), but \\(\\hat i\\ne\\hat j\\). These conditions actually force the two vectors to be perpendicular, not equal (unless both are zero).</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.1": {
+   "html": "<p>As an analyser rotates, Malus's law \\(I=I_0\\cos^2\\phi\\) acts on whatever part of the beam is plane polarised.</p>\n<ul><li><b>Plane polarised:</b> the intensity varies from a maximum down to <i>zero</i> (twice per turn).</li>\n<li><b>Unpolarised or circularly polarised:</b> the intensity stays constant at every angle.</li>\n<li><b>Partially polarised</b> (a mixture of unpolarised and plane-polarised light): the unpolarised part transmits a constant \\(I_u/2\\), and the polarised part varies as \\(\\cos^2\\phi\\). So the intensity swings between a maximum and a non-zero minimum.</li></ul>\n<p>The observed pattern, maximum to a non-zero minimum, therefore means the beam is partially polarised. (Elliptical polarisation would give the same pattern, but it is not among the options.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.2": {
+   "html": "<p>The system is isolated and does no work, so the heat lost by the helium equals the heat gained by the salt. Both end at \\(T_f=0.5\\ \\text{K}\\).</p>\n\\[\\int_{0.5}^{1}aT^3\\,dT=\\int_{T_0}^{0.5}bT^{-2}\\,dT\\]\n<p>Left side: \\(\\dfrac a4\\left(1^4-0.5^4\\right)=\\dfrac{128\\times10^{-4}}{4}\\cdot\\dfrac{15}{16}=30\\times10^{-4}\\ \\text{J}\\).</p>\n<p>Right side: \\(b\\left(\\dfrac1{T_0}-\\dfrac1{0.5}\\right)=15\\times10^{-4}\\left(\\dfrac1{T_0}-2\\right)\\).</p>\n<p>Setting them equal: \\(\\dfrac1{T_0}-2=2\\), so \\(T_0=0.25\\ \\text{K}\\).</p>\n<p>The salt must start colder than 0.5 K for heat to flow into it, which rules out (A). The values 0.1 K and 0.01 K would absorb too much heat and drive the final temperature below 0.5 K.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.3": {
+   "html": "<p><b>Forces:</b> gravity \\(mg\\) acts at the centre, and the normal force \\(N\\) and friction \\(f\\) act at the contact point. A uniform field exerts no net force on a current loop, only a torque \\(\\vec\\tau=\\vec\\mu\\times\\vec B\\).</p>\n<p><b>Translational equilibrium along the incline:</b> \\(f=mg\\sin\\theta\\).</p>\n<p><b>Rotational equilibrium about the centre:</b> gravity and \\(N\\) pass through the centre, so only friction and the magnetic torque act. The friction torque is \\(fR=mgR\\sin\\theta\\). The coil's magnetic moment \\(\\mu=NI\\pi R^2\\) is normal to the incline, which makes angle \\(\\theta\\) with the vertical field, so \\(\\tau_B=NI\\pi R^2B\\sin\\theta\\). Setting them equal:</p>\n\\[NI\\pi R^2B\\sin\\theta=mgR\\sin\\theta\\;\\Longrightarrow\\;I=\\frac{mg}{\\pi NRB}.\\]\n<p>The angle \\(\\theta\\) cancels. With \\(g=10\\ \\mathrm{m\\,s^{-2}}\\):</p>\n\\[I=\\frac{8.0\\times10}{\\pi\\times50\\times0.2\\times0.35}=\\frac{80}{11.0}\\approx7.28\\ \\text{A}.\\]\n<p>With \\(g=9.8\\) the result is 7.13 A, which is still closest to (C). Option (A) is half this value: it comes from using the wrong lever arm or area.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.4": {
+   "html": "<p><b>Energy available:</b> the gravitational binding energy of a uniform sphere is \\(U=\\dfrac{3GM^2}{5R}\\).</p>\n<p><b>Power radiated (Stefan–Boltzmann law):</b> \\(L=4\\pi R^2\\sigma T^4\\).</p>\n<p>Use \\(M\\approx2\\times10^{30}\\) kg, \\(R\\approx7\\times10^{8}\\) m and \\(T=6000\\) K:</p>\n\\[U=\\frac{3(6.67\\times10^{-11})(2\\times10^{30})^2}{5(7\\times10^8)}\\approx2.3\\times10^{41}\\ \\text{J}\\]\n\\[L=4\\pi(7\\times10^8)^2(5.67\\times10^{-8})(6000)^4\\approx4.5\\times10^{26}\\ \\text{W}\\]\n\\[t=\\frac UL\\approx5\\times10^{14}\\ \\text{s}\\approx1.6\\times10^{7}\\ \\text{years}.\\]\n<p>This is the Kelvin–Helmholtz timescale, of the order of ten million years. It is far shorter than the Sun's actual age, which is how we know gravity alone cannot power the Sun. Options of 10 or 1000 years, or a billion years, are off by many orders of magnitude.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.5": {
+   "html": "<p>Just above a conductor the field is normal to the surface, and \\(\\sigma=\\varepsilon_0E_z=-\\varepsilon_0\\left.\\dfrac{\\partial V}{\\partial z}\\right|_{z=0}\\).</p>\n<p>Differentiate the given potential, writing \\(\\rho^2=x^2+y^2\\):</p>\n\\[\\frac{\\partial V}{\\partial z}=kq\\left(-\\frac{z-d}{[\\rho^2+(z-d)^2]^{3/2}}+\\frac{z+d}{[\\rho^2+(z+d)^2]^{3/2}}\\right)\\;\\xrightarrow{z=0}\\;\\frac{2kqd}{(\\rho^2+d^2)^{3/2}}.\\]\n<p>So</p>\n\\[\\sigma(\\rho)=-\\frac{2k\\varepsilon_0qd}{(\\rho^2+d^2)^{3/2}}.\\]\n<p>The magnitude is largest directly below the charge (\\(\\rho=0\\)):</p>\n\\[\\sigma_{\\max}=-\\frac{2k\\varepsilon_0q}{d^2}=-\\frac{q}{2\\pi d^2}.\\]\n<p>Here \"maximum\" means the greatest magnitude, and the induced charge is negative. Integrating \\(\\sigma\\) over the plane gives \\(-q\\), as expected. Options (B) and (D) are off by factors of 2 and 4, and \\(\\sigma\\) is not zero.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.6": {
+   "html": "<p><b>Photon energy:</b> \\(E=\\dfrac{hc}{\\lambda}=\\dfrac{1240\\ \\text{eV nm}}{900\\ \\text{nm}}\\approx1.38\\ \\text{eV}\\).</p>\n<ul><li>The <b>detector</b> must absorb this photon, so its band gap needs \\(x\\lt1.38\\) eV.</li>\n<li>The <b>filter</b> must let the 1.38 eV photon through, so \\(y\\gt1.38\\) eV. It absorbs photons with energy above \\(y\\), which keeps out visible and ambient light.</li></ul>\n<p>(A) \\(x=1.2,\\ y=1.4\\): the detector absorbs, and the filter transmits 1.38 eV while blocking everything above 1.4 eV (\\(\\lambda\\lt886\\) nm). The detection window, 1.2–1.4 eV, is narrow and centred on the signal. This is the best choice.</p>\n<p>(B) \\(x=1.1,\\ y=1.8\\) also works, but the filter passes everything up to 1.8 eV (\\(\\lambda\\gt690\\) nm), including red visible light. That adds noise, so it is worse than (A).</p>\n<p>(C) and (D) have \\(x\\ge2\\) eV, so the detector cannot absorb 1.38 eV photons at all. In (D) the filter would also absorb the signal.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.7": {
+   "html": "<p>Two independent removal processes act together, so their decay constants add:</p>\n\\[\\lambda_{\\text{eff}}=\\lambda_1+\\lambda_2\\;\\Longrightarrow\\;\\frac1{T_{\\text{eff}}}=\\frac16+\\frac1{12}=\\frac{3}{12}\\;\\Longrightarrow\\;T_{\\text{eff}}=4\\ \\text{h}.\\]\n<p>Going from 4 g to 1 g means halving twice, which takes \\(2T_{\\text{eff}}=8\\) hours.</p>\n<p>Check: \\(4\\cdot\\left(\\tfrac12\\right)^{8/6}\\left(\\tfrac12\\right)^{8/12}=4\\cdot\\left(\\tfrac12\\right)^{2}=1\\) g. Adding the half-lives, or using either one alone, gives the wrong options (6, 9 or 12 h).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.8": {
+   "html": "<p>Thermal resistance is \\(R=\\dfrac{\\ell}{kA}\\). Series resistances add, and parallel paths add as reciprocals.</p>\n<p><b>Path 1:</b> \\(M_1\\) and \\(M_2\\) in series:</p>\n\\[R_{12}=\\frac{L}{k_1A}+\\frac{L}{k_2A}=\\frac{L(k_1+k_2)}{Ak_1k_2}.\\]\n<p><b>Path 2:</b> the bolt, of length \\(2L\\) and area \\(A/n\\), insulated from the slabs:</p>\n\\[R_3=\\frac{2L}{k_3A/n}=\\frac{2nL}{Ak_3}.\\]\n<p>Both paths run between \\(T_1\\) and \\(T_2\\), so they are in parallel:</p>\n\\[\\frac1R=\\frac{Ak_1k_2}{L(k_1+k_2)}+\\frac{Ak_3}{2nL}=\\frac{A\\,[2nk_1k_2+k_3(k_1+k_2)]}{2nL(k_1+k_2)}\\]\n\\[R=\\frac{2nL(k_1+k_2)}{A(2nk_1k_2+k_2k_3+k_3k_1)}.\\]\n<p>Option (A) is only the limit as \\(n\\to\\infty\\), where the bolt carries no heat. Option (D) is the exact result, valid for any \\(n\\). Options (B) and (C) combine the resistances wrongly.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.9": {
+   "html": "<p>Match dimensions in \\(r=kt^\\alpha E^\\beta\\rho^\\gamma\\), with \\([E]=\\mathrm{ML^2T^{-2}}\\) and \\([\\rho]=\\mathrm{ML^{-3}}\\):</p>\n\\[\\mathrm{L}=\\mathrm{T}^{\\alpha}\\,(\\mathrm{ML^2T^{-2}})^{\\beta}\\,(\\mathrm{ML^{-3}})^{\\gamma}\\]\n<ul><li>M: \\(\\beta+\\gamma=0\\)</li><li>L: \\(2\\beta-3\\gamma=1\\), so \\(5\\beta=1\\), giving \\(\\beta=\\frac15\\) and \\(\\gamma=-\\frac15\\)</li><li>T: \\(\\alpha-2\\beta=0\\), giving \\(\\alpha=\\frac25\\)</li></ul>\n<p>So \\(r\\propto t^{2/5}\\) (the Taylor–Sedov blast-wave law), and</p>\n\\[v=\\frac{dr}{dt}\\propto t^{2/5-1}=t^{-3/5}.\\]\n<p>So \\(n=-\\tfrac35\\). Option (B) gives the exponent of \\(E\\), not of \\(t\\) in \\(v\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.10": {
+   "html": "<p>Gravity exerts no torque about the centre of mass, so the spin rate stays constant while the centre of mass moves as a projectile. No height is given, so take \"hits the ground\" to mean the coin returns to its launch height.</p>\n<p><b>Time of flight:</b> \\(t=\\dfrac{2u}{g}=\\dfrac{2(6.8)}{9.8}\\approx1.39\\ \\text{s}\\) (1.36 s with \\(g=10\\)).</p>\n<p><b>Rotations:</b> the spin rate is \\(f=\\dfrac{\\omega}{2\\pi}=\\dfrac{6\\pi}{2\\pi}=3\\ \\text{rev/s}\\), so the number of turns is</p>\n\\[N=3\\times1.39\\approx4.16\\ (\\text{or }4.08\\text{ with }g=10).\\]\n<p>One flip is one full turn. That gives 4 completed flips plus about \\(0.16\\times360^\\circ\\approx58^\\circ\\) of a fifth turn, and the 'Head' face is still tilted upward (less than \\(90^\\circ\\) from up). So the coin shows Head on top. Five flips would need \\(t\\ge 5/3\\) s, and 'Tail' would need about half a turn extra.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.11": {
+   "html": "<p><b>Snell's law in a layered medium:</b> with \\(\\theta\\) measured from the horizontal, \\(n(y)\\cos\\theta\\) stays constant along the ray. At the ground the ray is horizontal, so</p>\n\\[n(0)=n(h)\\cos\\theta\\approx n(h)\\left(1-\\frac{\\theta^2}2\\right)\\;\\Longrightarrow\\;\\theta^2=2\\left(1-\\frac{n(0)}{n(h)}\\right).\\]\n<ul><li><b>(A) False.</b> \\((n-1)T\\) is constant and \\(n(h)\\gt n(0)\\), so \\(T(h)\\lt T(0)\\). It is colder higher up.</li>\n<li><b>(B) True.</b> This is the result derived above.</li>\n<li><b>(C) False.</b> Here \\(n(1)=1.001+10^{-4}=1.0011\\), so \\(\\theta^2=2\\left(1-\\frac{1.001}{1.0011}\\right)\\approx2.0\\times10^{-4}\\) and \\(\\theta\\approx0.014\\) rad, not \\(\\sqrt{1/5}\\approx0.45\\).</li>\n<li><b>(D) True.</b> From \\((n(h)-1)T(h)=(n(0)-1)T(0)\\) we get \\(n(h)-n(0)=(n(h)-1)\\left(1-\\frac{T(h)}{T(0)}\\right)\\). Then\n\\[1-\\frac{n(0)}{n(h)}=\\frac{n(h)-n(0)}{n(h)}=\\left(1-\\frac1{n(h)}\\right)\\left(1-\\frac{T(h)}{T(0)}\\right),\\]\nwhich, put into (B), gives (D).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.12": {
+   "html": "<p>By equipartition, a monatomic atom has \\(\\langle KE\\rangle=\\frac32k_BT\\). So \\(p=\\sqrt{2m\\cdot\\frac32k_BT}=\\sqrt{3mk_BT}\\) and the thermal de Broglie wavelength is \\(\\lambda=\\dfrac{h}{\\sqrt{3mk_BT}}\\propto m^{-1/2}\\).</p>\n<ul><li><b>(A) False.</b> A photon of wavelength \\(\\lambda_A\\) has momentum \\(h/\\lambda_A=\\sqrt{3m_ak_BT}=p_A\\), so the ratio is 1. (Even using the Maxwell mean speed, the ratio is \\(\\sqrt{3\\pi/8}\\approx1.09\\).) It is never \\(2/3\\).</li>\n<li><b>(B) False.</b> Equal total mass means \\(N_am_a=N_b(4m_a)\\), so \\(N_b=N_a/4\\). Since \\(P=Nk_BT/V\\), this gives \\(P_B=P_A/4\\), not \\(4P_A\\).</li>\n<li><b>(C) True.</b> \\(\\lambda_A/\\lambda_B=\\sqrt{m_b/m_a}=\\sqrt4=2\\).</li>\n<li><b>(D) True.</b> The spacing is \\((V/N)^{1/3}=\\lambda\\), so \\(N=V/\\lambda^3\\). For the same \\(V\\) and \\(T\\), \\(N_b/N_a=(\\lambda_A/\\lambda_B)^3=8\\).</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.13": {
+   "html": "<p>The separation is \\(d=a|1-\\mu|\\). Coulomb's law gives \\(F=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q_1q_2}{d^2}\\), with \\(q_1q_2=\\lambda q^2\\) (repulsive if \\(\\lambda\\gt0\\), attractive if \\(\\lambda\\lt0\\)).</p>\n<ul><li><b>(B) True.</b> Fix the positions and the total charge \\(Q=q_1+q_2\\). Then \\(q_1q_2=q_1(Q-q_1)\\) is largest when \\(q_1=q_2=Q/2\\), that is, \\(\\lambda=1\\). The maximum repulsion is \\(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q^2}{a^2(1-\\mu)^2}=\\dfrac1{4\\pi\\varepsilon_0}\\left[\\dfrac{q}{a(1-\\mu)}\\right]^2\\).</li>\n<li><b>(D) False.</b> With \\(Q\\) fixed, attraction needs \\(q_1q_2=q_1(Q-q_1)\\lt0\\), and this goes to \\(-\\infty\\) as \\(q_1\\to\\infty\\). There is no maximum attraction, and \\(\\lambda=-2\\) is not special.</li>\n<li><b>(C) True (as intended).</b> The midpoint of the charges is \\(\\frac{a(1+\\mu)}2\\). Taking the fixed midpoint to be the origin forces \\(\\mu=-1\\): the charges sit at \\(\\pm a\\), symmetric about the origin, with separation \\(2a\\). So the extreme force in this setting occurs in the symmetric placement.</li>\n<li><b>(A) False.</b> In that symmetric placement \\(F=\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{\\lambda q^2}{4a^2}\\). For attraction \\(\\lambda\\lt0\\), so the stated expression is negative and is not a magnitude. Also, the attraction grows without limit as \\(|\\lambda|\\) grows or \\(a\\to0\\), so no maximum value exists.</li></ul>\n<p><b>Note on the official key:</b> the \"midpoint fixed\" statements are loosely worded. If only the midpoint were fixed and the separation free, the force would grow without bound as the charges approach each other, and neither (A) nor (C) would describe a true maximum. (C) is true only under the setters' evident reading that the fixed midpoint is the origin. The official key (B), (C) is used for scoring.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.14": {
+   "html": "<p><b>Radius:</b> \\(m=\\frac43\\pi\\rho r^3\\), so \\(\\dfrac{dm}{dt}=4\\pi\\rho r^2\\dfrac{dr}{dt}\\). Equating this to \\(-4\\pi k\\rho r^2\\) gives \\(\\dfrac{dr}{dt}=-k\\), so \\(r=R-kt\\). Hence</p>\n\\[m(t)=M_0\\left(1-\\frac{t}{t_c}\\right)^3,\\qquad t_c=\\frac Rk.\\]\n<ul><li><b>(C) True.</b> \\(r=0\\), and so \\(m=0\\), at \\(t=t_c\\).</li>\n<li><b>(B) True.</b> \\(|dm/dt|\\propto r^2\\to0\\) as \\(t\\to t_c\\).</li></ul>\n<p><b>Momentum:</b> the evaporated mass is left behind at rest, so it carries away no momentum relative to the ground. Then \\(\\dfrac{dp}{dt}=\\dfrac{d(mv)}{dt}=mg\\), and</p>\n\\[p(t)=M_0g\\int_0^t\\left(1-\\frac{s}{t_c}\\right)^3ds=\\frac{M_0gt_c}{4}\\left[1-\\left(1-\\frac{t}{t_c}\\right)^4\\right].\\]\n<ul><li><b>(D) True.</b> As \\(t\\to t_c\\), \\(p\\to\\dfrac{M_0gt_c}{4}=\\dfrac{M_0gR}{4k}\\).</li>\n<li><b>(A) True.</b> At \\(t_c/2\\): \\(p=\\dfrac{M_0gt_c}{4}\\cdot\\dfrac{15}{16}\\) and \\(m=\\dfrac{M_0}{8}\\), so \\(v=\\dfrac pm=\\dfrac{15gt_c}{8}=\\dfrac{15gR}{8k}\\).</li></ul>\n<p>(A) and (D) depend on this momentum model. If the vapour instead left with the drop's own velocity, the drop would simply have \\(v=gt\\).</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.15": {
+   "html": "<p>The states are \\(A(P_A,V_A)\\), \\(B(2P_A,V_A)\\), \\(C(2P_A,2V_A)\\) and \\(D(P_A,2V_A)\\). From \\(T=PV/R\\), in units of \\(P_AV_A/R\\): \\(T_A=1\\), \\(T_B=2\\), \\(T_C=4\\), \\(T_D=2\\). Take a monatomic gas, \\(C_v=\\frac32R\\) and \\(C_p=\\frac52R\\); the paper does not say so, but the keyed numbers need it.</p>\n<table><tr><th>Step</th><th>Process</th><th>Heat \\(Q\\) (units of \\(P_AV_A\\))</th></tr>\n<tr><td>A→B</td><td>isochoric</td><td>\\(\\frac32(2-1)=+1.5\\)</td></tr>\n<tr><td>B→C</td><td>isobaric</td><td>\\(\\frac52(4-2)=+5\\)</td></tr>\n<tr><td>C→D</td><td>isochoric</td><td>\\(\\frac32(2-4)=-3\\)</td></tr>\n<tr><td>D→A</td><td>isobaric</td><td>\\(\\frac52(1-2)=-2.5\\)</td></tr></table>\n<p>The net work is the enclosed area, \\((2P_A-P_A)(2V_A-V_A)=P_AV_A\\), which matches \\(6.5-5.5=1\\).</p>\n<ul><li><b>(A) True.</b> Heat released \\(=3+2.5=\\frac{11}{2}P_AV_A\\).</li>\n<li><b>(B) True.</b> \\(\\eta=\\dfrac{W}{Q_{in}}=\\dfrac{1}{6.5}=15.4\\%\\).</li>\n<li><b>(C) True.</b> Entropy is a state function, so its change over a complete cycle is zero.</li>\n<li><b>(D) False.</b> The minimum temperature is at A (\\(T_A=P_AV_A/R\\)). At D it is twice that.</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

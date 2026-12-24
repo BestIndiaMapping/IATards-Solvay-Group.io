@@ -27,6 +27,9 @@
   min-height: 14%;
   z-index: 999999;
   box-shadow: 0px 0px 12px black;
+
+  position: sticky;
+  top: 0;
 }
 .SM2[open].header{
     height: 30%;
@@ -42,11 +45,7 @@
 
 
 
-.sticky {
-  position: fixed;
-  top: 0;
-  width: 100%;
-}
+
 
 .sticky + .content {
   padding-top: 102px;
@@ -275,6 +274,9 @@ button{
 .opacity{
     opacity: 0.5;
 }
+.close{
+    margin-left: 90%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;
+  }
 
 @keyframes gradient {
     0% {
@@ -287,6 +289,12 @@ button{
         background-position: 0% 0%;
     }
 }
+
+.info{
+    font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;
+
+}
+
 .glass {
   position: relative;
   background: rgba(255, 255, 255, 0.45);
@@ -350,6 +358,7 @@ max-height: 60%; display: flex; align-items: center; width: 100%; text-align: ce
 font-size: 3vh; color: aliceblue;
 }
  }
+ 
 
 .Menu2{
     color: white; 
@@ -369,12 +378,159 @@ font-size: 3vh; color: aliceblue;
 .Menu2:hover{
     text-shadow: 0 0 4px rgb(255, 255, 255);
 }
+@media (max-width: 767px) {
+  html {
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 100%;
+    /* clip prevents horizontal overflow without creating a second scroll container */
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: auto;
+  }
 
+  body {
+    position: static !important;
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    overflow: visible !important;
+    touch-action: pan-y;
+  }
+
+  body:has(dialog[open]) {
+    overflow-y: hidden !important;
+  }
+
+  dialog[open] {
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .top-container {
+    height: auto !important;
+    min-height: 772px;
+    padding: 24px 18px 34px !important;
+    box-sizing: border-box;
+  }
+
+  .top-container > p:first-child {
+    margin-top: 5rem !important;
+  }
+
+  .top-container h1 {
+    font-size: clamp(2.35rem, 10vw, 3.5rem) !important;
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .top-container h2 {
+    font-size: clamp(1.55rem, 7vw, 2.2rem) !important;
+    line-height: 1.15;
+  }
+
+  .top-container p {
+    padding-right: 0 !important;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .top-container br {
+    display: none;
+  }
+
+  .header {
+    padding: 8px 10px;
+    min-height: 0;
+  }
+  .Pypgrid{
+    display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)) !important; width: 100%; gap: 25px;
+  }
+  .pyp-card{
+    width: 100% !important; 
+
+  }
+  .Searchbar{
+    display: none;
+  }
+  .Headtitle{
+    font-size: large !important;margin-left: -3% !important;width: 300%;margin-right: -20%;text-align: center;
+  }
+  .Menu{
+    font-size: 2vh; width: 80px !important;
+    color: white; 
+    transition: width 0.35s ease;
+    min-width: 100px;
+    cursor: pointer;
+    margin-top: 30%;
+    position: sticky;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+              padding: 0% !important;
+              margin-left: -17%;
+              display: flex;
+  }
+  .SM2:not([open]) {
+  overflow: visible;
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+}
+.SM2{
+    z-index: 999999999999999999999 !important;
+}
+.SM2[open].header{
+    z-index: 999999  !important;
+}
+.Home{
+    padding-inline: 5px
+    ;
+}
+.tests{
+    font-size: 2vh;  width: 100%; height: 12vh; display: flex; flex-direction: row;border: 1px solid rgb(148, 148, 148); padding-top: 1vh; padding-left: 3vh;border-radius: 4px;
+    transition: border 0.1s ease-in-out;
+}
+.A{
+    overflow-y: auto; height: 95% !important; margin-top: 10%;
+    width: 95% !important;
+}
+.info{
+    margin-top: 3vh;
+}
+.RMG{
+    font-size: x-large !important;width: 90%  !important;margin-left: 5% !important;
+}
+.SM2[open] .Menu{
+    border: none;
+    margin-top: 0;
+    margin-left: 0%;
+    font-size: 4vh;
+    min-width: 110%;
+    color: white;
+  }
+  .SM2[open] summary{
+    color: white !important;
+  }
+  .close{
+    margin-left: 70%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;
+  }
+}
+  
 </style>
 </head>
 <body>
-<div class="top-container glass" style="background: linear-gradient(-45deg, #1a48ff84, #42a1ff8e, #805ed688, #126e5971); background-size: 400% 400%;animation: gradient 120s ease infinite; border-radius: 0;"><p style="margin-top: 20%;font-family: Latin Modern Roman; animation: animat 0.25s ease-in;">
-    <h1 style="font-family: Latin Modern Roman, serif; font-size: 80px; animation: animat 0.8s ease-in;">IAT- Previous Year Papers</h1>
+<div class="top-container glass" style="background: linear-gradient(-45deg, #1a48ff84, #42a1ff8e, #805ed688, #126e5971); background-size: 400% 400%;animation: gradient 120s ease infinite; border-radius: 0;z-index: 9999999;"><p style="margin-top: 20%;font-family: Latin Modern Roman; animation: animat 0.25s ease-in;">
+    <h1 style="font-family: Latin Modern Roman, serif; font-size: 80px; animation: animat 0.8s ease-in;">IAT- Previous Year Papers<div></div></h1>
     <h2 style="font-family: Latin Modern Roman, serif; font-size: 55px; animation: animat 0.8s 0.4s both ease-in;">As free CBT Mock tests</h2>
     <p style="padding-right: 35%; animation: animat 0.8s 0.8s both ease-in">Providing students with free practice of IAT papers, in a highly simulated TCS iON Interface, complete with detailed solutions for each answer, and accessability features, with no login required or no money to be paid.</p></p>
     <br><br><br><br><br><br><br></div>
@@ -410,14 +566,14 @@ font-size: 3vh; color: aliceblue;
     <br>
 <div class="D">
     <details style="list-style: none;" class="Detanim">
-    <summary style="font-size: larger; align-content: center;cursor: pointer;"><a href="https://www.reddit.com/r/IATtards/wiki/resources/solvay-group/" style="text-decoration: none;color: black;" target="_blank">About Solvay</a></summary>
+    <summary style="font-size: larger; align-content: center;cursor: pointer;"><a href="https://www.reddit.com/r/IATtards/wiki/resources/solvay-group/" style="text-decoration: none;" target="_blank">About Solvay</a></summary>
     </details>
 </div>
 <br>
 <div class="D">
     <details style="list-style: none;" class="Detanim">
     <summary style="font-size: larger; align-content: center;cursor: pointer;">
-        <a href="https://github.com/BestIndiaMapping/Solvay-IAT-Mocks---CBT-interface.io" target="_blank" style="text-decoration: none;color: black;" >Github Repository</a>
+        <a href="https://github.com/BestIndiaMapping/Solvay-IAT-Mocks---CBT-interface.io" target="_blank" style="text-decoration: none;" >Github Repository</a>
     </summary>
 
     </details>
@@ -431,37 +587,46 @@ font-size: 3vh; color: aliceblue;
     </details>
 </div>
 <br>
-</details><p style="align-self: center; margin-left: 25%; font-size: x-large;">
+</details><p style="align-self: center; margin-left: 29%; font-size: x-large;display: flex; flex-direction: column;" class="Headtitle">
 IAT PYQ Mock Test - CBT</p>
-<div class="Menu2" style="text-align: center; z-index: 9999999; align-self: center;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/">
+<div class="Menu2 Home" style="text-align: center; z-index: 9999999; align-self: center;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/">
 	🏠︎</a>
 </div>
 
 </div>
 
 </div>
-<div class="content" style="">
+<div><form id="form" role="search" style="align-self: center; margin-left: 75%;" class="Searchbar">
+  <input type="search" id="query" name="q" placeholder="🔎︎ Search for pyp....." aria-label=" Search through site content" class="glass" style="height: 8vh; width: 40vh;z-index: 999;position: fixed; margin-top: -53%;" class="Searchbar">
+</form></div>
+<div class="content">
 <p style="font-size: 35px;">Check out all of our IAT Mock tests! <a href="#Gen">Generate your own mock test from PYQ's!</a></p>
-<div  style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; gap: 25px;">
-<a href="IAT 2026 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2026</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<p>Note - Difficulty ratings mentioned on papers is on a scale of 1(very easy) to 10 (Extremely hard) based on online data analysis of papers by many sites, and the mean ratings of varying opinions. Further, every rating is subjective, so a 7 paper might be easier for one than a 5 paper due to varying topic proficiencies. Keep this in mind while considering practice.</p>
+
+<p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
+    background-size: 400% 400%;
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;animation: gradient 45s ease infinite;" class="glass">●IAT PYP Mock tests</p>
+ 
+<div  style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; gap: 25px;" class="Pypgrid">
+<a href="IAT 2026 CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2026</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Difficulty level - 6.</span></div></a>
-<a href="IAT 2025 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2025</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2025 - CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2025</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Difficulty level - 7.</span></div></a>
-<a href="IAT 2024 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2024</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2024 - CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2024</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Difficulty level - 6.5.</span></div></a>
-<a href="IAT 2023 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2023</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2023 CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2023</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -472,7 +637,7 @@ IAT PYQ Mock Test - CBT</p>
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
-<a href="IAT 2022 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2022</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2022 CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2022</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -483,7 +648,7 @@ IAT PYQ Mock Test - CBT</p>
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
-<a href="IAT 2021 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2021</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2021 CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2021</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -495,7 +660,7 @@ IAT PYQ Mock Test - CBT</p>
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
 
-<a href="IAT 2020 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2020</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2020 CBT.html" style="color: black;text-decoration: none;" target="_blank"class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2020</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -506,7 +671,7 @@ IAT PYQ Mock Test - CBT</p>
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
-<a href="IAT 2019 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2019</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2019 CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2019</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -517,7 +682,7 @@ IAT PYQ Mock Test - CBT</p>
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
-<a href="IAT 2018 CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2018</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2018 CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2018</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -528,7 +693,7 @@ IAT PYQ Mock Test - CBT</p>
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
-<a href="IAT 2017 CBT(3).html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">IAT 2017</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+<a href="IAT 2017 CBT(3).html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">IAT 2017</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
@@ -540,17 +705,302 @@ IAT PYQ Mock Test - CBT</p>
     padding: 8px 10px;
     margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
 </div>
+
+
+<p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
+    background-size: 400% 400%;
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;animation: gradient 45s ease infinite;" class="glass">●NEST PYP Mock test</p>
+
+
+ <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; gap: 25px;" class="Pypgrid">
+
+
+
+    <a href="NEST-CBTs(1)/NEST-2026-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2026</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2025-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2025</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2024-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2024 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2024-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2024 Session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2023-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2023 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2023-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2023 session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2022-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2022 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2022-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2022 Session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 7.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2021-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2021 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2021-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2021 Session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2020-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2020 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2020-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2020 Session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2019-Session-1-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2019 Session 1</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 8.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2019-Session-2-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2019 Session 2</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 9.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2018-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2018</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2017-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2017</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2016-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2016</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2015-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2015</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 5.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2014-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2014</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 4.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2013-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2013</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2012-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2012</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2011-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2011</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.5.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2010-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2010</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2009-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2009</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2008-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2008</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+    <a href="NEST-CBTs(1)/NEST-2007-CBT.html" style="color: black;text-decoration: none;" target="_blank" class="pyp-card"><div class="P1"><p style="margin-left: 12px;">NEST 2007</p><span style="font-size: small;background-color: rgb(220, 240, 245); border-radius: 5px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;margin-top: -8px;">Difficulty level - 6.</span><span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Note: Follows Old syllabus.</span></div></a>
+   
+    
+ </div>
 <div>
-    <p style="width: 60%;background-color: #194dae85 ; margin-inline: 20%; margin-right: 20%; font-size: 5vh; padding: 40px;border-radius: 24px; align-content: center;text-align: center;" class="glass">Generate your own Mock test! <br><button command="show-modal" commandfor="my-dialog" class="glass">Try Now</button>
+<p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
+    background-size: 400% 400%;
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;animation: gradient 45s ease infinite;" class="glass">Random Mock Test Generator</p>
 
-<dialog id="my-dialog" style="width: 80%; height: 70%; position: fixed; animation: animati 0.45s ease-in-out;" class="glass A ">
-    <button commandfor="my-dialog" command="close" style="margin-left: 90%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;" class="glass"> X Close</button>
+    <p style="width: 60%;background-color: #194dae85 ; margin-inline: 20%; margin-right: 20%; font-size: 5vh; padding: 40px;border-radius: 24px; align-content: center;text-align: center;" class="glass RMG">Generate your own Mock test! <br><button command="show-modal" commandfor="my-dialog" class="glass" id="Gen">Try Now</button>
+
+<dialog id="my-dialog" style="width: 80%; height: 85%; position: fixed; animation: animati 0.45s ease-in-out;" class="glass A ">
+    <button commandfor="my-dialog" command="close" class="glass close"> X Close</button>
     <h1 style="font-family: Latin Modern Roman, serif;">Select mock generator question bank:</h1>
-  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 75%, rgba(254, 239, 151, 0.731) 100%);"><a href="IAT-Random-Mock-Generator.html">IAT PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from only IAT Papers</span></p>
-  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 122, 212, 0.7) 75%, rgba(151, 230, 254, 0.731) 100%);"><a href="KVPY Mock generator.html">KVPY PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from only KVPY Papers <button command="show-modal" commandfor="my-dialog2" class="glass"> ⓘ What is KVPY</button></span></p>
-  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 0%, rgba(151, 220, 254, 0.731) 50%,rgba(151, 154, 254, 0.731)  100%);"><a href="IAT+KVPY Mock generator.html">Combined PYQ based Mock Test</a> <span style="font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;">Takes PYQ's from both KVPY and IAT Papers</span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 75%, rgba(254, 239, 151, 0.731) 100%);"><a href="IAT-Random-Mock-Generator.html" style="text-decoration: none;">IAT PYQ based Mock Test</a> <span class="info">Takes PYQ's from only IAT Papers</span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 122, 212, 0.7) 75%, rgba(151, 230, 254, 0.731) 100%);"><a href="KVPY Mock generator.html"style="text-decoration: none;">KVPY PYQ based Mock Test</a> <span class="info">Takes PYQ's from only KVPY Papers <button command="show-modal" commandfor="my-dialog2" class="glass"> ⓘ What is KVPY</button></span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 0%,rgba(251, 151, 254, 0.731)  100%);"><a href="NEST-CBTs(1)/NEST_Random_Mock_Generator.html"style="text-decoration: none;">NEST PYQ Based Mock generator</a> <span class="info">Takes PYQ's from both KVPY and IAT Papers</span></p>
+  <p class="tests glass" style=" border-radius: 8px;background: linear-gradient(90deg,rgb(102, 162, 212, 0.7) 0%, rgba(151, 220, 254, 0.731) 50%,rgba(151, 154, 254, 0.731)  100%);"><a href="NEST-CBTs(1)/Solvay_Mega_Random_Mock_Generator_v2.html"style="text-decoration: none;">Combined PYQ based Mock Test</a> <span class="info">Takes PYQ's from both KVPY and IAT Papers</span></p>
 
-<dialog id="my-dialog2">
+<dialog id="my-dialog2" style="border-radius: 6px;">
   <p id="mwDw"><b id="mwEA">Kishore Vaigyanik Protsahan Yojana</b> (English: <i id="mwEQ">Young Scientist Incentive Plan</i>) (<b id="mwEg">KVPY</b>) used to be a scholarship programme funded by the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Department_of_Science_and_Technology_(India)" title="Department of Science and Technology (India)" id="mwEw">Department of Science and Technology</a> of the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Government_of_India" title="Government of India" id="mwFA">Government of India</a>, aimed at encouraging students to take up research careers in the areas of basic sciences. It offered scholarships and contingency grants up to the pre-PhD level to selected students. Begun in 1999, it was administered by the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/Indian_Institute_of_Science" title="Indian Institute of Science" id="mwFQ">Indian Institute of Science</a>.
 The students who qualified in the KVPY Exam were eligible for a fellowship as well as admissions into institutes like the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/IISc" title="IISc" class="mw-redirect" id="mwFg">IISc</a> and the <a rel="mw:WikiLink" href="https://en.wikipedia.org/wiki/IISER" title="IISER" class="mw-redirect" id="mwFw">IISER</a> based on additional criteria. This exam had 3 Streams: SA (Class 11), SX (Class 12), and SB (First year BSc). Streams SP Basic Sciences (Class 11, 12 and First-year BSc, BTech) and SP Medicine (First-year MBBS) were discontinued since 2012–13.<sup about="#mwt18" class="mw-ref reference" id="cite_ref-2" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-2"}}'><a href="#cite_note-2" class="mw-selflink-fragment" id="mwGA"><span class="mw-reflink-text" id="mwGQ"><span class="cite-bracket" id="mwGg">[</span>2<span class="cite-bracket" id="mwGw">]</span></span></a></sup> On 18 July 2022, the KVPY website announced the decision of DST to subsume <b id="mwHA">KVPY</b> with <b id="mwHQ">INSPIRE</b>. KVPY Aptitude test will not be conducted from the year 2022 onwards.<sup about="#mwt21" class="mw-ref reference" id="cite_ref-3" rel="dc:references" typeof="mw:Extension/ref" data-mw='{"name":"ref","attrs":{},"body":{"id":"mw-reference-text-cite_note-3"}}'><a href="#cite_note-3" class="mw-selflink-fragment" id="mwHg"><span class="mw-reflink-text" id="mwHw"><span class="cite-bracket" id="mwIA">[</span>3<span class="cite-bracket" id="mwIQ">]</span></span></a></sup> Ongoing KVPY fellows will continue to receive fellowship as per norms from DST.</p>
   <button commandfor="my-dialog2" command="close">Close</button>
@@ -567,18 +1017,48 @@ The students who qualified in the KVPY Exam were eligible for a fellowship as we
 
 
 <script>
-window.onscroll = function() {myFunction()};
+// window.onscroll = function() {myFunction()};
 
-var header = document.getElementById("myHeader");
-var sticky = header.offsetTop;
+// var header = document.getElementById("myHeader");
+// var sticky = header.offsetTop;
 
-function myFunction() {
-  if (window.pageYOffset > sticky) {
-    header.classList.add("sticky");
-  } else {
-    header.classList.remove("sticky");
-  }
-}
+// function myFunction() {
+//   if (window.pageYOffset > sticky) {
+//     header.classList.add("sticky");
+//   } else {
+//     header.classList.remove("sticky");
+//   }
+// }
+</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("query");
+    const pypCards = document.querySelectorAll(".pyp-card");
+
+    searchInput.addEventListener("input", function () {
+
+        const searchText = searchInput.value
+            .toLowerCase()
+            .trim();
+
+        pypCards.forEach(function (card) {
+
+            const cardText = card.textContent.toLowerCase();
+
+            if (cardText.includes(searchText)) {
+                card.style.display = "";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
 </script>
     </body>
 </html>

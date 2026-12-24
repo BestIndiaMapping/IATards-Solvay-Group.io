@@ -1,0 +1,257 @@
+{
+ "paper": "2021-2",
+ "part": "A",
+ "solutions": {
+  "B.1": {
+   "html": "<p>Sort each column with two questions: is the cell prokaryotic or eukaryotic (membrane-bound organelles and introns are eukaryotic features), and how does it feed?</p>\n<ul>\n<li><b>P</b>: no organelles, no introns, heterotrophic, flagellated: a prokaryote, i.e. <b>Monera</b> (a heterotrophic bacterium).</li>\n<li><b>Q</b>: eukaryote with flagella and chlorophyll-a, autotrophic: a flagellated alga such as <i>Chlamydomonas</i> or <i>Euglena</i>, i.e. <b>Protista</b>.</li>\n<li><b>R</b>: eukaryote with a cell wall, no chlorophyll, no flagella, heterotrophic: <b>Fungi</b>.</li>\n<li><b>S</b>: eukaryote with a wall and chlorophyll, autotrophic, no flagella: <b>Plantae</b>.</li>\n<li><b>T</b>: prokaryote, autotrophic: <b>Cyanobacteria</b>.</li>\n</ul>\n<p>Option (A) makes S (autotrophic) a fungus. Option (B) makes P (no organelles) a fungus. Option (C) swaps Q and S. Q has flagella and S does not, which fits a flagellated protist for Q and a plant for S, not the other way round.</p>\n<p>The table marks T as lacking chlorophyll-a, which is wrong for cyanobacteria (they photosynthesise with chlorophyll-a). This is a slip in the table. Every other row still points to (D), and no other option fits.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.2": {
+   "html": "<p>In PCR, each primer binds the complementary strand and is extended 5'&rarr;3'. The product runs from the 5' end of the forward primer to the 5' end of the reverse primer, and both primers end up in it.</p>\n<ul>\n<li>Forward primer 5'GAACTA3' matches the top strand directly: GCCAT<b>GAACTA</b>GCTT... (bases 6&ndash;11).</li>\n<li>Reverse primer 5'ACGTAG3' binds the top strand. Its reverse complement, 5'CTACGT3', is what appears on the top strand: ...TTGCC<b>CTACGT</b>CAGTC (bases 30&ndash;35).</li>\n</ul>\n<p>So the product, read on the top strand, is</p>\n<p>5'<b>GAACTA</b>GCTTCGATCGATGCTTGC<b>CTACGT</b>3' (primer sites in bold), i.e. 5'GAACTAGCTTCGATCGATGCTTGCCTACGT3'</p>\n<p>Count it: bases 6 to 35 inclusive gives \\(35-6+1 = 30\\) bp. That is sequence (k) with length (i).</p>\n<p>(l) and (n) leave out the forward primer, so they cannot be PCR products of these primers. (m) is the complementary strand of the whole template, not the amplified region.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.3": {
+   "html": "<p>In angiosperms, double fertilisation gives two products:</p>\n<ul>\n<li><b>Embryo</b> (2n): egg (n, maternal) + one sperm (n, paternal).</li>\n<li><b>Endosperm</b> (3n): two polar nuclei (2n, both maternal, genetically identical to the egg) + one sperm (n, paternal).</li>\n</ul>\n<p>The plant that <i>pollinates</i> is the male parent: <b>ppQqRRSS</b>, with sperm <b>pQRS</b> or <b>pqRS</b>. The plant pollinated is the female parent: <b>PPQQRRss</b>, with every egg and polar nucleus <b>PQRs</b>.</p>\n<ul>\n<li>Embryo: PQRs + pqRS = <b>PpQqRRSs</b> (or PpQQRRSs with the other sperm).</li>\n<li>Endosperm: PQRs + PQRs + pqRS = <b>PPp QQq RRR Sss</b>, i.e. PPpQQqRRRSss.</li>\n</ul>\n<p>Only (C) has both. (B) gives the endosperm PPP, but the paternal sperm must add a p. (A) and (D) give the embryo the mother's own genotype, which ignores the paternal contribution.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.4": {
+   "html": "<p>A recombinant plasmid gives ampicillin-resistant cells that survive in ampicillin, and can be isolated from them, only if both of these survive the cutting:</p>\n<ul><li>the <i>Ori</i>, so the plasmid replicates;</li><li>the <i>Amp<sup>r</sup></i> gene, so the cell survives the selection.</li></ul>\n<p>From the map, BamHI cuts <b>inside Ori</b> and HindIII cuts <b>inside Amp<sup>r</sup></b>. SalI, KpnI and EcoRI lie in the stretch between them, so cutting there harms neither. DNA-X has EcoRI, BamHI and KpnI near its left end and SalI and HindIII near its right end, so each enzyme pair gives a fragment with ends that match the cut vector.</p>\n<ul>\n<li><b>Exp. 1 (BamHI + SalI)</b>: Ori is destroyed, so the plasmid cannot replicate. There are no resistant cells and no plasmid to recover, so (C) is false.</li>\n<li><b>Exp. 2 (EcoRI + SalI)</b>: only the short EcoRI&ndash;SalI piece is replaced by DNA-X. Ori and Amp<sup>r</sup> are intact, so the cells are ampicillin resistant and the recombinant can be isolated. (B) is true.</li>\n<li><b>Exp. 3 (KpnI + HindIII)</b>: Amp<sup>r</sup> is cut. The cells are ampicillin sensitive, so they die in the ampicillin medium and nothing can be isolated. (D) is false.</li>\n<li><b>Exp. 4 (KpnI + SalI)</b>: both sites lie between Ori and Amp<sup>r</sup>, so the recombinant works and the cells are resistant. (A) is false.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.5": {
+   "html": "<p>STR alleles are inherited in a Mendelian way. A child has two alleles at each locus, one from the mother and one from the father. So every band in <b>S</b> must match a band in that family's mother or father, colour by colour.</p>\n<p>S has seven bands: red (high), blue (high), yellow, black (middle), red (middle), blue (low), black (low).</p>\n<ul>\n<li><b>F3</b>: the high red, middle black and low blue match the father. The high blue, middle red and low black match the mother. Yellow is present in both. Every band is explained.</li>\n<li><b>F1</b>: S's lowest black band matches neither the mother's black bands (lower) nor the father's (higher).</li>\n<li><b>F2</b>: S's top red band appears in neither parent. The mother's red bands are lower, and the father's top red is higher.</li>\n<li><b>F4</b>: S's upper blue band does not line up with either parent's blue bands.</li>\n</ul>\n<p>Only F3 accounts for all of S's alleles, so the skeleton belongs to family F3.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.6": {
+   "html": "<p>The passage describes reciprocal adaptations. The plant evolves a chemical defence (toxic glucosides), and the caterpillar evolves to tolerate and sequester it. The plant then evolves further counter-measures: yellow egg mimics that put off egg-laying females, and nectar that recruits predatory ants. Each species acts as a selective pressure on the other, which is <b>co-evolution</b>, so (D) is correct.</p>\n<ul>\n<li>(A) Mutualism needs both partners to benefit. Here the caterpillar eats the plant, so the plant is harmed.</li>\n<li>(B) Commensalism needs one partner to be unaffected. The plant is harmed, so this fails.</li>\n<li>(C) The ants kill caterpillars. A new ant population, especially one unaffected by the glucosides, would add to caterpillar mortality and so affect <i>Heliconius</i> numbers.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.7": {
+   "html": "<p>Go by the definitions in the passage and by how antibiotics work.</p>\n<ul>\n<li>(A) <b>True.</b> Sterilisation destroys <i>all</i> life on an object, endospores and viruses included. Antibiotics act on bacterial structures and processes, such as cell-wall synthesis or 70S ribosomes. Viruses have neither, so antibiotics do not destroy them.</li>\n<li>(B) False. Antibacterial antibiotics do not treat viral infections, and most do not act on fungi, which are eukaryotes.</li>\n<li>(C) False. Many antibiotics are broad-spectrum and act on many bacterial species.</li>\n<li>(D) False. Only sterilisation kills all forms of life. Disinfectants and antiseptics reduce the number of microbes but often leave endospores alive.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.8": {
+   "html": "<p>Lemurs and humans inherited gene <b>P</b> from their common ancestor. Lemurs kept it working, while the human (dry-nosed) lineage lost its function. In real primates this gene is <i>GULO</i>, the last enzyme of vitamin C synthesis, and in humans it survives only as a non-functional pseudogene. A gene inactivated in this way can still show recognisable coding sequence, even though it no longer makes working enzyme. Option (A), a lost promoter (no transcription) with the coding region still recognisable, is the option that fits this picture of a gene inherited and then silenced.</p>\n<ul>\n<li>(B) Genes are not taken up from food DNA and passed to descendants. Besides, the gene was in the common ancestor already.</li>\n<li>(C) Dry-nosed primates, humans among them, <i>do</i> need dietary vitamin C. Losing the gene is what created that need.</li>\n<li>(D) Diet does not cause targeted mutations (a Lamarckian idea). Rather, a vitamin-C-rich diet meant that random loss-of-function mutations were not selected against.</li>\n</ul>\n<p>(In the real human pseudogene, several exons are missing as well, but (A) is the only option consistent with the passage.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.9": {
+   "html": "<p>Monocots and eudicots differ in several reliable traits:</p>\n<table><tr><th>Trait</th><th>Monocot</th><th>Eudicot</th></tr>\n<tr><td>Cotyledons</td><td>one</td><td>two</td></tr>\n<tr><td>Root system</td><td>fibrous</td><td>tap root</td></tr>\n<tr><td>Vascular bundles in stem</td><td>scattered</td><td>in a ring</td></tr>\n<tr><td>Floral parts</td><td>in threes</td><td>in fours or fives</td></tr></table>\n<p>The <i>number</i> of floral parts is diagnostic, but the overall <b>shape</b> of the flower is not. Tubular, bell-shaped, zygomorphic and actinomorphic flowers all occur in both groups. Root architecture, cotyledon number and vascular-bundle arrangement all separate the two groups.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.10": {
+   "html": "<p>Recall the mitochondrial electron transport chain:</p>\n<ul>\n<li>Complex I (NADH dehydrogenase) passes electrons from NADH to ubiquinone and pumps protons.</li>\n<li>Complex II (succinate dehydrogenase) is <i>also the TCA-cycle enzyme</i> that oxidises succinate to fumarate. It passes electrons from FADH<sub>2</sub> to ubiquinone and pumps <b>no</b> protons.</li>\n<li>Complex III and complex IV (cytochrome c oxidase) pump protons, and complex IV reduces O<sub>2</sub> to water.</li>\n<li>ATP synthase is a separate complex (often called complex V).</li>\n</ul>\n<p>So (D) is correct. (A) describes complex II, not complex I. (B) is wrong because complexes I and II feed electrons into ubiquinone in parallel; I does not pass to II. (C) is wrong because complex IV is the terminal oxidase, not the ATP synthase.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.11": {
+   "html": "<p>The isoelectric point (pI) is the pH at which a protein's <i>net</i> charge is zero.</p>\n<ul>\n<li>When \\(\\text{pH} \\lt \\text{pI}\\), carboxylates are protonated and the amino groups stay protonated, so the net charge is <b>positive</b>. Buffer P, at pH 4.0, is below 6.5.</li>\n<li>When \\(\\text{pH} \\gt \\text{pI}\\), groups lose protons, so the net charge is <b>negative</b>. Buffer R is at pH 8.5.</li>\n<li>When \\(\\text{pH} = \\text{pI}\\) (buffer Q, pH 6.5), the net charge is zero. The protein still carries many charged groups (\\(-\\mathrm{NH_3^+}\\), \\(-\\mathrm{COO^-}\\)), but the positive and negative charges balance, as in a zwitterion.</li>\n</ul>\n<p>So (D) is correct. (C) is wrong because the charges are not absent at the pI; they only cancel. (A) and (B) give the wrong sign at pH 6.5.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.12": {
+   "html": "<p>CRISPR (clustered regularly interspaced short palindromic repeats) with Cas proteins is an <b>adaptive immune system of bacteria and archaea</b> against bacteriophages. The cell stores short pieces of phage DNA as spacers in its CRISPR array. RNAs transcribed from them guide the Cas nuclease to cut matching DNA when the same phage attacks again.</p>\n<p>Charpentier and Doudna (Nobel Prize in Chemistry, 2020) turned the <i>Streptococcus pyogenes</i> Cas9 system into a programmable genome-editing tool. The hepatitis C options describe the 2020 Nobel Prize in Physiology or Medicine, a different discovery, and the human immune system plays no part in CRISPR.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.13": {
+   "html": "<p><b>Mode of inheritance.</b> II-2 is an affected daughter of two unaffected parents (I-1 and I-2), so the trait is <b>recessive</b>. Under X-linked recessive inheritance, an affected daughter must get an affected X from her father. Her father I-1 is unaffected, so the trait is not X-linked. It is <b>autosomal recessive</b>. X-linked dominant fails too: an affected child would need an affected parent. Also, IV-3 and IV-4 are affected although both their parents are unaffected.</p>\n<p>Let a be the recessive allele.</p>\n<ul>\n<li>Statement 1 (X-linked recessive): false. Statement 2 (X-linked dominant): false. Statement 3 (autosomal recessive): <b>true</b>.</li>\n<li>Statement 4: II-1 has affected children (III-2, III-3) with an aa wife, so he must have passed on an a. He is Aa, a carrier, so this is true.</li>\n<li>Statement 5: III-4 is unaffected but has affected children (IV-3, IV-4), so she is Aa. <b>True.</b></li>\n<li>Statement 6: I-1 and I-2 both passed an a to II-2, so I-1 is a carrier. True.</li>\n</ul>\n<p>Now judge each option. An option is correct only if both its statements are true.</p>\n<ul>\n<li>(A) 1 and 6: false, because 1 is false.</li>\n<li>(B) 2 and 6: false, because 2 is false.</li>\n<li>(C) 1 and 4: false, because 1 is false.</li>\n<li>(D) 3 and 5: both true, so this option is correct.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.14": {
+   "html": "<p>In a Lineweaver&ndash;Burk plot \\(\\dfrac{1}{V_0} = \\dfrac{K_m}{V_{max}}\\cdot\\dfrac{1}{[S]} + \\dfrac{1}{V_{max}}\\). The y-intercept is \\(1/V_{max}\\) and the x-intercept is \\(-1/K_m\\).</p>\n<p>Read from the graph:</p>\n<table><tr><th>Line</th><th>x-intercept</th><th>\\(K_m\\)</th><th>y-intercept</th><th>\\(V_{max}\\)</th></tr>\n<tr><td>P</td><td>\\(-1\\)</td><td>1 mM</td><td>2</td><td>0.5 mM/min</td></tr>\n<tr><td>Q</td><td>\\(-3\\)</td><td>0.33 mM</td><td>3</td><td>0.33 mM/min</td></tr>\n<tr><td>R</td><td>\\(-2\\)</td><td>0.5 mM</td><td>2</td><td>0.5 mM/min</td></tr></table>\n<ul>\n<li>Uninhibited reaction 1 has \\(K_m = 0.5\\) mM, so it is <b>R</b>.</li>\n<li>X binds the active site (competitive inhibition), which raises \\(K_m\\) and leaves \\(V_{max}\\) unchanged. That is <b>P</b>, which shares R's y-intercept and has \\(K_m = 1\\) mM.</li>\n<li>Y binds elsewhere. Line Q is parallel to R (same slope, 1) and has both \\(K_m\\) and \\(V_{max}\\) lowered, the pattern of uncompetitive inhibition at a non-substrate site. So reaction 3 is <b>Q</b>.</li>\n</ul>\n<p>Judge each option:</p>\n<ul>\n<li>(A) False, because P has \\(K_m = 1\\) mM, not 0.5 mM.</li>\n<li>(B) <b>True</b>: R, P, Q.</li>\n<li>(C) False, because Q has \\(K_m = 0.33\\) mM.</li>\n<li>(D) <b>True</b>: \\(K_m(Q) = 1/3\\) mM \\(\\lt\\) \\(K_m(R) = 0.5\\) mM.</li>\n</ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.15": {
+   "html": "<p>Ask what each mutation does to the gene's expression.</p>\n<ul>\n<li>(A) <b>False.</b> Case 4 is in the intron, which is spliced out. Normal splicing gives a normal mRNA and a <i>full-length</i>, normal protein, which is why there is no illness. \"Truncated protein from a normally spliced mRNA\" contradicts itself.</li>\n<li>(B) <b>True.</b> Case 3 lies at the very end of exon 2. A premature stop codon there removes only the last few amino acids. The protein keeps some function, so the cilia are partly functional and the illness is mild.</li>\n<li>(C) <b>True.</b> Case 2 lies early in the coding sequence (exon 1). It gives either a full-length protein with an altered amino acid or an early stop and a badly truncated protein. Either way centrin fails, the cilia do not work, and the illness is severe.</li>\n<li>(D) <b>True.</b> Case 1 lies in the promoter. RNA polymerase cannot start transcription, so no mRNA and no centrin are made. This is complete loss, so the illness is very severe.</li>\n</ul>\n<p>The severities follow the same order: no protein, then a faulty protein, then a slightly shortened protein, then normal protein.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.16": {
+   "html": "<p>Consider where proteins are made and how they are sorted.</p>\n<ul>\n<li>(A) <b>False.</b> Secreted proteins are made on ribosomes bound to the rough ER. They enter the ER lumen and travel through the Golgi to the cell surface (the secretory pathway).</li>\n<li>(B) <b>False.</b> The mitochondrial genome encodes only a handful of proteins (13 in humans). As the passage says, most genes moved to the nucleus, so most mitochondrial proteins are made on cytosolic ribosomes and then imported.</li>\n<li>(C) <b>True.</b> The nucleus has no ribosomes that translate. Histones, polymerases, transcription factors and all other nuclear proteins are made in the cytoplasm and imported through nuclear pores.</li>\n<li>(D) <b>True.</b> Many nuclear-encoded proteins carry a mitochondrial targeting sequence and are imported through the TOM/TIM complexes.</li>\n</ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.17": {
+   "html": "<p>The graph is a phage growth curve. For about 1 h the pfu in the cell-free supernatant stays flat. It then rises steeply, by about \\(10^6\\)-fold in 1.5 h, as infected cells burst and the progeny infect fresh cells. It levels off once the bacteria are used up.</p>\n<ul>\n<li>(A) <b>Keyed true.</b> The initial flat phase is the latent period. In it, the viruses attach, enter and take over the cell, and no free progeny appear until the first cells lyse. The option names the first steps of this period.</li>\n<li>(B) <b>True.</b> A phage can multiply only with the machinery of a living host. If an antibiotic kills the <i>E. coli</i> at 0.2 h, before any progeny have been assembled, no new virus is made.</li>\n<li>(C) <b>False.</b> An attenuated virus multiplies poorly. Its curve would be slower, lower or flatter, not the same sigmoid.</li>\n<li>(D) <b>False.</b> On a log scale, the slope of the rising part is the rate of increase of pfu, which measures how fast the virus multiplies.</li>\n</ul>\n<p><b>Note on the official key:</b> strictly, the lag before free progeny appear covers more than attachment and entry. It also includes genome replication, assembly and lysis, so (A) is an incomplete description, and a strict reading would give (B) alone. The official key counts (A) as correct, probably reading \"lag\" as the phase before the virus starts multiplying. The official key (A), (B) is used for scoring.</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.1": {
+   "html": "<p>Identify each oxide, then find the oxidation state of N.</p>\n<ul>\n<li>\\(\\ce{NH4NO3 -&gt;[\\Delta] N2O + 2H2O}\\). The neutral oxide X is \\(\\ce{N2O}\\): \\(2x - 2 = 0\\), so \\(x = +1\\).</li>\n<li>\\(\\ce{2Pb(NO3)2 -&gt;[\\Delta] 2PbO + 4NO2 + O2}\\). The acidic oxide Y is \\(\\ce{NO2}\\), with N at \\(+4\\).</li>\n<li>\\(\\ce{P4O10}\\) is a strong dehydrating agent: \\(\\ce{P4O10 + 4HNO3 -&gt; 4HPO3 + 2N2O5}\\). The acidic oxide Z is \\(\\ce{N2O5}\\): \\(2x - 10 = 0\\), so \\(x = +5\\).</li>\n</ul>\n<p>The order is \\(\\mathrm{X}(+1) \\lt \\mathrm{Y}(+4) \\lt \\mathrm{Z}(+5)\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.2": {
+   "html": "<p>Approximate single-bond enthalpies (kJ mol<sup>&minus;1</sup>):</p>\n<table><tr><th>Bond</th><td>N&ndash;N</td><td>P&ndash;P</td><td>Cl&ndash;Cl</td><td>C&ndash;C</td></tr>\n<tr><th>Enthalpy</th><td>about 160</td><td>about 200</td><td>242</td><td>about 347</td></tr></table>\n<p>The N&ndash;N single bond is the weakest. Each N carries a lone pair, and the N&ndash;N bond is short (about 145 pm), so the lone pairs on neighbouring atoms repel strongly and weaken the bond. P&ndash;P is longer, so the repulsion is smaller and P&ndash;P is stronger, although P is the larger atom. The same effect makes F&ndash;F weaker than Cl&ndash;Cl. C&ndash;C has no lone pairs and is the strongest of the four.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.3": {
+   "html": "<p>Acetic acid is monobasic, so at the equivalence point the equivalents of acid equal the equivalents of KOH:</p>\n<p>\\[ \\text{eq of KOH} = N V = 0.5 \\times 0.030 = 0.015\\ \\text{eq} \\]</p>\n<p>Moles of \\(\\ce{CH3COOH}\\) = 0.015 mol, and its molar mass is 60 g mol<sup>&minus;1</sup>:</p>\n<p>\\[ m = 0.015 \\times 60 = 0.90\\ \\text{g}, \\qquad \\%\\,\\text{acetic acid} = \\frac{0.90}{1.5}\\times 100 = 60\\% \\]</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.4": {
+   "html": "<p>Judge each statement about \\(\\ce{H2E}\\):</p>\n<ul>\n<li>(A) <b>True.</b> Going down the group, E grows larger and the H&ndash;E overlap gets poorer. Bond enthalpies are roughly O&ndash;H 463, S&ndash;H 347, Se&ndash;H 276 and Te&ndash;H 238 kJ mol<sup>&minus;1</sup>.</li>\n<li>(B) False. H&ndash;O&ndash;H is 104.5&deg;, but H&ndash;Te&ndash;H is about 90&deg;. In the heavier hydrides the bonds use almost pure p orbitals, so the angle shrinks down the group.</li>\n<li>(C) False. Reducing power rises as the H&ndash;E bond weakens, so \\(\\ce{H2Se}\\) is the <i>stronger</i> reducing agent.</li>\n<li>(D) False. Only \\(\\ce{H2O}\\) forms strong hydrogen bonds, which is why it is a liquid while the others are gases.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.5": {
+   "html": "<p><b>Clue 1.</b> X (\\(\\ce{C4H11N}\\)) gives \\(\\ce{C4H10N2O}\\) with \\(\\ce{HNO2}\\). One H has been replaced by NO, which forms an N-nitrosamine: \\(\\ce{R2NH + HONO -&gt; R2N-N=O + H2O}\\). So X is a <b>secondary amine</b>. A primary amine would lose \\(\\ce{N2}\\) and give an alcohol, and a tertiary amine gives no nitrosamine.</p>\n<p><b>Clue 2.</b> Exhaustive methylation, then \\(\\ce{Ag2O}\\)/water and heat, is Hofmann elimination. The products are trimethylamine and propene, so the nitrogen must carry one n-propyl group and otherwise only methyl groups:</p>\n<p>\\[\\ce{CH3CH2CH2-NH-CH3 -&gt;[excess CH3I] CH3CH2CH2-N^+(CH3)3\\,I^- -&gt;[moist Ag2O][\\Delta] CH3CH=CH2 + N(CH3)3 + H2O}\\]</p>\n<p>So X is N-methyl-1-propanamine. (B) 2-methyl-1-propanamine and (D) 2-butanamine are primary amines, and Hofmann elimination would give \\(\\ce{C4}\\) alkenes. (C) is tertiary, gives no nitrosamine, and would eliminate ethene.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.6": {
+   "html": "<p>The metal must liberate the same gas, \\(\\ce{H2}\\), with both an acid and an alkali. That means it is <b>amphoteric</b>, and zinc is:</p>\n<p>\\[\\ce{Zn + H2SO4(dil) -&gt; ZnSO4 + H2 ^}\\]\n\\[\\ce{Zn + 2NaOH + 2H2O -&gt; Na2[Zn(OH)4] + H2 ^}\\]</p>\n<p>Cu lies below hydrogen in the activity series and does not react with dilute \\(\\ce{H2SO4}\\). Fe and Mn give \\(\\ce{H2}\\) with dilute acid but do not dissolve in aqueous NaOH.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.7": {
+   "html": "<p>Assign R/S to each structure. The CIP priorities are \\(\\ce{Br} \\gt \\ce{OH} \\gt \\ce{NH2} \\gt \\ce{CH3}\\), by atomic number Br 35, O 8, N 7, C 6.</p>\n<p><b>Fischer projection (right).</b> The horizontal groups (OH, CH<sub>3</sub>) point toward the viewer. Going Br (top) &rarr; OH (left) &rarr; NH<sub>2</sub> (bottom) is anticlockwise. The lowest-priority group, CH<sub>3</sub>, is on a horizontal bond (toward the viewer), so the result is reversed: <b>R</b>.</p>\n<p><b>Wedge&ndash;dash structure (left).</b> CH<sub>3</sub> and OH are in the plane, NH<sub>2</sub> points back (hashed) and Br points forward (wedge). Turn the molecule so that CH<sub>3</sub> points away from you. The sequence Br &rarr; OH &rarr; NH<sub>2</sub> then runs anticlockwise, so the configuration is <b>S</b>. A check with 3D coordinates gives the same result.</p>\n<p>Both structures have the same constitution and one stereocentre, and their configurations are opposite (S and R). So they are non-superimposable mirror images, i.e. <b>enantiomers</b>. They are not identical, because the configurations differ. They are not anomers, because anomers are cyclic sugar epimers at the anomeric carbon.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.8": {
+   "html": "<p>The Freundlich isotherm is \\(\\theta = k\\,C^{1/n}\\). At \\(C = 1\\), \\(\\theta = k\\), and a second point then gives \\(n\\).</p>\n<p><b>pH 5</b>: the point \\((1,5)\\) gives \\(k = 5\\). From \\((32,10)\\):\n\\[ 10 = 5\\cdot 32^{1/n} \\Rightarrow 32^{1/n} = 2 \\Rightarrow \\frac{1}{n} = \\frac{\\ln 2}{\\ln 32} = \\frac{1}{5} \\Rightarrow n = 5 \\]</p>\n<p><b>pH 9</b>: the point \\((1,4)\\) gives \\(k = 4\\). From \\((21,10)\\):\n\\[ 10 = 4\\cdot 21^{1/n} \\Rightarrow \\frac{1}{n} = \\frac{\\ln 2.5}{\\ln 21} = \\frac{0.916}{3.045} = 0.301 \\Rightarrow n \\approx 3.3 \\]</p>\n<p>Check at P: \\(5\\times 10^{0.2} = 7.9\\) and \\(4\\times 10^{0.301} = 8.0\\). Both curves pass through about \\((10, 8)\\), as drawn.</p>\n<p>So <b>both \\(k\\) and \\(n\\) are larger at pH 5</b> (5 against 4, and 5 against 3.3). (C) is wrong because \\(k\\) and \\(n\\) are constants of each curve. The two curves only happen to cross at P, and their parameters are not equal there.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.9": {
+   "html": "<p>Hydroboration&ndash;oxidation adds H and OH across the C=C <b>anti-Markovnikov</b> and syn. Boron goes to the less substituted, less hindered terminal carbon, and is then replaced by OH with retention:</p>\n<p>\\[\\ce{3 C6H5CH=CH2 -&gt;[\\tfrac12 B2H6] (C6H5CH2CH2)3B -&gt;[H2O2,\\ OH^-] 3 C6H5CH2CH2OH}\\]</p>\n<p>The product is 2-phenylethanol, Ph&ndash;CH<sub>2</sub>&ndash;CH<sub>2</sub>&ndash;OH. Acid-catalysed hydration or oxymercuration would give the Markovnikov alcohol, 1-phenylethanol (B). The ketone (D) and the keto-acid (A) are oxidation products that these reagents do not form.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.10": {
+   "html": "<p>H and S are state functions, so the irreversible path does not matter. Use the end states only. For a monatomic ideal gas, \\(C_V = \\tfrac32 R\\) and \\(C_p = \\tfrac52 R\\), and the amount of gas is \\(n = \\dfrac{P_1V_1}{RT_1}\\).</p>\n<p><b>Enthalpy:</b>\n\\[ \\Delta H = nC_p\\Delta T = \\frac{P_1V_1}{T_1}\\cdot\\frac52\\,\\Delta T = \\frac{1\\ \\mathrm{L\\,atm}}{300\\ \\mathrm{K}}\\times\\frac52\\times 120\\ \\mathrm{K} = 1\\ \\mathrm{L\\,atm} \\]</p>\n<p><b>Entropy:</b>\n\\[ \\Delta S = nC_V\\ln\\frac{T_2}{T_1} + nR\\ln\\frac{V_2}{V_1} = \\frac{P_1V_1}{T_1}\\left[\\frac32\\ln\\frac{420}{300} + \\ln\\frac{10}{1}\\right] \\]\n\\[ = \\frac{1}{300}\\left[\\frac32\\ln 1.4 + \\ln 10\\right] = \\frac{3\\ln 1.4 + 2\\ln 10}{600}\\ \\mathrm{L\\,atm\\,K^{-1}} \\approx 9.4\\times10^{-3}\\ \\mathrm{L\\,atm\\,K^{-1}} \\]</p>\n<p>(A) and (C) assume 1 mol of gas, which gives 2494 J, about 24.6 L atm. But 1 L at 1 atm and 300 K holds only about 0.041 mol. (B) has the right numbers in the wrong unit: 1 L atm is 101.3 J, not 1 J.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.11": {
+   "html": "<p>Estimate each wavelength:</p>\n<ul>\n<li>Sodium D-lines: 589 nm, yellow.</li>\n<li>Red traffic light: about 620&ndash;700 nm.</li>\n<li>O&ndash;H stretch of water: about 3400&ndash;3700 cm<sup>&minus;1</sup>, which is in the infrared. \\(\\lambda = 1/\\bar\\nu \\approx 1/(3600\\ \\mathrm{cm^{-1}}) \\approx 2.8\\ \\mu\\mathrm{m}\\).</li>\n<li>FM radio: about 100 MHz, so \\(\\lambda = c/\\nu = 3\\times10^8/10^8 \\approx 3\\ \\mathrm{m}\\).</li>\n</ul>\n<p>The order is 589 nm \\(\\lt\\) about 650 nm \\(\\lt\\) about 2.8 &mu;m \\(\\lt\\) about 3 m: Na D-lines \\(\\lt\\) red light \\(\\lt\\) H<sub>2</sub>O stretch \\(\\lt\\) FM radio. (A) puts red below yellow, (B) is reversed, and (D) puts infrared below visible red.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.12": {
+   "html": "<p>For \\(\\ce{A -&gt; B + C}\\), if A falls by \\(x\\), the total pressure is \\(P_t = P_0 + x\\). So \\(P_A = P_0 - x = 2P_0 - P_t\\).</p>\n<table><tr><th>t / s</th><td>0</td><td>2</td><td>4</td></tr>\n<tr><th>\\(P_t\\) / Torr</th><td>80</td><td>120</td><td>140</td></tr>\n<tr><th>\\(P_A\\) / Torr</th><td>80</td><td>40</td><td>20</td></tr></table>\n<p>\\(P_A\\) halves every 2 s, a constant half-life, so the reaction is first order with \\(t_{1/2} = 2\\) s and \\(k = \\dfrac{\\ln 2}{2}\\ \\mathrm{s^{-1}}\\).</p>\n<p>At \\(t = 8\\) s (four half-lives), \\(P_A = 80/2^4 = 5\\) Torr, so</p>\n<p>\\[ \\text{rate} = kP_A = \\frac{\\ln 2}{2}\\times 5 = 2.5\\ln 2\\ \\mathrm{Torr\\,s^{-1}} \\]</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.13": {
+   "html": "<p>Apply HSAB: hard prefers hard, soft prefers soft.</p>\n<ul>\n<li>(A) <b>Keyed true.</b> Both \\(\\ce{NH3}\\) and \\(\\ce{OH-}\\) are fairly hard, but the N donor of \\(\\ce{NH3}\\) is less electronegative and more polarisable than the O of \\(\\ce{OH-}\\), so \\(\\ce{NH3}\\) is the softer of the two. \\(\\ce{Cu(OH)2}\\) dissolves in ammonia to give \\(\\ce{[Cu(NH3)4]^2+}\\), so \\(\\ce{Cu^2+}\\) prefers the softer base. On the passage's rule, that indicates soft character.</li>\n<li>(B) <b>False.</b> \\(\\ce{Ag+}\\) is soft and binds the soft, polarisable \\(\\ce{I-}\\) more strongly than \\(\\ce{Cl-}\\). The solubility products show this: \\(K_{sp}(\\ce{AgI}) \\approx 10^{-17}\\) against \\(K_{sp}(\\ce{AgCl}) \\approx 10^{-10}\\).</li>\n<li>(C) <b>True.</b> Soft metals such as Cu, Ag, Hg, Pb and Zn occur as sulfide ores (S<sup>2&minus;</sup> is soft). Hard ions such as Al<sup>3+</sup>, Ti<sup>4+</sup> and Fe<sup>3+</sup> occur as oxides (O<sup>2&minus;</sup> is hard).</li>\n<li>(D) <b>True.</b> Fe(0) is a soft, electron-rich acid, while \\(\\ce{Fe^3+}\\) is small, highly charged and hard. The soft base CO binds Fe(0), as in \\(\\ce{Fe(CO)5}\\), and does not form carbonyls with \\(\\ce{Fe^3+}\\).</li>\n</ul>\n<p><b>Note on the official key:</b> in Pearson's classification \\(\\ce{Cu^2+}\\) is a <i>borderline</i> acid, not a soft one, and \\(\\ce{NH3}\\) is normally listed as hard. Statement (A) holds only in the relative sense: Cu<sup>2+</sup> behaves softer than a hard ion would. A strict reading would reject (A) and give (C), (D). The official key (A), (C), (D) is used for scoring.</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.14": {
+   "html": "<p>Protonating C1 gives a resonance-stabilised allylic cation, \\(\\ce{CH3-CH^+-CH=CH2 &lt;-&gt; CH3-CH=CH-CH2^+}\\). Bromide can attack either end.</p>\n<ul>\n<li>Attack at C2 gives <b>3-bromo-1-butene</b>, the 1,2-adduct. C2 carries more of the positive charge (it is secondary) and is closer to the bromide ion of the ion pair, so this step has the lower activation energy. It is the <b>kinetic product</b> and dominates at &minus;80 &deg;C, about 80:20.</li>\n<li>Attack at C4 gives <b>1-bromo-2-butene</b>, the 1,4-adduct. It has a disubstituted, internal C=C and is the more stable <b>thermodynamic product</b>. At 40 &deg;C the addition is reversible, the mixture equilibrates, and this product dominates, about 80:20.</li>\n</ul>\n<p>Judge each option:</p>\n<ul>\n<li>(A) True: the 3-bromo product is large at &minus;80 &deg;C (q) and small at 40 &deg;C (s), so \\(q \\gt s\\).</li>\n<li>(B) True: at 40 &deg;C the 1,4-product wins, so \\(r \\gt s\\).</li>\n<li>(C) True: the more substituted alkene in 1-bromo-2-butene makes it the more stable product.</li>\n<li>(D) False: 3-bromo-1-butene forms faster, so its activation energy is <i>lower</i>.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.15": {
+   "html": "<p>Use the hydrogen-like formula with an effective charge, \\(E = 13.6\\,(Z-\\sigma)^2\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)\\) eV.</p>\n<p><b>K&alpha;</b> (2p&rarr;1s, \\(\\sigma = 2\\)): \\(E = 13.6\\times\\tfrac34 (Z-2)^2 = 10.2\\,(Z-2)^2\\).</p>\n<ul>\n<li>X: \\((Z-2)^2 = 6000/10.2 = 588\\), so \\(Z - 2 = 24.3\\) and \\(Z \\approx 26\\), which is <b>Fe</b>.</li>\n<li>Q: \\((Z-2)^2 = 8000/10.2 = 784\\), so \\(Z - 2 = 28.0\\) and \\(Z = 30\\), which is <b>Zn</b>.</li>\n</ul>\n<p><b>L&alpha;</b> (3d&rarr;2p, \\(\\sigma = 5\\)): \\(E = 13.6\\left(\\tfrac14-\\tfrac19\\right)(Z-5)^2 = 1.889\\,(Z-5)^2\\).</p>\n<ul><li>R: \\((Z-5)^2 = 10700/1.889 = 5665\\), so \\(Z - 5 = 75.3\\) and \\(Z \\approx 80\\), which is <b>Hg</b>.</li></ul>\n<p>Judge each option:</p>\n<ul>\n<li>(A) <b>True.</b> Iron is essential in haemoglobin.</li>\n<li>(B) False. Hg is a 5d (group 12) element, not an inner-transition (4f/5f) element.</li>\n<li>(C) <b>True</b> by electron count. Zn(0) has 12 valence electrons (3d<sup>10</sup>4s<sup>2</sup>), and three CO ligands add \\(3\\times 2 = 6\\), giving 18.</li>\n<li>(D) False. \\(\\ce{Fe^2+}\\) is d<sup>6</sup>, with 4 unpaired electrons when high-spin, so \\(\\mu = \\sqrt{4\\times6} = 4.90\\) BM. The value 5.92 BM belongs to d<sup>5</sup> (\\(\\ce{Fe^3+}\\) or \\(\\ce{Mn^2+}\\)).</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.16": {
+   "html": "<p>This is the manufacture of potassium dichromate:</p>\n<p>\\[\\ce{4FeCr2O4 + 8Na2CO3 + 7O2 -&gt; 8Na2CrO4 + 2Fe2O3 + 8CO2}\\]\n\\[\\ce{2Na2CrO4 + H2SO4 -&gt; Na2Cr2O7 + Na2SO4 + H2O}\\]\n\\[\\ce{Na2Cr2O7 + 2KCl -&gt; K2Cr2O7 + 2NaCl}\\]</p>\n<p>So P is chromite, \\(\\ce{FeCr2O4}\\). Q is \\(\\ce{Na2CrO4}\\) (yellow), R is \\(\\ce{Na2Cr2O7}\\) (orange) and S is \\(\\ce{K2Cr2O7}\\). The two ions interconvert with pH: \\(\\ce{2CrO4^2- + 2H+ &lt;=&gt; Cr2O7^2- + H2O}\\).</p>\n<ul>\n<li>(A) False. Chromite, \\(\\ce{FeO.Cr2O3}\\), also contains iron, which is why \\(\\ce{Fe2O3}\\) forms.</li>\n<li>(B) False. Cr is +6 in Q as well. Chromate and dichromate both contain Cr(VI).</li>\n<li>(C) <b>True.</b> \\(\\ce{CrO4^2-}\\) is tetrahedral. \\(\\ce{Cr2O7^2-}\\) is two \\(\\ce{CrO4}\\) tetrahedra that share one corner O.</li>\n<li>(D) <b>True.</b> Acidified dichromate is an oxidant: \\(\\ce{Cr2O7^2- + 14H+ + 6Fe^2+ -&gt; 2Cr^3+ + 6Fe^3+ + 7H2O}\\).</li>\n</ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.17": {
+   "html": "<p>P (\\(\\ce{C7H7NO}\\)) undergoes Hofmann degradation with \\(\\ce{NaOH/Br2}\\), so it is an amide: benzamide, \\(\\ce{C6H5CONH2}\\).</p>\n<p>\\[\\ce{C6H5CONH2 -&gt;[Br2/NaOH] \\underset{Q}{C6H5NH2} -&gt;[NaNO2/HCl][0-5\\,^\\circ C] \\underset{R}{C6H5N2^+Cl^-} -&gt;[H2O][\\Delta] \\underset{S}{C6H5OH}}\\]</p>\n<ul>\n<li>(A) <b>True (keyed).</b> Aniline couples with benzenediazonium chloride. In neutral or weakly basic medium the first product is the yellow N-coupled diazoaminobenzene (Ph&ndash;N=N&ndash;NH&ndash;Ph). It rearranges, or with mildly acidic coupling forms directly, the C-coupled dye p-aminoazobenzene (\"aniline yellow\"). So Q and R together do give a dye. The \"base\" in the statement is not the ideal condition for the C-coupling.</li>\n<li>(B) <b>True.</b> Aniline is a weak base (\\(\\mathrm{p}K_b \\approx 9.4\\)). Phenol is a weak acid (\\(\\mathrm{p}K_a \\approx 10\\)).</li>\n<li>(C) <b>True.</b> In alkaline solution, phenoxide couples with the diazonium ion at the para position to give p-hydroxyazobenzene, an orange dye.</li>\n<li>(D) False. Hofmann degradation removes the carbonyl carbon as \\(\\ce{CO3^2-}\\), so P has 7 C and Q has 6 C.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

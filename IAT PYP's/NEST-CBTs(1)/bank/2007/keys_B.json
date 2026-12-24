@@ -1,0 +1,559 @@
+{
+ "paper": "2007",
+ "solver": "B",
+ "answers": {
+  "1.1": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Disadvantage to the mean with both extremes favoured is disruptive selection, splitting the distribution into two peaks (branching)."
+  },
+  "1.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Mean and shape unchanged in both isolated groups despite climate change: body size is neutral for reproductive success. C (stabilising selection) would narrow the curve, and the stem rules that out by saying the shape did not change."
+  },
+  "1.3": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Natural selection is differential reproductive success under environmental conditions; it is not instinct, desire or direct elimination."
+  },
+  "1.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "The inversion curve is the locus of the maxima of the isenthalps, so the slope mu = dT/dP = 0 at every point on it."
+  },
+  "1.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Starting at the maximum of an isenthalp (on the inversion curve) and throttling down to low pressure gives the largest temperature drop; outside 100-620 K there is no cooling."
+  },
+  "1.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Each isenthalp is a curve, so one enthalpy value corresponds to many (T,P) points."
+  },
+  "1.7": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "The parallel postulate is independent of the other axioms; denying it gives non-Euclidean geometries."
+  },
+  "1.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Copernicus kept circular orbits; Kepler introduced ellipses."
+  },
+  "1.9": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Dalton (1808), then kinetic theory (mid-1800s), then Einstein on Brownian motion (1905). The other options are not in chronological order or are not evidence for atoms."
+  },
+  "1.10": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Griffith 1928, Avery-MacLeod-McCarty 1944, Hershey-Chase 1952, Watson-Crick 1953."
+  },
+  "2.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Rhombus side s: perimeter 4s, area s^2/2. So a+b=2s, ab=s^2/2, giving r+1/r=6 and r=3+2sqrt2."
+  },
+  "2.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "n(n-3)/2 = 8*5/2 = 20."
+  },
+  "2.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Generating function of the Legendre polynomials: the t^2 coefficient is P2(w) = (3w^2-1)/2."
+  },
+  "2.4": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "125 numbers; each digit appears 25 times in each place: 25*25*111 = 69375."
+  },
+  "2.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "B(a,2a), midpoint (a/2,0): line y=4x-2a meets the parabola again at A(a/4,-a). tan ABC=1/4 and tan ACB=3/4, so the sum is 1."
+  },
+  "2.6": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "AM-GM: x+1/(9x) >= 2/3, with equality at x=1/3."
+  },
+  "2.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Standard reading 'at least one is a girl': {GG,GB,BG}, so 1/3. If 'one of them' means a specific child, the answer would be 1/2."
+  },
+  "2.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Multiply by 2sin(pi/7) and telescope: S = -1/2."
+  },
+  "2.9": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Numerically, the roots are exactly x=2 (1=4-3) and x=4 (11=16-5); the sign changes only twice."
+  },
+  "2.10": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "arcsin x - sin x = x^3/6 + x^3/6 + ... = x^3/3."
+  },
+  "2.11": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "z+1/z is real iff z is real or |z|=1, and purely imaginary iff Re z=0. So the set is the axes plus the unit circle. B and D fail, e.g. z=1+i."
+  },
+  "2.12": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Coplanar vectors: triple product 0 (A), linearly dependent (C), Gram determinant = (triple product)^2 = 0 (D). B false: OA x (normal) lies in the plane."
+  },
+  "2.13": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "f=(x-1)(x-3)(x-5). A: the cubic is onto R. B false: |f| has corners at the roots. C: local min at x=3+2/sqrt3≈4.15. D: f<0 for x<0, so the third quadrant."
+  },
+  "2.14": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "A false: n=-1 diverges. B true: x^n is finite at each point of (0,1) but unbounded. C: product of 1/(k+1) for k=1..m = 1/(m+1)!. D false: I_n decreases."
+  },
+  "2.15": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "A false: the equation is inhomogeneous (c≠0). B: x = c/b + (x0-c/b)e^{-bt/a} → c/b. C false: dx/dt = c/a at t=0. D: x = x0 e^{-(h/g)t} → 0."
+  },
+  "2.16": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "A: a unique solution means a nonzero determinant. C: three non-parallel planes whose pairwise intersection lines meet at (1,1,1). B false: they are planes, not lines. D false: y-7z=-6 is a plane in space, not a line."
+  },
+  "3.1": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Only (e^2/(4πε0 m c^2))^2 has dimension of area (classical radius squared)."
+  },
+  "3.2": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "The wall gets momentum 2mv (finite), but its velocity 2mv/M and kinetic energy (2mv)^2/2M are negligible for M>>m."
+  },
+  "3.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Net charge = Δφ/R = 0 since φP=φQ. The flux changes in between, so emf and heat are generally nonzero."
+  },
+  "3.4": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Both symmetric sources give fringes at the same positions. Independent sources are incoherent, so intensities add: from 0 to I1+I2."
+  },
+  "3.5": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Each arm: perpendicular distance r sinθ, B = μ0I(1-cosθ)/(4πr sinθ) = μ0I tan(θ/2)/(4πr). The two arms add."
+  },
+  "3.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "R=2GM/c^2 ∝ M, so ρ ∝ M/R^3 ∝ M^-2."
+  },
+  "3.7": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "V(a) exceeds V(c) and the e-f plateau, and the turning points are at V=V(a), i.e. a and g: it oscillates between them."
+  },
+  "3.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Confinement to 1e-14 m gives momentum ~ħ/Δx, i.e. kinetic energy of tens of MeV or more, far above the binding available."
+  },
+  "3.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Adiabatic, diatomic γ=7/5: P = P0·3^{7/5}."
+  },
+  "3.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "A real image on a screen at distance L needs L ≥ 4f, so f_max = L/4."
+  },
+  "3.11": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "E<0 inside r1 (net negative enclosed) and >0 outside (net positive): both signs (A). E(r1)=0 means zero enclosed charge (B). Positive E at large r: positive total (C). E∝1/r^2 beyond r2 means constant enclosed charge, so no charge there (D, taking the stated 1/r^2 as exact)."
+  },
+  "3.12": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "D: P_D=P0-ρ_w g h≈P_C. Air in the rotating arm: dP/dx=(PM/RT)ω^2 x, so P=P_C exp(Mω^2x^2/2RT), with P_A=P0. Hence P_C=P0 e^{-βω^2L^2} (D) and P_C<P_B<P0 (B). A fails: P_B is not the average. C fails: not logarithmic."
+  },
+  "3.13": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "High pressure lowers the freezing point (T<273 K), so A is false. Freezing lowers the system's entropy (B). Reversible: ΔS_univ=0 (C). Supercooled freezing is irreversible: ΔS_univ>0 (D)."
+  },
+  "3.14": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "The constants carry units (2 m^3, 3 m^2, 4 m/s) (A). f(x-4t) is a pulse moving +x at 4 m/s, unchanged in shape (B). A pulse has no wavelength (C false). Peak 2/3 m (D)."
+  },
+  "3.15": {
+   "key": [
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "A false: 500 nm/0.1 nm ~ 1e3-1e4. B false: ~8 MeV vs 13.6 eV. C: 400 m^3 × 2.7e25 ≈ 1.1e28. D: 340/3e8 ≈ 1.1e-6 s."
+  },
+  "3.16": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Underdamped LCR: V and I both show damped oscillation (A true, B false). V_R=IR is a damped oscillation, not rectified (C false). For a pure resistor, P=V^2/R oscillates at 2f about its mean (D)."
+  },
+  "4.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Octahedral coordination in rock salt: 6 Cl- around each Na+."
+  },
+  "4.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Borepin: empty B p-orbital plus 6π electrons, aromatic. Azepine and the C7H7- anion have 8π (antiaromatic); cycloheptatriene is non-aromatic."
+  },
+  "4.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "CN- and NO+ are both isoelectronic with N2, bond order 3. O2- is 1.5, CN+ is 2."
+  },
+  "4.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "108 s^5 = 1.08e-28, so s = 1e-6 M. Ions = 5 × 1e-6 × 6.022e23 ≈ 3e18."
+  },
+  "4.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Positive ΔG° does not forbid reaction under non-standard conditions (Q, T). The other statements are false."
+  },
+  "4.6": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "E = (2(-0.41) + 0.77)/3 = -0.017 V."
+  },
+  "4.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "0.1 mol glucose; NaCl (i=2) needs 0.05 mol = 2.93 g."
+  },
+  "4.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "OHC-CH(CH3)-CH2CH2-CO-CH3 closes to a ring with C1=C5: methyl on one alkene carbon and methyl on the sp3 carbon next to the other alkene carbon, i.e. 1,3-dimethylcyclopentene."
+  },
+  "4.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Weak acid + NaOH: slight initial dip, gradual rise (acetate), steeper rise after equivalence (excess OH-)."
+  },
+  "4.10": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "n = PV/RT = 3567×1e-3/(8.314×300) = 1.43e-3 mol, which is below the 5.56e-3 mol present, so the liquid persists."
+  },
+  "4.11": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "A: the adiabat is steeper than the isotherm on a P-V plot. B: isotherm horizontal, adiabat vertical (constant S) on T-S. C: isotherm horizontal, T falls on the adiabat on T-V. D: U depends only on T, so X=Y and Z is lower. The sketches are qualitatively right."
+  },
+  "4.12": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Endo rule for each addition, with the second addition on the convex face: endo,anti,endo, i.e. structure 2 (each half has H and CH2 cis, the halves opposite) (A). Structure 5 is exo,exo (B false). Rate does not determine ΔG (C true). A low yield can be thermodynamic (D false)."
+  },
+  "4.13": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "At constant volume, per mole V1 = f·Vs + (1-f)·V2, so f=(V1-V2)/(Vs-V2) (B). Freezing is possible because the liquid contracts (cooling plus rising pressure) (C, the intended reasoning). A false. D is the adiabatic-supercooling formula and does not apply."
+  },
+  "4.14": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "[P]=P0e^{-k1t} (A). k2/k1=5: M_max≈0.13 P0, small (B). k1/k2=5: M_max≈0.67 P0, large (C). Overall K = K1·K2 = k1k2/(k1'k2') (D)."
+  },
+  "4.15": {
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "A: E° = 0.15-0.54 < 0, so ΔG°>0. B: CuI precipitation (couple 0.86 V) makes it spontaneous with excess I-. C: in base Cu(OH)2 precipitates. D false: I2 disproportionation in base spoils the titration."
+  },
+  "4.16": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Above pH 7 both log K are large, so the total Sn+Pb can be titrated (A). F- masks Sn (curve 4 near 0) while Pb stays high (curve 3 ~10-14 at pH 4-7) (B). F- does not let Sn be titrated in presence of Pb (C false), nor both independently (D false)."
+  },
+  "5.1": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Random X-inactivation in a heterozygote gives patches with and without sweat glands (the classic example)."
+  },
+  "5.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Sporophyte 2n, spores n, gametophyte/gametes leading to the zygote n."
+  },
+  "5.3": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "(3/4)^6 = 0.178 ≈ 0.18."
+  },
+  "5.4": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Steady migration burns fat first (P, falling as stores deplete), then increasingly muscle protein (Q). Burst spawning uses carbohydrate/glycogen (R, with small blips at bursts during migration)."
+  },
+  "5.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "The son gets a large X from the mother and a small Y from the father, so more from the mother; the daughter gets equal amounts."
+  },
+  "5.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Horse and zebra are both grazing herbivores with near-identical diets."
+  },
+  "5.7": {
+   "key": [
+    "C"
+   ],
+   "confidence": "low",
+   "why": "Flawed question: Lincoln index gives Catla = 100×50/5 = 1000, so Rohu ≈ 30/(5/100) = 600, which is not an option. C (1500) is a guess at the setters' route: total = 100×80/5 = 1600 minus 100."
+  },
+  "5.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Total magnification = objective × eyepiece = 176."
+  },
+  "5.9": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Metabolic rate per unit mass falls with body size. If the goat is right, the smaller mouse and rabbit are under-fed and the buffalo over-fed."
+  },
+  "5.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "A membrane-impermeable reagent labels only proteins exposed on the outer surface."
+  },
+  "5.11": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "DNA (I) loops out introns that are absent from the mRNA (II, with an unpaired poly-A tail end). Paired P is exon, looped Q is intron. Introns mean a eukaryote, not a bacterium."
+  },
+  "5.12": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "high",
+   "why": "High ATP and citrate both inhibit PFK (B) and favour FBPase (A, gluconeogenic). So reaction A is favoured in both situations."
+  },
+  "5.13": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Excess E blocks C→D, so C diverts to F→G→H. H rises (C) and feeds back on A→B, so the flow of A decreases (A). D falls (B false). B and G flows change (D false)."
+  },
+  "5.14": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Full equation: N2 + 8H+ + 8e- + 16ATP → 2NH3 + H2 + 16ADP + 16Pi. ADP and electrons are missing. It is anaerobic and consumes ATP."
+  },
+  "5.15": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Water moves from higher to lower ψ: soil > -3 atm > leaf. A (-1, -5) and D (-0.5, -15) fit. B has positive soil ψ and leaf -2 > -3. C has positive leaf ψ."
+  },
+  "5.16": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "In Drosophila the X:autosome ratio sets sex (XXY female, XO male), so Y does not determine sex. XO males are sterile, so Y is needed for male fertility."
+  }
+ }
+}

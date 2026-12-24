@@ -1,0 +1,246 @@
+{
+ "paper": "2008",
+ "part": "B",
+ "solutions": {
+  "2.1": {
+   "html": "<p><b>The printed stem:</b> \\(f(x)=x^3+px+qx+r\\) has no \\(x^2\\) term, which is almost certainly a misprint for \\(x^3+px^2+qx+r\\). (Taken literally, the roots would sum to 0, so the third root would be \\(-(1+i)-(1-i)=-2\\), which is not an option.) Below, \\(f(x)=x^3+px^2+qx+r\\).</p>\n<p><b>Idea:</b> a polynomial with real coefficients has its non-real roots in conjugate pairs, so \\(1-i\\) is also a root. Call the third root \\(c\\). Vieta's relations give:</p>\n\\[\\begin{aligned}(1+i)+(1-i)+c&=2+c=-p\\\\ (1+i)(1-i)+c\\big[(1+i)+(1-i)\\big]&=2+2c=q\\\\ (1+i)(1-i)\\,c&=2c=-r\\end{aligned}\\]\n<p>Substitute into the condition:</p>\n\\[2p+q+2r=-2(2+c)+(2+2c)-4c=-2-4c=0\\ \\Rightarrow\\ c=-\\tfrac12 .\\]\n<p>(A) and (D) fail: if \\(\\pm i\\) were a root, its conjugate \\(\\mp i\\) would be one too, giving four roots \\(1\\pm i,\\ \\pm i\\) for a cubic. (C) \\(2\\) gives \\(-2-8\\ne0\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p><b>Idea:</b> \\(n!+k\\) is divisible by \\(k\\) whenever \\(2\\le k\\le n\\). The same trick works with \\(p_n!\\).</p>\n<p>The \\(k\\)-th term is \\(A+k=p_n!+(k+1)\\) for \\(k=1,\\dots,n\\), so \\(2\\le k+1\\le n+1\\).</p>\n<p>The \\(n\\)-th prime satisfies \\(p_n\\ge n+1\\) (\\(p_1=2,\\ p_2=3,\\ p_3=5,\\dots\\)). Hence \\(k+1\\le p_n\\), so \\(k+1\\) is a factor of \\(p_n!\\) and therefore of \\(p_n!+(k+1)\\). Since \\(A+k\\gt k+1\\gt1\\), every term has a proper factor and is composite.</p>\n<p>None of the \\(n\\) numbers is prime, so the probability is \\(0\\). Options (C) and (D) look like counting answers, but there is nothing to count.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p><b>Idea:</b> a square with sides parallel to the axes, inscribed in a figure symmetric about both axes, has its vertices at \\((\\pm t,\\pm t)\\), on the lines \\(y=\\pm x\\).</p>\n<p>Put \\((t,t)\\) in the ellipse:</p>\n\\[t^2\\left(\\frac1{16}+\\frac19\\right)=1\\ \\Rightarrow\\ t^2\\cdot\\frac{25}{144}=1\\ \\Rightarrow\\ t=\\frac{12}{5}.\\]\n<p>The side is \\(2t=\\dfrac{24}{5}=4.8\\), and \\(4\\tfrac34=4.75\\lt4.8\\lt5\\).</p>\n<p>The other ranges all lie below 4.75. A common slip is to use \\(t^2(16+9)=1\\) or to take \\(t\\) itself as the side.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p><b>Idea:</b> for \\(f\\) to be twice differentiable at the joint \\(x=0\\), the two pieces must agree in value, in first derivative and in second derivative there.</p>\n<p>Value: both pieces give \\(f(0)=0\\), so continuity holds automatically.</p>\n<p>First derivative:</p>\n\\[x\\lt0:\\ f'(x)=2\\alpha x+\\beta\\to\\beta;\\qquad x\\ge0:\\ f'(x)=3\\alpha x^2+2\\beta x+5\\cos x\\to5.\\]\n<p>So \\(\\beta=5\\).</p>\n<p>Second derivative:</p>\n\\[x\\lt0:\\ f''(x)=2\\alpha;\\qquad x\\ge0:\\ f''(x)=6\\alpha x+2\\beta-5\\sin x\\to2\\beta=10.\\]\n<p>So \\(2\\alpha=10\\), \\(\\alpha=5\\).</p>\n<p>(B) \\(\\alpha=1,\\beta=5\\) only matches the first derivative and leaves a jump in \\(f''\\). (A) and (C) fail at the first derivative.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p><b>Set-up:</b> for \\(y^2=4x\\) (\\(a=1\\)), the focus is \\((1,0)\\), and the end of the latus rectum in the first quadrant is \\((1,2)\\).</p>\n<p><b>Normal at \\((1,2)\\):</b> differentiating, \\(2y\\,y'=4\\), so \\(y'=2/y=1\\). The normal has slope \\(-1\\):</p>\n\\[y-2=-(x-1)\\ \\Rightarrow\\ y=3-x,\\]\n<p>which meets the \\(x\\)-axis at \\((3,0)\\).</p>\n<p><b>Region:</b> from \\(x=0\\) to \\(1\\) it lies under the parabola \\(y=2\\sqrt x\\); from \\(x=1\\) to \\(3\\) it lies under the normal.</p>\n\\[S=\\int_0^1 2\\sqrt x\\,dx+\\tfrac12\\cdot2\\cdot2=\\frac43+2=\\frac{10}{3}.\\]\n<p>Option (A) 10 and (B) 3 come from using only part of the region or dropping the factor \\(\\tfrac12\\) of the triangle.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p><b>Idea:</b> the 6th roots of unity are \\(e^{ik\\pi/3}\\). The non-real one in the first quadrant is \\(\\omega=e^{i\\pi/3}\\).</p>\n<p>Then \\(\\omega^2=e^{2i\\pi/3}\\) and \\(\\omega^4=e^{4i\\pi/3}\\). Together with \\(1\\), these are exactly the three cube roots of unity, the roots of \\(z^3-1=0\\). So</p>\n\\[z^3-1=(z-1)(z-\\omega^2)(z-\\omega^4)\\ \\Rightarrow\\ (k-1)(k-\\omega^2)(k-\\omega^4)=k^3-1.\\]\n<p>(A) \\(k^3+1\\) would need the roots \\(-1,\\omega,\\omega^5\\), the odd powers. (C) and (D) do not vanish at \\(k=1\\), but the product clearly does.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p><b>Idea:</b> for small \\(u\\), \\(1-\\cos u=2\\sin^2(u/2)\\approx u^2/2\\).</p>\n\\[\\lim_{\\theta\\to0}\\frac{1-\\cos m\\theta}{1-\\cos n\\theta}=\\lim_{\\theta\\to0}\\frac{m^2\\theta^2/2}{n^2\\theta^2/2}=\\frac{m^2}{n^2}.\\]\n<p>Applying L'Hôpital's rule twice gives the same result: \\(\\dfrac{m^2\\cos m\\theta}{n^2\\cos n\\theta}\\to\\dfrac{m^2}{n^2}\\). (A) is the reciprocal. (B) holds only when \\(|m|=|n|\\). (C) would need the numerator to vanish faster than the denominator.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Idea:</b> write \\(f(x)=(1-x)^2(1+x)^{-2}\\) and multiply the two series.</p>\n\\[(1+x)^{-2}=\\sum_{k\\ge0}(-1)^k(k+1)x^k=1-2x+3x^2-4x^3+5x^4-\\dots\\]\n\\[(1-x)^2=1-2x+x^2.\\]\n<p>Coefficient of \\(x^4\\) in the product:</p>\n\\[1\\cdot5+(-2)\\cdot(-4)+1\\cdot3=5+8+3=16.\\]\n<p>Check: \\(f(x)=\\left(1-\\dfrac{2x}{1+x}\\right)^2\\), and the general coefficient works out to \\((-1)^k\\,4k\\) for \\(k\\ge1\\), which gives \\(16\\) at \\(k=4\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>Idea:</b> split \\((k+1)\\binom nk=k\\binom nk+\\binom nk\\), and use \\(k\\binom nk=n\\binom{n-1}{k-1}\\).</p>\n\\[\\sum_{k=0}^{n}(k+1)\\binom nk=\\sum_{k=1}^{n}n\\binom{n-1}{k-1}+\\sum_{k=0}^{n}\\binom nk=n\\,2^{n-1}+2^n.\\]\n<p>Equivalently, differentiate \\(x(1+x)^n=\\sum\\binom nk x^{k+1}\\) and put \\(x=1\\): \\((1+x)^n+nx(1+x)^{n-1}\\to2^n+n2^{n-1}\\).</p>\n<p>Check with \\(n=1\\): \\(1+2=3=2+1\\). (A) gives 2 and (B) gives 3 but fails at \\(n=2\\): the sum is \\(1+4+3=8\\), and (C) gives \\(4+4=8\\), while (B) gives 7.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p><b>Idea:</b> in a triangle \\(A+B=\\pi-C\\), so \\(\\tan(A+B)=-\\tan C\\).</p>\n\\[\\frac{\\tan A+\\tan B}{1-\\tan A\\tan B}=-\\tan C\\ \\Rightarrow\\ \\tan A+\\tan B=-\\tan C+\\tan A\\tan B\\tan C,\\]\n\\[\\tan A+\\tan B+\\tan C=\\tan A\\tan B\\tan C.\\]\n<p>(This holds for any non-right triangle, where all three tangents are defined.)</p>\n<p>(C) has the wrong sign: \\(\\tan(A+B)=-\\tan C\\). (A) and (B) fail for an equilateral triangle, where the sum is \\(3\\sqrt3\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p><b>Set-up:</b> put the cube with one vertex at the origin and edges along the axes. The four long diagonals have direction cosines \\(\\frac1{\\sqrt3}(1,1,1)\\), \\(\\frac1{\\sqrt3}(-1,1,1)\\), \\(\\frac1{\\sqrt3}(1,-1,1)\\), \\(\\frac1{\\sqrt3}(1,1,-1)\\), in some order. Let the line have direction cosines \\((l,m,n)\\), with \\(l^2+m^2+n^2=1\\).</p>\n\\[\\cos\\alpha=\\tfrac{l+m+n}{\\sqrt3},\\ \\cos\\beta=\\tfrac{-l+m+n}{\\sqrt3},\\ \\cos\\gamma=\\tfrac{l-m+n}{\\sqrt3},\\ \\cos\\delta=\\tfrac{l+m-n}{\\sqrt3}.\\]\n<p>Squaring and adding, the cross terms cancel and each square appears four times:</p>\n\\[\\sum\\cos^2=\\frac{4(l^2+m^2+n^2)}{3}=\\frac43.\\]\n<ul><li>(A) True. All four long diagonals pass through the centre of the cube, \\((l/2,l/2,l/2)\\), and bisect each other there.</li>\n<li>(B) False. Take the line along the first diagonal: \\(\\cos\\alpha=1\\), so any triple containing \\(\\alpha\\) is at least 1, not \\(\\tfrac13\\). Only the total over all four is fixed.</li>\n<li>(C) True, from the calculation above.</li>\n<li>(D) False. The value 1 is the result for the three coordinate axes, not the four diagonals.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p><b>Idea:</b> the orthocentre of a triangle is where the altitudes meet. A vertex-to-point line perpendicular to the opposite side is an altitude.</p>\n<p>The conditions say \\(AD\\perp BC\\) and \\(BD\\perp CA\\). So \\(D\\) lies on two altitudes of \\(\\triangle ABC\\) and is its orthocentre. The third altitude then also passes through \\(D\\), so \\(CD\\perp AB\\). Algebraically, this follows from the identity</p>\n\\[(\\bar a-\\bar d)\\cdot(\\bar b-\\bar c)+(\\bar b-\\bar d)\\cdot(\\bar c-\\bar a)+(\\bar c-\\bar d)\\cdot(\\bar a-\\bar b)=0,\\]\n<p>which can be checked by expanding: every term cancels.</p>\n<p>So all three pairs of opposite segments are perpendicular: \\(AD\\perp BC\\), \\(BD\\perp CA\\), \\(CD\\perp AB\\). This set of relations is symmetric in the four points, so they form an <i>orthocentric system</i>.</p>\n<ul><li>(A) True. In \\(\\triangle BCD\\): \\(AB\\perp CD\\), \\(AC\\perp BD\\) and \\(AD\\perp BC\\), so \\(A\\) lies on all its altitudes.</li>\n<li>(B) True by the same argument in \\(\\triangle ACD\\).</li>\n<li>(C) True in \\(\\triangle ABD\\).</li>\n<li>(D) True, as shown first.</li></ul>\n<p>Distinctness rules out degenerate cases. For example, a right angle at \\(C\\) would put \\(D\\) at \\(C\\).</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p><b>Find the pieces:</b> \\(x=(x-2)^2\\) gives \\(x^2-5x+4=0\\), so \\(x=1\\) or \\(4\\). Between them, for example at \\(x=2\\), the parabola is smaller. So</p>\n\\[f(x)=\\begin{cases}x,&0\\le x\\le1\\\\ (x-2)^2,&1\\le x\\le4\\\\x,&x\\ge4\\end{cases}\\]\n<p>At \\(x=1\\) the left slope is 1 and the right slope is \\(2(1-2)=-2\\). At \\(x=4\\) the left slope is \\(2(4-2)=4\\) and the right slope is 1. So there are corners at 1 and 4.</p>\n<ul><li>(A) True. The minimum of two continuous functions is continuous.</li>\n<li>(B) False. \\((3,\\infty)\\) contains \\(x=4\\), where the slopes 4 and 1 disagree.</li>\n<li>(C) True. Around every point of \\([2,3]\\), including the endpoints, \\(f=(x-2)^2\\), a polynomial.</li>\n<li>(D) True. On \\((1,4)\\), \\(f'(x)=2(x-2)\\), which is continuous. The corners at 1 and 4 are excluded because the interval is open.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p><b>Idea:</b> take logs. \\(\\log(x*y)=\\log y\\cdot\\log x\\), so</p>\n\\[x*y=10^{\\log x\\,\\log y}.\\]\n<ul><li>(A) True. The exponent \\(\\log x\\log y\\) is symmetric in \\(x\\) and \\(y\\).</li>\n<li>(B) True. \\(\\log\\big((x*y)*z\\big)=(\\log x\\log y)\\log z\\) and \\(\\log\\big(x*(y*z)\\big)=\\log x(\\log y\\log z)\\). These are equal.</li>\n<li>(C) False. We need \\(\\log x\\cdot\\log z=\\log y\\). If \\(x=1\\), the left side is 0 for every \\(z\\), so there is no solution when \\(y\\ne1\\). For example, \\(1*z=1\\ne2\\).</li>\n<li>(D) True. Take \\(a=10\\): \\(x*10=x^{\\log10}=x^1=x\\) for every \\(x\\gt0\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.15": {
+   "html": "<p><b>Idea:</b> this is the eigenvalue problem for \\(M=\\begin{pmatrix}0&-i\\\\ i&0\\end{pmatrix}\\) (the Pauli matrix \\(\\sigma_y\\)). A non-trivial solution exists only if \\(\\det(M-\\lambda I)=0\\):</p>\n\\[\\begin{vmatrix}-\\lambda&-i\\\\ i&-\\lambda\\end{vmatrix}=\\lambda^2-(-i)(i)=\\lambda^2-1=0\\ \\Rightarrow\\ \\lambda=\\pm1.\\]\n<p>Eigenvectors: for \\(\\lambda=1\\), \\(-iy=x\\), so \\((x,y)=c(1,i)\\). For \\(\\lambda=-1\\), \\((x,y)=c(1,-i)\\).</p>\n<ul><li>(A) True, as shown.</li>\n<li>(B) False. \\(x=1,\\ y=i\\) is a solution with \\(x\\) real. Only the ratio \\(y/x=\\pm i\\) is forced.</li>\n<li>(C) True. The equations are homogeneous and fix only \\(y/x\\), so any constant multiple \\(c\\) of a solution is again a solution.</li>\n<li>(D) False. \\(|x|^2+|y|^2=1\\) fixes \\(|c|=1/\\sqrt2\\), but \\(c=e^{i\\phi}/\\sqrt2\\) can have any phase \\(\\phi\\), so the solution is still not unique.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.16": {
+   "html": "<p><b>Idea:</b> this is a Cauchy–Euler equation. Put \\(x=e^t\\) (\\(t=\\log x\\), \\(x\\gt0\\)). Then \\(x\\,\\dfrac{dy}{dx}=\\dfrac{dy}{dt}\\) and \\(x^2\\dfrac{d^2y}{dx^2}=\\dfrac{d^2y}{dt^2}-\\dfrac{dy}{dt}\\), so</p>\n\\[\\frac{d^2y}{dt^2}+y=0\\ \\Rightarrow\\ y=\\alpha\\cos t+\\beta\\sin t=\\alpha\\cos(\\log x)+\\beta\\sin(\\log x).\\]\n<ul><li>(A) True. \\(y\\), \\(y'\\) and \\(y''\\) appear only to the first power, with no term free of \\(y\\). It is second order, so the general solution has two arbitrary constants.</li>\n<li>(B) True. Both appear in the general solution above.</li>\n<li>(C) False. \\(\\cos t\\sin t=\\tfrac12\\sin2t\\) gives \\(\\tfrac{d^2}{dt^2}\\big(\\tfrac12\\sin2t\\big)+\\tfrac12\\sin2t=-\\tfrac32\\sin2t\\ne0\\), so this term is not a solution. A second-order equation cannot have three independent constants anyway.</li>\n<li>(D) False. Nothing forces real constants: \\(y=i\\cos(\\log x)\\) is a solution that is not real for real \\(x\\).</li></ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.1": {
+   "html": "<p><b>Idea:</b> the wind gives a constant horizontal acceleration \\(a=F/m=Fg/P\\), since the mass is \\(m=P/g\\). Vertical motion is unaffected.</p>\n<p>Vertical motion: time of flight \\(t=\\dfrac{2u\\sin\\theta}{g}\\), maximum height \\(H=\\dfrac{u^2\\sin^2\\theta}{2g}\\).</p>\n<p>Horizontal motion with acceleration \\(a\\):</p>\n\\[R=u\\cos\\theta\\,t+\\tfrac12at^2=\\frac{2u^2\\sin\\theta\\cos\\theta}{g}+\\frac{2Fu^2\\sin^2\\theta}{Pg}.\\]\n<p>Set \\(H=R\\) and cancel \\(u^2\\sin\\theta/g\\):</p>\n\\[\\frac{\\sin\\theta}{2}=2\\cos\\theta+\\frac{2F}{P}\\sin\\theta\\ \\Rightarrow\\ \\sin\\theta\\left(\\frac{P-4F}{2P}\\right)=2\\cos\\theta\\ \\Rightarrow\\ \\tan\\theta=\\frac{4P}{P-4F}.\\]\n<p>Check: with \\(F=0\\) this gives the standard result \\(\\tan\\theta=4\\) for \\(H=R\\). Option (B) is the reciprocal form with a wrong factor, and (D) has the wrong sign and factor.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Idea:</b> a probe \"reports weightlessness\" when its scale reads zero, i.e. the normal reaction from the ground vanishes. In the rotating frame the probe feels gravity \\(mg\\) toward the centre and a centrifugal force \\(m\\omega^2R\\cos\\lambda\\) directed away from the axis, where \\(\\lambda\\) is the latitude.</p>\n<p>The component of the centrifugal force along the outward radius is \\(m\\omega^2R\\cos\\lambda\\cdot\\cos\\lambda\\), so</p>\n\\[N=m\\left(g-\\omega^2R\\cos^2\\lambda\\right).\\]\n<p>Set \\(N=0\\) at \\(\\lambda=60^\\circ\\), where \\(\\cos^2\\lambda=\\tfrac14\\):</p>\n\\[g=\\frac{\\omega^2R}{4}.\\]\n<p>For a uniform sphere \\(g=\\dfrac{GM}{R^2}=\\dfrac43\\pi G\\rho R\\), and \\(\\omega=2\\pi/T\\):</p>\n\\[\\frac43\\pi G\\rho R=\\frac{4\\pi^2}{T^2}\\cdot\\frac R4\\ \\Rightarrow\\ \\rho=\\frac{3\\pi}{4GT^2}.\\]\n<p>(B) comes from using \\(\\cos\\lambda\\) instead of \\(\\cos^2\\lambda\\), i.e. comparing the whole centrifugal force with \\(g\\) rather than its radial component. (The tangential component, toward the equator, is a sideways push and does not register as weight.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Idea:</b> ideal gas, fixed volume: \\(n=\\dfrac{PV}{RT}\\), so \\(n\\propto P/T\\).</p>\n\\[\\frac{n_2}{n_1}=\\frac{P_2}{P_1}\\cdot\\frac{T_1}{T_2}=0.75\\times\\frac{320}{300}=0.8\\ \\Rightarrow\\ n_2=0.8\\times30=24\\ \\text{mol}.\\]\n<p>Leaked: \\(30-24=6\\) mol.</p>\n<p>(C) 24 is the amount <i>left</i>, not the amount leaked. (A) 7.5 ignores the temperature change (\\(25\\%\\) of 30). Always use kelvin: 47 °C = 320 K, 27 °C = 300 K.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Idea:</b> in equilibrium, power absorbed equals power radiated. The Earth intercepts sunlight over its cross-section \\(\\pi R^2\\) but radiates from its whole surface \\(4\\pi R^2\\) (Stefan–Boltzmann law).</p>\n\\[\\pi R^2\\cdot S=4\\pi R^2\\,\\sigma T^4\\ \\Rightarrow\\ T=\\left(\\frac{S}{4\\sigma}\\right)^{1/4}=\\left(\\frac{1400}{4\\times5.67\\times10^{-8}}\\right)^{1/4}\\approx280\\ \\text{K}.\\]\n<p>\\(280\\ \\text{K}\\approx7\\ ^\\circ\\text{C}\\).</p>\n<p>(A) 123 °C (about 396 K) is what you get if you forget the factor 4 and use \\(\\pi R^2\\) for emission as well: \\(\\sqrt2\\times280\\approx396\\) K.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> the speed of sound in an ideal gas is \\(v=\\sqrt{\\gamma RT/M}\\). In a standing wave, adjacent nodes are \\(\\lambda/2=v/(2f)\\) apart.</p>\n<p>Bromine vapour is diatomic, \\(\\mathrm{Br_2}\\). So \\(M=2\\times0.08=0.16\\ \\text{kg mol}^{-1}\\) and \\(\\gamma=7/5=1.4\\).</p>\n\\[v=\\sqrt{\\frac{1.4\\times8.31\\times300}{0.16}}\\approx147.7\\ \\text{m s}^{-1},\\qquad \\frac{\\lambda}{2}=\\frac{147.7}{2\\times500}\\approx0.148\\ \\text{m}.\\]\n<p>(B) 0.209 m comes from using the atomic mass 0.08 (a factor \\(\\sqrt2\\) too large). (C) 0.228 m comes from also using a monatomic \\(\\gamma=5/3\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Idea:</b> the surface potential of a charged conducting sphere is \\(V=\\dfrac{kQ}{R}\\).</p>\n<p>Merging conserves charge and volume: \\(Q=27q\\), and \\(\\tfrac43\\pi R^3=27\\cdot\\tfrac43\\pi r^3\\Rightarrow R=3r\\).</p>\n\\[\\frac{V_{\\text{big}}}{V_{\\text{small}}}=\\frac{27q/(3r)}{q/r}=9.\\]\n<p>In general, for \\(N\\) drops the ratio is \\(N^{2/3}\\). (D) 27 forgets that the radius grows. (B) 3 is the ratio of radii, or of surface charge densities.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> spherical aberration. Let a ray parallel to the axis strike the mirror at angle of incidence \\(i\\), measured from the radius through the centre of curvature \\(C\\). The reflected ray makes the same angle \\(i\\) with that radius, so the triangle formed by \\(C\\), the point of incidence and the crossing point \\(F'\\) is isosceles, with two equal angles \\(i\\).</p>\n\\[CF'=\\frac{R}{2\\cos i}\\ \\Rightarrow\\ f'=PF'=R-\\frac{R}{2\\cos i}.\\]\n<p>For a paraxial ray \\(\\cos i\\to1\\) and \\(f'\\to R/2\\). For a ray far from the axis \\(\\cos i\\lt1\\), so \\(\\dfrac{R}{2\\cos i}\\gt\\dfrac R2\\) and</p>\n\\[f'\\lt\\frac R2.\\]\n<p>Marginal rays cross the axis closer to the mirror. That is why a spherical mirror does not give a sharp focus, and why parabolic mirrors are used. (B) holds only for paraxial rays.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>Idea:</b> crossed fields act as a velocity selector. The proton passes undeflected only if the electric and magnetic forces cancel: \\(qE=qvB\\), i.e. \\(v=E/B\\).</p>\n<p>Directions for a positive charge with \\(\\vec v=v\\hat z\\):</p>\n\\[\\vec F_E=qE\\,\\hat x,\\qquad \\vec F_B=q\\,v\\hat z\\times B\\hat y=-qvB\\,\\hat x.\\]\n<p>Accelerating through \\(2V\\): \\(\\tfrac12mv^2=qV\\), so \\(v\\propto\\sqrt V\\) and the new speed is \\(\\sqrt2\\,v\\gt E/B\\). The magnetic force \\(qvB\\) now exceeds \\(qE\\), so the net force, and the deflection, is along \\(-x\\).</p>\n<p>(B) would be correct for a <i>lower</i> accelerating voltage. (C) and (D) are impossible: neither force has a \\(y\\)-component, since \\(\\vec F_B\\perp\\vec B\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Idea:</b> independent decay channels add their decay constants: \\(\\lambda=\\lambda_\\gamma+\\lambda_\\beta\\). Since \\(\\lambda=\\ln2/T\\),</p>\n\\[\\frac1T=\\frac1{24}+\\frac1{36}=\\frac{3+2}{72}\\ \\Rightarrow\\ T=\\frac{72}{5}=14.4\\ \\text{min}\\approx14\\ \\text{min}.\\]\n<p>The combined half-life must be shorter than either one alone, because two routes empty the sample faster. That rules out (A) 60 (the sum), (C) 24 and (D) 30 (the average).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> de Broglie: \\(\\lambda=h/p\\), with \\(p=\\sqrt{2mK}\\) for kinetic energy \\(K\\) (non-relativistic).</p>\n<p>Total energy is conserved, so in the new region \\(K=E-V\\):</p>\n\\[\\lambda'=\\frac{h}{\\sqrt{2m(E-V)}}=\\frac{h}{\\sqrt{2mE}}\\cdot\\frac{1}{\\sqrt{1-V/E}}=\\lambda\\left(1-\\frac VE\\right)^{-1/2}.\\]\n<p>Check: if \\(V\\gt0\\) the particle slows down, so its wavelength should grow, and indeed \\((1-V/E)^{-1/2}\\gt1\\). (C) would shrink it. (A) and (B) have the wrong power, because \\(\\lambda\\propto K^{-1/2}\\), not \\(K^{-1}\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Set-up:</b> as the string wraps onto the cylinder, the free length shrinks. After turning through \\(\\theta\\), the length \\(a\\theta\\) has wound on, so the free length is \\(l=b-a\\theta\\). At each instant the particle moves on a circle about the point of contact, so its velocity is perpendicular to the string.</p>\n<p><b>Energy:</b> the tension acts along the string, perpendicular to the velocity, so it does no work. The speed stays \\(v=\\omega_0b\\).</p>\n\\[\\omega=\\frac vl=\\frac{\\omega_0b}{b-a\\theta}=\\frac{\\omega_0}{1-a\\theta/b},\\qquad T=\\frac{mv^2}{l}=\\frac{m\\omega_0^2b^2}{b-a\\theta}=\\frac{m\\omega_0^2b}{1-a\\theta/b}.\\]\n<ul><li>(A) False. \\(\\omega\\) varies as \\((1-a\\theta/b)^{-1}\\), not to the power \\(-2\\). The square would follow from wrongly conserving angular momentum \\(ml^2\\omega\\).</li>\n<li>(B) True, as derived.</li>\n<li>(C) True. The tension does no work, so kinetic energy is constant.</li>\n<li>(D) False. About the cylinder's axis, the tension acts along a tangent at perpendicular distance \\(a\\), so it exerts a torque \\(Ta\\ne0\\). (No other point is fixed for the whole motion either.) Angular momentum \\(mvl\\) about the contact point visibly decreases as \\(l\\) shrinks.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>Equation of motion:</b> \\(m\\dfrac{dv}{dt}=mg-bv\\). Starting from rest, \\(v(t)=v_t\\left(1-e^{-bt/m}\\right)\\), with terminal speed \\(v_t=\\dfrac{mg}{b}\\).</p>\n<ul><li>(A) False. The acceleration \\(g-bv/m\\) stays positive and falls to zero, so the speed rises monotonically toward \\(v_t\\) without overshooting.</li>\n<li>(B) True. \\(m=\\tfrac43\\pi r^3\\rho\\), so \\(v_t=\\dfrac{\\tfrac43\\pi r^3\\rho g}{6\\pi\\eta r}=\\dfrac{2\\rho g r^2}{9\\eta}\\propto r^2\\).</li>\n<li>(C) True. By the work–energy theorem, the total work of the net force equals the final kinetic energy: \\(\\tfrac12mv_t^2\\propto r^3\\cdot(r^2)^2=r^7\\).</li>\n<li>(D) False. Gravity's work exceeds the magnitude of the viscous work by exactly the kinetic energy \\(\\tfrac12mv_t^2\\gt0\\).</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p><b>From the figure:</b> \\(A=(2\\ \\text{m}^3,\\ 200\\ \\text{kPa})\\), \\(C=(2\\ \\text{m}^3,\\ 500\\ \\text{kPa})\\), and \\(B\\) is at 200 kPa. The cycle runs \\(A\\to B\\) (isobaric expansion), \\(B\\to C\\) (isothermal compression), \\(C\\to A\\) (isochoric).</p>\n<ul><li>(A) True. On the isotherm \\(PV\\) is constant: \\(200\\,V_B=500\\times2\\), so \\(V_B=5\\ \\text{m}^3\\).</li>\n<li>(B) True. The internal energy of an ideal gas depends only on \\(T\\), and \\(T\\) is constant on \\(BC\\).</li>\n<li>(C) False, it is the other way round. On \\(CA\\), \\(V\\) is fixed and \\(P\\) falls, so \\(T\\propto PV\\) falls. On \\(AB\\), \\(P\\) is fixed and \\(V\\) rises, so \\(T\\) rises.</li>\n<li>(D) False. The work done in each step is\n\\[W_{AB}=200\\times10^3\\times3=6\\times10^5\\ \\text{J},\\quad W_{BC}=P_CV_C\\ln\\frac{V_C}{V_B}=10^6\\ln0.4\\approx-9.16\\times10^5\\ \\text{J},\\quad W_{CA}=0,\\]\nfor a net \\(\\approx-3.2\\times10^5\\ \\text{J}\\). The cycle runs anticlockwise on the \\(P\\)–\\(V\\) diagram, so net work by the gas is negative. \\(+6\\times10^5\\) J is only the work in \\(AB\\).</li></ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Tracing the beams:</b> each plate reflects 50% and transmits 50% of the intensity.</p>\n<ol><li>Reflected at plate 1: \\(I_1=I_o/2\\).</li>\n<li>Transmitted by plate 1 (\\(I_o/2\\)), reflected by plate 2 (\\(I_o/4\\)), transmitted back through plate 1: \\(I_2=I_o/8\\).</li></ol>\n<p>Interference of two beams: \\(I=I_1+I_2\\pm2\\sqrt{I_1I_2}=\\left(\\sqrt{I_1}\\pm\\sqrt{I_2}\\right)^2\\).</p>\n\\[\\sqrt{I_1}=\\frac{\\sqrt{I_o}}{\\sqrt2},\\quad\\sqrt{I_2}=\\frac{\\sqrt{I_o}}{2\\sqrt2}\\ \\Rightarrow\\ I_{max}=\\frac{9}{8}I_o,\\quad I_{min}=\\frac18I_o.\\]\n<ul><li>(A) False. \\(I_{max}=9I_o/8\\). Constructive interference concentrates energy at the bright fringes, and the average stays \\(5I_o/8\\).</li>\n<li>(B) True. \\(I_{min}/I_{max}=(1/8)/(9/8)=1/9\\).</li>\n<li>(C) False. Both are front-surface reflections, from air onto glass (rarer to denser), so each gives a phase change of \\(\\pi\\). There is no \\(\\pi/2\\).</li>\n<li>(D) True. \\(I_2=I_o/8=12.5\\%\\) of \\(I_o\\).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p><b>Circuit P</b> (voltmeter across \\(R\\) alone, ammeter in the main line): the ammeter reads the current through \\(R\\) and \\(R_V\\) in parallel, so</p>\n\\[R_{est,P}=\\frac{RR_V}{R+R_V},\\qquad\\delta R_P=R-\\frac{RR_V}{R+R_V}=\\frac{R^2}{R+R_V}\\approx\\frac{R^2}{R_V}.\\]\n<p><b>Circuit Q</b> (voltmeter across \\(R\\) and the ammeter in series): the voltmeter includes the ammeter's drop, so</p>\n\\[R_{est,Q}=R+R_A,\\qquad\\delta R_Q=R_A.\\]\n<ul><li>(A) True. \\(\\delta R_Q=R_A\\), whatever \\(R\\) is.</li>\n<li>(B) False. \\(\\delta R_P\\approx R^2/R_V\\) grows with \\(R\\).</li>\n<li>(C) False. \\(\\delta R_P\\) depends on \\(R_V\\) but not \\(R_A\\), and \\(\\delta R_Q\\) depends on \\(R_A\\) but not \\(R_V\\).</li>\n<li>(D) True. If \\(R=\\sqrt{R_AR_V}\\), then \\(\\delta R_P\\approx R_AR_V/R_V=R_A=\\delta R_Q\\). This is the usual rule: use P for \\(R\\ll\\sqrt{R_AR_V}\\) and Q for \\(R\\gg\\sqrt{R_AR_V}\\).</li></ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.16": {
+   "html": "<p><b>Idea:</b> for a one-electron ion, the Bohr model gives the ionization energy from \\(n=1\\) as \\(13.6Z^2\\ \\text{eV}\\), or in wavenumbers \\(\\dfrac1\\lambda=R_bZ^2\\).</p>\n\\[Z^2=\\frac{1}{\\lambda R_b}=\\frac{1}{1.42\\times10^{-9}\\times1.10\\times10^{7}}\\approx64\\ \\Rightarrow\\ Z=8\\ (\\text{oxygen}).\\]\n<p>Check: \\(E=hc/\\lambda=1.40\\times10^{-16}\\ \\text{J}\\approx875\\ \\text{eV}\\approx13.6\\times64\\ \\text{eV}\\).</p>\n<ul><li>(A) False. \\(Z=8\\), not 6. Carbon would need \\(13.6\\times36=490\\) eV, i.e. \\(\\lambda\\approx2.5\\) nm.</li>\n<li>(B) False. \\(r_1=a_0/Z=0.053/8\\approx0.0066\\) nm. 0.053 nm is hydrogen's radius.</li>\n<li>(C) True. Bohr's rule \\(L=n\\hbar\\) gives, for \\(n=1\\), \\(L=h/2\\pi=1.05\\times10^{-34}\\ \\text{J s}\\), independent of \\(Z\\).</li>\n<li>(D) True. A bare nucleus can capture a (nearly) free electron directly into \\(n=1\\) (radiative recombination). By energy conservation it emits a photon carrying the ionization energy, i.e. wavelength 1.42 nm, the reverse of the ionization.</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

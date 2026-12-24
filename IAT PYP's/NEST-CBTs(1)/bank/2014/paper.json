@@ -1,0 +1,2625 @@
+{
+ "id": "2014",
+ "title": "NEST 2014",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains five sections. Each section carries 50 marks.</li><li>Section 1 is the General section. Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Attempt the General section <b>and any three</b> of the four subject sections.</li><li>Read the instructions given at the beginning of each section carefully.</li><li>Calculators, cell phones, log tables, etc. are <b>NOT</b> permitted in the examination hall.</li></ol>",
+ "constants_html": "<table><tbody><tr><td>Acceleration due to gravity on Earth</td><td>\\(g\\)</td><td>\\(\\approx\\)</td><td>\\(9.8\\,\\mathrm{m\\,s^{-2}}\\)</td></tr><tr><td>Planck constant</td><td>\\(h\\)</td><td>\\(\\approx\\)</td><td>\\(6.63\\times10^{-34}\\,\\mathrm{J\\,s}\\)</td></tr><tr><td>Universal gas constant</td><td>\\(R\\)</td><td>\\(\\approx\\)</td><td>\\(8.31\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}\\)</td></tr><tr><td>Permitivity of free space</td><td>\\(\\epsilon_0\\)</td><td>\\(\\approx\\)</td><td>\\(8.85\\times10^{-12}\\,\\mathrm{C^2\\,N^{-1}\\,m^{-2}}\\)</td></tr><tr><td>Magnitude of charge of an electron</td><td>\\(e\\)</td><td>\\(\\approx\\)</td><td>\\(1.60\\times10^{-19}\\,\\mathrm{C}\\)</td></tr></tbody></table><table><tbody><tr><th>Element</th><td>H</td><td>C</td><td>N</td><td>O</td><td>Na</td><td>P</td><td>S</td><td>Cl</td></tr><tr><th>Atomic Mass (amu)</th><td>1</td><td>12</td><td>14</td><td>16</td><td>23</td><td>31</td><td>32</td><td>35.5</td></tr></tbody></table>",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 200,
+  "source": "Cover page, General instructions 1-2: \"This question booklet contains five sections. Each section carries 50 marks.\" \"Section 1 is the General section. Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Attempt the General section and any three of the four subject sections.\" Total Marks: 200 printed on the cover (50 + 3 x 50)."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 18,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 18 questions.</i></p><p><i>For each question, </i><b>only one</b><i> of the four options is the correct answer. For questions 1.1 to 1.14, a correct answer will earn 3 marks. For questions 1.15 to 1.18, a correct answer will earn 2 marks. For this </i><b>GENERAL</b><i> section, a wrong answer or an unattempted question will earn 0 marks.</i></p><p><i>For rest of the questions in this section, each correct answer will earn 2 marks.</i> [printed before Q1.15]</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.</i></p><p><i>For questions 2.1 to 2.10, </i><b>only one</b><i> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 2.11 to 2.14, </i><b>one or more than one</b><i> of the 4 options may be correct. Your answer is regarded correct </i><b>only if you choose all the correct option(s) and no incorrect option(s)</b><i>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.</i></p><p><i>For questions 3.1 to 3.10, </i><b>only one</b><i> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 3.11 to 3.14, </i><b>one or more than one</b><i> of the 4 options may be correct. Your answer is regarded correct </i><b>only if you choose all the correct option(s) and no incorrect option(s)</b><i>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.</i></p><p><i>For questions 4.1 to 4.10, </i><b>only one</b><i> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 4.11 to 4.14, </i><b>one or more than one</b><i> of the 4 options may be correct. Your answer is regarded correct </i><b>only if you choose all the correct option(s) and no incorrect option(s)</b><i>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.</i></p><p><i>For questions 5.1 to 5.10, </i><b>only one</b><i> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 5.11 to 5.14, </i><b>one or more than one</b><i> of the 4 options may be correct. Your answer is regarded correct </i><b>only if you choose all the correct option(s) and no incorrect option(s)</b><i>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><i>Read the following passage carefully and answer questions 1.1 to 1.3.</i></p><p>Darwin had given the study of natural animal behaviour a scientific turn. He had seen the central idea of ethology, that is animal behavioural routines are as important an aspect of the animal’s adaptation to its environment as its anatomical structure or its physiological processes. Routines are elaborate, integrated chains of behaviour directed to the achievement of certain ends adaptive to the breeding success of a species.</p><p>As an example, consider the behavioural routine of gaping (wide opening of mouth) for food amongst young birds. The capacities to recognise the right stimulus are not always inherited. The young of many species of birds do not recognize conspecifics (birds of their own kind), if they have not been introduced to them at a definite period of their development.</p><p>The young of Godwits hatch at an advanced stage of development and soon after hatching can recognize the adult bird. The young birds immediately display appropriate behaviour in the presence of adults, say gaping for food. They flee from human beings without any special prompting or learning. For these birds and similar species, the capacity to recognize the object of a behavioural routine, as well as the capacity to perform the routine, must be innate or inherited.</p><p>On the other hand, the Greylag Geese do not have a prolonged period of hatching. They vividly display another pattern of development. When young geese are reared wholly by human beings it is towards humans that the young geese direct their behavioural routines. They seem to acquire as a prime object of interest whatever creature happens to be present at the right moment in their development. The first recorded observation of this phenomenon (now called ‘imprinting’) is due to Oskar Heinroth.</p>",
+  "P2": "<p><i>Read the following passage carefully and answer questions 1.4 to 1.6.</i></p><p>Cryptography is the practice and study of techniques for secure communication. Applications of cryptography include coded military messages, ATM cards and computer passwords. In cryptography, “encryption” is the process of converting ordinary messages (or plaintext) into unintelligible text (or ciphertext). “Decryption” is the reverse, i.e. converting the ciphertext back to plaintext. The method to encode and decode a message is called a “cipher”. The cipher is controlled by a “key”. The key can be in the form of a string of either characters or numbers and is the additional input necessary for encoding or decoding the message.</p><p>In modern cryptography, symmetric-key cryptography refers to encryption methods in which both the sender and the receiver share the same key. Symmetric key ciphers are implemented as either block ciphers or stream ciphers. In a stream cipher, every character of the plaintext is encoded by a single rule. A block cipher encrypts plaintext input in blocks of fixed length of characters. Thus, adjacent characters may get encoded by different rules. A major disadvantage of symmetric ciphers is that each distinct pair of communicating parties must share a unique, different key. Thus, very large number of keys are required in a big network of communicating parties. In public-key or asymmetric key cryptography, two different but mathematically related keys are generated secretly, by an intended recipient of the information. The public key, used for encryption may be freely distributed by this recipient, while its paired private key, used for decryption, must remain secret with him/her. Thus, in a public key encryption, senders of information will be able to encrypt the information, but only the recipient will be able to decrypt the same.</p>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>The word ‘conspecifics’ refers to</p>",
+   "opts": [
+    [
+     "A",
+     "Birds with a specific period of development."
+    ],
+    [
+     "B",
+     "Birds displaying appropriate behaviour in the presence of adults."
+    ],
+    [
+     "C",
+     "Birds of the same species."
+    ],
+    [
+     "D",
+     "Bird species not needing any special prompting or learning."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>The pattern of development in Greylag Geese demonstrates that</p>",
+   "opts": [
+    [
+     "A",
+     "The hatching at an advanced stage is critical for imprinting."
+    ],
+    [
+     "B",
+     "The capacity to recognise an adult of its own species is necessarily inherited."
+    ],
+    [
+     "C",
+     "Rearing by humans does not alter the object of the behavioural routine."
+    ],
+    [
+     "D",
+     "Geese reared by humans cannot be taught to respond to its own species."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Which of the following was an insight of Darwin?</p>",
+   "opts": [
+    [
+     "A",
+     "Behavioural animal routines need to be regarded as the animal’s environmental adaptation."
+    ],
+    [
+     "B",
+     "Behavioural animal routines are more significant than the anatomical structure in the animal’s environmental adaptation."
+    ],
+    [
+     "C",
+     "Behavioural animal routines are not related to environmental adaptation."
+    ],
+    [
+     "D",
+     "Behavioural animal routines are always instinctive in their origin."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In the public key cryptography, number of keys required for secure communication between \\(n\\) parties will be,</p>",
+   "opts": [
+    [
+     "A",
+     "\\((n-1)^2\\)"
+    ],
+    [
+     "B",
+     "\\(2n\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{n(n+1)}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{n(n-1)}{2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In a particular cipher, each character of the message is conveyed to the other party as a string of numbers indicating a page number of a previously agreed book, a line number on that page and the position of a character in that line. Choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "The book in this example acts as a public key."
+    ],
+    [
+     "B",
+     "The string of numbers in this example is a symmetric key."
+    ],
+    [
+     "C",
+     "The text from the book is plaintext."
+    ],
+    [
+     "D",
+     "This is an example of a symmetric key stream cipher."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In a particular cipher, 1<sup>st</sup>, 5<sup>th</sup>, 9<sup>th</sup>, ..., character in the text is replaced by the 4<sup>th</sup> letter of the alphabet after that character and 4<sup>th</sup>, 8<sup>th</sup>, 12<sup>th</sup>, ..., character is replaced the 3<sup>rd</sup> letter of the alphabet prior to that character. This is an example of,</p>",
+   "opts": [
+    [
+     "A",
+     "Symmetric key stream cipher."
+    ],
+    [
+     "B",
+     "Symmetric key block cipher."
+    ],
+    [
+     "C",
+     "Public key cipher."
+    ],
+    [
+     "D",
+     "Information not sufficient."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Given the statement “All the students in a class passed the examination” is false, consider the following four statements :</p><p>I. All the students in the class failed the examination.<br>II. There are some students in the class who failed the examination.<br>III. No student in the class passed the examination.<br>IV. Not all the students in the class passed the examination.</p><p>Which of the above statements are always true?</p>",
+   "opts": [
+    [
+     "A",
+     "I and III only."
+    ],
+    [
+     "B",
+     "I and II only."
+    ],
+    [
+     "C",
+     "II and IV only."
+    ],
+    [
+     "D",
+     "III and IV only."
+    ]
+   ],
+   "flags": [
+    "The booklet PDF prints option (A) in bold (an answer highlight), but the official revised Set A key gives C. Logic confirms C (negation of 'all passed' = 'not all passed' = 'some failed', i.e. II and IV). Official key C used."
+   ]
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Contour maps are used in Geography to show the heights at various locations. In a contour map, each line (contour) denotes a specific height. The map on the right is a contour map of a mountain. Four climbers (P, Q, R and S) reach four different points at the foot of the mountain. Which of these four is facing the steepest side of the mountain?</p><img src=\"img/1_8_fig.png\" alt=\"Contour map of a mountain with points P, Q, R, S at its foot\">",
+   "opts": [
+    [
+     "A",
+     "P"
+    ],
+    [
+     "B",
+     "Q"
+    ],
+    [
+     "C",
+     "R"
+    ],
+    [
+     "D",
+     "S"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(a\\), \\(b\\) and \\(c\\) are three natural numbers, which of the following can never be true?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(a^2-b^2=c^2\\)"
+    ],
+    [
+     "B",
+     "\\(a^2+b^2=c^3\\)"
+    ],
+    [
+     "C",
+     "\\(a^3+b^3=c^3\\)"
+    ],
+    [
+     "D",
+     "\\(a^3+b^3=c^2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The practice of alternating pulses (like moong, peas, gram) with cereals (like rice, wheat) by farmers is an example of crop rotation. The primary reason for this practice is to</p>",
+   "opts": [
+    [
+     "A",
+     "Replenish the soil microbes."
+    ],
+    [
+     "B",
+     "Avoid competition among pollinating agents."
+    ],
+    [
+     "C",
+     "Protect themselves against price fluctuation of cereals."
+    ],
+    [
+     "D",
+     "Maintain the water table in the field."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.11",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p><i>Lactobacillus sp.</i> and <i>Streptococcus sp.</i> are two bacterial species responsible for curdling of milk. One quantum of each of these species was introduced to a very large container of milk. One quantum of either species can curdle 10 ml of milk in 26 minutes, which is also the doubling time for <i>Streptococcus sp.</i> The doubling time for <i>Lactobacillus sp.</i>, however, is 78 minutes. What will be ratio of the total milk curdled by <i>Streptococcus sp.</i> to <i>Lactobacillus sp.</i> at the end of 156 minutes?</p>",
+   "opts": [
+    [
+     "A",
+     "3"
+    ],
+    [
+     "B",
+     "3.5"
+    ],
+    [
+     "C",
+     "5.25"
+    ],
+    [
+     "D",
+     "7"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.12",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a closed bottle of a carbonated soft drink, one can create the following equilibrium</p>\\[\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3}\\]<p>At the start of the reaction, 5 moles of CO<sub>2</sub> and 5 moles of water are present and there is no carbonic acid. At equilibrium, 2 moles of carbonic acid were formed. How many moles of water exist at equilibrium?</p>",
+   "opts": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "4"
+    ]
+   ],
+   "flags": [
+    "Key revised: the official key sheet (Revised, as on 14.06.2014) highlights Set A Q1.12 = C in yellow; the booklet PDF prints option (D) in bold (earlier answer). Stoichiometry confirms C (5 − 2 = 3 mol water). Official key C used."
+   ]
+  },
+  {
+   "num": "1.13",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A square with vertices at \\(O(0,0)\\), \\(A(1,0)\\), \\(B(1,1)\\) and \\(C(0,1)\\) is transformed into another quadrilateral with vertices at \\(O(0,0)\\), \\(A'(2,0)\\), \\(B'(3,2)\\) and \\(C'(1,2)\\). The transformations involved in the process are</p>",
+   "opts": [
+    [
+     "A",
+     "Magnification and rotation."
+    ],
+    [
+     "B",
+     "Translation and shear."
+    ],
+    [
+     "C",
+     "Translation and rotation."
+    ],
+    [
+     "D",
+     "Magnification and shear."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.14",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following sentences represents a “hypothesis”?</p>",
+   "opts": [
+    [
+     "A",
+     "The bicycle tyre has a puncture."
+    ],
+    [
+     "B",
+     "Bicycle tyres must be inflated for riding the bicycle."
+    ],
+    [
+     "C",
+     "When I filled air in the bicycle tyre, the tyre did not inflate."
+    ],
+    [
+     "D",
+     "If a bicycle tyre is flat, then it must have a leak in it."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.15",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Recently, Prof. C. N. R. Rao was awarded the “Bharat Ratna”. His primary research work is in the field of</p>",
+   "opts": [
+    [
+     "A",
+     "Material Science."
+    ],
+    [
+     "B",
+     "Statistics."
+    ],
+    [
+     "C",
+     "Space Science."
+    ],
+    [
+     "D",
+     "Particle Physics."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.16",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Toothpastes do <b>not</b> contain</p>",
+   "opts": [
+    [
+     "A",
+     "Calcium carbonate."
+    ],
+    [
+     "B",
+     "Methanol."
+    ],
+    [
+     "C",
+     "Titanium dioxide."
+    ],
+    [
+     "D",
+     "Sorbitol."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.17",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following substances has purely planar (2-dimensional) structure?</p>",
+   "opts": [
+    [
+     "A",
+     "Diamond"
+    ],
+    [
+     "B",
+     "Graphite"
+    ],
+    [
+     "C",
+     "Graphene"
+    ],
+    [
+     "D",
+     "Fullerene"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.18",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The rocky Deccan plateau is a result of volcanic activity in the past. Which of the following is the resulting rock composition?</p>",
+   "opts": [
+    [
+     "A",
+     "Marble"
+    ],
+    [
+     "B",
+     "Gypsum"
+    ],
+    [
+     "C",
+     "Granite"
+    ],
+    [
+     "D",
+     "Lignite"
+    ]
+   ],
+   "flags": [
+    "Official key C (Granite). Geologically the Deccan Traps are basalt, which is not among the options; key kept as official."
+   ]
+  },
+  {
+   "num": "2.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The antigen binding site of the antibody molecule is composed of</p>",
+   "opts": [
+    [
+     "A",
+     "Light chains only."
+    ],
+    [
+     "B",
+     "Heavy chains only."
+    ],
+    [
+     "C",
+     "The Fc fragment."
+    ],
+    [
+     "D",
+     "Both light and heavy chains."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Induced pluripotent stem cells are formed by</p>",
+   "opts": [
+    [
+     "A",
+     "Isolating and growing cells from the early embryo."
+    ],
+    [
+     "B",
+     "Fusing enucleated ovum with adult somatic cells."
+    ],
+    [
+     "C",
+     "Inserting a few relevant genes into adult somatic cells."
+    ],
+    [
+     "D",
+     "Fusing egg and sperm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Evolutionary relationships between species, such as humans and the apes, can be studied by using immunological techniques to compare proteins. A rabbit when injected with human serum protein albumin, forms antibodies against it. These antibodies are extracted and purified. A fixed amount of antibody is reacted with a fixed amount of albumin from some of the ape species -gorilla, orangutan, chimpanzee and gibbon, to obtain respective precipitates. The amounts of precipitates obtained are given below.</p><table><tbody><tr><th>Species</th><td>Gorilla</td><td>Orangutan</td><td>Gibbon</td><td>Chimpanzee</td></tr><tr><th>Amount of precipitate (units/ml)</th><td>82</td><td>70</td><td>56</td><td>96</td></tr></tbody></table><p>Based on the given data, the evolutionary closeness of the above apes to humans is:</p>",
+   "opts": [
+    [
+     "A",
+     "Orangutan &gt; Gorilla"
+    ],
+    [
+     "B",
+     "Gibbon &gt; Orangutan"
+    ],
+    [
+     "C",
+     "Chimpanzee &gt; Gorilla"
+    ],
+    [
+     "D",
+     "Gibbon &gt; Chimpanzee"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following properties of cellular transport across cell membranes would be applicable for transport of molecules which have a significant hydrophilic moiety but do not undergo active transport?</p>",
+   "opts": [
+    [
+     "A",
+     "Involvement of special membrane proteins"
+    ],
+    [
+     "B",
+     "Dependence on osmotic pressure"
+    ],
+    [
+     "C",
+     "Transport against a concentration gradient"
+    ],
+    [
+     "D",
+     "Utilization of ATP"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following tissues of plant origin have the potential to introduce and transfer genetic variability to their progeny?</p>",
+   "opts": [
+    [
+     "A",
+     "“Eyes” of potato tubers"
+    ],
+    [
+     "B",
+     "Seeds of mustard"
+    ],
+    [
+     "C",
+     "Rhizome of ginger"
+    ],
+    [
+     "D",
+     "Leaf buds of <i>Bryophyllum</i>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>During evolution of plants from growth in aquatic habitats to growth on land, which of the following processes would have been important to the plant?</p><p>I. Development of mechanisms for vertical growth<br>II. Development of water conservation strategies<br>III. Protection of reproductive cells from desiccation<br>IV. Absorption of synthesized food from the soil</p>",
+   "opts": [
+    [
+     "A",
+     "I and II only"
+    ],
+    [
+     "B",
+     "II and IV only"
+    ],
+    [
+     "C",
+     "II and III only"
+    ],
+    [
+     "D",
+     "I and IV only"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If a female, who is a carrier of the haemophilia gene, has a child with a male who does not have haemophilia, which of the following predictions would be correct?</p>",
+   "opts": [
+    [
+     "A",
+     "All the sons and none of the daughters will have haemophilia."
+    ],
+    [
+     "B",
+     "All daughters and none of the sons will have haemophilia."
+    ],
+    [
+     "C",
+     "50% of the sons and 50% of the daughters will have haemophilia."
+    ],
+    [
+     "D",
+     "50% of the sons and none of the daughters will have haemophilia."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Peripheral neurons propagate action potentials in response to sensory stimuli. These neurons have different diameters and have different levels of myelination. The diameters and myelination of the different neurons are as follows:</p><table><tbody><tr><td>A\\(\\alpha\\)</td><td>13-20 \\(\\mu\\)m</td><td>highly myelinated</td></tr><tr><td>A\\(\\beta\\)</td><td>6-12 \\(\\mu\\)m</td><td>moderately myelinated</td></tr><tr><td>A\\(\\delta\\)</td><td>1-5 \\(\\mu\\)m</td><td>minimally myelinated</td></tr><tr><td>C</td><td>0.2-1.5 \\(\\mu\\)m</td><td>non-myelinated</td></tr></tbody></table><p>Which statement regarding the speed of the action potentials propagated by the neurons is correct?</p>",
+   "opts": [
+    [
+     "A",
+     "A\\(\\alpha\\) neurons conduct fastest while C neurons do not propagate any response."
+    ],
+    [
+     "B",
+     "A\\(\\delta\\) neurons conduct faster than C neurons but slower than A\\(\\beta\\) neurons."
+    ],
+    [
+     "C",
+     "C neurons conduct fastest while A\\(\\alpha\\) neurons do not propagate any response."
+    ],
+    [
+     "D",
+     "A\\(\\delta\\) neurons conduct faster than A\\(\\beta\\) neurons but slower than C neurons."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In plant growth and development, which of the following sequence of events is correct?</p>",
+   "opts": [
+    [
+     "A",
+     "sporophyte \\(\\rightarrow\\) mitosis \\(\\rightarrow\\) gametes \\(\\rightarrow\\) meiosis"
+    ],
+    [
+     "B",
+     "gametes \\(\\rightarrow\\) meiosis \\(\\rightarrow\\) gametophyte \\(\\rightarrow\\) sporophyte"
+    ],
+    [
+     "C",
+     "gametophyte \\(\\rightarrow\\) meiosis \\(\\rightarrow\\) zygote \\(\\rightarrow\\) gametes"
+    ],
+    [
+     "D",
+     "zygote \\(\\rightarrow\\) sporophyte \\(\\rightarrow\\) meiosis \\(\\rightarrow\\) gametes"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A person has received enough exposure of X-rays in the whole body to destroy only dividing cells. Which one of the following functions would survive best?</p>",
+   "opts": [
+    [
+     "A",
+     "Cardiac contraction"
+    ],
+    [
+     "B",
+     "Red blood corpuscle production"
+    ],
+    [
+     "C",
+     "Hair growth"
+    ],
+    [
+     "D",
+     "Intestinal absorption of fat"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Neuronal response to a stimulus can be probed by electrophysiology measurements and recorded as an action potential (AP) generated in response to an input signal (I). In an experiment, corresponding neurons obtained from a healthy rat (H) and from a hyper-sensitive rat (S) were probed after an input signal of varying amplitude was administered once every second. The results obtained are shown in the following graphs.</p><img src=\"img/2_11_fig.png\" alt=\"Four bar graphs: amplitude of input I versus time (0-13 s) for neurons H and S, and amplitude of AP versus time for neurons H and S\"><p>Which of the following statements about the experiment is/are correct?</p>",
+   "opts": [
+    [
+     "A",
+     "Both H and S neurons initiate an AP when the input signal (I) is \\(\\le 1\\) unit."
+    ],
+    [
+     "B",
+     "Both H and S neurons initiate an AP only when the input signal (I) is \\(\\ge 2\\) units."
+    ],
+    [
+     "C",
+     "Both H and S neurons initiate an AP when the input signal (I) is \\(\\ge 2\\) units, but only S can sustain it for more than 1 second."
+    ],
+    [
+     "D",
+     "S, but not H, neurons always initiate an AP when the input signal (I) is \\(\\le 1\\) unit and is sustained."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a plant breeding experiment, scientists crossed two homozygous parental lines (P1 and P2) to produce F1 hybrids, designated as F1- P1/P2. Another group of researchers produced a different set of F1 hybrids (F1-P3/P4) using homozygous parents P3 and P4. Unfortunately, the seeds of F1- P1/P2 hybrids got mixed with F1-P3/P4 hybrid seeds and with seeds of other parental plants not included in the above crosses. To identify the F1 progeny and their respective parental combinations, a DNA fingerprinting experiment was done using molecular markers on four confirmed parental lines (P1, P2, P3, P4) and six randomly selected, potential F1 individuals (designated F1-1,F1-2, F1-3, F1-4, F1-5 and F1-6). The DNA fingerprint (profile of bands) obtained for various plants is given below:</p><table style=\"text-align:center\"><thead><tr><th>P1</th><th>P2</th><th>P3</th><th>P4</th><th>F1-1</th><th>F1-2</th><th>F1-3</th><th>F1-4</th><th>F1-5</th><th>F1-6</th></tr></thead><tbody><tr><td>—</td><td></td><td></td><td>—</td><td>—</td><td></td><td></td><td>—</td><td></td><td>—</td></tr><tr><td></td><td></td><td>—</td><td></td><td></td><td>—</td><td></td><td>—</td><td>—</td><td></td></tr><tr><td></td><td></td><td></td><td>—</td><td></td><td></td><td>—</td><td>—</td><td></td><td></td></tr><tr><td></td><td>—</td><td>—</td><td></td><td>—</td><td>—</td><td></td><td>—</td><td></td><td>—</td></tr><tr><td></td><td>—</td><td></td><td></td><td>—</td><td></td><td></td><td></td><td></td><td>—</td></tr><tr><td>—</td><td></td><td></td><td></td><td>—</td><td></td><td></td><td></td><td>—</td><td>—</td></tr><tr><td>—</td><td></td><td></td><td></td><td>—</td><td></td><td>—</td><td></td><td></td><td>—</td></tr><tr><td></td><td></td><td>—</td><td></td><td></td><td>—</td><td></td><td>—</td><td>—</td><td></td></tr><tr><td></td><td></td><td></td><td>—</td><td></td><td></td><td></td><td>—</td><td>—</td><td></td></tr><tr><td></td><td>—</td><td></td><td></td><td>—</td><td></td><td></td><td></td><td></td><td>—</td></tr><tr><td></td><td>—</td><td></td><td></td><td>—</td><td></td><td></td><td></td><td>—</td><td>—</td></tr><tr><td></td><td></td><td></td><td>—</td><td></td><td></td><td>—</td><td>—</td><td>—</td><td></td></tr></tbody></table><p>Based on the above data, which of the following is/are correct combination(s) of parents and their corresponding F1 progeny?</p>",
+   "opts": [
+    [
+     "A",
+     "P1 \\(\\times\\) P2 = F1-1"
+    ],
+    [
+     "B",
+     "P1 \\(\\times\\) P2 = F1-5"
+    ],
+    [
+     "C",
+     "P3 \\(\\times\\) P4 = F1-6"
+    ],
+    [
+     "D",
+     "P3 \\(\\times\\) P4 = F1-4"
+    ]
+   ],
+   "flags": [
+    "The band diagram (one dash per band, 12 band positions, 10 lanes) is reproduced as an HTML table; band positions were taken from the PDF's vector text coordinates and checked against the page image."
+   ]
+  },
+  {
+   "num": "2.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An experimental setup to study the effect of pH on the activity of the enzyme amylase is shown in the figure. The tubes A and B are made of semi-permeable dialysis tubing. At the beginning of the experiment, equal volumes of starch and amylase solution are added to each tube. Then buffer solution at pH 3 is added to tube A, and buffer solution at pH 8 is added to tube B. After 30 min, the height of the solutions in tubes A and B is measured and the solutions in the tubes tested using Benedict’s reagent and heating. Which of the following statement/s would be correct after 30 min of the experiment?</p><img src=\"img/2_13_fig.png\" alt=\"Tubes A (pH 3) and B (pH 8) of dialysis tubing in a water bath at 25 degrees C\">",
+   "opts": [
+    [
+     "A",
+     "The level of solution in tube A would be higher than that in tube B due to diffusion and Benedict’s test would give a red-brown colour in tube A."
+    ],
+    [
+     "B",
+     "The level of solution in tube B would be higher than that in tube A due to diffusion and Benedict’s test would give a red-brown colour in tube B."
+    ],
+    [
+     "C",
+     "The level of the solution in tube B would be higher than that in tube A due to osmosis and Benedict’s test would give a red-brown colour in tube B."
+    ],
+    [
+     "D",
+     "The level of solution in tube A would be higher than that in tube B due to osmosis and Benedict’s test would give a blue colour in tube A."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Huntington’s disease is a genetic disorder that leads to defects in brain function and is always fatal. The affected gene consists of a sequence of DNA having multiple repeats of the nucleotide sequence CAG. A factor that determines whether an allele of this gene causes Huntington’s disease or not is the number of CAG repeats. The graph on the right shows the age (in years) at which patients (each represented by a dot) first developed symptoms of Huntington’s desease and the number of CAG repeats in the allele causing Huntington’s disease in each patient. From the above graph, which of the following would be correct?</p><img src=\"img/2_14_fig.png\" alt=\"Scatter plot of HD CAG repeat length versus age at neurologic onset (years), with a decreasing fitted curve\">",
+   "opts": [
+    [
+     "A",
+     "There could be factors other than number of CAG repeats that determine the age of onset."
+    ],
+    [
+     "B",
+     "There is a negative correlation between age of onset and number of CAG repeats."
+    ],
+    [
+     "C",
+     "Huntington’s disease is fatal and is therefore not heritable."
+    ],
+    [
+     "D",
+     "Huntington’s disease is heritable and can be passed onto offspring."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reaction scheme</p>\\[\\begin{array}{ccccc} & & \\mathrm{Z} & & \\\\ & & \\Big\\uparrow{\\scriptstyle\\,\\mathrm{LiAlH_4}} & & \\\\ \\mathrm{As} & \\overset{\\mathrm{Cl_2}}{\\longrightarrow} & \\mathrm{X} & \\overset{\\mathrm{CH_3MgBr}}{\\longrightarrow} & \\mathrm{Y}\\end{array}\\]<p>The compounds X, Y, and Z are</p>",
+   "opts": [
+    [
+     "A",
+     "X = AsCl<sub>5</sub>; Y = AsCl<sub>3</sub>Br<sub>2</sub>; Z = AsH<sub>3</sub>"
+    ],
+    [
+     "B",
+     "X = AsCl<sub>3</sub>; Y = As(CH<sub>3</sub>)<sub>3</sub>; Z = As"
+    ],
+    [
+     "C",
+     "X = AsCl<sub>5</sub>; Y = AsCl<sub>3</sub>Br<sub>2</sub>; Z = LiAsH<sub>4</sub>"
+    ],
+    [
+     "D",
+     "X = AsCl<sub>3</sub>; Y = As(CH<sub>3</sub>)<sub>3</sub>; Z = AsH<sub>3</sub>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The plot of \\(\\chi^{-1}\\) vs \\(T\\) (\\(\\chi\\) = molar magnetic susceptibility, \\(T\\) = absolute temperature) for a paramagnetic compound that follows Curie equation is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_2_optA.png\" alt=\"Plot of chi inverse vs T: straight line with positive slope and positive intercept\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_2_optB.png\" alt=\"Plot of chi inverse vs T: straight line through the origin\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_2_optC.png\" alt=\"Plot of chi inverse vs T: straight line starting on the T axis at positive T\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_2_optD.png\" alt=\"Plot of chi inverse vs T: horizontal line\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Copper crystallizes in a face-centered cubic lattice with lattice parameter 0.420 nm. The radius of copper atom is</p>",
+   "opts": [
+    [
+     "A",
+     "0.148 nm"
+    ],
+    [
+     "B",
+     "0.181 nm"
+    ],
+    [
+     "C",
+     "0.210 nm"
+    ],
+    [
+     "D",
+     "0.420 nm"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The polarizing power of the cations is in the order</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{Be^{2+} > Mg^{2+} > Ca^{2+} > Zn^{2+}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{Be^{2+} > Mg^{2+} > Zn^{2+} > Ca^{2+}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Mg^{2+} > Ca^{2+} > Zn^{2+} > Be^{2+}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{Zn^{2+} > Ca^{2+} > Be^{2+} > Mg^{2+}}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of \\(\\Delta G_f^0\\) for gaseous mercury at 25\\(^\\circ\\)C is 31.85 kJ mol<sup>−1</sup>. The vapour pressure of mercury at 25\\(^\\circ\\)C is (given, \\(K_p\\) is the equilibrium constant in terms of partial pressure)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(31.85\\ K_p\\) atm."
+    ],
+    [
+     "B",
+     "\\(\\exp\\!\\left(\\dfrac{-31.85}{RT}\\right)\\) atm."
+    ],
+    [
+     "C",
+     "\\(\\exp\\!\\left(\\dfrac{31.85}{RT}\\right)\\) atm."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{K_p}{31.85}\\) atm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Select the option showing the structure of methyl 3-hydroxypent-2-enoate and whether it is the major or minor form.</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_6_optA.png\" alt=\"CH3CH2-C(OH)=CH-COOCH3\">, Major"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_6_optB.png\" alt=\"CH3-CH=C(OH)-CH2-COOCH3\">, Minor"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_6_optC.png\" alt=\"CH3CH2-C(OH)=CH-COOCH3\">, Minor"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_6_optD.png\" alt=\"CH3-CH=C(OH)-CH2-COOCH3\">, Major"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>\\(^{41}\\)Ar is a radioisotope used to measure the flow of gases from smoke chimneys. A sample of \\(^{41}\\)Ar decays initially at a rate of 32500 disintegrations/minute. The decay falls to 24500 disintegrations/minute after 75 min. The half-life of the isotope (in minute) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\left(\\dfrac{75}{\\ln 75}\\right)\\times\\ln 2\\)"
+    ],
+    [
+     "B",
+     "\\(\\left(\\dfrac{75}{\\ln 0.75}\\right)\\times\\ln 2\\)"
+    ],
+    [
+     "C",
+     "\\(\\left(\\dfrac{-0.75}{\\ln 0.75}\\right)\\times\\ln 2\\)"
+    ],
+    [
+     "D",
+     "\\(\\left(\\dfrac{-75}{\\ln 0.75}\\right)\\times\\ln 2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>According to the VSEPR theory, the shape of \\(\\mathrm{H_3O^+}\\) ion is</p>",
+   "opts": [
+    [
+     "A",
+     "trigonal pyramidal."
+    ],
+    [
+     "B",
+     "trigonal planar."
+    ],
+    [
+     "C",
+     "T shaped."
+    ],
+    [
+     "D",
+     "tetrahedral."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In organic reaction mechanism, curved arrows are used to indicate the movement of electrons. The product formed through the movement of electrons as indicated by the curved arrows in the following reaction is</p><img src=\"img/3_9_fig.png\" alt=\"Allyl vinyl ether type substrate with curved arrows showing a [3,3] rearrangement, followed by a reaction arrow\">",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_9_optA.png\" alt=\"Option A skeletal structure: ketone with methyl groups and terminal vinyl group\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_9_optB.png\" alt=\"Option B skeletal structure: conjugated enone with isopropyl group\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_9_optC.png\" alt=\"Option C skeletal structure: conjugated enone with two ethyl groups on the beta carbon\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_9_optD.png\" alt=\"Option D skeletal structure: ketone with alpha methyl and a trisubstituted alkene\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Phenol is reacted with conc. \\(\\mathrm{H_2SO_4}\\) followed by conc. \\(\\mathrm{HNO_3}\\). The major product is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_10_optA.png\" alt=\"Phenol with SO3H at positions 2 and 6 and NO2 at position 4\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_10_optB.png\" alt=\"Phenol with NO2 at position 2 and SO3H at positions 4 and 6\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_10_optC.png\" alt=\"Phenol with NO2 at positions 2, 4 and 6\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_10_optD.png\" alt=\"Phenol with NO2 at positions 2 and 6 and SO3H at position 4\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Assume that Pauli’s exclusion principle can permit three electrons per orbital rather than two. The correct statement(s) is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "9 electrons are needed in the outermost shell for a noble gas configuration."
+    ],
+    [
+     "B",
+     "3 electrons would be shared in a covalent bond."
+    ],
+    [
+     "C",
+     "The electron dot structure of an element X with \\(Z=12\\) is \\(\\vdots\\overset{\\cdots}{\\mathbf{X}}\\vdots\\)"
+    ],
+    [
+     "D",
+     "Assuming MO diagram of \\(\\mathrm{N_2}\\) is valid for \\(\\mathrm{X_2}\\) (\\(Z=12\\)), the bond order of \\(\\mathrm{X_2}\\) is 2."
+    ]
+   ],
+   "flags": [
+    "Key revised: the official key sheet highlights Set A Q3.11 = BD in yellow; the booklet PDF prints options (B) and (C) in bold (earlier answer BC). Official revised key BD used.",
+    "Option C electron-dot drawing (X with three dots above and three dots on each side, nine dots) reconstructed in LaTeX as \\vdots\\overset{\\cdots}{X}\\vdots."
+   ]
+  },
+  {
+   "num": "3.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Aromatic compounds can be halogenated using molecular halogen in the presence of an acid. Benzene when treated with molecular bromine in the presence of ferric chloride gives bromobenzene. Naphthalene undergoes bromination with bromine in acetic acid. The kinetics of this reaction is interesting. The kinetic expression involves a term that is second order in bromine for the reaction in glacial acetic acid, and first order in bromine for the reaction in 50% aqueous acetic acid.</p><p style=\"text-align:center\">Naphthalene: <img src=\"img/3_12_fig.png\" alt=\"Naphthalene with ring positions numbered 1 to 8\"></p><p>Aluminium chloride is much more active Lewis acid than ferric chloride and the halogenations can be carried out using AlCl<sub>3</sub>. The bond energies of Al-Cl and Al-Br are 502 kJ mol<sup>−1</sup> and 430 kJ mol<sup>−1</sup>, respectively. The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The reaction of benzene with bromine in the presence of AlCl<sub>3</sub> gives a substantial amount of chlorobenzene."
+    ],
+    [
+     "B",
+     "The reaction of naphthalene with bromine in the presence of glacial acetic acid involves reaction of two molecules of bromine with one molecule of naphthalene, and no involvement of acetic acid, in the rate determining step."
+    ],
+    [
+     "C",
+     "The reaction of naphthalene with bromine in 50% aqueous acetic acid involves bromine and acetic acid in the rate determining step."
+    ],
+    [
+     "D",
+     "When 1-methylnaphthalene is reacted with bromine in the presence of a Lewis acid 4-bromo-1-methylnaphthalene is formed as the major product."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Magnetite is an iron oxide ore, which reacts with carbon monoxide to give iron metal and carbon dioxide. When a sample of magnetite is allowed to react with sufficient carbon monoxide, 0.896 L carbon dioxide was produced at NTP. The percentage of iron in magnetite can also be determined by dissolving the ore in acid, then reducing the iron to Fe<sup>2+</sup> completely and finally titrating it with aqueous acidic KMnO<sub>4</sub>. The atomic weights of Fe, C and O are 58.8, 12.0 and 16.0 a.m.u., respectively. The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The mass of iron formed is 1.76 g."
+    ],
+    [
+     "B",
+     "The number of electrons involved in the redox reaction during titration is 5."
+    ],
+    [
+     "C",
+     "The paramagnetism of the solution decreases during the reaction of Fe<sup>2+</sup> with KMnO<sub>4</sub>."
+    ],
+    [
+     "D",
+     "During the titration, manganese containing species changes its geometry from square planar to tetrahedral."
+    ]
+   ],
+   "flags": [
+    "Atomic weight of Fe is printed as 58.8 (real value 55.8); kept as printed. Option A (1.76 g) is consistent with the printed 58.8 (0.03 mol × 58.8)."
+   ]
+  },
+  {
+   "num": "3.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the following figure, Gibb’s energy (\\(\\Delta G^0\\)) is plotted against \\(T\\) for the formation of some oxides.</p><img src=\"img/3_14_fig.png\" alt=\"Ellingham-type plot of Delta G0 (kcal/mol, 0 to -1200) against T (K, 0 to 2000) for 2C + O2 to 2CO, 2Fe + O2 to 2FeO, (4/3)Al + O2 to (2/3)Al2O3 and 2Mg + O2 to 2MgO\"><p>The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The large negative slope of the line representing oxidation of carbon is due to substantial increase in entropy with temperature."
+    ],
+    [
+     "B",
+     "The reaction \\(\\mathrm{2Al + 3MgO \\rightarrow Al_2O_3 + 3Mg}\\) is feasible at 1200\\(^\\circ\\)C."
+    ],
+    [
+     "C",
+     "At 200\\(^\\circ\\)C the reducing properties of the metals follow the order Mg &gt; Al &gt; Fe."
+    ],
+    [
+     "D",
+     "At 800\\(^\\circ\\)C, the equilibrium constant for the oxidation of magnesium is the highest among the four reactions."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The set \\(\\left\\{\\displaystyle\\sum_{n=1}^{\\infty}\\frac{a_n}{10^n} : a_1=5,\\,a_2=3,\\ \\text{and } a_n\\in\\{0,1,\\ldots,9\\} \\text{ for all } n\\ge 3\\right\\}\\) coincides with the set</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\{x : 0.53\\le x \\lt 0.6\\}\\)"
+    ],
+    [
+     "B",
+     "\\(\\{x : 0.53\\le x\\le 0.6\\}\\)"
+    ],
+    [
+     "C",
+     "\\(\\{x : 0.53\\le x \\lt 0.54\\}\\)"
+    ],
+    [
+     "D",
+     "\\(\\{x : 0.53\\le x\\le 0.54\\}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(C_1=\\{(x,y):|x|+|y|\\le 1\\}\\), \\(C_2=\\{(x,y):x^2+y^2\\le 1\\}\\) and \\(C_3=\\{(x,y):\\max\\{|x|,|y|\\}\\le 1\\}\\) be three regions in \\(xy\\)-plane. If \\(A(C_j)\\) denotes the area of region \\(C_j\\), \\(j=1,2,3\\), then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(A(C_3)>A(C_2)>A(C_1)\\)"
+    ],
+    [
+     "B",
+     "\\(A(C_3)>A(C_1)>A(C_2)\\)"
+    ],
+    [
+     "C",
+     "\\(A(C_2)>A(C_3)>A(C_1)\\)"
+    ],
+    [
+     "D",
+     "\\(A(C_2)>A(C_1)>A(C_3)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The major axis of the ellipse \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\) is equal to the latus rectum of the parabola \\(y^2=4bx\\). The eccentricity of the ellipse is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{3}{4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{\\sqrt3}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{\\sqrt2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let</p>\\[I=\\int_0^{\\pi/2}\\Big(\\cos^2(\\cos x)+\\sin^2(\\sin x)\\Big)\\mathrm{d}x,\\quad J=\\int_0^{\\pi/2}\\Big(\\cos^2(\\sin x)+\\sin^2(\\cos x)\\Big)\\mathrm{d}x\\,.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(I \\lt J\\)"
+    ],
+    [
+     "B",
+     "\\(I=J\\)"
+    ],
+    [
+     "C",
+     "\\(J \\lt I \\lt 2J\\)"
+    ],
+    [
+     "D",
+     "\\(2J \\lt I\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(X=\\{z:|z|+|z-1|=1\\}\\) be a subset of complex numbers. Then, in the complex plane \\(X\\) represents</p>",
+   "opts": [
+    [
+     "A",
+     "the triangle with vertices \\(z_1=0, z_2=1\\) and \\(z_3=1+i\\)"
+    ],
+    [
+     "B",
+     "the circle passing through \\(z_1=0\\) and \\(z_2=1\\) with center \\(z=\\frac{1}{2}+\\frac{i}{2}\\)"
+    ],
+    [
+     "C",
+     "the line segment joining \\(z_1=0\\) and \\(z_2=1\\)"
+    ],
+    [
+     "D",
+     "the square with vertices \\(z_1=0, z_2=1, z_3=1+i\\) and \\(z_4=i\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In triangle \\(ABC\\), let \\(BC=a\\), \\(CA=b\\) and \\(AB=c\\). Let \\(h_a\\) be the length of the altitude drawn from \\(A\\) on to \\(BC\\). Define \\(h_b\\) and \\(h_c\\) similarly. If \\(h_a+h_b\\), \\(h_b+h_c\\) and \\(h_c+h_a\\) are in arithmetic progression then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(c\\), \\(a\\), \\(b\\) are in arithmetic progression."
+    ],
+    [
+     "B",
+     "\\(a\\), \\(b\\), \\(c\\) are in arithmetic progression."
+    ],
+    [
+     "C",
+     "\\(a\\), \\(b\\), \\(c\\) are in harmonic progression."
+    ],
+    [
+     "D",
+     "\\(c\\), \\(a\\), \\(b\\) are in harmonic progression."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For any real number \\(x\\), \\([x]\\) denotes the largest integer less than or equal to \\(x\\) and \\(\\{x\\}=x-[x]\\). The number of real solutions of \\(7[x]+23\\{x\\}=191\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "0"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "3"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(L\\) be the point \\((t,t)\\) in \\(xy\\)-plane and \\(M\\) be a point on the \\(y\\)-axis such that \\(LM\\) has slope \\(t\\). Then the locus of the midpoint of \\(LM\\) as \\(t\\) varies over all real numbers is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(y=2x^2-2x\\)"
+    ],
+    [
+     "B",
+     "\\(y=-2x^2\\)"
+    ],
+    [
+     "C",
+     "\\(y=-2x^2+2x\\)"
+    ],
+    [
+     "D",
+     "\\(y=2x^2+2x\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A vertical lamp post is located at one corner of a level ground. The ground is in the shape of a regular hexagon. A man walks from the foot of the post to the next three corners of the ground in clockwise direction and notices that the angles of elevation of the top of the post from each of these corners are \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\) respectively, where \\(\\alpha>\\beta>\\gamma\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\cot^2\\gamma=\\cot^2\\beta+\\cot^2\\alpha\\)"
+    ],
+    [
+     "B",
+     "\\(\\cot\\gamma=\\cot\\alpha+\\cot\\beta\\)"
+    ],
+    [
+     "C",
+     "\\(\\cot\\alpha\\cot\\gamma>\\cot^2\\beta\\)"
+    ],
+    [
+     "D",
+     "\\(\\cot^2\\alpha+\\cot^2\\beta+\\cot^2\\gamma=\\cot\\alpha\\cot\\beta+\\cot\\beta\\cot\\gamma+\\cot\\gamma\\cot\\alpha\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose \\(\\vec a\\), \\(\\vec b\\) and \\(\\vec c\\) be three vectors of length \\(1, \\frac12\\) and \\(1\\) respectively such that</p>\\[\\vec a\\times(\\vec a\\times\\vec c)+\\vec b=\\vec 0\\]<p>The acute angle between \\(\\vec a\\) and \\(\\vec c\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(15^\\circ\\)"
+    ],
+    [
+     "B",
+     "\\(30^\\circ\\)"
+    ],
+    [
+     "C",
+     "\\(45^\\circ\\)"
+    ],
+    [
+     "D",
+     "\\(60^\\circ\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following functions defined on the set of real numbers is/are periodic ?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1-e^{|\\sin x|}\\)"
+    ],
+    [
+     "B",
+     "\\(e-e^{\\sin^2 x}\\)"
+    ],
+    [
+     "C",
+     "\\(\\cos x-\\log(2+\\sin x)\\)"
+    ],
+    [
+     "D",
+     "\\(5-x|\\sin^3 x|\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a function \\(f(x)=x^{\\frac{1}{x}}\\) defined over positive real numbers. Which of the following statements is/are true?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)\\) has a maximum at \\(\\frac{1}{e}\\)"
+    ],
+    [
+     "B",
+     "The maximum among \\(f(1), f(2), f(3), f(4)\\), and \\(f(5)\\) is \\(f(3)\\)"
+    ],
+    [
+     "C",
+     "The minimum among \\(f(1), f(e), f(e^2), f(e^3)\\), and \\(f(e^4)\\) is less than 1"
+    ],
+    [
+     "D",
+     "\\(e^\\pi>\\pi^e\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f(x)=\\sin x\\,e^{\\cos x}\\) and \\(g(x)=\\cos x\\,e^{\\sin x}\\) be two functions. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)\\) is increasing and \\(g(x)\\) is decreasing on \\((0,\\pi/2)\\)"
+    ],
+    [
+     "B",
+     "\\(f(x)\\) and \\(g(x)\\) attain their maximum at the same point in \\((0,\\pi/2)\\)"
+    ],
+    [
+     "C",
+     "\\(f(x)\\) and \\(g(x)\\) have the same maximum on \\((0,\\pi/2)\\)"
+    ],
+    [
+     "D",
+     "\\(\\int_0^{\\pi/2}f(x)dx=\\int_0^{\\pi/2}g(x)dx\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Each of the three children in a family is equally likely to be a boy or a girl independent of the others. Define the events</p><p>\\(E\\) : <i>“all the children in the family are of the same sex”</i><br>\\(F\\) : <i>“there is at most one boy in the family”</i><br>\\(G\\) : <i>“the family includes a boy and a girl”</i></p><p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(E\\) is independent of \\(F\\)"
+    ],
+    [
+     "B",
+     "\\(E\\) is independent of \\(G\\)"
+    ],
+    [
+     "C",
+     "\\(F\\) is independent of \\(G\\)"
+    ],
+    [
+     "D",
+     "\\(E, F, G\\) are independent"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A positive point charge \\(q\\) is placed near a three dimensional isolated, neutral solid conductor with a cavity as shown. The possible electric lines of force are best depicted in:</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/5_1_optA.png\" alt=\"+q near a conductor with cavity: field lines from +q end on the near surface and leave from the far surface; no lines inside the conductor or cavity\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/5_1_optB.png\" alt=\"+q near a conductor with cavity: lines end on near surface, leave the far surface, and field lines are drawn inside the cavity\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/5_1_optC.png\" alt=\"+q near a conductor with cavity: field lines pass straight through the conductor and the cavity\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/5_1_optD.png\" alt=\"+q near a conductor with cavity: field lines from +q end on the near surface; no lines leave the far surface\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider two identical masses \\(m\\) attached to 3 identical springs as shown in the figure. They can be set in motion in two different ways as follows:<br>(I) \\(x_1(t)=x_0\\cos\\omega t\\) and \\(x_2(t)=x_0\\cos\\omega t\\)<br>(II) \\(x_1(t)=x_0\\cos\\omega t\\) and \\(x_2(t)=-x_0\\cos\\omega t\\)<br>Here \\(x_1(t)\\) and \\(x_2(t)\\) denote the displacements from the unstretched positions. Then the potential energy stored in the system is</p><img src=\"img/5_2_fig.png\" alt=\"Wall, spring k, mass m (displacement x1), spring k, mass m (displacement x2), spring k, wall\">",
+   "opts": [
+    [
+     "A",
+     "larger for I than II at \\(t=0\\)"
+    ],
+    [
+     "B",
+     "larger for I than II at \\(t=\\pi/\\omega\\)"
+    ],
+    [
+     "C",
+     "equal for I and II at \\(t=0\\)"
+    ],
+    [
+     "D",
+     "smaller for I than II at \\(t=2\\pi/\\omega\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a Young’s double slit experiment 10 fringes are observed in a given segment of the screen when light of wavelength 500.0 nm is used. When the experiment is performed in a medium of refractive index 1.2, the number of fringes observed in the same segment remains 10. The wavelength of light used in this case is</p>",
+   "opts": [
+    [
+     "A",
+     "400.0 nm"
+    ],
+    [
+     "B",
+     "417.7 nm"
+    ],
+    [
+     "C",
+     "500.0 nm"
+    ],
+    [
+     "D",
+     "600.0 nm"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A body of mass \\(m\\) with specific heat \\(C\\) at temperature \\(T_h\\) is brought into thermal equilibrium by contact with an identical body which was initially at a lower temperature \\(T_l\\). No heat is lost to the surroundings and the temperatures are in kelvin. The change in entropy of the system is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(mC\\,\\ln\\dfrac{(T_h+T_l)^2}{4T_lT_h}\\)"
+    ],
+    [
+     "B",
+     "\\(mC\\,\\ln\\dfrac{(T_h-T_l)^2}{4T_lT_h}\\)"
+    ],
+    [
+     "C",
+     "\\(mC\\,\\ln\\dfrac{T_h}{T_l}\\)"
+    ],
+    [
+     "D",
+     "\\(0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure below depicts a circular loop of radius \\(R\\) carrying a fixed current \\(I\\). The upper half of the loop is placed in a uniform magnetic field of magnitude \\(B\\), perpendicular to the plane of the paper, as shown. The magnitude of the force on the loop is (neglect gravity)</p><img src=\"img/5_5_fig.png\" alt=\"Circular loop of radius R carrying current I; the region above the horizontal dashed line through its centre has uniform field B perpendicular to the page\">",
+   "opts": [
+    [
+     "A",
+     "\\(BIR\\)"
+    ],
+    [
+     "B",
+     "\\(2\\,BIR\\)"
+    ],
+    [
+     "C",
+     "\\(\\pi BIR\\)"
+    ],
+    [
+     "D",
+     "\\(2\\pi BIR\\)"
+    ]
+   ],
+   "flags": [
+    "Figure partly reconstructed: the field marks in the PDF use a non-embedded ZapfDingbats cross glyph (text layer: 40 ✕ characters, 10 columns x 4 rows) that renders as empty boxes. The crop was made from the page render with the boxes removed and an x mark drawn at each glyph position from the PDF coordinates; the upper half of the circle was redrawn from a circle fitted to the rest of the loop."
+   ]
+  },
+  {
+   "num": "5.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The dimensions of charge \\(q\\) can be written in terms of length \\(L\\), energy \\(E\\), temperature \\(K\\), and permittivity of free space \\(\\epsilon_0\\) as \\(q=[L^\\alpha E^\\beta K^\\gamma \\epsilon_0^\\delta]\\). Here</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha=1,\\ \\beta=-2,\\ \\gamma=0\\) and \\(\\delta=1\\)"
+    ],
+    [
+     "B",
+     "\\(\\alpha=1/2,\\ \\beta=1/2,\\ \\gamma=1\\) and \\(\\delta=-1/2\\)"
+    ],
+    [
+     "C",
+     "\\(\\alpha=1/2,\\ \\beta=1/2,\\ \\gamma=0\\) and \\(\\delta=1/2\\)"
+    ],
+    [
+     "D",
+     "\\(\\alpha=1/2,\\ \\beta=-1/2,\\ \\gamma=0\\) and \\(\\delta=1/2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A girl of mass 50 kg jumps from the shore onto a stationary boat of equal mass floating on a still pond. She jumps back to the shore almost immediately. Her speed in both cases is 2 m/s with respect to the shore. Consider her entire motion to be horizontal and in one dimension. Ignore friction and drag forces. The speed of the boat with respect to the shore after she jumps back is</p>",
+   "opts": [
+    [
+     "A",
+     "1 m/s"
+    ],
+    [
+     "B",
+     "2 m/s"
+    ],
+    [
+     "C",
+     "3 m/s"
+    ],
+    [
+     "D",
+     "4 m/s"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The surface of a liquid is just able to support the weight of a six-legged insect. The leg ends can be assumed to be spheres each of radius \\(3.2\\times10^{-5}\\) m and the weight of the insect is distributed equally over the six legs. The coefficient of surface tension in this case is 0.1 N/m and the angle of the footfall with respect to the vertical is \\(\\theta=\\pi/3\\) radians (see figure). The mass of the insect is close to</p><img src=\"img/5_8_fig.png\" alt=\"Spherical leg end depressing the liquid surface; surface tension acts along the surface at angle theta to the vertical\">",
+   "opts": [
+    [
+     "A",
+     "\\(5\\times10^{-5}\\) kg"
+    ],
+    [
+     "B",
+     "\\(5\\times10^{-6}\\) kg"
+    ],
+    [
+     "C",
+     "\\(1\\times10^{-6}\\) kg"
+    ],
+    [
+     "D",
+     "\\(1\\times10^{-7}\\) kg"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A free particle with initial kinetic energy 9 eV and de Broglie wavelength 1 nm enters a region of constant potential energy \\(V_0\\) such that the new de Broglie wavelength is now 1.5 nm. Then \\(V_0\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "5 eV"
+    ],
+    [
+     "B",
+     "6 eV"
+    ],
+    [
+     "C",
+     "13.5 eV"
+    ],
+    [
+     "D",
+     "15 eV"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure represents the circular cross section of a transparent solid cylinder of radius \\(R\\) and refractive index \\(\\sqrt3\\) placed in air. A ray of light enters the cylinder parallel to the diameter FE and displaced from it by a distance \\(d\\) as shown. It emerges from the cylinder at the the point E. Then \\(d\\) is</p><img src=\"img/5_10_fig.png\" alt=\"Circle with vertical diameter FE; a ray parallel to FE at distance d enters the circle, refracts and reaches E\">",
+   "opts": [
+    [
+     "A",
+     "\\(R/2\\)"
+    ],
+    [
+     "B",
+     "\\(R/\\sqrt3\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt3R/2\\)"
+    ],
+    [
+     "D",
+     "\\(R\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle of mass \\(m\\) is moving on a straight path (PAN) with constant speed as shown on the right. Let \\(\\omega\\) and \\(\\alpha\\) denote the magnitude of the angular velocity and angular acceleration of the particle with respect to the point \\(O\\) which is not on the path. Then</p><img src=\"img/5_11_fig.png\" alt=\"Particle m moving right along line P-A-N; point O lies below P, with OP perpendicular to the path\">",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha=0\\) and torque on the particle is zero."
+    ],
+    [
+     "B",
+     "\\(\\alpha\\ne 0\\) but torque on the particle is zero."
+    ],
+    [
+     "C",
+     "\\(\\alpha\\) behaves non-monotonically as the particle moves from \\(P\\) to \\(N\\)."
+    ],
+    [
+     "D",
+     "\\(\\omega\\) behaves monotonically as the particle moves from \\(P\\) to \\(N\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure on the right represents an idealized sinusoidal current flow between a cloud at a height of 1 km and the earth during lightning discharge. Here \\(I_0=157\\) kA, \\(T=0.2\\) ms and the breakdown electric field of air is 300 kV/m. Then</p><img src=\"img/5_12_fig.png\" alt=\"Current I versus time t: a half sine pulse from O to T with peak I0\">",
+   "opts": [
+    [
+     "A",
+     "the total charge released by the lightning is 20 C."
+    ],
+    [
+     "B",
+     "the electrostatic energy of the cloud - earth system is 10 kJ."
+    ],
+    [
+     "C",
+     "the average current is 100 kA."
+    ],
+    [
+     "D",
+     "The capacitance of the cloud - earth system is \\(6.67\\times10^{-5}\\) F."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the sequential radioactive decay process: \\(A\\xrightarrow{K_1}B\\xrightarrow{K_2}C\\), with decay constants, \\(K_1\\) and \\(K_2\\) such that \\(2K_1=K_2\\). At time \\(t=0\\) the number \\(N_A(t)\\) of the species \\(A\\) is \\(N_0\\) and the numbers \\(N_B(t)\\) and \\(N_C(t)\\) of species \\(B\\) and \\(C\\) respectively, are zero. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the sum \\(N_A(t)+N_B(t)+N_c(t)\\) is a constant at any given time \\(t\\)."
+    ],
+    [
+     "B",
+     "\\(N_B(t)\\) exhibits a maximum."
+    ],
+    [
+     "C",
+     "\\(N_c(t)\\) approaches \\(N_0\\) as \\(t\\longrightarrow\\infty\\)."
+    ],
+    [
+     "D",
+     "for \\(t\\) smaller than the half life of species \\(A\\), \\(N_B(t)\\) is greater than \\(N_A(t)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, NEST 2014 Keys (Revised, as on 14.06.2014), Question Set - A table, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The three processes in a thermodynamic cycle shown in the figure are: Process \\(1\\rightarrow2\\) is isothermal; Process \\(2\\rightarrow3\\) is isochoric (volume remains constant); Process \\(3\\rightarrow1\\) is adiabatic. The total work done by the ideal gas in this cycle is 10 J. The internal energy decreases by 20 J in the isochoric process. The work done by the gas in the adiabatic process is \\(-20\\) J. Then</p><img src=\"img/5_14_fig.png\" alt=\"P-V diagram: isothermal curve from 1 to 2, vertical isochoric drop from 2 to 3, adiabatic curve from 3 back to 1\">",
+   "opts": [
+    [
+     "A",
+     "the net change in the internal energy in the cycle is 0 J."
+    ],
+    [
+     "B",
+     "the work done by the gas in the isochoric process is 0 J."
+    ],
+    [
+     "C",
+     "The change in the internal energy in the adiabatic process is 30 J."
+    ],
+    [
+     "D",
+     "the heat added to the system in the isothermal process is 30 J."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

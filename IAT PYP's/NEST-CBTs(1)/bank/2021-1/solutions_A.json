@@ -1,0 +1,258 @@
+{
+ "paper": "2021-1",
+ "part": "A",
+ "solutions": {
+  "B.1": {
+   "html": "<p><b>Idea:</b> exons code for the protein, so selection keeps them from changing much; introns are mostly not under such constraint and pile up neutral mutations over time.</p>\n<p>When two species come from a common ancestor (<i>divergent</i> evolution), their genes start out identical. As time passes, introns drift apart quickly, while exons stay similar because changes that damage the protein are removed by selection. So \"similar exons, not necessarily similar introns\" is exactly what shared ancestry followed by divergence looks like. (A) is correct.</p>\n<ul>\n<li>(B) If the proteins are similar but the coding RNA/DNA shows no similarity, the two genes did not descend from one ancestral sequence. That points to <i>convergent</i> evolution, not divergence.</li>\n<li>(C) Similar introns can only come from a shared ancestral sequence, because introns are not shaped by selection for function. Convergence works through function, so it could never make introns similar.</li>\n<li>(D) Conservation of only the active-site residues in otherwise unrelated proteins is the textbook case of convergence. Example: the Ser-His-Asp catalytic triad of chymotrypsin and subtilisin. So \"cannot be due to convergent evolution\" is false.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.2": {
+   "html": "<p><b>Key facts:</b> the deletion is in the mitochondrial DNA of mature sperm only. Sperm use mitochondrial ATP to power the flagellum. Without transporter <b>X</b> they make too little ATP, cannot swim to and penetrate the egg, and so Mr. <b>P</b> is infertile. The sperm nucleus (the paternal genome) is normal.</p>\n<p>In <b>ICSI</b> (intracytoplasmic sperm injection), one sperm is injected straight into the egg, so motility is not needed. The zygote is then placed in the fallopian tube (<b>ZIFT</b>). This bypasses exactly the defect and lets him father a child. (B) is correct.</p>\n<ul>\n<li>(A) Mitochondria are inherited from the mother. Paternal sperm mitochondria are degraded in the zygote, so the progeny will not inherit the defective mitochondria.</li>\n<li>(C) The DNA segment is deleted, so protein <b>X</b> is never made. There is nothing for a stabilizing compound to act on.</li>\n<li>(D) The defect is in mitochondrial DNA, and only in sperm. It is not on the X chromosome, so this is not an X-linked disorder.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.3": {
+   "html": "<p><b>Idea: recessive epistasis.</b> Gene <b>II</b> controls whether any pigment is deposited. A <b>qq</b> dog is albino whatever its gene <b>I</b> alleles are, so <b>qq</b> masks gene <b>I</b>.</p>\n<p>For the cross \\(PpQq \\times PpQq\\), the two unlinked genes assort independently and give the 16 classes of a dihybrid cross:</p>\n<table><tr><th>Genotype class</th><th>Fraction</th><th>Phenotype</th></tr>\n<tr><td>P_Q_</td><td>9/16</td><td>black (black pigment deposited)</td></tr>\n<tr><td>ppQ_</td><td>3/16</td><td>brown (brown pigment deposited)</td></tr>\n<tr><td>P_qq</td><td>3/16</td><td>albino</td></tr>\n<tr><td>ppqq</td><td>1/16</td><td>albino</td></tr></table>\n<p>This gives black : brown : albino = 9 : 3 : (3 + 1) = 9 : 3 : 4. The 12:3:1 ratio (A) belongs to dominant epistasis, 9:7 (C) to duplicate recessive epistasis, and 12:4 (D) does not fit this pathway.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.4": {
+   "html": "<p><b>How stomata open:</b> guard cells take up K<sup>+</sup> ions (along with Cl<sup>&minus;</sup> and malate). This drives down their water potential, so water flows in by osmosis. The guard cells become turgid and bow apart, and the pore opens. When K<sup>+</sup> leaves, water follows it out and the stoma closes.</p>\n<p>A chemical that holds stomata open must therefore keep K<sup>+</sup> moving into the guard cells. A real example is fusicoccin, a fungal toxin. It permanently activates the plasma-membrane H<sup>+</sup>-ATPase of guard cells, which drives K<sup>+</sup> uptake and locks the stomata open. (D) is correct.</p>\n<ul>\n<li>(B) and (C): exporting K<sup>+</sup> or water makes guard cells flaccid, which closes the stomata.</li>\n<li>(A): K<sup>+</sup>, not Na<sup>+</sup>, is the main osmoticum guard cells use, so (D) is the most likely mechanism.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.5": {
+   "html": "<p><b>Count the membranes around each compartment:</b></p>\n<ul>\n<li><b>X, mitochondrial matrix:</b> the mitochondrion has an outer and an inner membrane. A matrix protein passes through both, via the TOM and then the TIM translocases. That is 2 bilayers.</li>\n<li><b>Y, ER lumen:</b> the ER is bounded by a single membrane. The protein enters through the Sec61 translocon, crossing 1 bilayer.</li>\n<li><b>Z, nucleoplasm:</b> the nuclear envelope is a double membrane (outer and inner nuclear membranes). The protein enters through nuclear pores, which span both membranes, so it passes the 2-membrane barrier.</li>\n</ul>\n<p>So X and Z cross the double-membrane boundary of their organelle, while Y crosses a single bilayer. That is option (A). Options (B), (C) and (D) all wrongly say that the ER protein crosses two bilayers.</p>\n<p><b>Caveat:</b> strictly speaking, nuclear import goes through the aqueous channel of the nuclear pore complex, and the protein never passes through lipid. The question counts the double nuclear envelope as two bilayers. Even on the strict reading (Z crosses 0), no other option fits, so (A) is the only defensible choice.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.6": {
+   "html": "<p><b>Background:</b> C4 plants concentrate CO<sub>2</sub> around Rubisco, which suppresses photorespiration. Their advantage over C3 plants is greatest at high light, high temperature and low CO<sub>2</sub>.</p>\n<ul>\n<li><b>i, true.</b> At high CO<sub>2</sub>, photorespiration in C3 plants is suppressed, so the C4 advantage largely disappears. With saturating light, the rates of the two types become similar.</li>\n<li><b>ii, true.</b> C4 plants keep responding to light up to full sunlight and do not saturate. At only 10% of full sunlight they are certainly far from saturation.</li>\n<li><b>iii, true.</b> C4 photosynthesis is already close to CO<sub>2</sub>-saturated at ambient levels. C3 plants respond strongly to extra CO<sub>2</sub>, so at about 700 ppm their net photosynthesis can exceed that of C4 plants.</li>\n<li><b>iv, false.</b> Shade plants saturate at low light with a low maximum rate. Their net CO<sub>2</sub> uptake is far below that of a light-saturated C4 plant.</li>\n</ul>\n<p>So statements i, ii and iii are correct.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.7": {
+   "html": "<p><b>Method:</b> scan the given strand for each recognition sequence. Both sites are palindromic, so scanning one strand finds every site. For a <i>linear</i> DNA, \\(k\\) cuts give \\(k+1\\) fragments.</p>\n<p>Sequence (53 bp): 5&prime;TGGAGAG<b>ACCGGT</b>AGCAGAG<b>AGCTC</b>CATTCCGGGCGC<b>GCCGGC</b>ACCCTTAGGA3&prime;</p>\n<ul>\n<li><b><i>Cfr</i>10I (RCCGGY):</b>\n<ul><li>ACCGGT at positions 8&ndash;13 (R = A, Y = T).</li>\n<li>GCCGGC at positions 38&ndash;43 (R = G, Y = C).</li>\n<li>TCCGGG at 30&ndash;35 is not a site, because T is not R and G is not Y.</li></ul>\nThat makes 2 sites, so <i>Cfr</i>10I alone gives 3 fragments.</li>\n<li><b><i>Ban</i>II (GRGCYC):</b> GAGCTC at positions 20&ndash;25 (R = A, Y = T). That is 1 site, so <i>Ban</i>II alone gives 2 fragments.</li>\n</ul>\n<p><b>Both enzymes together:</b> 2 + 1 = 3 cuts, giving 4 fragments. (B) is correct.</p>\n<p>(A) misses one site. (C) is wrong because one cut in a linear molecule gives two fragments, not one. (D) is wrong because <i>Cfr</i>10I gives three fragments, not two.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.8": {
+   "html": "<p><b>Match each group to its temperature range:</b></p>\n<ul>\n<li><b>Thermophiles (60&ndash;90&deg;C) &rarr; s.</b> Deep-sea hydrothermal vents are very hot habitats.</li>\n<li><b>Mesophiles (20&ndash;40&deg;C) &rarr; p.</b> Human body temperature is 37&deg;C, so most human pathogens are mesophiles.</li>\n<li><b>Psychrophiles (5&ndash;20&deg;C) &rarr; q.</b> They grow at refrigerator temperatures and spoil chilled food.</li>\n<li><b>Facultative thermophiles (40&ndash;65&deg;C) &rarr; r.</b> This is the remaining pair. Pasteurization (63&deg;C for 30 min, or 72&deg;C for 15 s) takes them to or beyond the top of their range and kills their vegetative cells.</li>\n</ul>\n<p>The pairs i&ndash;s, ii&ndash;p and iii&ndash;q are unambiguous, and only option (A) contains all three. That fixes iv&ndash;r. Note that \"cannot survive pasteurization\" is a loose description: heat-resistant spores and thermoduric bacteria can survive it. The match still follows by elimination.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.9": {
+   "html": "<p><b>What each method measures:</b></p>\n<ul>\n<li><b>Optical density (turbidity)</b> measures how much light the suspension scatters. Every intact cell scatters light, whether it is alive or dead.</li>\n<li><b>CFU counting</b> counts only cells that can divide to form a colony, so it counts only live cells.</li>\n</ul>\n<p>The stem says the death phase begins \"much before cell lysis\". Dead cells stay intact in the culture and keep scattering light. So the falling number of live cells (the red CFU curve) does not show up as a fall in OD (the blue curve stays flat). (B) is correct.</p>\n<ul>\n<li>(A) is false: live cells do scatter light.</li>\n<li>(C) is false: if only live cells counted, OD would fall during the death phase.</li>\n<li>(D) is false: dead cells cannot form colonies, so CFU measures live cells only.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.10": {
+   "html": "<p><b>Idea:</b> the symptoms are caused by tetanus toxin (tetanospasmin) that is already circulating and binding to nerves. Immediate protection needs <i>ready-made</i> antibodies that neutralize the toxin. That is <b>passive immunization</b> with tetanus antiserum (antitoxin, or tetanus immunoglobulin). (C) is correct.</p>\n<ul>\n<li>(B) Tetanus toxoid is <i>active</i> immunization. The body takes days to weeks to make its own antibodies, which is too slow once symptoms have begun.</li>\n<li>(A) An antibiotic kills the bacteria but does not neutralize toxin already released. It is given alongside the antiserum, not instead of it.</li>\n<li>(D) An inactivated-bacteria vaccine is also active and slow, and it targets the bacterium rather than the toxin.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.11": {
+   "html": "<p><b>Michaelis&ndash;Menten equation:</b> the rate of product formation at substrate concentration \\([S]\\) is</p>\n\\[ v = \\frac{V_{max}[S]}{K_m + [S]}, \\qquad [S] = 0.5\\ \\text{mM}. \\]\n<table><tr><th>Enzyme</th><th>Working</th><th>\\(v\\) (mM/s)</th></tr>\n<tr><td>E1</td><td>\\(500\\times0.5/(0.2+0.5)\\)</td><td>357</td></tr>\n<tr><td>E2</td><td>\\(100\\times0.5/(0.8+0.5)\\)</td><td>38.5</td></tr>\n<tr><td>E3</td><td>\\(500\\times0.5/(0.8+0.5)\\)</td><td>192</td></tr>\n<tr><td>E4</td><td>\\(100\\times0.5/(0.2+0.5)\\)</td><td>71.4</td></tr></table>\n<p>E1 combines the highest \\(V_{max}\\) with the lowest \\(K_m\\) (highest affinity), so it forms product fastest. (C) is correct. E3 has the same \\(V_{max}\\) but a fourfold higher \\(K_m\\), so at 0.5 mM it runs at only 38% of \\(V_{max}\\), against 71% for E1.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.12": {
+   "html": "<p><b>Reading the graph:</b></p>\n<ul>\n<li>During a breath hold, O<sub>2</sub> is used up and CO<sub>2</sub> builds up.\n<ul><li>The <b>red lines</b> start high and fall, so they show <b>pO<sub>2</sub></b> (left axis): i&ndash;x.</li>\n<li>The <b>green lines</b> start low and rise, so they show <b>pCO<sub>2</sub></b> (right axis): ii&ndash;u.</li></ul></li>\n<li>The urge to breathe is triggered mainly when pCO<sub>2</sub> reaches a threshold (the blue dashed line). Hyperventilating before the dive \"blows off\" CO<sub>2</sub>, so pCO<sub>2</sub> starts lower (and pO<sub>2</sub> slightly higher). It then takes longer to reach the threshold.\n<ul><li>The <b>dotted lines</b> start with lower pCO<sub>2</sub> and reach the threshold later, at point 2. They are the <b>hyperventilated state</b>: iii&ndash;v.</li>\n<li>The <b>solid lines</b> reach the threshold sooner, at point 1. They are <b>normal breathing</b>: iv&ndash;w.</li></ul></li>\n</ul>\n<p>This is i&ndash;x, ii&ndash;u, iii&ndash;v, iv&ndash;w. Options (B) and (C) swap the gases, and (D) swaps the breathing states.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.13": {
+   "html": "<p><b>Step 1: the mode of inheritance.</b></p>\n<ul>\n<li>III-5 and III-6 are both affected but have unaffected children (IV-3, IV-4). Two affected parents can have an unaffected child only if the trait is <b>dominant</b> and both parents are heterozygous. So the trait is not autosomal recessive (iii false).</li>\n<li>Affected male II-2 has an unaffected daughter (III-2). Under X-linked dominance, an affected father passes his X to every daughter, so all of them would be affected. So the trait is not X-linked dominant (i false).</li>\n<li>The trait therefore is <b>autosomal dominant</b> (ii true).</li>\n</ul>\n<p><b>Step 2: the genotypes.</b> Unaffected individuals are pp.</p>\n<ul>\n<li><b>I-2</b> is affected, married to pp I-1, and has unaffected children (II-3, II-5, II-6). She must carry p, so she is <b>Pp</b> only, not \"Pp or PP\" (iv false).</li>\n<li><b>II-2</b> is affected and has a pp father (I-1), so he is Pp. <b>III-5</b> is affected and has a pp mother (II-1), so she is also Pp. Their genotypes are the same (v true).</li>\n<li><b>II-7</b> is unaffected, so he is pp (vi false).</li>\n</ul>\n<p><b>Judging the options:</b></p>\n<ul>\n<li>(A) false, because iv is false.</li>\n<li>(B) false, because iii and vi are false.</li>\n<li>(C) true: ii and v are both true.</li>\n<li>(D) false, because i and vi are false.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.14": {
+   "html": "<p><b>Reading the images:</b> each green focus marks a site of DNA damage (phos-H2A.X).</p>\n<ul>\n<li>Stem cells divide slowly (long interphase) and show very few, small foci.</li>\n<li>Normal cells show more foci.</li>\n<li>Cancer cells divide fastest and show many, large foci.</li>\n</ul>\n<p>No carcinogen was added; the cells were simply grown under optimal conditions.</p>\n<ul>\n<li><b>(A) False.</b> The damage seen arose under ordinary growth conditions. Normal cellular processes, such as DNA replication (replication stress) and metabolic reactive oxygen species, clearly do cause DNA breaks.</li>\n<li><b>(B) True.</b> The number of foci rises in the order stem &lt; normal &lt; cancer, which is also the order of increasing division rate. The more often a cell copies its DNA, the more breaks it accumulates.</li>\n<li><b>(C) False.</b> The pictures show interphase nuclei stained for damage. They give no information about M-phase.</li>\n<li><b>(D) False.</b> Damage is highest in cancer cells, so it rises with their occurrence rather than falling. The relation is not inverse.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.15": {
+   "html": "<p><b>Reading the three graphs.</b> \"Regulated\" means mRNA rises only after IPTG is added (at the arrow). \"Not regulated\" (constitutive) means mRNA is made even before IPTG.</p>\n<table><tr><th>Strain</th><th>mRNA</th><th>Protein</th><th>Activity</th><th>Interpretation</th></tr>\n<tr><td>I</td><td>rises from the start</td><td>rises from the start</td><td>rises from the start</td><td>constitutive (e.g. <i>lacI</i> or operator mutant), active enzyme</td></tr>\n<tr><td>II</td><td>rises after IPTG</td><td>rises after IPTG</td><td>none</td><td>regulated; enzyme made but inactive (e.g. missense in <i>lacZ</i>)</td></tr>\n<tr><td>III</td><td>rises after IPTG</td><td>rises after IPTG</td><td>rises after IPTG</td><td>regulated, active (wild-type behaviour)</td></tr>\n<tr><td>IV</td><td>rises from the start</td><td>none</td><td>none</td><td>constitutive transcription, but no protein (e.g. nonsense or translation defect)</td></tr></table>\n<ul>\n<li><b>(A) False.</b> Strain I is unregulated, but its enzyme is clearly active.</li>\n<li><b>(B) False.</b> Strain II's enzyme is inactive, but its operon <i>is</i> regulated: mRNA appears only after IPTG.</li>\n<li><b>(C) True.</b> Strain IV makes mRNA without inducer (not regulated) but produces no protein.</li>\n<li><b>(D) True.</b> Strain III responds to IPTG at the mRNA, protein and activity levels.</li>\n</ul><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.16": {
+   "html": "<p><b>The interaction web:</b></p>\n<ul>\n<li><i>H. vastatrix</i> (rust) harms coffee.</li>\n<li><i>L. lecanii</i> eats the rust and also infects <i>C. viridis</i> (a scale insect pest).</li>\n<li>Ants protect <i>C. viridis</i> and feed on its honeydew, so <i>C. viridis</i> is dense near ant nests.</li>\n<li>A pathogen like <i>L. lecanii</i> spreads by contact, so it spreads best where its hosts are crowded (density-dependent transmission).</li>\n</ul>\n<p>So: more ants &rarr; dense scale colonies &rarr; <i>L. lecanii</i> outbreaks &rarr; more <i>L. lecanii</i> spores on the leaves &rarr; more rust consumed.</p>\n<ul>\n<li><b>(A) True.</b> The ants cost the plant something by protecting the scales. But they build up the <i>L. lecanii</i> population, which suppresses the rust (the more damaging disease) and also controls the scales. The net effect on the plantation is positive.</li>\n<li><b>(B) False.</b> Eradicating rust removes one food source of <i>L. lecanii</i>. Its population would fall, and pressure on <i>C. viridis</i> would ease. <i>C. viridis</i> would not decrease; if anything, it would increase.</li>\n<li><b>(C) True.</b> Away from ant nests, scales are scarce, so <i>L. lecanii</i> has too few hosts to spread. Infection is common only in the dense colonies next to nests.</li>\n<li><b>(D) True.</b> Ants do not touch the rust directly. Their effect runs through <i>C. viridis</i> and <i>L. lecanii</i>, so it is an indirect negative effect on <i>H. vastatrix</i>.</li>\n</ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.17": {
+   "html": "<p><b>Setting up:</b> EcoRI cuts on either side of the region. The probe-detected fragment contains the VNTR plus the 1 kbp adjacent sequence. With \\(n\\) repeats of 2.5 kbp each, the fragment length is</p>\n\\[ L = 1 + 2.5n\\ \\text{kbp} \\quad\\Rightarrow\\quad n = \\frac{L-1}{2.5}. \\]\n<p>Each person has two copies of chromosome 4, so there are one or two bands. A single band means both copies are the same size. The disease is dominant, so <b>one</b> allele with \\(1 \\le n \\le 15\\) is enough to cause it.</p>\n<table><tr><th>Individual</th><th>Bands (kbp)</th><th>Repeats \\(n\\)</th><th>Disease?</th></tr>\n<tr><td>P1</td><td>51</td><td>20, 20</td><td>No (both alleles above 15)</td></tr>\n<tr><td>P2</td><td>1</td><td>0, 0</td><td>No (no repeats)</td></tr>\n<tr><td>P3</td><td>56, 26</td><td>22, 10</td><td>Yes (allele with 10)</td></tr>\n<tr><td>P4</td><td>41, 21</td><td>16, 8</td><td>Yes (allele with 8)</td></tr></table>\n<p>For example, for P3: \\((56-1)/2.5 = 22\\) and \\((26-1)/2.5 = 10\\).</p>\n<ul>\n<li>(A) P2: false, because 0 repeats does not cause the disease.</li>\n<li>(B) P4: true.</li>\n<li>(C) P3: true.</li>\n<li>(D) P1: false, because 20 repeats is above 15.</li>\n</ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.1": {
+   "html": "<p><b>Structure:</b> peroxodisulphuric acid (Marshall's acid) is H<sub>2</sub>S<sub>2</sub>O<sub>8</sub>, HO&ndash;SO<sub>2</sub>&ndash;O&ndash;O&ndash;SO<sub>2</sub>&ndash;OH. Each S (oxidation state +6) forms:</p>\n<ul>\n<li>two S=O bonds,</li>\n<li>one S&ndash;OH bond,</li>\n<li>one S&ndash;O bond to the peroxo bridge.</li>\n</ul>\n<p>In the usual expanded-octet Lewis structure that is 4 &sigma; + 2 &pi; = 6 bonding pairs, so there are <b>12 electrons around each S</b>. (A) is correct. (Modern bonding descriptions avoid d-orbital participation, but the question uses the conventional Lewis picture.)</p>\n<ul>\n<li>(B) False. It has two ionizable &ndash;OH groups, so it is <b>dibasic</b> (salts such as K<sub>2</sub>S<sub>2</sub>O<sub>8</sub>).</li>\n<li>(C) False. It is a powerful oxidant and is itself reduced to sulphate: \\(\\ce{S2O8^2- + 2e-} \\longrightarrow \\ce{2SO4^2-}\\). Turning sulphate (S +6) into sulphite (S +4) would need a reducing agent.</li>\n<li>(D) False. SO<sub>3</sub> absorbed in H<sub>2</sub>SO<sub>4</sub> gives oleum, H<sub>2</sub>S<sub>2</sub>O<sub>7</sub> (pyrosulphuric acid). H<sub>2</sub>S<sub>2</sub>O<sub>8</sub> is made by electrolysing cold, concentrated H<sub>2</sub>SO<sub>4</sub> at high current density: \\(\\ce{2HSO4-} \\longrightarrow \\ce{H2S2O8 + 2e-}\\).</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.2": {
+   "html": "<p><b>VSEPR count.</b></p>\n<p><b>[XeF<sub>3</sub>]<sup>+</sup>:</b></p>\n<ul>\n<li>Xe has 8 valence electrons. The positive charge removes 1, leaving 7.</li>\n<li>Three Xe&ndash;F bonds use 3 of them. The remaining 4 form 2 lone pairs.</li>\n<li>Steric number = 3 + 2 = 5, so the electron geometry is trigonal bipyramidal.</li>\n<li>The two lone pairs take equatorial positions, so the three F atoms make a <b>T-shape</b> (like ClF<sub>3</sub>).</li>\n</ul>\n<p><b>[SbF<sub>6</sub>]<sup>&minus;</sup>:</b></p>\n<ul>\n<li>Sb has 5 valence electrons. The negative charge adds 1, giving 6.</li>\n<li>All 6 are used in six Sb&ndash;F bonds, leaving no lone pairs.</li>\n<li>Steric number = 6, so the shape is <b>octahedral</b>.</li>\n</ul>\n<p>(D) is correct. Options (A), (B) and (C) ignore the two lone pairs on Xe, and (C) also gets Sb wrong: six bonds cannot give a trigonal bipyramid.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.3": {
+   "html": "<p><b>Colligative properties with the van 't Hoff factor:</b> \\(\\Delta T = i\\,K\\,m\\), where \\(m\\) is the molality of HA as weighed out (the same solution in both cases).</p>\n<ul>\n<li><b>At the boiling point:</b> HA dissociates, \\(\\ce{HA} \\rightleftharpoons \\ce{H+ + A-}\\). One mole of HA gives \\((1-\\alpha) + 2\\alpha = 1+\\alpha\\) moles of particles, so \\(i_b = 1+\\alpha\\) and\n\\[ \\Delta T_b = (1+\\alpha)\\,K_b\\,m. \\]</li>\n<li><b>At the freezing point:</b> HA associates, \\(n\\,\\ce{HA} \\longrightarrow \\ce{(HA)_n}\\), so \\(i_f = 1/n\\) and\n\\[ \\Delta T_f = \\frac{K_f\\,m}{n}. \\]</li>\n</ul>\n<p><b>Divide to remove \\(m\\):</b></p>\n\\[ \\frac{\\Delta T_b}{\\Delta T_f} = \\frac{(1+\\alpha)K_b\\,n}{K_f} \\quad\\Rightarrow\\quad n = \\frac{\\Delta T_b\\,K_f}{\\Delta T_f\\,K_b\\,(1+\\alpha)}. \\]\n<p>This is option (C). Options (A) and (B) put \\((1+\\alpha)\\) in the numerator, and (D) swaps \\(K_b\\) and \\(K_f\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.4": {
+   "html": "<p><b>Which complex forms:</b> in water, Al<sup>3+</sup> is surrounded by six water molecules, giving the hexaaqua ion [Al(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>. The solution is acidified to stop it hydrolysing to [Al(H<sub>2</sub>O)<sub>5</sub>(OH)]<sup>2+</sup> and Al(OH)<sub>3</sub>.</p>\n<p><b>Hybridization:</b></p>\n<ul>\n<li>Six ligands give an octahedral complex.</li>\n<li>Al<sup>3+</sup> has the configuration [Ne], with no inner d orbitals.</li>\n<li>In valence-bond terms it uses 3s, three 3p and two 3d orbitals, which is <b>sp<sup>3</sup>d<sup>2</sup></b> (outer-orbital) hybridization. (D) is correct.</li>\n</ul>\n<ul>\n<li>(A) dsp<sup>2</sup> would need an inner (n&minus;1)d orbital and gives a square-planar complex.</li>\n<li>(B) sp<sup>3</sup>d corresponds to five-coordination.</li>\n<li>(C) sp<sup>2</sup> corresponds to three-coordinate AlCl<sub>3</sub> itself, not the aqua complex.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.5": {
+   "html": "<p><b>Relation between \\(b\\) and molecular size:</b> \\(b\\) is the excluded volume per mole, which is 4 times the actual volume of the molecules:</p>\n\\[ b = 4N_A\\cdot\\tfrac{4}{3}\\pi r^3. \\]\n<p><b>Volume of one molecule:</b></p>\n\\[ V_{\\text{molecule}} = \\frac{b}{4N_A} = \\frac{1.01\\times10^{-2}}{4\\times6.022\\times10^{23}} = 4.19\\times10^{-27}\\ \\mathrm{m^3}. \\]\n<p><b>Radius:</b></p>\n\\[ r = \\left(\\frac{3\\times4.19\\times10^{-27}}{4\\pi}\\right)^{1/3} = (1.00\\times10^{-27})^{1/3}\\ \\mathrm{m} = 1.0\\times10^{-9}\\ \\mathrm{m} = 10\\ \\mathrm{\\mathring{A}}. \\]\n<p>So (D) is correct.</p>\n<ul>\n<li>(A) False. The radius is 1 nm, not 10 nm.</li>\n<li>(B) False. A real gas can occupy <i>less</i> volume than an ideal gas when attractions dominate (\\(Z \\lt 1\\)), and more when repulsions dominate (\\(Z \\gt 1\\)). It is not \"always\" one way.</li>\n<li>(C) False. The volume of one mole of molecules is \\(N_A V_{\\text{molecule}} = b/4 = 2.5\\times10^{-3}\\ \\mathrm{m^3}\\), a quarter of \\(b\\), not 8 times it.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.6": {
+   "html": "<p><b>Idea: intramolecular Cannizzaro reaction.</b> Benzene-1,2-dicarbaldehyde (phthalaldehyde) has two CHO groups with no &alpha;-hydrogens. In concentrated NaOH, OH<sup>&minus;</sup> adds to one CHO. That carbon then transfers a hydride to the neighbouring CHO in the same molecule.</p>\n<ul>\n<li>One CHO is oxidized to COO<sup>&minus;</sup>Na<sup>+</sup>.</li>\n<li>The other CHO is reduced to CH<sub>2</sub>OH.</li>\n</ul>\n\\[ \\ce{C6H4(CHO)2} \\xrightarrow{\\text{conc. NaOH}} \\ce{C6H4(CH2OH)(COONa)} \\]\n<p>The product is sodium 2-(hydroxymethyl)benzoate. (On acidification it lactonizes to phthalide.) (A) is correct.</p>\n<ul>\n<li>(B) LiAlH<sub>4</sub> and (C) NaBH<sub>4</sub> only reduce. They convert both CHO groups to CH<sub>2</sub>OH, giving 1,2-benzenedimethanol with no carboxylate.</li>\n<li>(D) Ethoxide in ethanol is not the hydroxide medium of the Cannizzaro reaction. It cannot deliver a sodium carboxylate; at most it gives an ester-type (Tishchenko) product.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.7": {
+   "html": "<p><b>What 2-DG is:</b> 2-DG is <b>2-deoxy-D-glucose</b>, glucose in which the C-2 hydroxyl group is replaced by H.</p>\n<ul>\n<li>\"Deoxy\" means \"with an oxygen removed\".</li>\n<li>Natural glucose, the sugar cells take up and metabolize, belongs to the D-series.</li>\n</ul>\n<p>2-DG enters cells through glucose transporters and is phosphorylated, but it cannot continue through glycolysis. Virus-infected cells depend heavily on glycolysis, so 2-DG starves them of energy and blocks viral multiplication. (A) is correct.</p>\n<ul>\n<li>(B) and (D): \"dioxy\" is not a chemical term.</li>\n<li>(C) and (D): the L-sugar would not be recognized by cellular glucose transporters and enzymes.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.8": {
+   "html": "<p><b>Idea:</b> a soap anion, R&ndash;COO<sup>&minus;</sup>, is a surfactant. It has a polar, ionic head that likes water and a long non-polar hydrocarbon tail that avoids water.</p>\n<p>At low concentration, below the critical micelle concentration, the anions collect at the surface (surface adsorption, which lowers surface tension). There they orient so that:</p>\n<ul>\n<li>the COO<sup>&minus;</sup> head dips into the water,</li>\n<li>the hydrocarbon tail points out of the water into the air.</li>\n</ul>\n<p>(C) is correct. Micelles in the bulk form only above the critical micelle concentration.</p>\n<ul>\n<li>(A) False. Tails sitting in water is unfavourable (hydrophobic effect), which is why the anions move to the surface.</li>\n<li>(B) False. The ionic head is strongly hydrated and stays in the water.</li>\n<li>(D) False. This orientation is reversed.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.9": {
+   "html": "<p><b>Idea:</b> Bohr energies depend on the <b>reduced mass</b> \\(\\mu\\) of the electron&ndash;nucleus system:</p>\n\\[ E_n = -\\frac{13.6\\ \\text{eV}}{n^2}\\cdot\\frac{\\mu}{m_e}, \\qquad \\mu = \\frac{m_e M}{m_e + M}. \\]\n<p><b>Ratio of reduced masses:</b> deuterium's nucleus is about twice as heavy as a proton, so its reduced mass is slightly larger:</p>\n\\[ \\frac{\\mu_D}{\\mu_H} = \\frac{3670.5/3671.5}{1836.15/1837.15} = \\frac{0.999728}{0.999456} = 1.00027. \\]\n<p><b>First excited state of D</b> (\\(n = 2\\)):</p>\n\\[ E_2^{(D)} = \\frac{E_H}{4}\\times1.00027. \\]\n<p>Since \\(E_H\\) is negative (\\(E_H \\approx -13.6\\) eV), this makes \\(E_2^{(D)}\\) slightly more negative than \\(E_H/4\\). Numerically \\(E_2^{(D)} \\approx -3.4005\\) eV against \\(E_H/4 \\approx -3.3996\\) eV. So the energy is <b>lower than \\(E_H/4\\)</b>. (C) is correct.</p>\n<ul>\n<li>(A) would hold only for an infinitely heavy nucleus.</li>\n<li>(B) uses the wrong \\(n\\) dependence (\\(1/n^2\\), not \\(1/n\\)).</li>\n<li>(D) gets the direction of the reduced-mass shift wrong.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.10": {
+   "html": "<p><b>Spin-only formula:</b> \\(\\mu = \\sqrt{n(n+2)}\\) BM, where \\(n\\) is the number of unpaired electrons. M<sup>2+</sup> ions of the first transition row are d<sup>Z&minus;20</sup>, and as free (high-spin) ions they have:</p>\n<table><tr><th>Ion</th><th>Configuration</th><th>\\(n\\)</th><th>\\(\\mu\\) (BM)</th></tr>\n<tr><td>Ti<sup>2+</sup></td><td>d<sup>2</sup></td><td>2</td><td>2.83</td></tr>\n<tr><td>V<sup>2+</sup></td><td>d<sup>3</sup></td><td>3</td><td>3.87</td></tr>\n<tr><td>Cr<sup>2+</sup></td><td>d<sup>4</sup></td><td>4</td><td>4.90</td></tr>\n<tr><td>Mn<sup>2+</sup></td><td>d<sup>5</sup></td><td>5</td><td>5.92</td></tr>\n<tr><td>Fe<sup>2+</sup></td><td>d<sup>6</sup></td><td>4</td><td>4.90</td></tr>\n<tr><td>Co<sup>2+</sup></td><td>d<sup>7</sup></td><td>3</td><td>3.87</td></tr></table>\n<ul>\n<li><b>(B)</b> Co<sup>2+</sup> (3.87) \\(\\lt\\) Cr<sup>2+</sup> (4.90) \\(\\lt\\) Mn<sup>2+</sup> (5.92). Correct.</li>\n<li>(A) Fe<sup>2+</sup> and Cr<sup>2+</sup> are equal, and V<sup>2+</sup> is smaller, not larger.</li>\n<li>(C) Cr<sup>2+</sup> equals Fe<sup>2+</sup>, and Co<sup>2+</sup> is smaller than both.</li>\n<li>(D) Ti<sup>2+</sup> (2.83) is the smallest of all, not the largest.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.11": {
+   "html": "<p><b>Idea:</b> Friedel&ndash;Crafts methylation with AlCl<sub>3</sub> is reversible. Methyl groups can migrate and transfer between rings, so the product mixture moves towards the most stable, least hindered isomer.</p>\n<p><b>Step 1: first methylation.</b></p>\n<ul>\n<li>o-xylene, attacked para to a methyl (unhindered), gives 1,2,4-trimethylbenzene.</li>\n<li>m-xylene, attacked at C-4 (activated by both methyls), gives 1,2,4-trimethylbenzene.</li>\n<li>p-xylene, attacked at any free position, gives 1,2,4-trimethylbenzene.</li>\n</ul>\n<p>So the main intermediate from all three xylenes is pseudocumene (1,2,4-trimethylbenzene).</p>\n<p><b>Step 2: second methylation of pseudocumene.</b></p>\n<ul>\n<li>C-5 is para to the 2-CH<sub>3</sub>, ortho to the 4-CH<sub>3</sub> and has only one flanking methyl. It is both activated and accessible. Attack here gives <b>1,2,4,5-tetramethylbenzene (durene)</b>.</li>\n<li>C-3 is wedged between two methyls and is sterically blocked; attack there would give 1,2,3,4-tetramethylbenzene.</li>\n<li>C-6 is less activated; attack there would give 1,2,3,5-tetramethylbenzene.</li>\n</ul>\n<p>Durene is also the most symmetrical and stable tetramethylbenzene, and it crystallizes out (m.p. 79&deg;C). This is in fact how durene is made industrially. So the main product is durene. (B) is correct.</p>\n<ul>\n<li>(A) would need four more methyl groups, but only two equivalents of CH<sub>3</sub>Cl are used.</li>\n<li>(C) prehnitene forms by attack at the hindered position.</li>\n<li>(D) minor isomers do form, but durene dominates.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.12": {
+   "html": "<p><b>Product ratio:</b> the <i>l</i>-alcohol forms twice as fast as the <i>d</i>-alcohol, and both come from the same 1 mol of substrate. So the final mixture is</p>\n\\[ x_l = \\tfrac{2}{3}, \\qquad x_d = \\tfrac{1}{3}. \\]\n<p><b>Specific rotation of the mixture:</b> each enantiomer contributes in proportion to its mole fraction, with \\([\\alpha]_l = -13.5^\\circ\\) and \\([\\alpha]_d = +13.5^\\circ\\):</p>\n\\[ [\\alpha]_{\\text{mix}} = \\tfrac{1}{3}(+13.5^\\circ) + \\tfrac{2}{3}(-13.5^\\circ) = -\\tfrac{1}{3}(13.5^\\circ) = -4.5^\\circ. \\]\n<p>Equivalently, the enantiomeric excess of <i>l</i> is \\(\\tfrac{2}{3}-\\tfrac{1}{3} = 33.3\\%\\), and \\(0.333\\times13.5^\\circ = 4.5^\\circ\\), levorotatory.</p>\n<p>(A) is correct.</p>\n<ul>\n<li>(B) has the wrong sign: the <i>l</i>-form is in excess.</li>\n<li>(C) is the rotation of pure <i>d</i>-alcohol.</li>\n<li>(D) has no basis in the numbers.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.13": {
+   "html": "<p><b>Rule:</b> atomic orbitals combine only if they have the same symmetry about the internuclear (z) axis and similar energies.</p>\n<ul>\n<li><b>(A) True.</b> A 2p<sub><i>x</i></sub> orbital has a nodal plane (yz) that contains the z-axis. The \\(\\pi\\) and \\(\\pi^*\\) orbitals made from 2p<sub><i>x</i></sub> keep this node and change sign on rotation about z, so they are not cylindrically symmetric.</li>\n<li><b>(B) True.</b> 2s and 2p<sub><i>z</i></sub> are both symmetric about the z-axis (\\(\\sigma\\) symmetry), so their overlap is non-zero. They combine to give \\(\\sigma\\) bonding and antibonding orbitals, as in s&ndash;p mixing in B<sub>2</sub>, C<sub>2</sub>, N<sub>2</sub> and in HF or CO.</li>\n<li><b>(C) False.</b> Sideways (\\(\\pi\\)) overlap of 2p<sub><i>x</i></sub> orbitals is usually <i>weaker</i> than head-on (\\(\\sigma\\)) overlap of 2p<sub><i>z</i></sub> orbitals. \"Always stronger\" is wrong.</li>\n<li><b>(D) True.</b> Head-on combination of two 2p<sub><i>z</i></sub> orbitals gives \\(\\sigma_{2p_z}\\) (in phase) and \\(\\sigma^*_{2p_z}\\) (out of phase).</li>\n</ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.14": {
+   "html": "<p><b>Idea:</b> at liquid&ndash;vapour equilibrium, the partial pressure of water is its vapour pressure \\(p^*(T)\\). This depends only on temperature, not on whether another gas is present (ideal gases, with the small Poynting effect neglected). It rises exponentially with T (Clausius&ndash;Clapeyron):</p>\n\\[ \\ln p^* = -\\frac{\\Delta H_{vap}}{RT} + C. \\]\n<ul>\n<li><b>(C) True; (D) False.</b> In System 1 the only gas is water vapour, so \\(P_1 = p^*(T)\\). This rises nonlinearly (roughly exponentially) with T, not linearly.</li>\n<li><b>(B) True.</b> In System 2 the water vapour partial pressure is also \\(p^*(T)\\). Under ideal behaviour air does not change the vapour pressure, so it equals the pressure in System 1.</li>\n<li><b>(A) True.</b> The total pressure in System 2 is\n\\[ P_2 = p^*(T) + \\frac{n_{air}RT}{V_{gas}}. \\]\nThe air term is linear in T (the gas volume is about 1 L and fixed), but the \\(p^*(T)\\) term is exponential. The sum is therefore nonlinear in T.</li>\n</ul><p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.15": {
+   "html": "<p><b>Chromic acid oxidation of a secondary alcohol (Westheimer mechanism):</b></p>\n<p><b>Step 1: chromate ester formation.</b></p>\n\\[ \\ce{(CH3)2CHOH + H2CrO4} \\longrightarrow \\ce{(CH3)2CH-O-CrO3H + H2O} \\]\n<p>So X is isopropyl chromate (Cr still +6) and Y = H<sub>2</sub>O.</p>\n<p><b>Step 2: elimination.</b> Water removes the C&ndash;H proton while the O&ndash;Cr bond breaks. Two electrons go to chromium:</p>\n\\[ \\ce{(CH3)2CH-O-CrO3H + H2O} \\longrightarrow \\ce{(CH3)2C=O + H3O+ + HCrO3-} \\]\n<p>So Z = H<sub>3</sub>O<sup>+</sup> and Q = HCrO<sub>3</sub><sup>&minus;</sup> (or H<sub>2</sub>CrO<sub>3</sub>), with Cr in the +4 state.</p>\n<p><b>Step 3: disproportionation of Cr(IV).</b></p>\n\\[ \\ce{3H2CrO3 + 6H+} \\longrightarrow \\ce{H2CrO4 + 2Cr^3+ + 5H2O} \\]\n<p>Check: H 12 = 12, O 9 = 9, charge +6 = +6. So E and F contain Cr(VI) and Cr(III).</p>\n<ul>\n<li><b>(A) True.</b> Y = H<sub>2</sub>O, and the ester X still has Cr(VI).</li>\n<li><b>(B) True.</b> Cr(IV) disproportionates to +6 and +3.</li>\n<li><b>(C) False.</b> In Step 2 water <i>accepts</i> a proton to become H<sub>3</sub>O<sup>+</sup>, so it acts as a base, not an acid.</li>\n<li><b>(D) True.</b> Q contains Cr(IV): the ester's Cr(VI) gains two electrons as the alcohol carbon is oxidized.</li>\n</ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.16": {
+   "html": "<p><b>Mechanism:</b> Br<sub>2</sub> adds to propene to give a cyclic bromonium ion. A nucleophile then opens the ring from the back (anti addition) at the carbon that better carries positive charge, the more substituted C-2 (Markovnikov).</p>\n<ul>\n<li><b>(B) True.</b> In the bromonium ion, Br<sup>+</sup> has two &sigma; bonds (to C-1 and C-2) and two lone pairs. That is four electron domains, so Br is sp<sup>3</sup>.</li>\n<li><b>(C) True; (A) False.</b> In bromine water, H<sub>2</sub>O (the solvent, about 55 M) vastly outnumbers Br<sup>&minus;</sup>. Water therefore opens most of the bromonium ions, attacking C-2. After loss of H<sup>+</sup> this gives the bromohydrin CH<sub>3</sub>CH(OH)CH<sub>2</sub>Br, 1-bromopropan-2-ol, as the major product. 1,2-Dibromopropane is only a minor product.</li>\n<li><b>(D) True.</b> The products are:\n<ul><li>1-bromopropan-2-ol (major, from water attacking C-2),</li>\n<li>2-bromopropan-1-ol (minor, from water attacking C-1),</li>\n<li>1,2-dibromopropane (from Br<sup>&minus;</sup>).</li></ul>\nEach has one stereocentre and forms as a racemate, giving 3 &times; 2 = 6 optical isomers.</li>\n</ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.17": {
+   "html": "<p><b>Reading graph 2:</b> \\(\\ln(r/r_0)\\) is linear in \\(t\\), with slope</p>\n\\[ \\frac{-1.0-(-0.5)}{20-10} = -0.05\\ \\mathrm{s^{-1}}. \\]\n<p>So \\(r = r_0e^{-0.05t}\\). For a first-order reaction \\(r = k[A]\\) and \\([A] = [A]_0e^{-kt}\\), so \\(r/r_0 = e^{-kt}\\). This identifies the reaction as first order, with \\(k = 0.05\\ \\mathrm{s^{-1}}\\).</p>\n<ul>\n<li><b>(C) True.</b> Graph 1 is the exponential decay \\(r = 25e^{-0.05t}\\), and graph 2 is its logarithm. Both describe first-order kinetics.</li>\n<li><b>(B) True.</b>\n\\[ \\ln\\frac{[A]}{[A]_0} = -kt = -0.05\\times69.3 = -3.465 = -5\\ln2. \\]\nSo \\([A]/[A]_0 = 2^{-5} = 1/32\\). Equivalently, \\(t_{1/2} = 0.693/0.05 = 13.86\\) s, and 69.3 s is 5 half-lives.</li>\n<li><b>(D) True.</b>\n\\[ [A]_0 = \\frac{r_0}{k} = \\frac{25\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}}{0.05\\ \\mathrm{s^{-1}}} = 500\\ \\mathrm{mol\\,L^{-1}}. \\]</li>\n<li><b>(A) False.</b> For a zero-order reaction the rate stays constant until the reactant runs out, and for autocatalytic reactions the rate first increases. So the rate does not decrease \"irrespective of order\".</li>\n</ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

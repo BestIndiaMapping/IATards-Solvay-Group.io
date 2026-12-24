@@ -1,0 +1,2396 @@
+{
+ "id": "2022-1",
+ "title": "NEST 2022 (Session 1)",
+ "set": null,
+ "mode": "CBT",
+ "duration_min": 210,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>Question paper: NEST2022, 18th June 2022, Shift 1. Duration: 210 minutes. Total marks: 200.</li><li>Four sections — Biology, Chemistry, Mathematics and Physics — each mandatory on the console, with 17 questions and 50 marks.</li><li>In each section, 12 single-correct MCQs carry +2.5 for a correct answer and −1 for a wrong answer; 5 multiple-correct MSQs carry +4 for a correct answer and 0 for a wrong answer.</li><li>Merit is based on the best three of the four section scores (maximum 150).</li></ol>",
+ "constants_html": "",
+ "merit": {
+  "rule": "best_three_of_four",
+  "general": null,
+  "max": 150,
+  "source": "Not printed on the 2022 Session 1 CBT master sheet, which shows only four 50-mark sections (Group Marks 200). The NEST 2022 information brochure is not posted on nestexam.in (searched; the site lists only the 2022 question/answer sheets). The rule is taken from the official NEST 2023 Information Brochure (https://nestexam.in/docs/23/NEST2023-Brochure-Syllabus.pdf): 'The merit list of NEST 2023 is prepared using the best three qualifying scores out of four sections', with the identical pattern (4 sections x 50 marks, MCQ +2.5/-1, MSQ +4/0, 3 h 30 min) seen on this 2022 sheet. Not confirmed from a 2022-specific document."
+ },
+ "sections": [
+  {
+   "name": "Biology",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Biology (questions 1–17): 17 questions, all to be attempted; section marks 50.</p><p>Questions 1–12 of the section (MCQ, single correct answer): Correct Marks : 2.5 Wrong Marks : 1.</p><p>Questions 13–17 of the section (MSQ, one or more correct answers): Correct Marks : 4 Wrong Marks : 0.</p><p>(Reconstructed from the per-question metadata printed on the CBT master sheet; the sheet prints no instruction text.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Chemistry (questions 18–34): 17 questions, all to be attempted; section marks 50.</p><p>Questions 1–12 of the section (MCQ, single correct answer): Correct Marks : 2.5 Wrong Marks : 1.</p><p>Questions 13–17 of the section (MSQ, one or more correct answers): Correct Marks : 4 Wrong Marks : 0.</p><p>(Reconstructed from the per-question metadata printed on the CBT master sheet; the sheet prints no instruction text.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Mathematics (questions 35–51): 17 questions, all to be attempted; section marks 50.</p><p>Questions 1–12 of the section (MCQ, single correct answer): Correct Marks : 2.5 Wrong Marks : 1.</p><p>Questions 13–17 of the section (MSQ, one or more correct answers): Correct Marks : 4 Wrong Marks : 0.</p><p>(Reconstructed from the per-question metadata printed on the CBT master sheet; the sheet prints no instruction text.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Physics (questions 52–68): 17 questions, all to be attempted; section marks 50.</p><p>Questions 1–12 of the section (MCQ, single correct answer): Correct Marks : 2.5 Wrong Marks : 1.</p><p>Questions 13–17 of the section (MSQ, one or more correct answers): Correct Marks : 4 Wrong Marks : 0.</p><p>(Reconstructed from the per-question metadata printed on the CBT master sheet; the sheet prints no instruction text.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {},
+ "questions": [
+  {
+   "num": "1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 2-3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The circulatory system of an organism is depicted in the schematic below.</p><p style=\"text-align:center\"><img src=\"img/1_fig.png\" alt=\"Schematic of a circulatory system with boxes labelled Heart, Tissue and Lung connected by arrows\"></p><p>The organism is:</p>",
+   "opts": [
+    [
+     "A",
+     "prawn."
+    ],
+    [
+     "B",
+     "fish."
+    ],
+    [
+     "C",
+     "rabbit."
+    ],
+    [
+     "D",
+     "earthworm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A student working in a lab had three tubes with the following preparations:</p><p>(i) Freshly extracted nucleic acids dissolved in a buffer.<br>(ii) Chlorophyll extract from spinach leaf.<br>(iii) Red coloured anthocyanin from onion cells.</p><p>The student used a spectrophotometer to determine the wavelength of light at which each preparation would show maximum absorption (absorption maxima). She noted down these values in her notebook. However, when she came to the lab the next day she realised that she had not mentioned the name of the sample preparation against each value. The values she recorded were 480 nm, 260 nm and 642 nm. The respective values for the samples (i), (ii) and (iii) would most likely be:</p>",
+   "opts": [
+    [
+     "A",
+     "480 nm; 260 nm and 642 nm."
+    ],
+    [
+     "B",
+     "260 nm; 642 nm and 480 nm."
+    ],
+    [
+     "C",
+     "480 nm; 642 nm and 260 nm."
+    ],
+    [
+     "D",
+     "260 nm; 480 nm and 642 nm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 3-4",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An experimenter intends to develop a small molecule drug for inducing polyploidy in a crop plant species. The stage of the cell cycle that such a molecule should affect is:</p>",
+   "opts": [
+    [
+     "A",
+     "G<sub>0</sub> phase."
+    ],
+    [
+     "B",
+     "S-phase."
+    ],
+    [
+     "C",
+     "anaphase."
+    ],
+    [
+     "D",
+     "telophase."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 4",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An organism, <b>M</b>, has physiological features as listed in the table below.</p><table><thead><tr><th>Features</th><th>Observation</th></tr></thead><tbody><tr><td>Mode of nutrition</td><td>Photoautotroph</td></tr><tr><td>Respiration</td><td>Anaerobic</td></tr><tr><td>Photosynthetic parameters</td><td>Sulphur as electron donor and generates NADPH</td></tr><tr><td>Photophosphorylation</td><td>Non-cyclic</td></tr><tr><td>Carbon source</td><td>Carbon dioxide</td></tr></tbody></table><p>Based on this information, the organism <b>M</b> is:</p>",
+   "opts": [
+    [
+     "A",
+     "Green bacteria."
+    ],
+    [
+     "B",
+     "Cyanobacteria."
+    ],
+    [
+     "C",
+     "Algae."
+    ],
+    [
+     "D",
+     "Dinoflagellates."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If the transcription unit of a gene has its promoter and terminator arranged as shown below</p><p style=\"text-align:center\">5′-…(terminator)ATGCGATACAATAGCAT(promoter)…-3′</p><p>then, the sequence of mRNA transcribed from this DNA would be:</p>",
+   "opts": [
+    [
+     "A",
+     "5′-AUGCGAUACAAUAGCAU-3′"
+    ],
+    [
+     "B",
+     "5′-AUGCUAUUGUAUCGCAU-3′"
+    ],
+    [
+     "C",
+     "5′-UACGAUAACAUAGCGUA-3′"
+    ],
+    [
+     "D",
+     "5′-UACGCUAUGUUAUCGUA-3′"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 5-6",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A histogram of the net primary productivity (g/m<sup>2</sup>/year) of selected ecosystems <b>M</b>, <b>N</b> and <b>O</b> is represented below.</p><p style=\"text-align:center\"><img src=\"img/6_fig.png\" alt=\"Bar chart of net primary productivity (g/m2/year) against ecosystems: M about 250, N about 2000, O about 1000\"></p><p><b>M</b>, <b>N</b> and <b>O</b> most likely represent:</p>",
+   "opts": [
+    [
+     "A",
+     "desert, cold deciduous forest and tropical rain forest, respectively."
+    ],
+    [
+     "B",
+     "tundra, desert and grassland respectively."
+    ],
+    [
+     "C",
+     "cold deciduous forest, tropical rain forest and tundra, respectively."
+    ],
+    [
+     "D",
+     "desert, tropical rain forest and cold deciduous forest, respectively."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 6",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A tree depicting the evolutionary relationships between a few animals is given below.</p><p style=\"text-align:center\"><img src=\"img/7_fig.png\" alt=\"Cladogram of Lancelet, Lamprey, Bass fish, Frog, Turtle and Leopard with characters 1 to 5 marked on branches\"></p><p>The correct statement regarding the characters 1 – 5 is:</p>",
+   "opts": [
+    [
+     "A",
+     "characters 3 and 4 are amnion and four limbs respectively."
+    ],
+    [
+     "B",
+     "character 4 could be hair covering the skin."
+    ],
+    [
+     "C",
+     "character 1 could represent loss of limbs while 2 could represent lungs."
+    ],
+    [
+     "D",
+     "characters 2 and 5 could be hinged jaw and hair respectively."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 7",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A biochemical reaction \\(\\mathbf{R} \\rightleftharpoons \\mathbf{P}\\) is catalysed by an enzyme <b>E</b>. An experimenter measured the amount of product <b>P</b> formed in the reaction either in an uncatalyzed or a catalysed (<b>E</b> added) reaction, keeping other reaction conditions identical. In the uncatalyzed reaction, 19,800 millimole of <b>P</b> is formed from 20,000 millimole of <b>R</b> at the end of one hour. Continuing the reaction for another one hour did not increase the amount of <b>P</b> any further. In the catalysed reaction, the experimenter added 1 millimole of the enzyme to the reaction. The amount of <b>P</b> expected at the end of one hour in the catalysed reaction is:</p>",
+   "opts": [
+    [
+     "A",
+     "20,000 millimole."
+    ],
+    [
+     "B",
+     "19,998 millimole."
+    ],
+    [
+     "C",
+     "19,800 millimole."
+    ],
+    [
+     "D",
+     "19,801 millimole."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 8",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an experiment, a scientist captured and cut the tails of wild male swallow birds that had already set up territories. He then glued tail-feathers back on these birds to get three groups of birds with differing tail lengths: tails longer than before; tails shorter than before; and tails of the same length (control) as before. These males were then allowed to mate. Based on the assumption that attractive male birds would require lesser time (in days) to acquire a mate, the number of days it took to find a mate in each group was recorded. Mean values for each group are shown in the graph below.</p><p style=\"text-align:center\"><img src=\"img/9_fig.png\" alt=\"Bar graph of days before mating: short tail about 15, control about 8.5, long tail about 3.5\"></p><p>Based on the observations, the correct statement is:</p>",
+   "opts": [
+    [
+     "A",
+     "Female birds have a higher preference for male birds with short tails."
+    ],
+    [
+     "B",
+     "A male normally takes around eight days after arriving in the breeding area to find a mate."
+    ],
+    [
+     "C",
+     "There is no difference in the time taken for mating in birds with short tail as compared to birds with unchanged tail length."
+    ],
+    [
+     "D",
+     "The presence of tail is more effective in attracting females than the length of the tail."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 9",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Phytohormones play a crucial role in regulating growth and development of plants. The table below lists a few phytohormones and the physiological responses that they regulate.</p><table><thead><tr><th></th><th>Phytohormones</th><th></th><th>Physiological responses</th></tr></thead><tbody><tr><td>i.</td><td>Abscisic acid</td><td>p.</td><td>Apical dominance</td></tr><tr><td>ii.</td><td>Gibberellic acid</td><td>q.</td><td>Cellular expansion</td></tr><tr><td>iii.</td><td>Auxins</td><td>r.</td><td>Internode elongation</td></tr><tr><td>iv.</td><td>Cytokinins</td><td>s.</td><td>Leaf fall and dormancy</td></tr></tbody></table><p>Choose the option with the correct match.</p>",
+   "opts": [
+    [
+     "A",
+     "i-s; ii-r; iii-p; iv-q"
+    ],
+    [
+     "B",
+     "i-r; ii-s; iii-p; iv-q"
+    ],
+    [
+     "C",
+     "i-p; ii-s; iii-q; iv-r"
+    ],
+    [
+     "D",
+     "i-s; ii-q; iii-r; iv-p"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "11",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 9-10",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Identify the correct statements about thylakoid membranes that make those the sites of light-dependent reaction in photosynthesis.</p><p>(i) Carbon dioxide and water can diffuse through the thylakoid membrane.<br>(ii) Photosystem-II anchored to the thylakoid membrane is involved in both cyclic and non-cyclic photophosphorylation.<br>(iii) Cytochrome complex embedded in the thylakoid membrane creates a proton gradient.<br>(iv) Thylakoid membrane with pigments and protein complexes has the capability of harvesting light.</p>",
+   "opts": [
+    [
+     "A",
+     "i and ii"
+    ],
+    [
+     "B",
+     "ii and iii"
+    ],
+    [
+     "C",
+     "iii and iv"
+    ],
+    [
+     "D",
+     "ii and iv"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "12",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 10",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a certain population of beetles that is in Hardy-Weinberg equilibrium, black colour is a recessive phenotype (<i>hh</i>) and grey colour is a dominant phenotype found in heterozygous (<i>Hh</i>) and homozygous individuals (<i>HH</i>). If the percentage of individuals with black colour and grey colour in the population is 9% and 91%, respectively, then the percentage (%) of the homozygous dominant (<i>HH</i>) individuals would be:</p>",
+   "opts": [
+    [
+     "A",
+     "45.5"
+    ],
+    [
+     "B",
+     "30"
+    ],
+    [
+     "C",
+     "49"
+    ],
+    [
+     "D",
+     "70"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The purple frog <i>Nasikabatrachus sahyadrensis</i> is a species endemic to the Western Ghats of India. Another frog species, marbled balloon frog (<i>Uperodon globulosum</i>) looks very similar, and occupies similar habitats as the purple frog. Marbled balloon frog is also endemic to India. Based on these observations, <i>N. sahyadrensis</i> and <i>U. globulosum</i> are thought to be close relatives. A biologist studying the evolution of frogs of the world finds out that the closest relative of the purple frog is another frog genus <i>Sooglossus</i> which is endemic to the islands of Seychelles near Africa, rather than the marbled balloon frog.</p><p>A naturalist observed that some species of <i>Sooglossus</i> had specialized structures to live on high canopy trees (strongly webbed toes for gliding), some had strong limbs for a burrowing lifestyle while some lived in fast-flowing streams (heightened perching ability) and one species, <i>Sooglossus seychellensis</i> lived among the leaf litter of the forest (body shape and colour matches fallen leaf litter).</p><p>The tree communities on the western coast of Seychelles is different from that on the eastern coast. As a result, the colour of the leaf litter also varies. The <i>S. seychellensis</i> on the eastern coast are black coloured, while the same species is light brown coloured on the western coast. The population size for the intermediate coloured <i>S. seychellensis</i> (dark brown) is very small and are rarely found.</p><p>Based on this information, choose the correct interpretation(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The genus <i>Sooglossus</i> has undergone adaptive radiation."
+    ],
+    [
+     "B",
+     "The marbled balloon frog and the purple frog have undergone convergent evolution."
+    ],
+    [
+     "C",
+     "The species <i>S. seychellensis</i> is undergoing disruptive selection."
+    ],
+    [
+     "D",
+     "The species <i>S. seychellensis</i> is undergoing stabilizing selection."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 11-12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In corn, the genotype <i>C</i>/-<i>R</i>/- results in colored kernels; whereas homozygous recessive condition for at least one of these genes results in colorless kernels. Assuming that <i>C</i> and <i>R</i> are unlinked genes, choose the correct statement(s):</p>",
+   "opts": [
+    [
+     "A",
+     "A cross between plants <i>CcRr</i> and <i>ccRR</i> would result in 1/2 colored and 1/2 colorless progeny."
+    ],
+    [
+     "B",
+     "A cross between plants <i>CcRr</i> and <i>CcRR</i> would result in 3/4 colored and 1/4 colorless progeny."
+    ],
+    [
+     "C",
+     "A cross between plants <i>CcRr</i> and <i>ccrr</i> would result in 1/4 colored and 3/4 colorless progeny."
+    ],
+    [
+     "D",
+     "A cross between plants <i>CcRr</i> and <i>CCRr</i> would result in 1/2 colored and 1/2 colorless progeny."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In humans, breathing involves cycles of inhalation and exhalation. The event(s) that occur(s) during inhalation is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "relaxation of the diaphragm."
+    ],
+    [
+     "B",
+     "relaxation of the external intercostal muscles."
+    ],
+    [
+     "C",
+     "expansion of the thoracic cavity."
+    ],
+    [
+     "D",
+     "decrease in the intra-pulmonary pressure."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "16",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 13",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An experimenter ligated cDNA of <i>p53</i> gene into the multiple cloning site (MCS) of a vector whose map is shown below. The ligated vector was transformed into <i>E. coli</i> cells, and transformants were initially selected on an agar plate containing antibiotic <b>P</b>. The bacterial colonies obtained on this plate were further propagated sequentially on antibiotic <b>Q</b> and then antibiotic <b>R</b> by replica plating.</p><p style=\"text-align:center\"><img src=\"img/16_fig.png\" alt=\"Circular vector map with the MCS lying inside the Ampicillin resistance gene, and separate Tetracycline and Chloramphenicol resistance genes\"></p><p>The correct sequence(s) of <b>P</b>, <b>Q</b> and <b>R</b> to be used to select <i>E. coli</i> colonies with <i>p53</i> cDNA cloned into the MCS is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "Ampicillin \\(\\rightarrow\\) Chloramphenicol \\(\\rightarrow\\) Tetracycline."
+    ],
+    [
+     "B",
+     "Chloramphenicol \\(\\rightarrow\\) Tetracycline \\(\\rightarrow\\) Ampicillin."
+    ],
+    [
+     "C",
+     "Ampicillin \\(\\rightarrow\\) Tetracycline \\(\\rightarrow\\) Chloramphenicol."
+    ],
+    [
+     "D",
+     "Tetracycline \\(\\rightarrow\\) Chloramphenicol \\(\\rightarrow\\) Ampicillin."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "17",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 13-14",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the given pedigree, circles represent females and squares represent males. Filled shapes indicate affected individuals while unfilled shapes indicate unaffected individuals. Vitamin D resistant rickets exhibits X-linked dominant inheritance. Identify the pedigree from the options that correctly represents the inheritance pattern of vitamin D resistant rickets.</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/17_optA.png\" alt=\"Pedigree A\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/17_optB.png\" alt=\"Pedigree B\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/17_optC.png\" alt=\"Pedigree C\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/17_optD.png\" alt=\"Pedigree D\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "18",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 15",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>To 5 mL of 0.1 N HCl, 10 mL of 0.1 M \\(\\ce{H2SO4}\\) and 5 mL of 0.1 N NaOH solutions are added. The pH of the resulting solution is</p>",
+   "opts": [
+    [
+     "A",
+     "0.1"
+    ],
+    [
+     "B",
+     "0.7"
+    ],
+    [
+     "C",
+     "1.0"
+    ],
+    [
+     "D",
+     "1.4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "19",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 15-16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The polysaccharide that is used as a storage molecule in animals is</p>",
+   "opts": [
+    [
+     "A",
+     "cellulose."
+    ],
+    [
+     "B",
+     "chitin."
+    ],
+    [
+     "C",
+     "starch."
+    ],
+    [
+     "D",
+     "glycogen."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "20",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement about the Frenkel defect (FD) is</p>",
+   "opts": [
+    [
+     "A",
+     "FD decreases the density of the substance."
+    ],
+    [
+     "B",
+     "FD occurs due to the dislocation of some of the smaller ions from their original positions to the interstitial sites."
+    ],
+    [
+     "C",
+     "FD is a vacancy defect that results due to missing of an equal number of cations and anions, from a crystal lattice."
+    ],
+    [
+     "D",
+     "FD is found in all ionic solids."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "21",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the orbital angular momentum of the highest energy electron in Lithium (Li) and Boron (B) atoms. Orbital angular momentum, in the unit of \\((h/2\\pi)\\), will be</p>",
+   "opts": [
+    [
+     "A",
+     "same for both Li and B."
+    ],
+    [
+     "B",
+     "zero for Li and \\(\\sqrt{2}\\) for B."
+    ],
+    [
+     "C",
+     "zero for Li and one for B."
+    ],
+    [
+     "D",
+     "zero for Li and \\(\\sqrt{6}\\) for B."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "22",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The spin-only magnetic moment of \\(\\ce{[FeCl6]^{3-}}\\) ion in Bohr Magneton is</p>",
+   "opts": [
+    [
+     "A",
+     "2.96"
+    ],
+    [
+     "B",
+     "5.92"
+    ],
+    [
+     "C",
+     "1.73"
+    ],
+    [
+     "D",
+     "2.84"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "23",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>One mole of a compound <b>X</b> reacts with one mole of benzenesulphonyl chloride (\\(\\ce{C6H5SO2Cl}\\)) to form the compound <b>Y</b>. The compound <b>Y</b> is not soluble in an alkali. The compound <b>X</b> is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{CH3CH2CH2CH2NH2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{(CH3CH2)2NH}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{(CH3)3CNH2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{(CH3)2NCH2CH3}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "24",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The compound <b>X</b>, shown below, does not react with aq. NaOH at 80°C. The reason is that</p><p style=\"text-align:center\"><img src=\"img/24_fig.png\" alt=\"Structure X: a bicyclo[2.2.1] (norbornane) skeleton with a gem-dimethyl bridge carbon and Cl on a bridgehead carbon\"></p>",
+   "opts": [
+    [
+     "A",
+     "the two methyl groups offer steric hindrance to the incoming nucleophile."
+    ],
+    [
+     "B",
+     "the C – Cl bond is strong and does not dissociate under the reaction conditions."
+    ],
+    [
+     "C",
+     "the +I effect of the methyl groups destabilizes the carbocation."
+    ],
+    [
+     "D",
+     "the cyclic structure prevents the formation of the carbocation."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "25",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 18-19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An organic compound <b>X</b>, shown below, is subjected to the Kjeldahl method for the determination of nitrogen. The amount of ammonia liberated from 2.21 g of <b>X</b> is</p><p style=\"text-align:center\"><img src=\"img/25_fig.png\" alt=\"Structure X: quinoline ring bearing NH2 at C-4, a CONH2 group and a Cl on the benzene ring\"></p>",
+   "opts": [
+    [
+     "A",
+     "0.34 g"
+    ],
+    [
+     "B",
+     "0.17 g"
+    ],
+    [
+     "C",
+     "0.51 g"
+    ],
+    [
+     "D",
+     "0.68 g"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "26",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement regarding the free energy change (\\(\\Delta G\\)) and the standard free energy change (\\(\\Delta G^0\\)) for (i) melting of ice and (ii) a chemical reaction \\(\\mathbf{P} \\rightarrow \\mathbf{Q}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "The process of slow melting of ice at 0°C and atmospheric pressure is associated with a negative value of \\(\\Delta G\\)."
+    ],
+    [
+     "B",
+     "The process of slow melting of ice at 0°C at atmospheric pressure is associated with a positive value of \\(\\Delta G\\)."
+    ],
+    [
+     "C",
+     "The reaction \\(\\mathbf{P} \\rightarrow \\mathbf{Q}\\) with a positive value of \\(\\Delta G^0\\) can never be spontaneous."
+    ],
+    [
+     "D",
+     "The reaction \\(\\mathbf{P} \\rightarrow \\mathbf{Q}\\) with a positive value of \\(\\Delta G^0\\) can be spontaneous, but the reaction will reach equilibrium with \\([\\mathbf{Q}]_{eq} &lt; [\\mathbf{P}]_{eq}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "27",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 19-20",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reversible exothermic reaction in an aqueous solution with the equilibrium constant \\(K_c\\) defined in terms of molarity, at temperature \\(T\\).</p>\\[2\\,\\mathbf{X}(\\mathrm{aq}) \\rightleftharpoons \\mathbf{Y}(\\mathrm{aq}) + 2\\,\\mathbf{Z}(\\mathrm{aq})\\]<p>The reaction is started with the species <b>X</b> only. The correct statement about this reaction is</p>",
+   "opts": [
+    [
+     "A",
+     "The unit of \\(K_c\\) is \\(\\mathrm{mol^{-1}\\ L^{-1}}\\)."
+    ],
+    [
+     "B",
+     "At equilibrium, if the reaction mixture is diluted with water at the same temperature to double the total volume, the value of \\(K_c\\) will be halved after the new equilibrium is established."
+    ],
+    [
+     "C",
+     "If the temperature of the equilibrium reaction mixture is increased, the concentration of species <b>Z</b> will decrease."
+    ],
+    [
+     "D",
+     "If a small amount of <b>X</b> is added to the equilibrium reaction mixture, the value of \\(K_c\\) will be reduced after the new equilibrium is established."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "28",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 20",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the expansion of one mole of an ideal gas from an initial state to a final state, with \\(\\Delta S\\) representing the entropy change in the process. The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "If the process is carried out reversibly, the value of \\(\\Delta S\\) will be higher in comparison to its irreversible counterpart."
+    ],
+    [
+     "B",
+     "If the process is adiabatic, the value of \\(\\Delta S\\) is always zero, irrespective of whether the process is carried out reversibly or irreversibly."
+    ],
+    [
+     "C",
+     "If the process is isothermal, there will not be any heat exchange with the surrounding since the temperatures of the system and the surrounding are equal."
+    ],
+    [
+     "D",
+     "If the process is isothermal and the final volume is double of the initial volume, the value of \\(\\Delta S\\) will be independent of the temperature."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "29",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 20-21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a chemical reaction, the time taken (\\(\\tau\\)) for the initial rate of reaction to fall to 90% of its value is found to be independent of the initial concentration. Choose the correct statement for this reaction.</p>",
+   "opts": [
+    [
+     "A",
+     "The fraction reacted at time \\(t\\) equals exp[-\\(kt\\)], where \\(k\\) is the rate constant."
+    ],
+    [
+     "B",
+     "The half life for the reaction is \\(5\\tau\\)."
+    ],
+    [
+     "C",
+     "The time taken to complete 75% of the reaction is two times the half life of the reaction."
+    ],
+    [
+     "D",
+     "The pre-exponential factor in the Arrhenius equation for this reaction has the dimension of time."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "30",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement(s) about \\(\\ce{[MnCl6]^{4-}}\\), \\(\\ce{[Mn(CN)6]^{3-}}\\) and \\(\\ce{[MnCl4]^{2-}}\\) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "All these complexes have center of symmetry."
+    ],
+    [
+     "B",
+     "According to the Valence Bond Theory (VBT), the hybridization of Mn in \\(\\ce{[MnCl6]^{4-}}\\) and that in \\(\\ce{[Mn(CN)6]^{3-}}\\) are \\(d^2sp^3\\) and \\(sp^3d^2\\), respectively."
+    ],
+    [
+     "C",
+     "The \\(d-d\\) electronic transition is possible in \\(\\ce{[MnCl6]^{4-}}\\), \\(\\ce{[Mn(CN)6]^{3-}}\\) and \\(\\ce{[MnCl4]^{2-}}\\)."
+    ],
+    [
+     "D",
+     "The spin-only magnetic moments of the metal ions in \\(\\ce{[MnCl6]^{4-}}\\) and \\(\\ce{[MnCl4]^{2-}}\\) are equal."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "31",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 22",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the reaction sequence shown below and the product(s) formed therein.</p><p style=\"text-align:center\"><img src=\"img/31_fig.png\" alt=\"Reaction scheme: T (1-ethylcyclohexene) gives U (2-ethylcyclohexanol); U with CrO3 gives V, C8H14O; V with (i) CH3MgBr, (ii) H2O gives W, C9H18O; W loses H2O to give X + Y + Z (X, Y and Z are isomers)\"></p><p>The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "Acid catalyzed hydration of <b>T</b> provides <b>U</b> as the major product."
+    ],
+    [
+     "B",
+     "Compound <b>W</b> reacts rapidly with conc. HCl to give a turbid solution."
+    ],
+    [
+     "C",
+     "Dehydration of compound <b>W</b> gives a mixture of <b>X</b>, <b>Y</b>, and <b>Z</b> in equal quantity."
+    ],
+    [
+     "D",
+     "Hydrogenation of the mixture of <b>X</b>, <b>Y</b>, and <b>Z</b> gives a single compound."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "32",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 22-23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement(s) regarding the basicity of amines is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The order of basic strength of methyl substituted amines in aqueous solution is \\(\\ce{(CH3)2NH} &gt; \\ce{CH3NH2} &gt; \\ce{(CH3)3N}\\)."
+    ],
+    [
+     "B",
+     "The solvent stabilization of the conjugate acid of \\(\\ce{(CH3)2NH}\\) in aqueous solution is more than that of the conjugate acid of \\(\\ce{CH3NH2}\\)."
+    ],
+    [
+     "C",
+     "The order of basic strength of ethyl substituted amines in aqueous solution is \\(\\ce{(C2H5)2NH} &gt; \\ce{(C2H5)3N} &gt; \\ce{C2H5NH2}\\)."
+    ],
+    [
+     "D",
+     "Cyclohexylamine is a stronger base than aniline."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "33",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement(s) about the atomic orbital (AO), molecular orbital (MO), and chemical bonding is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The linear combination of atomic orbitals (LCAO) used for forming MOs employs AOs located on different atoms."
+    ],
+    [
+     "B",
+     "Hybridization uses a linear combination of AOs located on the same atom to generate new hybrid AOs for the same atom."
+    ],
+    [
+     "C",
+     "The \\(p_x\\) orbital of an atom <b>Q</b> and the \\(p_y\\) orbital of another atom <b>R</b> can overlap to form a covalent bond between <b>Q</b> and <b>R</b> in the XY plane."
+    ],
+    [
+     "D",
+     "The maximum number of \\(\\pi\\)-bonds that can be formed from the \\(p\\)-orbitals of the two atoms <b>Q</b> and <b>R</b> is 2."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "34",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 24-25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The Pressure(P) – Density (ρ) plot of a cyclic process involving an ideal gas is shown below.</p><p style=\"text-align:center\"><img src=\"img/34_fig.png\" alt=\"Pressure versus density plot: cycle X to Y along a straight line through the origin direction, Y to Z vertically down at constant density, Z to X horizontally at constant pressure\"></p><p>Four representations of this process using other thermodynamic variables, such as Temperature (T), Volume (V), etc., are provided below. The correct representation(s) of the process is/are</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/34_optA.png\" alt=\"Temperature versus density plot A\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/34_optB.png\" alt=\"Temperature versus density plot B\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/34_optC.png\" alt=\"Volume versus temperature plot C\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/34_optD.png\" alt=\"Temperature versus pressure plot D\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "35",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 25-26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The ratio of the perimeter and the diameter of a circle is always</p>",
+   "opts": [
+    [
+     "A",
+     "a rational number."
+    ],
+    [
+     "B",
+     "an integer."
+    ],
+    [
+     "C",
+     "an irrational number."
+    ],
+    [
+     "D",
+     "\\(\\frac{22}{7}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "36",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(\\alpha\\), \\(\\beta\\) are the roots of \\(3x^2+10x+6=0\\), then the value of \\(\\dfrac{1}{\\alpha^2}+\\dfrac{1}{\\beta^2}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{16}{9}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{9}{16}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{25}{9}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{9}{25}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "37",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 26-27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Class XI has 4 boys and 6 girls, and Class XII has 4 boys and 3 girls. One student is selected at random from one of the classes (either class being equally likely). The selected student is a girl. The probability that she was from class XI is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{7}{12}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{3}{5}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{2}{3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{14}{29}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "38",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of</p>\\[\\cos\\frac{\\pi}{2022}+\\cos\\frac{2\\pi}{2022}+\\cdots+\\cos\\frac{2021\\pi}{2022}\\]<p>is equal to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\)"
+    ],
+    [
+     "B",
+     "\\(1\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2022}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{2021}{2022}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "39",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of solutions of \\(e^{-x}=\\sin x\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "0"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "more than 1000"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "40",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose \\(f:(-\\pi/2,\\pi/2)\\rightarrow\\mathbb{R}\\) is a continuous function such that \\(f(x)=\\dfrac{\\sqrt{9-x}-\\sqrt{9+x}}{\\sin x\\cos x}\\) for all \\(x\\neq 0\\). Then the value of \\(f(0)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-\\dfrac{1}{9}\\)"
+    ],
+    [
+     "B",
+     "\\(-\\dfrac{1}{6}\\)"
+    ],
+    [
+     "C",
+     "\\(-\\dfrac{1}{3}\\)"
+    ],
+    [
+     "D",
+     "\\(0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "41",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S=\\{(x,y)\\in\\mathbb{N}\\times\\mathbb{N}: x^2-y^2=2022\\}\\). Then the number of elements in \\(S\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "0"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "greater than 2"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "42",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(a\\) and \\(b\\) be non-negative real numbers satisfying \\(a^2+b^2=4\\). Then the minimum value of \\(4^a+4^b\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2^{1-2\\sqrt{2}}\\)"
+    ],
+    [
+     "B",
+     "\\(2^{1+2\\sqrt{2}}\\)"
+    ],
+    [
+     "C",
+     "\\(2^{1-\\frac{1}{\\sqrt{2}}}\\)"
+    ],
+    [
+     "D",
+     "\\(2^{2\\sqrt{2}-1}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "43",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S=\\{x\\in\\mathbb{C}: x^3-x^2-x-2=0\\}\\) and \\(T=\\{x\\in\\mathbb{C}: x^{2020}+x^{202}+1=0\\}\\). Then the number of elements in \\(S\\cap T\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "0"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "44",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 29-30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A right circular conical glass bottle with a base radius \\(r\\) and height \\(h\\) contains a coloured liquid upto half of its height. When the bottle is inverted and held vertically on its tip, the height of the liquid in the bottle is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{h}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{hr}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{7^{\\frac{1}{3}}h}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{7^{\\frac{1}{3}}hr}{2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "45",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For sets \\(S\\) and \\(T\\), define</p>\\[S\\setminus T=\\{x\\in S\\,:\\,x\\notin T\\}.\\]<p>Let \\(P\\), \\(Q\\) and \\(R\\) be distinct sets. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P\\cup(Q\\setminus P)=Q\\)."
+    ],
+    [
+     "B",
+     "if \\(R\\subset Q\\) then \\(P\\cap(R\\cup(Q\\setminus R))=P\\cap Q\\)."
+    ],
+    [
+     "C",
+     "\\(P\\cup(Q\\setminus R)=(P\\cup Q)\\setminus(P\\cup R)\\)."
+    ],
+    [
+     "D",
+     "if \\(R\\subset P\\) then \\(P\\cap(R\\cup(Q\\setminus R))=P\\cap Q\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "46",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 30-31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of arrangements of the letters of the word “PARALLEL” such that the letters P and R are together is</p>",
+   "opts": [
+    [
+     "A",
+     "840"
+    ],
+    [
+     "B",
+     "420"
+    ],
+    [
+     "C",
+     "5040"
+    ],
+    [
+     "D",
+     "2520"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "47",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f:\\mathbb{R}\\rightarrow\\mathbb{R}\\) be a function satisfying</p>\\[|f(x)-f(y)|\\le|x-y|^{\\frac{3}{2}}\\quad\\text{for all } x,y\\in\\mathbb{R}.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(|f(x)|\\le|x|^{\\frac{3}{2}}\\) for all \\(x\\in\\mathbb{R}\\)."
+    ],
+    [
+     "B",
+     "there exists \\(M\\in\\mathbb{R}\\) such that \\(|f(x)|\\le M\\) for all \\(x\\in\\mathbb{R}\\)."
+    ],
+    [
+     "C",
+     "\\(f\\) is differentiable everywhere."
+    ],
+    [
+     "D",
+     "\\(f(1)&lt;f(0)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "48",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 31-32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P\\) be a non-zero \\(3\\times 3\\) matrix with real entries. Let \\(m\\) and \\(n\\) be distinct natural numbers such that \\(P^m=P^n\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P\\) is equal to the identity matrix."
+    ],
+    [
+     "B",
+     "there exists a non-zero \\(3\\times 1\\) matrix \\(X\\) such that \\(PX=X\\)."
+    ],
+    [
+     "C",
+     "\\(P^k\\) is the zero matrix for some \\(k\\in\\mathbb{N}\\)."
+    ],
+    [
+     "D",
+     "if \\(PX=\\lambda X\\) for some non-zero \\(3\\times 1\\) matrix \\(X\\) and \\(\\lambda\\in\\mathbb{R}\\), then the possible values of \\(|\\lambda|\\) are 0 and 1."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "49",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Given a prime \\(p\\) and an integer \\(n\\), let \\(\\nu(n)\\) denote the largest integer \\(k\\) such that \\(p^k\\) divides \\(n\\). Define \\(f(n)=p^{-\\nu(n)}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(p^r)&lt;f(p^s)\\) if \\(r&lt;s\\)."
+    ],
+    [
+     "B",
+     "\\(f(m)\\le f(n)\\) if \\(m\\) divides \\(n\\)."
+    ],
+    [
+     "C",
+     "\\(f(nm)=f(n)f(m)\\) for all \\(n,m\\in\\mathbb{N}\\)."
+    ],
+    [
+     "D",
+     "\\(f(n+m)=p^{\\max(-\\nu(n),-\\nu(m))}\\) for all \\(n,m\\in\\mathbb{N}\\), where \\(\\max(-\\nu(n),-\\nu(m))\\) is the maximum of \\(-\\nu(n)\\) and \\(-\\nu(m)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "50",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\vec{P}\\) and \\(\\vec{Q}\\) be two nonzero and non-parallel vectors in three dimensional right handed rectangular coordinate system. Consider the set</p>\\[V=\\{\\alpha\\vec{P}+\\beta\\vec{Q}:\\alpha,\\beta\\in\\mathbb{R}\\}.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "for any vector \\(\\vec{R}\\), \\(\\vec{R}\\times(\\vec{P}\\times\\vec{Q})\\) is an element of \\(V\\)."
+    ],
+    [
+     "B",
+     "given any element \\(\\vec{S}\\in V\\), there exists a vector \\(\\vec{R}\\) such that \\(\\vec{R}\\times(\\vec{P}\\times\\vec{Q})=\\vec{S}\\)."
+    ],
+    [
+     "C",
+     "if \\(\\vec{S_1},\\vec{S_2}\\in V\\) then \\(\\vec{S_1}\\times\\vec{S_2}\\in V\\)."
+    ],
+    [
+     "D",
+     "for vectors \\(\\vec{R_1}\\) and \\(\\vec{R_2}\\), if \\(\\vec{R_1}\\times(\\vec{P}\\times\\vec{Q})=\\vec{R_2}\\times(\\vec{P}\\times\\vec{Q})\\), then \\(\\vec{R_1}=\\vec{R_2}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "51",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 33",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(z_1\\), \\(z_2\\) and \\(z_3\\) be three distinct complex numbers. If \\(z_1^2+z_2^2+z_3^2=z_1z_2+z_2z_3+z_3z_1\\), then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(z_1, z_2, z_3\\) form the vertices of an equilateral triangle."
+    ],
+    [
+     "B",
+     "\\(z_1-z_2, z_2-z_3, z_1-z_3\\) form the vertices of an equilateral triangle."
+    ],
+    [
+     "C",
+     "\\((z_1-z_2)^3+(z_2-z_3)^3+(z_3-z_1)^3\\neq 0\\)."
+    ],
+    [
+     "D",
+     "\\(z_1-z_2, z_2-z_3, z_3-z_1\\) are cube roots of a fixed complex number."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "52",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 33-34",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The following property is common to both charge and mass:</p>",
+   "opts": [
+    [
+     "A",
+     "Both are always positive."
+    ],
+    [
+     "B",
+     "Both are strictly conserved."
+    ],
+    [
+     "C",
+     "Two particles with equal charge and mass will always attract each other."
+    ],
+    [
+     "D",
+     "Both are scalars."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "53",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 34",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Choose the <b>INCORRECT</b> statement about the dimension of following quantities in terms of mass (M), length(L) and time(T).</p>",
+   "opts": [
+    [
+     "A",
+     "The dimension of pressure is \\(\\mathrm{M^1\\,L^{-1}\\,T^{-2}}\\)."
+    ],
+    [
+     "B",
+     "The dimension of power is \\(\\mathrm{M^1\\,L^2\\,T^{-3}}\\)."
+    ],
+    [
+     "C",
+     "The dimension of impulse is \\(\\mathrm{M^1\\,L^1\\,T^{-2}}\\)."
+    ],
+    [
+     "D",
+     "The dimension of energy flux is \\(\\mathrm{M^1\\,L^0\\,T^{-3}}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "54",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 35",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A cylinder (density \\(=5.0\\times10^3\\,\\mathrm{kg{\\cdot}m^{-3}}\\)) of height \\(h=2.0\\,\\mathrm{m}\\) is vertically released from rest in a water-filled tank (density of water \\(=1.0\\times10^3\\,\\mathrm{kg{\\cdot}m^{-3}}\\)) when the top surface A just touches the water as shown in the figure. Assume that the cylinder remains exactly vertical while it is sinking. The velocity of the cylinder at the instance when its top surface (B) just touches the water is</p><p style=\"text-align:center\"><img src=\"img/54_fig.png\" alt=\"A vertical cylinder of height h with lower face A touching the water surface in a tank and upper face B\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(5.5\\,\\mathrm{m{\\cdot}s^{-1}}\\)"
+    ],
+    [
+     "B",
+     "\\(6\\,\\mathrm{m{\\cdot}s^{-1}}\\)"
+    ],
+    [
+     "C",
+     "\\(5\\,\\mathrm{m{\\cdot}s^{-1}}\\)"
+    ],
+    [
+     "D",
+     "\\(6.5\\,\\mathrm{m{\\cdot}s^{-1}}\\)"
+    ]
+   ],
+   "flags": [
+    "Stem says \"top surface A\" as printed, although the figure shows A as the lower face touching the water; transcribed verbatim."
+   ]
+  },
+  {
+   "num": "55",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 35-36",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A turbo-pump working at constant pumping speed of \\(200\\,\\mathrm{L{\\cdot}s^{-1}}\\) is used to evacuate a vessel of 1000 L of an ideal gas at room temperature. The approximate time (in seconds) required to reduce inside pressure of the vessel from \\(10^{-3}\\) mbar to \\(10^{-6}\\) mbar is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "30.0"
+    ],
+    [
+     "B",
+     "32.0"
+    ],
+    [
+     "C",
+     "34.0"
+    ],
+    [
+     "D",
+     "36.0"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "56",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 36",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A star of radius \\(R_S\\) and surface temperature of \\(T_S\\), irradiates a planet of radius \\(R_E\\). The distance between the star and the planet is \\(R_{SE}\\). The average temperature \\(T_E\\) on the surface of the planet can be estimated from balance of energy flux between incoming and outgoing radiation. Assuming that the radiation from the star is uniformly distributed over the planet, select the correct option.</p>",
+   "opts": [
+    [
+     "A",
+     "\\(T_E\\propto R_E^2\\)"
+    ],
+    [
+     "B",
+     "\\(T_E\\propto R_{SE}^{-1}\\)"
+    ],
+    [
+     "C",
+     "\\(T_E\\) depends on Stefan-Boltzmann constant."
+    ],
+    [
+     "D",
+     "\\(T_E\\propto R_S^{1/2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "57",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 36",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A body of mass \\(m=10.0\\,\\mathrm{kg}\\), initially at rest, moves along a line under the action of constant force \\(F=10.0\\,\\mathrm{N}\\). The drag force experienced by the body is given by \\(-Cv^2\\) where \\(v\\) is the instantaneous speed and \\(C=10.0\\,\\mathrm{kg{\\cdot}m^{-1}}\\). The time (in seconds) required for the body to achieve half of the terminal speed is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "1.3"
+    ],
+    [
+     "B",
+     "0.5"
+    ],
+    [
+     "C",
+     "0.8"
+    ],
+    [
+     "D",
+     "0.1"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "58",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The length of a stick is measured by a large number of students using an instrument having a least count of \\(0.1\\,\\mathrm{cm}\\). It is found to vary in a uniform fashion between \\(95.0\\,\\mathrm{cm}\\) and \\(105.0\\,\\mathrm{cm}\\). Then the standard deviation is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\pm 5.0\\,\\mathrm{cm}\\)"
+    ],
+    [
+     "B",
+     "\\(\\pm 3.0\\,\\mathrm{cm}\\)"
+    ],
+    [
+     "C",
+     "\\(\\pm 1.0\\,\\mathrm{cm}\\)"
+    ],
+    [
+     "D",
+     "\\(\\pm 0.1\\,\\mathrm{cm}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "59",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An electromagnetic wave is travelling in the direction of \\(-2\\hat{\\imath}+3\\hat{\\jmath}-\\hat{k}\\). The wave is polarized along the direction of \\(5\\hat{\\imath}+b\\hat{\\jmath}+2\\hat{k}\\). The value of \\(b\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "-3"
+    ],
+    [
+     "B",
+     "4"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "0"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "60",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 38",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three point charges are arranged in the \\(x-y\\) plane as shown in the figure. Assuming that the potential at the infinity is zero, the approximate potential at the point P in the figure is</p><p style=\"text-align:center\"><img src=\"img/60_fig.png\" alt=\"Triangle with charge +2q at the apex and charges -q at the two base corners; base angles 45 degrees, each half of the base of length a; point P at distance r = 5a from the midpoint of the base along a line at 30 degrees to the base\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(q/\\left(100\\pi\\epsilon_0 a\\right)\\)"
+    ],
+    [
+     "B",
+     "\\(q/\\left(20\\pi\\epsilon_0 a\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{3}q/\\left(40\\pi\\epsilon_0 a\\right)\\)"
+    ],
+    [
+     "D",
+     "\\(q/\\left(200\\pi\\epsilon_0 a\\right)\\)"
+    ]
+   ],
+   "flags": [
+    "Official key A equals the dipole-approximation value (p = 2qa, θ = 60° from the dipole axis, r = 5a). An exact sum of the three point-charge potentials gives about q/(151πε₀a), which is numerically nearer D; the question says 'approximate', so the intended method is presumably the dipole approximation. Official key kept."
+   ]
+  },
+  {
+   "num": "61",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 38-39",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Planck had proposed that the oscillator energy \\(E_n\\) is directly proportional to \\(n\\), a positive integer. We assume that this also holds for the energy of the electron in the hydrogen atom. In that case the angular momentum would be proportional to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1/n\\)"
+    ],
+    [
+     "B",
+     "\\(1/\\sqrt{n}\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{n}\\)"
+    ],
+    [
+     "D",
+     "\\(n\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "62",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 39",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A detector records 200 events from the decay of a radioactive sample in the first 10 s. It records 74 events in the next 10 s. The half life of the sample is</p>",
+   "opts": [
+    [
+     "A",
+     "10 s"
+    ],
+    [
+     "B",
+     "9 s"
+    ],
+    [
+     "C",
+     "7 s"
+    ],
+    [
+     "D",
+     "3 s"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "63",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 39-40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A device having a transmitter and a receiver on-board is moving with speed \\(V\\) between two walls as shown in the figure. The transmitter sends out signal of frequency \\(f_s\\) and speed \\(C\\) towards both the walls whereas the receiver is designed to detect the frequencies of echoes from the walls. Assuming that the walls are sufficiently away from the device to allow for multiple reflections, the frequency which will <b>NOT</b> be detected by the device is</p><p style=\"text-align:center\"><img src=\"img/63_fig.png\" alt=\"A transmitter-and-receiver device between two parallel walls, emitting waves towards both walls and moving to the left with speed V\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(f_s\\left(\\frac{C+V}{C-V}\\right)\\)"
+    ],
+    [
+     "B",
+     "\\(f_s\\left(\\frac{C-V}{C+V}\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(f_s\\)"
+    ],
+    [
+     "D",
+     "\\(f_s\\left(\\frac{C}{C-V}\\right)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "64",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A wheel of radius \\(R\\) is rolling without slipping on a stationary flat surface with a translational speed of \\(V_0\\). The positions of points \\(A, B\\) and \\(P\\) on the rim of the wheel at time \\(t=T\\) are shown in the figure. The point A covers a distance of \\(100.0\\,\\mathrm{cm}\\) before it comes in contact with the surface. Assuming that the reference frame is fixed on the flat surface, select the correct statement(s).</p><p style=\"text-align:center\"><img src=\"img/64_fig.png\" alt=\"Wheel rolling to the right with speed V0 on a flat surface with origin O marked; A and B at the ends of the horizontal diameter (A on the left), P on the lower-left rim making angle theta with the downward vertical\"></p>",
+   "opts": [
+    [
+     "A",
+     "The radius of the wheel is 14.6 cm."
+    ],
+    [
+     "B",
+     "The velocity of point B at time \\(t=T\\) is in the vertically downward direction."
+    ],
+    [
+     "C",
+     "The speed of point \\(P\\) at time \\(t=T\\) is given by \\(2V_0\\sin(\\theta/2)\\)."
+    ],
+    [
+     "D",
+     "The radius of the wheel is 21.1 cm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "65",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An unbiased silicon based p-n junction along with the net charge density profile is shown in the figure. The \\(n\\) and \\(p\\) sides are doped with phosphorus and boron atoms respectively, each of density \\(10^{22}\\,\\mathrm{m^{-3}}\\). Taking \\(x_n=3.3\\times10^{-7}\\,\\mathrm{m}\\) and relative permitivity of silicon to be 11.7, select the correct statement(s):</p><p style=\"text-align:center\"><img src=\"img/65_fig.png\" alt=\"p-n junction with depletion region of width W from -x_p to x_n (negative charges on the p side, positive on the n side), and a plot of net charge density versus x: negative constant from -x_p to 0, positive constant from 0 to x_n\"></p>",
+   "opts": [
+    [
+     "A",
+     "The electric field is in the negative \\(x\\)-direction."
+    ],
+    [
+     "B",
+     "\\(x_p=3.3\\times10^{-7}\\,\\mathrm{m}\\)"
+    ],
+    [
+     "C",
+     "The magnitude of the electric field at \\(x=0\\) is \\(4.9\\times10^{6}\\,\\mathrm{V{\\cdot}m^{-1}}\\)."
+    ],
+    [
+     "D",
+     "The magnitude of the electric field from \\(x_n\\) to \\(x_p\\) decays exponentially."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "66",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF pages 41-42",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an adiabatic expansion process, the density of an ideal gas changes from \\(\\rho_1\\) to \\(\\rho_2\\) such that \\(\\rho_2/\\rho_1=\\alpha\\). Select the correct statement(s) about this process.</p>",
+   "opts": [
+    [
+     "A",
+     "The corresponding change in temperature is given by \\(T_2/T_1=\\alpha^{1-\\gamma}\\)."
+    ],
+    [
+     "B",
+     "The corresponding change in the speed of sound is given by \\(C_2/C_1=\\alpha^{(\\gamma-1)/2}\\)."
+    ],
+    [
+     "C",
+     "The corresponding change in averaged collision frequency is given by \\(\\nu_2/\\nu_1=\\alpha^{(\\gamma+1)/2}\\)."
+    ],
+    [
+     "D",
+     "The corresponding change in mean free path is given by \\(\\lambda_2/\\lambda_1=\\alpha^{-1}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "67",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 42",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An atom is modelled by a stationary central positive point charge \\(+Q\\) surrounded by a spherical electron cloud (radius \\(R\\), total charge of \\(-Q\\) ) of uniform charge density. The electron cloud is displaced slightly from its equilibrium position and released. Assuming that the cloud maintains its shape, select the correct statement(s) from the following options.</p>",
+   "opts": [
+    [
+     "A",
+     "The frequency of oscillation of electron cloud around positive charge is proportional to \\(R^{-3/2}\\)."
+    ],
+    [
+     "B",
+     "The force due to electron cloud on positive charge is inversely proportional to \\(R^3\\)."
+    ],
+    [
+     "C",
+     "The frequency of oscillation of electron cloud around positive charge is inversely proportional to \\(R\\)."
+    ],
+    [
+     "D",
+     "The motion of displaced electron cloud is periodic but not simple harmonic."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "68",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master sheet, PDF page 43",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A beaker containing a liquid with a reflecting surface is placed on a turntable and set to rotate about its axis as shown in the figure. The angle \\(\\theta\\) made by the reflecting surface with the horizontal is given by</p>\\[\\tan(\\theta)=\\frac{\\omega^2x}{g}\\]<p>The radius of curvature of the surface \\(R\\gg x\\). Then</p><p style=\"text-align:center\"><img src=\"img/68_fig.png\" alt=\"Cylindrical beaker rotating with angular speed omega about its vertical axis; curved liquid surface with lowest point (0,0) on the axis and a point P(x,y) where the tangent makes angle theta with the horizontal\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(y\\) is proportional to \\(x^4\\)."
+    ],
+    [
+     "B",
+     "\\(y\\) is proportional to \\(x^2\\)."
+    ],
+    [
+     "C",
+     "The focal length of the reflecting surface is \\(g/2\\omega^2\\)."
+    ],
+    [
+     "D",
+     "If the angular speed of rotation is \\(2\\,\\mathrm{rad.s^{-1}}\\) then the radius of curvature of the mirror is \\(2.5\\,\\mathrm{m}\\)."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

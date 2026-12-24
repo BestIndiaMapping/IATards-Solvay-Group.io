@@ -1,0 +1,211 @@
+{
+ "paper": "2012",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> invert the second matrix with the \\(2\\times2\\) formula, then multiply. Write \\(c=\\cot\\theta\\).</p>\n<p>For \\(B=\\begin{pmatrix}c&1\\\\-1&c\\end{pmatrix}\\), \\(\\det B=c^2+1\\), so\n\\[B^{-1}=\\frac{1}{1+c^2}\\begin{pmatrix}c&-1\\\\1&c\\end{pmatrix}.\\]\nThis is exactly the first matrix divided by \\(1+c^2\\). Hence\n\\[\\begin{pmatrix}c&-1\\\\1&c\\end{pmatrix}B^{-1}=\\frac{1}{1+c^2}\\begin{pmatrix}c&-1\\\\1&c\\end{pmatrix}^2=\\frac{1}{1+c^2}\\begin{pmatrix}c^2-1&-2c\\\\2c&c^2-1\\end{pmatrix}.\\]</p>\n<p>Now use \\(1+\\cot^2\\theta=\\csc^2\\theta\\), i.e. multiply top and bottom by \\(\\sin^2\\theta\\):\n\\[\\alpha=\\frac{\\cot^2\\theta-1}{\\cot^2\\theta+1}=\\cos^2\\theta-\\sin^2\\theta=\\cos2\\theta,\\qquad \\beta=\\frac{2\\cot\\theta}{1+\\cot^2\\theta}=2\\sin\\theta\\cos\\theta=\\sin2\\theta.\\]</p>\n<p>(A) and (B) are constants and fail for, e.g., \\(\\theta=\\pi/4\\), where \\(\\alpha=0,\\ \\beta=1\\). (D) has the half angle: the matrix squares, so the angle doubles.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Domain:</b> \\(\\log x\\) needs \\(x\\gt 0\\). The outer \\(\\log\\) needs \\(|\\log x|\\gt 0\\), i.e. \\(\\log x\\neq 0\\), i.e. \\(x\\neq1\\). So the domain is \\((0,1)\\cup(1,\\infty)\\).</p>\n<p><b>Range:</b> on this domain \\(|\\log x|\\) takes every value in \\((0,\\infty)\\) (it tends to 0 near \\(x=1\\) and grows without bound as \\(x\\to0^+\\) or \\(x\\to\\infty\\)). The logarithm maps \\((0,\\infty)\\) onto all of \\(\\mathbb{R}\\), so the range is \\(\\mathbb{R}\\).</p>\n<p>(B) forgets that \\(x=1\\) gives \\(\\log 0\\), which is undefined; (A) and (D) allow \\(x\\le 0\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Odd function:</b> \\(f(-x)=-f(x)\\) for all \\(x\\).</p>\n<p>Differentiate both sides with the chain rule: \\(-f'(-x)=-f'(x)\\), so \\(f'(-x)=f'(x)\\). The derivative is even, so (B) holds.</p>\n<p>Check the others:</p>\n<ul>\n<li>(A) An odd function satisfies \\(f(0)=-f(0)\\), so \\(f(0)=0\\). Then \\((f+1)(0)=1\\neq0\\), so \\(f+1\\) is not odd.</li>\n<li>(C) \\(f(x)=x\\) (or \\(x^3\\)) is odd and has only one real root.</li>\n<li>(D) Since \\(f(0)=0\\), \\(x=0\\) is always a root.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Method:</b> by the fundamental theorem of calculus, \\(f'(x)=xe^{-x}\\).</p>\n<p>\\(f'(x)\\lt0\\) for \\(x\\lt0\\) and \\(f'(x)\\gt0\\) for \\(x\\gt0\\). So \\(f\\) decreases and then increases, and \\(x=0\\) is a minimum, with \\(f(0)=0\\). Since \\(f'\\) changes sign only once, this is the global minimum.</p>\n<p>Integrating by parts gives the closed form:\n\\[f(x)=\\int_0^x te^{-t}\\,dt=\\Big[-te^{-t}-e^{-t}\\Big]_0^x=1-(1+x)e^{-x}.\\]\nAs \\(x\\to\\infty\\), \\(f(x)\\to1\\) but never reaches it. As \\(x\\to-\\infty\\), \\((1+x)e^{-x}\\to-\\infty\\), so \\(f(x)\\to+\\infty\\). So \\(f\\) is unbounded above and has no maximum.</p>\n<p>(B) and (C) are wrong because a minimum exists at 0. (D) is wrong because the integrand is continuous, so \\(f\\) is defined for every real \\(x\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Method:</b> differentiate the geometric series term by term (valid for \\(|x|\\lt1\\)).</p>\n\\[\\sum_{n=0}^\\infty x^{n}=\\frac{1}{1-x}\\ \\Longrightarrow\\ \\sum_{n=1}^\\infty nx^{n-1}=\\frac{1}{(1-x)^2}.\\]\n<p>Shift the index with \\(m=n-1\\): \\(\\sum_{m=0}^\\infty (m+1)x^m=\\dfrac{1}{(1-x)^2}\\), which is the required sum.</p>\n<p>Quick check: at \\(x=0\\) the sum is 1. (A) and (C) also give 1 there, but at \\(x=\\tfrac12\\) the series gives \\(1+1+\\tfrac34+\\tfrac12+\\dots=4\\), while (A) gives 7 and (C) gives 3. (B) is the plain geometric series.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p>\\(S\\) has exactly three elements: the number \\(1\\), the set \\(\\{1,2\\}\\) and the set \\(\\{1,2,3\\}\\). Keep \"element of\" (\\(\\in\\)) apart from \"subset of\" (\\(\\subseteq\\)).</p>\n<ul>\n<li>(A) \\(\\{1,2\\}\\cup\\{1\\}=\\{1,2\\}\\). For this to be a subset of \\(S\\), both 1 and 2 must be elements of \\(S\\), but \\(2\\notin S\\). False.</li>\n<li>(B) \\(S\\setminus\\{1,2,3\\}\\) removes from \\(S\\) any of the elements 1, 2, 3. Only the element 1 is in \\(S\\), so the result is \\(\\{\\{1,2\\},\\{1,2,3\\}\\}\\), not \\(\\{1,\\{1,2\\}\\}\\). False.</li>\n<li>(C) \\(\\{1,2,3\\}\\cup\\{1,2\\}=\\{1,2,3\\}\\), which is an element of \\(S\\). True.</li>\n<li>(D) \\(\\{1,2,3\\}\\setminus\\{2,3\\}=\\{1\\}\\). The set \\(\\{1\\}\\) is not an element of \\(S\\); only the number 1 is. False.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Logic:</b> let \\(M(c)\\) mean \"candidate \\(c\\) attempted Mathematics\" and \\(P(c)\\) mean \"candidate \\(c\\) attempted Physics\". The statement is\n\\[\\neg\\,\\exists c\\,\\big(\\neg M(c)\\wedge\\neg P(c)\\big).\\]\nNegating an existential gives a universal, and De Morgan's law turns \\(\\neg(\\neg M\\wedge\\neg P)\\) into \\(M\\vee P\\):\n\\[\\forall c\\,\\big(M(c)\\vee P(c)\\big).\\]\nSo every candidate attempted Mathematics or Physics (or both). That is (A), exactly.</p>\n<p>(B) is stronger than what was said: a candidate who attempted only Physics is allowed. (C) is not implied: everyone might have attempted exactly one of the two. (D) is a much weaker statement that only follows from (A) if there were candidates at all. It is not the equivalent deduction.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Method:</b> let there be \\(b\\) boys and \\(g\\) girls. Choosing 2 boys and 2 girls can be done in\n\\[\\binom{b}{2}\\binom{g}{2}=1620\\]\nways. Write 1620 as a product of two triangular numbers \\(\\binom{k}{2}\\) (that is, 1, 3, 6, 10, 15, 21, 28, 36, 45, ...):\n\\[1620=36\\times45=\\binom{9}{2}\\binom{10}{2}.\\]\nChecking every other triangular factor shows this is the only factorisation, so the class has \\(9+10=19\\) students.</p>\n<p>The number of ways to choose 2 students is\n\\[\\binom{19}{2}=\\frac{19\\times18}{2}=171.\\]</p>\n<p>(A) 153 \\(=\\binom{18}{2}\\) would need 18 students. 182 and 212 are not of the form \\(\\binom{n}{2}\\) at all. (If the 1620 also counted the 2 ways of pairing boys with girls into teams, \\(\\binom b2\\binom g2=810\\) would have no solution, so that reading is ruled out.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Step 1, height of the triangle.</b> The square has area \\(12^2=144\\), so the triangle XRQ on top has area \\(192-144=48\\). With base \\(RQ=12\\): \\(\\tfrac12\\cdot12\\cdot h=48\\), so \\(h=8\\). Because \\(XR=XQ\\), X lies directly above the midpoint of RQ.</p>\n<p><b>Step 2, coordinates.</b> Take \\(S=(0,0)\\), \\(P=(12,0)\\), \\(Q=(12,12)\\), \\(R=(0,12)\\) and \\(X=(6,20)\\).</p>\n<p><b>Step 3, area of PRX</b> with the cross-product (shoelace) formula. From P: \\(\\vec{PR}=(-12,12)\\) and \\(\\vec{PX}=(-6,20)\\).\n\\[[PRX]=\\tfrac12\\left|(-12)(20)-(12)(-6)\\right|=\\tfrac12\\left|-240+72\\right|=84.\\]</p>\n<p>Check without coordinates: the diagonal PX splits quadrilateral PQXR into triangles PQX and PXR. \\([\\text{PQXR}]=[PQR]+[RQX]=72+48=120\\). \\([PQX]=\\tfrac12\\cdot12\\cdot6=36\\), using base PQ and the horizontal distance 6 from X to line PQ. So \\([PRX]=120-36=84\\).</p>\n<p>84 lies between 80 and 90.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Method:</b> binomial probabilities with \\(p=\\tfrac12\\). Use complements.</p>\n<p>X (at least 2 heads in 4 tosses):\n\\[P(X)=1-\\frac{\\binom40+\\binom41}{2^4}=1-\\frac{1+4}{16}=\\frac{11}{16}=0.6875.\\]</p>\n<p>Y (at least 3 heads in 6 tosses):\n\\[P(Y)=1-\\frac{\\binom60+\\binom61+\\binom62}{2^6}=1-\\frac{1+6+15}{64}=\\frac{42}{64}=0.65625.\\]</p>\n<p>Since \\(\\frac{44}{64}\\gt\\frac{42}{64}\\), X is more likely. The tempting thought that \"half the tosses\" gives equal chances (C) fails: with more tosses, the chance of landing exactly on the boundary \\(k=n/2\\) changes, and here it lowers P(Y). The data are fully sufficient, so (D) is wrong.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p>For \\(t\\in(0,\\tfrac12)\\) the leading coefficient \\(t-t^2=t(1-t)\\) is positive. Vieta's formulas give\n\\[\\alpha_t+\\beta_t=\\frac{1-t}{t(1-t)}=\\frac1t,\\qquad \\alpha_t\\beta_t=\\frac{t^2}{t(1-t)}=\\frac{t}{1-t}.\\]\nThe discriminant is\n\\[\\Delta=(1-t)^2-4t(1-t)t^2=(1-t)\\big(1-t-4t^3\\big).\\]\nHere \\(g(t)=1-t-4t^3\\) is decreasing and \\(g(\\tfrac12)=1-\\tfrac12-\\tfrac12=0\\), so \\(g(t)\\gt0\\) and \\(\\Delta\\gt0\\) for \\(t\\lt\\tfrac12\\).</p>\n<ul>\n<li>(A) False: \\(\\Delta\\gt0\\), so the roots are real and distinct.</li>\n<li>(C) True: the sum and product are both positive, so both roots are positive. Also \\(p_t(1)=t-t^2-1+t+t^2=2t-1\\lt0\\). With a positive leading coefficient, 1 lies strictly between the roots, so one root is above 1 and one below.</li>\n<li>(D) True: \\(|\\alpha_t-\\beta_t|=\\sqrt{\\Delta}/(t-t^2)\\). As \\(t\\to\\tfrac12^-\\), \\(\\Delta\\to0\\) while \\(t-t^2\\to\\tfrac14\\), so the gap tends to 0 (both roots tend to 1).</li>\n<li>(B) True: the larger root depends continuously on \\(t\\). It tends to \\(\\infty\\) as \\(t\\to0^+\\) (the sum \\(1/t\\) blows up while the product tends to 0) and to 1 as \\(t\\to\\tfrac12^-\\). So it takes every value in \\((1,\\infty)\\), infinitely many rational and infinitely many irrational ones. The smaller root similarly sweeps \\((0,1)\\), so the claim holds whichever root is called \\(\\alpha_t\\).</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p>Check each composite \\(g(f(x))\\) on the domain of \\(f\\).</p>\n<ul>\n<li>(A) True: \\(g(f(x))=\\cos^{-1}x+\\sin^{-1}x=\\dfrac{\\pi}{2}\\) for every \\(x\\in[-1,1]\\). (If \\(\\sin^{-1}x=\\phi\\in[-\\frac\\pi2,\\frac\\pi2]\\), then \\(\\cos(\\frac\\pi2-\\phi)=x\\) with \\(\\frac\\pi2-\\phi\\in[0,\\pi]\\), so \\(\\cos^{-1}x=\\frac\\pi2-\\phi\\).)</li>\n<li>(B) True: \\([x]\\) is an integer \\(n\\), and \\(g(n)=n-[n]=0\\). So \\(g\\circ f\\equiv0\\).</li>\n<li>(C) True: for \\(x\\neq0\\), \\(x/|x|=\\pm1\\), and \\(\\cos(\\pm\\tfrac{\\pi}{2})=0\\). So \\(g\\circ f\\equiv0\\).</li>\n<li>(D) False: \\(|\\sin x|\\in[0,1]\\), so \\(g(|\\sin x|)\\) is \\(|\\sin x|\\) when \\(|\\sin x|\\lt1\\) and 0 when \\(|\\sin x|=1\\). For example, \\(x=\\pi/6\\) gives \\(\\tfrac12\\) and \\(x=0\\) gives \\(0\\). Not constant.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Key facts:</b> every real \\(u\\) splits as \\(u=[u]+\\langle u\\rangle\\) with \\(0\\le\\langle u\\rangle\\lt1\\). For an integer \\(n\\), \\([n+u]=n+[u]\\) and \\(\\langle n+u\\rangle=\\langle u\\rangle\\).</p>\n<ul>\n<li>(A) True: write \\(x+y+z=[x+y]+\\big(z+\\langle x+y\\rangle\\big)\\). The first part is an integer, so \\([x+y+z]=[x+y]+[z+\\langle x+y\\rangle]\\).</li>\n<li>(B) True: using the same split, the integer \\([x+y]\\) does not change the fractional part, so \\(\\langle x+y+z\\rangle=\\langle \\langle x+y\\rangle+z\\rangle\\).</li>\n<li>(C) False: take \\(x=y=z=1\\). LHS \\(=[1]=1\\). RHS \\(=[1]\\cdot[1\\cdot\\langle1\\rangle]=1\\cdot[0]=0\\). Multiplication does not split like addition does.</li>\n<li>(D) False: take \\(xy=1\\), \\(z=\\tfrac12\\). Then \\(\\langle xyz\\rangle=\\tfrac12\\) but \\(\\langle xy\\rangle=0\\), and \\(\\tfrac12\\lt0\\) is false. (Also \\(xy=0\\) gives \\(0\\lt0\\), which is false.)</li>\n</ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Reflection principle:</b> reflect X in \\(\\ell\\) to get \\(X'\\). For any P on \\(\\ell\\), \\(XP=X'P\\), so \\(XP+PY=X'P+PY\\ge X'Y\\). Equality holds exactly when P lies on segment \\(X'Y\\). That P is the minimiser.</p>\n<ul>\n<li>(B) True: \\(\\angle(XP,\\ell)=\\angle(X'P,\\ell)\\) by reflection. \\(X'\\), P, Y are collinear, so \\(\\angle(X'P,\\ell)\\) equals the vertical-opposite angle \\(\\angle(YP,\\ell)\\) on the other side. This is the law of reflection.</li>\n<li>(C) True: the ellipse with foci X, Y through P is \\(\\{Z: XZ+ZY=XP+PY\\}\\). Every other point of \\(\\ell\\) has a strictly larger sum, so it lies outside the ellipse. The line meets the ellipse only at P, so it is tangent there. (This is the ellipse's reflection property.)</li>\n<li>(A) False in general. Take \\(\\ell:y=0\\), \\(X=(0,1)\\), \\(Y=(4,3)\\). Then \\(X'=(0,-1)\\), line \\(X'Y\\) is \\(y=x-1\\), so \\(P=(1,0)\\). The midpoint of XY is \\((2,2)\\), and \\(PM\\) has direction \\((1,2)\\), which is not perpendicular to \\(\\ell\\). It works only when X and Y are at equal heights.</li>\n<li>(D) False in general. In the same example the circumcentre \\((h,k)\\) satisfies \\(h=k\\) (equidistant from P and X) and \\(h+k=4\\) (equidistant from P and Y), so it is \\((2,2)\\). For \\(\\ell\\) to be tangent at P, the centre would have to be directly above P (\\(h=1\\)), and it is not.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea:</b> the tape's volume does not change on winding. Equivalently, its side cross-section, length \\(\\times\\) thickness, equals the area of the annulus it fills.</p>\n\\[L\\,t=\\pi\\big(R_2^2-R_1^2\\big)=\\pi\\big(2^2-1^2\\big)\\ \\text{cm}^2=3\\pi\\ \\text{cm}^2\\approx9.42\\ \\text{cm}^2.\\]\n<p>With \\(L=10\\ \\text{m}=1000\\ \\text{cm}\\):\n\\[t=\\frac{9.42}{1000}\\ \\text{cm}\\approx9.4\\times10^{-3}\\ \\text{cm}\\approx0.094\\ \\text{mm}\\approx0.1\\ \\text{mm}.\\]</p>\n<p>Cross-check: the average turn circumference is \\(2\\pi(1.5\\text{ cm})\\approx9.4\\) cm, so there are about 106 turns in 1 cm of radial thickness. That is about 0.094 mm per turn. The other options are off by factors of 10.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Rolling without slipping down an incline:</b> energy conservation \\(Mgh=\\tfrac12Mv^2\\big(1+\\tfrac{k^2}{R^2}\\big)\\) gives a constant acceleration\n\\[a=\\frac{g\\sin\\theta}{1+k^2/R^2},\\]\nwhere \\(k\\) is the radius of gyration (\\(I=Mk^2\\)). All three bodies travel the same distance \\(s=3.6/\\sin30^\\circ=7.2\\) m from rest, so \\(t=\\sqrt{2s/a}\\propto\\sqrt{1+k^2/R^2}\\).</p>\n<table>\n<tr><th>Body</th><th>\\(I\\)</th><th>\\(1+k^2/R^2\\)</th></tr>\n<tr><td>Thin ring</td><td>\\(MR^2\\)</td><td>2</td></tr>\n<tr><td>Disk</td><td>\\(\\tfrac12MR^2\\)</td><td>1.5</td></tr>\n<tr><td>Annular cylinder</td><td>\\(\\tfrac12M\\big(R^2+\\tfrac{R^2}{4}\\big)=\\tfrac58MR^2\\)</td><td>1.625</td></tr>\n</table>\n<p>So \\(t_{\\text{ring}}:t_{\\text{disk}}:t_{\\text{annular}}=\\sqrt2:\\sqrt{1.5}:\\sqrt{1.625}\\). The paper rounds 1.625 to 1.6, which is option (A).</p>\n<p>(C) treats the annular cylinder as a solid disk, but its mass sits farther out, so it is slower than the disk. (B) and (D) give the ring 1.4, but a ring has all its mass at \\(R\\), so its value is 2, the largest.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Step 1, the object's velocity.</b> When released, the object shares the balloon's velocity: 10 m/s upward, at a height of 60 m. Take upward as positive. At height 33.75 m its displacement is \\(s=33.75-60=-26.25\\) m. Then\n\\[v^2=u^2+2as=10^2+2(-10)(-26.25)=100+525=625\\ \\Rightarrow\\ |v|=25\\ \\text{m/s (downward)}.\\]</p>\n<p><b>Step 2, the shadow.</b> Sun rays make \\(45^\\circ\\) with the ground. If the object is at height \\(y\\), its shadow is a horizontal distance \\(x=y\\cot45^\\circ=y\\) from the foot of the vertical. Differentiating, the shadow's speed is\n\\[\\left|\\frac{dx}{dt}\\right|=\\left|\\frac{dy}{dt}\\right|\\cot45^\\circ=25\\ \\text{m/s}.\\]</p>\n<p>A common slip is to ignore the initial upward 10 m/s: free fall from rest through 26.25 m gives \\(v=\\sqrt{525}\\approx22.9\\) m/s, which matches no option exactly. Using \\(\\sin45^\\circ\\) or \\(\\cos45^\\circ\\) instead of \\(\\cot45^\\circ\\) gives about 17.7 m/s, also wrong.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Equal stretch.</b> For a wire, \\(\\Delta l=\\dfrac{Tl}{AY}\\). The wires have equal length and area, so equal extension means \\(T/Y\\) is the same for both:\n\\[\\frac{T_1}{Y}=\\frac{T_2}{1.2Y}\\ \\Rightarrow\\ T_2=1.2\\,T_1.\\]</p>\n<p><b>Equilibrium of the rod</b> (massless). Vertical forces: \\(T_1+T_2=Mg\\), so \\(T_2=\\dfrac{1.2}{2.2}Mg=\\dfrac{6}{11}Mg\\).</p>\n<p>Torques about the first wire's end: \\(T_2L=Mg\\,X\\). So\n\\[\\frac XL=\\frac{T_2}{Mg}=\\frac{6}{11}.\\]</p>\n<p>This makes sense: the stiffer wire (\\(1.2Y\\)) must carry more load to stretch the same amount, so the mass sits slightly nearer to it, past the middle. (A) \\(5/11\\) is the fraction for the mass nearer the softer wire, i.e. the roles swapped.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> the plug is in equilibrium. Atmospheric pressure acts on both faces and cancels, so friction must balance the gauge pressure of the water at the pipe's depth times the pipe's cross-sectional area. The total depth of the dam (15 m) is irrelevant; only the depth of the pipe (6 m) matters.</p>\n\\[p=\\rho gh=10^3\\times10\\times6=6\\times10^4\\ \\text{Pa},\\qquad A=\\pi r^2=\\pi(0.02\\ \\text{m})^2\\approx1.257\\times10^{-3}\\ \\text{m}^2.\\]\n\\[F=pA\\approx6\\times10^4\\times1.257\\times10^{-3}\\approx75.4\\ \\text{N}\\approx75\\ \\text{N}.\\]\n<p>Using the diameter instead of the radius in the area gives 4 times too much. Using the dam's full depth of 15 m gives about 188 N.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Gauss's law</b> for a uniformly charged sphere of radius \\(a\\) and total charge \\(Q\\), at a fixed distance \\(r\\) from the centre. Here the variable on the horizontal axis is the sphere's radius \\(a\\); the dotted mark is at \\(a=r\\).</p>\n<ul>\n<li>While \\(a\\lt r\\), the point is outside the sphere, all of \\(Q\\) is enclosed, and \\(E=\\dfrac{Q}{4\\pi\\varepsilon_0r^2}\\). This does not depend on \\(a\\), so the graph is flat.</li>\n<li>Once \\(a\\gt r\\), the point is inside. The enclosed charge is \\(Q\\,r^3/a^3\\), so \\(E=\\dfrac{Q\\,r}{4\\pi\\varepsilon_0a^3}\\). This falls off as \\(1/a^3\\), a curve tending to zero.</li>\n</ul>\n<p>At \\(a=r\\) both expressions give \\(Q/(4\\pi\\varepsilon_0r^2)\\), so the graph is continuous. That is graph (C): constant up to the mark, then a decreasing curve.</p>\n<p>(B) is the familiar graph of E against distance for a fixed sphere (linear rise, then \\(1/r^2\\)). It answers a different question. (A) and (D) have no physical basis here.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Energy method.</b> Let the centre be displaced by \\(x\\) with speed \\(v\\). Rolling without slipping means \\(\\omega_{\\text{rot}}=v/R\\), and a disk has \\(I=\\tfrac12MR^2\\). Total energy:\n\\[E=\\tfrac12kx^2+\\tfrac12Mv^2+\\tfrac12\\left(\\tfrac12MR^2\\right)\\frac{v^2}{R^2}=\\tfrac12kx^2+\\tfrac12\\left(\\tfrac32M\\right)v^2.\\]</p>\n<p>This has the form of a spring with an effective mass \\(M_{\\text{eff}}=\\tfrac32M\\). So\n\\[\\omega=\\sqrt{\\frac{k}{M_{\\text{eff}}}}=\\sqrt{\\frac{2k}{3M}}.\\]</p>\n<p>(D) \\(\\sqrt{k/M}\\) ignores the rotational kinetic energy, i.e. it treats the disk as sliding on a frictionless floor. (A) would correspond to effective mass \\(2M\\) (a ring), and (C) has the ratio inverted.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Far-field two-source interference</b> (\\(R\\gg d\\)). At an angle \\(\\phi\\) measured from the line joining the sources, the path difference is \\(\\Delta=d\\cos\\phi\\). As the detector goes round, \\(\\Delta\\) runs through all values from \\(-d\\) to \\(+d\\).</p>\n<p>Maxima occur where \\(d\\cos\\phi=m\\lambda\\):\n\\[|m|\\le\\frac{d}{\\lambda}=\\frac{2.3}{1}=2.3\\ \\Rightarrow\\ m=-2,-1,0,1,2.\\]\nThat is 5 values. Since \\(|m\\lambda|\\lt d\\) strictly for each of them, every value of \\(\\cos\\phi\\) in \\((-1,1)\\) occurs at two angles in one full turn (\\(\\phi\\) and \\(2\\pi-\\phi\\), one on each side of the line of sources).</p>\n<p>Number of maxima \\(=5\\times2=10\\).</p>\n<p>Counting only one half-plane gives 5 (no option matches). Including \\(m=\\pm3\\) would need \\(d\\ge3\\lambda\\) (that would give 14). Extra maxima on the source axis itself (\\(\\phi=0,\\pi\\)) appear only when \\(d/\\lambda\\) is an integer, so adding them (12) is also wrong here.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Energy conservation for photons:</b> \\(E=hc/\\lambda\\). The jump \\(E_3\\to E_1\\) equals the jump \\(E_3\\to E_2\\) plus the jump \\(E_2\\to E_1\\):\n\\[\\frac{hc}{\\lambda_3}=\\frac{hc}{\\lambda_2}+\\frac{hc}{\\lambda_1}\\ \\Rightarrow\\ \\frac1{\\lambda_3}=\\frac1{\\lambda_1}+\\frac1{\\lambda_2}\\ \\Rightarrow\\ \\lambda_3=\\frac{\\lambda_1\\lambda_2}{\\lambda_1+\\lambda_2}.\\]</p>\n<p>Check the others with this relation. Solving for \\(\\lambda_1\\) gives \\(\\lambda_1=\\lambda_2\\lambda_3/(\\lambda_2-\\lambda_3)\\), so (A) has the denominator's sign reversed and would be negative because \\(\\lambda_3\\lt\\lambda_2\\). Similarly \\(\\lambda_2=\\lambda_1\\lambda_3/(\\lambda_1-\\lambda_3)\\), not with a plus sign, so (C) is wrong. (B) adds wavelengths directly, but it is energies (\\(\\propto1/\\lambda\\)) that add.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Mean free path</b> \\(\\lambda=\\dfrac{1}{n\\sigma}\\), where \\(n\\) is the number of scattering centres (nuclei/molecules) per unit volume and \\(\\sigma\\) is the cross-section, which is unchanged by this small temperature change.</p>\n<p>Water has its maximum density at \\(4^\\circ\\)C (anomalous expansion). Cooling it to \\(0^\\circ\\)C makes it expand slightly, so its density and hence \\(n\\) decrease. With fewer targets per unit volume, the proton travels farther between collisions: \\(\\lambda\\) increases. The change is positive.</p>\n<p>(B) is the intuition for ordinary liquids, which contract on cooling, but water between \\(4^\\circ\\)C and \\(0^\\circ\\)C behaves the other way.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>What is wrong with the question.</b> The figure contradicts the stem. Container I holds ice at \\(-30^\\circ\\)C, yet in both graphs curve I starts <i>above</i> the time axis (positive temperature), and curve II (water at \\(40^\\circ\\)C) starts <i>below</i> it. Option (D) also refers to a point P that is not marked on either graph. NEST dropped the question and rescaled the Physics marks by \\(50/45\\).</p>\n<p><b>Solving as far as possible</b> (swapping the labels so the ice is the curve starting below 0 and the water the curve starting above):</p>\n<ul>\n<li>Experiment A: the cold curve rises to \\(0^\\circ\\)C, stays flat there (melting at constant temperature), then rises further to meet the warm curve at a final temperature above 0. So all the ice melts and the water never reaches 0. (A) would then be true and (B) false.</li>\n<li>Experiment B: both curves reach \\(0^\\circ\\)C together and stay there. The final state is an ice–water mixture at \\(0^\\circ\\)C. Whether some water froze or some ice melted depends on the heat balance, which the graph cannot show (the ice's flat region and any freezing of water are not drawn). So (C) cannot be decided. (D) cannot be judged at all without the point P.</li>\n</ul>\n<p>As printed, with the labels as given, no consistent set of options can be marked.</p>\n<p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Data.</b> \\(\\lambda_B=3.33\\ \\text{day}^{-1}\\), so the mean life of B is \\(\\tau_B=1/\\lambda_B=0.3\\) day. This equals the half-life of A, so\n\\[\\lambda_A=\\frac{\\ln2}{0.3}=\\frac{0.70}{0.3}\\approx2.33\\ \\text{day}^{-1}\\lt\\lambda_B.\\]\nA decays more slowly than B, and \\(\\lambda_B-\\lambda_A=1\\ \\text{day}^{-1}\\).</p>\n<p>The ratio of nuclei is\n\\[\\frac{N_A}{N_B}=\\frac{N_{A0}}{N_{B0}}\\,e^{(\\lambda_B-\\lambda_A)t}=\\frac{N_{A0}}{N_{B0}}\\,e^{t}\\quad(t\\text{ in days}).\\]</p>\n<ul>\n<li>(A) False: with equal initial numbers, the ratio after 1 day is \\(e\\), not \\(1/e\\). A is the longer-lived substance, so it ends up more numerous.</li>\n<li>(B) True: the ratio is a constant times \\(e^{t}\\), so it grows exponentially. This holds whether \"amount\" means number or mass, since that only changes the constant.</li>\n<li>(C) True: \\(N_{B0}=2N_{A0}\\) gives \\(\\tfrac12e^{t}=1\\), so \\(t=\\ln2=0.7\\) day.</li>\n<li>(D) False: 3 days is \\(3/0.3=10\\) half-lives of A. The fraction left is \\(2^{-10}\\approx0.1\\%\\), so about 99.9% has decayed, not 85.7%.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p>Inner ring: radius \\(r\\), current \\(4i\\). Outer ring: radius \\(2r\\), current \\(i\\), circulating the opposite way. The rings are coplanar and concentric.</p>\n<ul>\n<li>(B) True: magnetic moments are \\(m=IA\\). Inner: \\(4i\\cdot\\pi r^2\\). Outer: \\(i\\cdot\\pi(2r)^2=4i\\pi r^2\\). They are equal in size and opposite in direction, so the net moment is zero.</li>\n<li>(A) and (C) True: in the plane of a ring, its magnetic field is perpendicular to that plane. So each element \\(I\\,d\\vec l\\) of the other ring feels a force \\(I\\,d\\vec l\\times\\vec B\\) that lies in the plane and points radially, the same size all round by symmetry. Radial forces cancel in diametrically opposite pairs, so the net force is zero. Each one also passes through the common centre, so the torque is zero. This applies to the force on the inner ring and the torque on the outer ring alike.</li>\n<li>(D) False: at the centre,\n\\[B=\\frac{\\mu_0(4i)}{2r}-\\frac{\\mu_0 i}{2(2r)}=\\frac{\\mu_0 i}{2r}\\left(4-\\tfrac12\\right)=\\frac{7\\mu_0 i}{4r}\\neq0.\\]\nZero dipole moment does not mean zero field at the centre: the field there goes as \\(I/R\\), while the moment goes as \\(IR^2\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Brewster angle.</b> When the reflected and refracted rays are perpendicular, \\(\\theta\\) is the Brewster angle: \\(\\tan\\theta_B=n=1.33\\), so \\(\\theta_B\\approx53^\\circ\\) and the refraction angle is about \\(37^\\circ\\). At this angle, light polarized in the plane of incidence (p) is not reflected at all (\\(R_p=0\\), \\(T_p=1\\)). Light polarized normal to the plane (s) is partly reflected. The Fresnel formula gives \\(R_s=\\left(\\frac{\\cos\\theta_i-n\\cos\\theta_t}{\\cos\\theta_i+n\\cos\\theta_t}\\right)^2\\approx0.077\\), so \\(T_s\\approx0.92\\).</p>\n<p>The analyser axis is at \\(45^\\circ\\) to both the s and p directions, so by Malus's law it passes half of each component. Below we compare transmitted power with \\(I_0\\), ignoring absorption over the 5 cm path.</p>\n<ul>\n<li>(A) True: unpolarized light is half s, half p (incoherent). Transmitted: p gives \\(I_0/2\\), s gives \\(T_sI_0/2\\). After the analyser: \\(\\tfrac12\\cdot\\tfrac{I_0}{2}(1+T_s)\\approx0.48I_0\\lt I_0/2\\).</li>\n<li>(B) True: s-polarized light transmits \\(T_sI_0\\), and the analyser passes half of that: \\(\\approx0.46I_0\\lt I_0/2\\).</li>\n<li>(C) False: p-polarized light is transmitted completely at Brewster's angle, and the analyser at \\(45^\\circ\\) passes \\(\\cos^245^\\circ=\\tfrac12\\), exactly \\(I_0/2\\), not less.</li>\n<li>(D) True: p-polarized light is not reflected at Brewster's angle; the reflected intensity is 0, which is less than \\(I_0/2\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

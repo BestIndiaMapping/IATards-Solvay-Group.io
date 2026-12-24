@@ -1,0 +1,234 @@
+{
+ "paper": "2014",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p>The passage defines the word itself in brackets: young birds \"do not recognize <i>conspecifics</i> (birds of their own kind)\". <i>Con-</i> means \"together/same\" and <i>specific</i> refers to species, so conspecifics are individuals of the same species.</p>\n<p>(A), (B) and (D) borrow phrases from elsewhere in the passage (a definite period of development, appropriate behaviour in the presence of adults, no special prompting or learning) but none of them is what the word means.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p>The passage contrasts two patterns. Godwit chicks hatch at an <i>advanced</i> stage and recognise adults of their own species at once, so that recognition is innate. Greylag geese \"do not have a prolonged period of hatching\": they hatch at a less advanced stage and attach to whatever creature is present at the right moment (imprinting). So the stage of development at hatching decides whether recognition is inborn or must be imprinted, which is what (A) is getting at.</p>\n<ul><li>(B) is false: the geese show that recognition of their own species is <i>not</i> necessarily inherited.</li>\n<li>(C) is false: geese reared by humans direct their routines towards humans, so the object does change.</li>\n<li>(D) is not stated anywhere; the passage says nothing about re-teaching such geese.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>The passage says Darwin \"had seen the central idea of ethology, that is animal behavioural routines are <i>as important</i> an aspect of the animal's adaptation to its environment as its anatomical structure or its physiological processes\". So his insight was that behaviour must be treated as part of the animal's adaptation, which is (A).</p>\n<ul><li>(B) overstates it: \"as important as\", not \"more significant than\".</li>\n<li>(C) contradicts the passage.</li>\n<li>(D) is contradicted by the geese example, where the object of the routine is learned (imprinted), not instinctive.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>In public-key cryptography each party generates <i>one key pair</i>: a public key (handed out freely, used by anyone to encrypt messages to that party) and a private key (kept secret, used to decrypt). Anyone who wants to write to party \\(k\\) simply uses \\(k\\)'s public key, so no pair of parties needs a separate shared key.</p>\n\\[ N_{\\text{keys}} = n \\text{ parties} \\times 2 \\text{ keys each} = 2n \\]\n<p>Option (D), \\(\\dfrac{n(n-1)}{2}\\), is the count for <i>symmetric</i> cryptography, where every distinct pair needs its own shared key (the \"major disadvantage\" the passage mentions). For example, with \\(n=100\\): symmetric needs 4950 keys, public-key needs only 200.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>Check each label against the passage's definitions.</p>\n<ul><li>The book is the secret information both parties agreed on beforehand, and the same book is used both to encode and to decode. A key shared by sender and receiver is a <i>symmetric</i> key, not a public key, so (A) is false.</li>\n<li>The string of numbers is the encoded message, i.e. the <i>ciphertext</i>, not the key, so (B) is false.</li>\n<li>Plaintext is the message being sent, not the text of the book, so (C) is false.</li>\n<li>Every character is encoded by the same single rule (find it in the book, write page–line–position). The passage calls one rule for every character a <i>stream cipher</i>. So this is a symmetric-key stream cipher.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>Write out the rule by position in the text:</p>\n<table><tr><th>Position</th><th>Rule</th></tr>\n<tr><td>1, 5, 9, ...</td><td>shift 4 letters forward</td></tr>\n<tr><td>4, 8, 12, ...</td><td>shift 3 letters back</td></tr></table>\n<p>So the rule repeats every 4 characters, and adjacent characters (e.g. the 4th and 5th) are encoded by different rules. The passage says a block cipher \"encrypts plaintext input in blocks of fixed length ... adjacent characters may get encoded by different rules\", while a stream cipher uses one rule for every character. Here the text is effectively handled in blocks of 4. The rule (the shifts) has to be known to both sender and receiver, so it is a shared, symmetric key.</p>\n<p>(A) fails because the rule is not the same for every character; (C) fails because there is no separate public/private key pair. The 2nd and 3rd positions are not specified, but that does not change the type of cipher, so (D) is not needed.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>The statement \"All students passed\" is false. Its logical negation is \"<i>not all</i> students passed\", which is the same as \"<i>at least one</i> student failed\". Only what follows from this is always true.</p>\n<ul><li>I. \"All failed\": not implied. Perhaps only one student failed. Not always true.</li>\n<li>II. \"Some students failed\": this is exactly the negation (at least one failed). Always true.</li>\n<li>III. \"No student passed\" is the same as I. Not always true.</li>\n<li>IV. \"Not all students passed\": a direct restatement of the negation. Always true.</li></ul>\n<p>A common mistake is to negate \"all passed\" as \"all failed\" (option A). The negation of \"all\" is \"not all\", not \"none\".</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>On a contour map, each line joins points of equal height and the lines are drawn at equal height intervals (here 10 units: 0, 10, 20, ...). Steepness is height change divided by horizontal distance, so the slope is steepest where the contours are <i>closest together</i>.</p>\n<p>At Q the contour lines from 0 up to about 50 are crowded into a very narrow strip, so the height rises very quickly over a short distance. Towards P, R and S the same height rise is spread over a much wider band of widely spaced lines, i.e. gentler slopes. So the climber at Q faces the steepest side.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>Test each with small natural numbers.</p>\n<ul><li>(A) \\(a^2-b^2=c^2\\) means \\(a^2=b^2+c^2\\): any Pythagorean triple works, e.g. \\(5^2-4^2=9=3^2\\). Possible.</li>\n<li>(B) \\(a^2+b^2=c^3\\): \\(2^2+2^2=8=2^3\\). Possible.</li>\n<li>(D) \\(a^3+b^3=c^2\\): \\(1^3+2^3=9=3^2\\). Possible.</li>\n<li>(C) \\(a^3+b^3=c^3\\) is Fermat's Last Theorem for exponent 3. Euler proved that there are no positive integer solutions for \\(n=3\\) (and Wiles proved it for all \\(n\\gt 2\\)). It can never be true.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>Pulses (moong, peas, gram) are legumes. Their root nodules hold nitrogen-fixing bacteria (<i>Rhizobium</i>) that convert atmospheric N<sub>2</sub> into ammonia the plant can use, and some of this fixed nitrogen stays in the soil with the roots and residue. Cereals such as rice and wheat take a lot of nitrogen out of the soil. Alternating them builds up the soil's nitrogen and its population of beneficial nitrogen-fixing microbes, which is what (A) means by \"replenish the soil microbes\".</p>\n<p>(B) is irrelevant: cereals are wind-pollinated. (C) is an economic side benefit, not the agronomic reason. (D) is not what legumes do.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p>Count the quanta of each species in each 26-minute interval. Each quantum present during an interval curdles 10 ml in that interval. 156 min = 6 intervals of 26 min.</p>\n<p><i>Streptococcus</i> doubles every 26 min, so in intervals 1 to 6 there are \\(1, 2, 4, 8, 16, 32\\) quanta:</p>\n\\[ V_S = 10\\,(1+2+4+8+16+32) = 10\\times 63 = 630\\ \\text{ml} \\]\n<p><i>Lactobacillus</i> doubles every 78 min = 3 intervals, so it has 1 quantum for intervals 1 to 3 and 2 quanta for intervals 4 to 6:</p>\n\\[ V_L = 10\\,(1+1+1+2+2+2) = 10\\times 9 = 90\\ \\text{ml} \\]\n\\[ \\frac{V_S}{V_L} = \\frac{630}{90} = 7 \\]\n<p>Option (A), 3, is just the ratio of doubling times, and ignores the fact that the curdling grows with the population.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>Use the stoichiometry of \\(\\mathrm{CO_2 + H_2O \\rightleftharpoons H_2CO_3}\\): 1 mol CO<sub>2</sub> and 1 mol H<sub>2</sub>O are used for each mole of H<sub>2</sub>CO<sub>3</sub> formed.</p>\n<table><tr><th></th><th>CO<sub>2</sub></th><th>H<sub>2</sub>O</th><th>H<sub>2</sub>CO<sub>3</sub></th></tr>\n<tr><td>Start</td><td>5</td><td>5</td><td>0</td></tr>\n<tr><td>Change</td><td>−2</td><td>−2</td><td>+2</td></tr>\n<tr><td>Equilibrium</td><td>3</td><td>3</td><td>2</td></tr></table>\n<p>So 3 mol of water remain. (B) gives the moles of carbonic acid formed rather than the water left.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p>O stays fixed, so there is no translation. That rules out (B) and (C). A linear map is fixed by where it sends the basis vectors:</p>\n\\[ (1,0)\\mapsto(2,0),\\qquad (0,1)\\mapsto(1,2) \\;\\Rightarrow\\; M=\\begin{pmatrix}2&1\\\\0&2\\end{pmatrix} \\]\n<p>Check: \\(M(1,1)^T=(3,2)^T=B'\\). Now factor it:</p>\n\\[ M = 2\\begin{pmatrix}1&\\tfrac12\\\\0&1\\end{pmatrix} \\]\n<p>This is a uniform magnification by 2 times a horizontal shear (\\(x\\to x+\\tfrac12 y\\)). The square becomes a parallelogram: its base stays along the x-axis and is doubled, its top side is shifted sideways. A rotation would have tilted the side OA' off the x-axis, but it stays on it, so (A) is out.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p>A hypothesis is a proposed, testable explanation, usually of the form \"if ... then ...\", which can be checked by experiment or observation.</p>\n<ul><li>(A) states a single fact or a conclusion about one tyre.</li>\n<li>(B) is a general requirement (a rule), not an explanation to be tested.</li>\n<li>(C) is an observation, the data.</li>\n<li>(D) proposes a general cause (a leak) for an effect (a flat tyre) and predicts something you can check: look for a leak in flat tyres. That is a hypothesis.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p>Prof. C. N. R. Rao, awarded the Bharat Ratna in 2014, is a chemist known for solid-state and structural chemistry and materials science: transition-metal oxides, high-temperature superconductors, nanomaterials and graphene. Of the options, that is Material Science. He did not work mainly in statistics, space science or particle physics.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p>Typical toothpaste ingredients: calcium carbonate (a mild abrasive that polishes), titanium dioxide (a white pigment), and sorbitol (a humectant that keeps the paste moist, and a non-sugar sweetener). Methanol is poisonous if swallowed (it can cause blindness) and is not used in toothpaste.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p>Graphene is a single layer, one atom thick, of sp<sup>2</sup> carbon atoms in a hexagonal (honeycomb) lattice: a truly 2-dimensional sheet.</p>\n<ul><li>Diamond: sp<sup>3</sup> carbon in a 3-D tetrahedral network.</li>\n<li>Graphite: many graphene sheets stacked on top of each other, so the solid is 3-D (layered).</li>\n<li>Fullerene (C<sub>60</sub>): a closed, curved cage (football shape).</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p>The Deccan plateau was built by huge outpourings of lava about 66 million years ago (the Deccan Traps). Lava that cools quickly at the surface forms a fine-grained <i>extrusive</i> igneous rock, here <b>basalt</b>.</p>\n<p>Basalt is not among the options. Of those given, granite is the only igneous rock (coarse-grained, formed from magma cooling slowly underground). Marble is metamorphic (recrystallised limestone), gypsum is an evaporite sedimentary mineral, and lignite is a low-grade coal formed from plant matter. So granite is the only option with a volcanic/igneous origin.</p>\n<p><b>Note on the official key:</b> the official key gives (C) Granite. Strictly the Deccan Traps are basalt, not granite, so no option is exactly correct. (C) is the closest because it is the only igneous rock listed. The official key is used for scoring.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.1": {
+   "html": "<p>An antibody (IgG) is a Y-shaped molecule of two identical heavy (H) chains and two identical light (L) chains. Each arm (the Fab fragment) ends in the <i>variable</i> domain of a light chain (V<sub>L</sub>) paired with the variable domain of a heavy chain (V<sub>H</sub>). The hypervariable loops (CDRs) of <i>both</i> V<sub>L</sub> and V<sub>H</sub> together form the antigen-binding pocket.</p>\n<p>The Fc fragment (C) is the stem, made only of heavy-chain constant domains. It binds complement and Fc receptors, not antigen. (A) and (B) each give only half of the site.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>Induced pluripotent stem (iPS) cells were made by Yamanaka (2006, Nobel 2012). They introduced a few transcription-factor genes (Oct4, Sox2, Klf4, c-Myc) into adult somatic cells such as skin fibroblasts. This <i>reprogrammed</i> the cells back to a pluripotent, embryonic-like state.</p>\n<ul><li>(A) describes embryonic stem cells.</li>\n<li>(B) describes somatic cell nuclear transfer (cloning, as for Dolly). Strictly, the somatic <i>nucleus</i> is put into an enucleated egg.</li>\n<li>(D) is ordinary fertilisation, which gives a zygote.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p>The antibodies were raised against <i>human</i> albumin. The more similar another species' albumin is to the human protein (the more shared epitopes it has), the more antibody it binds and the more precipitate forms. Since protein similarity reflects how recently two species shared a common ancestor, more precipitate means a closer relationship to humans.</p>\n<p>Ranking by precipitate: Chimpanzee (96) &gt; Gorilla (82) &gt; Orangutan (70) &gt; Gibbon (56).</p>\n<ul><li>(A) Orangutan &gt; Gorilla: 70 \\(\\lt\\) 82, false.</li>\n<li>(B) Gibbon &gt; Orangutan: 56 \\(\\lt\\) 70, false.</li>\n<li>(C) Chimpanzee &gt; Gorilla: 96 \\(\\gt\\) 82, true.</li>\n<li>(D) Gibbon &gt; Chimpanzee: 56 \\(\\lt\\) 96, false.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p>The lipid bilayer has a hydrophobic core, so polar or charged (hydrophilic) molecules such as glucose, amino acids and ions cannot easily dissolve through it. Without active transport, they cross by <i>facilitated diffusion</i>: passive movement down their concentration gradient through channel or carrier proteins. So special membrane proteins are needed.</p>\n<ul><li>(B) Osmotic pressure drives the movement of water, not of these solutes.</li>\n<li>(C) and (D) Moving against a gradient and using ATP are what define active transport, which the question excludes.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>Genetic variability arises in sexual reproduction: crossing over and independent assortment during meiosis, followed by the random fusion of gametes at fertilisation. A seed contains an embryo produced by this sexual process, so mustard seeds can carry new combinations of genes to the progeny.</p>\n<p>Potato \"eyes\" (buds on a tuber), ginger rhizomes and <i>Bryophyllum</i> leaf buds are all means of <i>vegetative propagation</i>. They grow by mitosis alone and give genetically identical clones of the parent.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p>Moving from water to land, the main new dangers were drying out and the loss of water as a medium for reproduction.</p>\n<ul><li>II. True: water conservation became essential (waxy cuticle, stomata, later vascular tissue).</li>\n<li>III. True: gametes and spores had to be protected from desiccation (jacketed gametangia, tough spore walls, and later seeds and pollen).</li>\n<li>I. Vertical growth came later, as an advantage in competing for light. It was not a requirement for the move onto land: the earliest land plants (bryophyte-like) were small and low-growing.</li>\n<li>IV. False: plants are autotrophs. They make their own food by photosynthesis and absorb water and minerals, not \"synthesized food\", from the soil.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p>Haemophilia is X-linked recessive. Carrier mother: \\(X^H X^h\\); unaffected father: \\(X^H Y\\).</p>\n<table><tr><th></th><th>\\(X^H\\) (father)</th><th>\\(Y\\) (father)</th></tr>\n<tr><th>\\(X^H\\) (mother)</th><td>\\(X^H X^H\\) normal daughter</td><td>\\(X^H Y\\) normal son</td></tr>\n<tr><th>\\(X^h\\) (mother)</th><td>\\(X^H X^h\\) carrier daughter</td><td>\\(X^h Y\\) haemophilic son</td></tr></table>\n<p>Sons get their only X from the mother, so half the sons are affected. Every daughter receives the father's normal \\(X^H\\), so no daughter is affected, though half are carriers. (C) wrongly counts the carrier daughters as affected.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p>Conduction velocity increases with axon diameter (lower internal resistance) and with myelination (saltatory conduction from node to node). Both decrease down the table, so the speeds go:</p>\n\\[ A\\alpha \\gt A\\beta \\gt A\\delta \\gt C \\]\n<p>Typical values are about 80–120 m/s for A\\(\\alpha\\) and 0.5–2 m/s for the unmyelinated C fibres.</p>\n<ul><li>(A) and (C) are wrong because every fibre type conducts action potentials. Unmyelinated C fibres (which carry slow, burning pain) are just slow, conducting continuously along the membrane.</li>\n<li>(D) reverses the order.</li>\n<li>(B): A\\(\\delta\\) is faster than C but slower than A\\(\\beta\\). Correct.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p>Plants have alternation of generations. The zygote (2n) divides by mitosis into the sporophyte (2n). The sporophyte undergoes meiosis to form haploid spores, which grow into the gametophyte (n), which makes gametes by mitosis. The gametes fuse to form a new zygote:</p>\n\\[ \\text{zygote} \\to \\text{sporophyte} \\to \\text{meiosis} \\to \\text{spores} \\to \\text{gametophyte} \\to \\text{gametes} \\to \\text{zygote} \\]\n<p>(D) lists the stages in the right order (it leaves out the spore and gametophyte steps between meiosis and gametes; in flowering plants these are very reduced).</p>\n<ul><li>(A): gametes are not followed by meiosis; meiosis happens in the sporophyte.</li>\n<li>(B): gametes are haploid and cannot undergo meiosis.</li>\n<li>(C): the gametophyte is haploid and does not undergo meiosis, and a zygote does not directly give gametes.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p>A radiation dose that kills only dividing cells affects tissues that depend on constant renewal by cell division:</p>\n<ul><li>RBC production: haematopoietic stem cells in the bone marrow divide continuously.</li>\n<li>Hair growth: hair-follicle matrix cells divide rapidly.</li>\n<li>Intestinal fat absorption: the intestinal lining (enterocytes) is replaced every few days from dividing crypt cells, so absorption fails once the lining is lost.</li></ul>\n<p>Adult cardiac muscle cells are essentially post-mitotic (they do not divide), so they would be spared and the heart would keep contracting.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p>Read the four graphs second by second.</p>\n<table><tr><th>t (s)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>\n<tr><th>Input I</th><td>1</td><td>2</td><td>1</td><td>1</td><td>1</td><td>3</td><td>1</td><td>1</td><td>1</td><td>≈2</td><td>1</td><td>1</td><td>1</td></tr>\n<tr><th>AP in H</th><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td><td>1</td><td>–</td><td>–</td><td>–</td></tr>\n<tr><th>AP in S</th><td>–</td><td>1</td><td>1</td><td>1</td><td>–</td><td>2</td><td>1</td><td>1</td><td>–</td><td>1</td><td>1</td><td>1</td><td>–</td></tr></table>\n<p>So an AP is <i>started</i> in both neurons only by an input of about 2 units or more (t = 2, 6, 10). H fires only at those moments. S keeps firing for the next 2 s even though the input has dropped back to 1, and then stops.</p>\n<ul><li>(A) False. At t = 1 (I = 1) neither neuron fires, and H never responds to I = 1.</li>\n<li>(B) True. New APs start only at t = 2, 6, 10, when I ≥ 2. The extra S spikes at I = 1 always come right after one of these, so they continue an AP already started rather than start a new one.</li>\n<li>(C) True. Both fire at I ≥ 2, and only S keeps responding beyond 1 s (for 2 more seconds each time).</li>\n<li>(D) False. S does not \"always\" fire at I = 1. There is no AP at t = 1, 5, 9 or 13, where I = 1 with no strong input just before.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p>DNA-fingerprint markers are codominant. An F1 hybrid of two homozygous parents carries <i>every</i> band of both parents and no band that neither parent has. List the band positions (numbered 1 to 12 from the top):</p>\n<table><tr><th>Lane</th><th>Bands</th></tr>\n<tr><td>P1</td><td>1, 6, 7</td></tr><tr><td>P2</td><td>4, 5, 10, 11</td></tr>\n<tr><td>P3</td><td>2, 4, 8</td></tr><tr><td>P4</td><td>1, 3, 9, 12</td></tr>\n<tr><td>F1-1</td><td>1, 4, 5, 6, 7, 10, 11</td></tr><tr><td>F1-2</td><td>2, 4, 8</td></tr>\n<tr><td>F1-3</td><td>3, 7, 12</td></tr><tr><td>F1-4</td><td>1, 2, 3, 4, 8, 9, 12</td></tr>\n<tr><td>F1-5</td><td>2, 6, 8, 9, 11, 12</td></tr><tr><td>F1-6</td><td>1, 4, 5, 6, 7, 10, 11</td></tr></table>\n<p>Expected for P1 × P2: {1, 4, 5, 6, 7, 10, 11}. Expected for P3 × P4: {1, 2, 3, 4, 8, 9, 12}.</p>\n<ul><li>(A) True. F1-1 matches P1 + P2 exactly.</li>\n<li>(B) False. F1-5 lacks P1's bands 1 and 7 and P2's bands 4, 5, 10, and has bands 2, 8, 9, 12 that neither P1 nor P2 has.</li>\n<li>(C) False. F1-6 has the P1 × P2 pattern (identical to F1-1), not the P3 × P4 pattern.</li>\n<li>(D) True. F1-4 matches P3 + P4 exactly.</li></ul>\n<p>(F1-2 is identical to P3, a parental seed that got mixed in; F1-3 and F1-5 fit neither cross and come from other plants.)</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p>Amylase works best near neutral pH (about 6.7–7) and is largely inactive at pH 3.</p>\n<ul><li>Tube B (pH 8, close to the optimum): starch is hydrolysed to maltose, a reducing sugar. One starch molecule gives many small sugar molecules, so the solute concentration inside the tubing rises. Water moves in from the water bath across the semi-permeable membrane by <i>osmosis</i>, and the level in B rises. Benedict's test on maltose gives a red-brown precipitate (Cu<sup>2+</sup> reduced to Cu<sub>2</sub>O).</li>\n<li>Tube A (pH 3): the enzyme is inactivated, so the starch stays as starch. There are few solute particles, little water enters, and Benedict's stays blue (negative).</li></ul>\n<p>Judging the options:</p>\n<ul><li>(A) False. A would not be higher, and A gives blue, not red-brown.</li>\n<li>(B) False. The level in B does rise, but because of osmosis (net movement of water across a semi-permeable membrane), not diffusion of solute.</li>\n<li>(C) True. B is higher because of osmosis, and B gives red-brown.</li>\n<li>(D) False. A blue colour in A is right, but A's level would not be higher.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p>The scatter plot shows age of onset (x-axis) against CAG repeat length (y-axis), with a falling curve.</p>\n<ul><li>(A) True. At any one repeat length the dots spread over a wide range of ages. For example, around 40–45 repeats, onset varies from about 40 to over 50 years. So repeat number does not fix the age exactly, and other genetic or environmental factors must also play a part.</li>\n<li>(B) True. More repeats go with earlier onset (the cloud and the fitted curve slope downwards), which is a negative correlation.</li>\n<li>(C) False. Symptoms usually start at about 35–55 years, often after the person has already had children. The allele is therefore passed on before the disease kills. Being fatal does not stop a late-onset disease from being inherited.</li>\n<li>(D) True. Huntington's is caused by an allele of a gene (it is autosomal dominant), so an affected parent passes it to each child with probability ½.</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

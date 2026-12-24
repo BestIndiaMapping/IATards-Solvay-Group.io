@@ -1,0 +1,258 @@
+{
+ "paper": "2023-2",
+ "part": "B",
+ "solutions": {
+  "35": {
+   "html": "<p>A differentiable function is strictly increasing on \\(\\mathbb{R}\\) if \\(f'(x)\\ge 0\\) everywhere and \\(f'\\) is zero only at isolated points.</p>\n\\[f'(x)=3x^2-6x+a.\\]\n<p>This upward parabola is \\(\\ge 0\\) for all \\(x\\) exactly when its discriminant is \\(\\le 0\\):</p>\n\\[36-12a\\le 0\\iff a\\ge 3.\\]\n<p>The boundary case \\(a=3\\) is included: \\(f'(x)=3(x-1)^2\\) vanishes only at \\(x=1\\), so \\(f\\) is still strictly increasing (just as \\(x^3\\) is). For \\(a\\lt 3\\), \\(f'\\lt 0\\) between the two roots of \\(f'\\), so \\(f\\) decreases there. Hence the set is \\([3,\\infty)\\).</p>\n<p>(B), (C), (D) all contain values below 3, for which \\(f\\) has a decreasing stretch.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "36": {
+   "html": "<p>Write \\(1+i\\) in polar form: \\(1+i=\\sqrt2\\,e^{i\\pi/4}\\). By De Moivre,</p>\n\\[(1+i)^{2023}=2^{2023/2}e^{i\\,2023\\pi/4}.\\]\n<p>Since \\(2023=8\\cdot 252+7\\), \\(e^{i\\,2023\\pi/4}=e^{i\\,7\\pi/4}\\). Taking the reciprocal,</p>\n\\[\\frac{1}{(1+i)^{2023}}=2^{-2023/2}e^{-i\\,7\\pi/4}=2^{-2023/2}e^{i\\pi/4}.\\]\n<p>With \\(t=2^{-2023/2}\\gt 0\\) this gives \\(\\theta=\\pi/4\\). Check: \\((1+i)^{-8}=1/16\\) is positive, so \\((1+i)^{-2023}=(1+i)^{-2024}(1+i)=\\tfrac{1}{2^{1012}}(1+i)\\), which is in the first quadrant. That confirms argument \\(\\pi/4\\).</p>\n<p>(B) and (D) are not arguments of this number for any real \\(t\\).</p>\n<p><b>Note on the official key:</b> the question only says \\(t\\in\\mathbb{R}\\), not \\(t\\gt 0\\). If negative \\(t\\) is allowed, \\(t=-2^{-2023/2}\\) with \\(\\theta=5\\pi/4\\) also works, since \\(e^{i5\\pi/4}=-e^{i\\pi/4}\\), so (C) can also be defended. The intended reading is the usual polar form with \\(t\\gt 0\\), which gives (A). The official key (A) is used for scoring.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "37": {
+   "html": "<p>Use the divisibility conditions to fix the last digit, then count the rest with the multiplication principle.</p>\n<ul><li>Divisible by 5 means the last digit is 0 or 5.</li><li>Not divisible by 2 means the last digit is odd, so 0 is ruled out. The last digit must be 5: 1 way.</li><li>First digit: from \\(\\{1,3,5,7,9\\}\\) (0 is not allowed for a 4-digit number): 5 ways.</li><li>Second and third digits: any of the 6 allowed digits: \\(6\\times 6\\) ways.</li></ul>\n\\[|S|=5\\times6\\times6\\times1=180.\\]\n<p>216 \\((=6^3)\\) forgets that the leading digit cannot be 0, and 360 counts both 0 and 5 as last digits, ignoring the oddness condition.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "38": {
+   "html": "<p>This is a two-state Markov chain. Let \\(p_n\\) be the probability of homework on day \\(n\\). By the law of total probability,</p>\n\\[p_{n+1}=\\tfrac13 p_n+\\tfrac23(1-p_n)=\\tfrac23-\\tfrac13 p_n.\\]\n<p>Monday has homework, so \\(p_{\\text{Mon}}=1\\). Then</p>\n\\[p_{\\text{Tue}}=\\tfrac23-\\tfrac13=\\tfrac13,\\qquad p_{\\text{Wed}}=\\tfrac23-\\tfrac19=\\tfrac59,\\qquad p_{\\text{Thu}}=\\tfrac23-\\tfrac{5}{27}=\\tfrac{13}{27}.\\]\n<p>The same result comes from listing the paths Tue, Wed with Thu = H: HHH \\(\\tfrac1{27}\\), HNH \\(\\tfrac13\\cdot\\tfrac23\\cdot\\tfrac23=\\tfrac4{27}\\), NHH \\(\\tfrac23\\cdot\\tfrac23\\cdot\\tfrac13=\\tfrac4{27}\\), NNH \\(\\tfrac23\\cdot\\tfrac13\\cdot\\tfrac23=\\tfrac4{27}\\). The total is \\(\\tfrac{13}{27}\\).</p>\n<p>(A) is the answer for Tuesday, not Thursday. (B) keeps only part of the paths.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "39": {
+   "html": "<p>The sum is \\(\\displaystyle\\sum_{k=1}^{22}\\sin\\frac{2\\pi k}{23}\\). Pair the term \\(k\\) with the term \\(23-k\\):</p>\n\\[\\sin\\frac{2\\pi(23-k)}{23}=\\sin\\!\\left(2\\pi-\\frac{2\\pi k}{23}\\right)=-\\sin\\frac{2\\pi k}{23}.\\]\n<p>The 22 terms form 11 such pairs (\\(k=1\\) with 22, \\(k=2\\) with 21, ..., \\(k=11\\) with 12), and each pair cancels. So the sum is 0.</p>\n<p>Another way to see it: \\(\\sum_{k=0}^{22}e^{2\\pi i k/23}=0\\) (sum of all 23rd roots of unity). The \\(k=0\\) term \\(\\sin 0\\) is zero, so the imaginary part of the remaining terms is 0.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "40": {
+   "html": "<p>Parametrise by \\(S=(s,0)\\). The line through \\(P(a,b)\\) and \\(S\\) is</p>\n\\[y=\\frac{b}{a-s}(x-s).\\]\n<p>Put \\(x=0\\): \\(T=\\left(0,\\ \\dfrac{bs}{s-a}\\right)\\). The midpoint of \\(ST\\) is</p>\n\\[M=(x,y)=\\left(\\frac s2,\\ \\frac{bs}{2(s-a)}\\right).\\]\n<p>Eliminate \\(s\\): \\(s=2x\\), so</p>\n\\[y=\\frac{2bx}{2(2x-a)}=\\frac{bx}{2x-a}\\ \\Longrightarrow\\ 2xy-ay=bx\\ \\Longrightarrow\\ 2xy=ay+bx.\\]\n<p>Check with a point: \\(s=2a\\) gives \\(T=(0,2b)\\) and \\(M=(a,b)=P\\). Indeed \\(2ab=ab+ab\\) holds for (D), but \\(xy=ab\\), \\(xy=ab/4\\) and \\(xy=ay+bx\\) fail at other points (for example \\(s=-a\\) gives \\(M=(-a/2,\\,b/4)\\), which fits only (D)).</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "41": {
+   "html": "<p>Differentiate (i) using the fundamental theorem of calculus, and read off the initial value:</p>\n\\[f'(x)=f(x)^{1/3},\\qquad f(0)=\\int_0^0(\\cdots)\\,dt=0.\\]\n<p>Note that \\(f\\equiv 0\\) also solves this, which is why condition (ii) \\(f\\gt 0\\) for \\(x\\gt 0\\) is given: it picks the non-zero solution. For \\(x\\gt 0\\), separate the variables:</p>\n\\[f^{-1/3}\\,df=dx\\ \\Longrightarrow\\ \\tfrac32 f^{2/3}=x+C.\\]\n<p>\\(f(0)=0\\) gives \\(C=0\\), so \\(f(x)=\\left(\\tfrac{2x}{3}\\right)^{3/2}\\). Then</p>\n\\[f(3)=2^{3/2}=2\\sqrt2.\\]\n<p>Check: \\(f'(x)=\\tfrac32\\cdot\\tfrac23\\left(\\tfrac{2x}3\\right)^{1/2}=\\left(\\tfrac{2x}3\\right)^{1/2}=f^{1/3}\\). This holds.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "42": {
+   "html": "<p>Count the roots by studying the shape of the graph.</p>\n<ul><li>\\(f(1)=0-2023+2023=0\\), so \\(x=1\\) is one root.</li><li>\\(f'(x)=\\dfrac1x-2023\\) is zero at \\(x_0=\\dfrac1{2023}\\), and \\(f''(x)=-\\dfrac1{x^2}\\lt 0\\). So \\(f\\) is strictly concave, with a single maximum at \\(x_0\\).</li><li>\\(f(x_0)=-\\ln 2023-1+2023\\approx 2014.4\\gt 0\\).</li><li>\\(f(x)\\to-\\infty\\) as \\(x\\to0^+\\) (because of \\(\\ln x\\)) and as \\(x\\to\\infty\\) (because of \\(-2023x\\)).</li></ul>\n<p>A concave function that rises from \\(-\\infty\\) to a positive maximum and falls back to \\(-\\infty\\) crosses the axis exactly twice: once in \\((0,x_0)\\) and once in \\((x_0,\\infty)\\). The second crossing is \\(x=1\\). The first is a tiny root near \\(x\\approx e^{-2023}\\).</p>\n<p>It is tempting to answer 1 (D) after spotting only \\(x=1\\). A concave function cannot have 3 roots.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "43": {
+   "html": "<p>Use complementary counting with inclusion–exclusion. Since prime factorisation is unique, each triple \\((a,b,c)\\in\\{0,\\dots,10\\}^3\\) gives a different \\(n\\). There are \\(11^3=1331\\) such \\(n\\).</p>\n<ul><li>\\(n\\) is a perfect square when \\(a,b,c\\) are all even, from \\(\\{0,2,4,6,8,10\\}\\): \\(6^3=216\\).</li><li>\\(n\\) is a perfect cube when \\(a,b,c\\) are all multiples of 3, from \\(\\{0,3,6,9\\}\\): \\(4^3=64\\).</li><li>\\(n\\) is both (a sixth power) when they are multiples of 6, from \\(\\{0,6\\}\\): \\(2^3=8\\).</li></ul>\n\\[N=1331-(216+64-8)=1331-272=1059.\\]\n<p>(\\(n=1\\), with \\(a=b=c=0\\), is both \\(1^2\\) and \\(1^3\\), so it is correctly excluded.) Forgetting to add back the 8 sixth powers gives \\(1051\\) (C).</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "44": {
+   "html": "<p>Rewrite the condition as</p>\n\\[\\alpha(A-C)+\\beta(B-C)=0,\\qquad \\alpha,\\beta\\gt 0.\\]\n<p>So \\(A-C\\) and \\(B-C\\) are either both zero or of opposite signs. Up to swapping, \\(A\\ge C\\ge B\\), and by the sine rule \\(a\\ge c\\ge b\\).</p>\n<p><b>Claim:</b> if also \\(\\alpha a+\\beta b=(\\alpha+\\beta)c\\), i.e. \\(\\alpha(a-c)=\\beta(c-b)\\), the triangle is equilateral. Suppose \\(A\\gt C\\gt B\\). Then</p>\n\\[\\frac{\\sin A-\\sin C}{\\sin C-\\sin B}=\\frac{a-c}{c-b}=\\frac{\\beta}{\\alpha}=\\frac{A-C}{C-B}.\\]\n<p>But \\(\\sin\\) is strictly concave on \\((0,\\pi)\\), so the chord slope over \\([C,A]\\) is smaller than over \\([B,C]\\):</p>\n\\[\\frac{\\sin A-\\sin C}{A-C}\\lt\\frac{\\sin C-\\sin B}{C-B}\\ \\Longrightarrow\\ \\frac{\\sin A-\\sin C}{\\sin C-\\sin B}\\lt\\frac{A-C}{C-B}.\\]\n<p>This is a contradiction. Hence \\(A=B=C\\) and in particular \\(a=b\\). So (B) is true.</p>\n<p>Why the others fail:</p>\n<ul><li>(A) and (C) are not always true. Take \\(\\alpha=\\beta=1\\), \\(A=80^\\circ, C=60^\\circ, B=40^\\circ\\). Then \\(a+b\\propto\\sin80^\\circ+\\sin40^\\circ\\approx1.628\\lt 2\\sin60^\\circ\\approx1.732\\). So \\(a+b\\lt 2c\\), which breaks both the equality (A) and the strict inequality (C). (The equilateral case also breaks (C).)</li><li>(D): the equality forces an equilateral triangle, where \\(\\alpha a=\\beta b\\) holds only if \\(\\alpha=\\beta\\). It does not follow in general.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "45": {
+   "html": "<p>Let \\(g(x)=x+a\\sin x-b\\). Then \\(N(a,b)\\) is the number of zeros of \\(g\\).</p>\n<ul><li><b>At least one zero:</b> \\(g\\) is continuous and \\(g(x)\\to\\pm\\infty\\) as \\(x\\to\\pm\\infty\\) (because \\(|a\\sin x|\\le a\\)).</li><li><b>Finitely many:</b> any zero satisfies \\(|x|=|b-a\\sin x|\\le |b|+a\\), so all zeros lie in a bounded interval. \\(g\\) is analytic and not identically zero, so its zeros cannot accumulate there. Hence there are finitely many. So (C) is true and (D) is false.</li><li><b>(A) false:</b> for \\(a=10,\\ b=0\\), \\(x=0\\) is a root, \\(g(\\pi)=\\pi\\gt0\\) and \\(g(3\\pi/2)=3\\pi/2-10\\lt 0\\). So there is another root in \\((\\pi,3\\pi/2)\\) and, by symmetry, one in \\((-3\\pi/2,-\\pi)\\): at least 3 roots.</li><li><b>(B) false:</b> for \\(0\\lt a\\le 1\\), \\(g'(x)=1+a\\cos x\\ge 0\\), with equality only at isolated points. So \\(g\\) is strictly increasing and \\(N(a,b)=1\\) for every \\(b\\).</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "46": {
+   "html": "<p>Group the variables with coefficient 2. Let \\(s=x_1+x_2+x_3+x_4\\). Then \\(x_0+x_5=6-2s\\), so \\(s\\in\\{0,1,2,3\\}\\).</p>\n<ul><li>The number of non-negative \\((x_1,\\dots,x_4)\\) with sum \\(s\\) is \\(\\binom{s+3}{3}\\) (stars and bars).</li><li>The number of non-negative \\((x_0,x_5)\\) with sum \\(6-2s\\) is \\(7-2s\\).</li></ul>\n\\[N=\\sum_{s=0}^{3}\\binom{s+3}{3}(7-2s)=1\\cdot7+4\\cdot5+10\\cdot3+20\\cdot1=7+20+30+20=77.\\]\n<p>So \\(50\\le N\\lt 100\\). (A brute-force count of all integer solutions confirms 77.)</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "47": {
+   "html": "<p>\\(|\\sin2\\pi x|\\) has period \\(\\tfrac12\\), and over one period</p>\n\\[\\int_0^{1/2}\\sin 2\\pi x\\,dx=\\left[-\\frac{\\cos2\\pi x}{2\\pi}\\right]_0^{1/2}=\\frac1\\pi.\\]\n<p>So any interval of length \\(\\tfrac k2\\) gives \\(\\tfrac k\\pi\\), wherever it starts. (The stem says \\(a,b\\gt 0\\), but the integral is just as well defined with \\(a=0\\), as used in (A) and (D).)</p>\n<ul><li>(A) <b>True.</b> \\(F(10,11)\\) covers 2 periods \\(=\\tfrac2\\pi\\), and \\(2F(0,\\tfrac12)=\\tfrac2\\pi\\).</li><li>(B) <b>False.</b> \\(F(\\tfrac{41}4,\\tfrac{43}4)\\) covers an interval of length \\(\\tfrac12\\), so it is \\(\\tfrac1\\pi\\). But \\(\\tfrac12F(\\tfrac12,1)=\\tfrac1{2\\pi}\\).</li><li>(C) <b>False.</b> \\(F(\\tfrac18,\\tfrac14)=\\dfrac{\\cos\\frac\\pi4-\\cos\\frac\\pi2}{2\\pi}=\\dfrac{\\sqrt2}{4\\pi}\\approx0.113\\), while \\(F(1,2)=\\tfrac2\\pi\\approx0.637\\).</li><li>(D) <b>True.</b> \\(F(0,\\tfrac34)\\) covers \\(\\tfrac32\\) periods \\(=\\tfrac3{2\\pi}\\), so \\(\\tfrac23F(0,\\tfrac34)=\\tfrac1\\pi=F(\\tfrac{41}4,\\tfrac{43}4)\\).</li></ul><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "48": {
+   "html": "<p>Write \\(X\\): \"\\(f(x)\\in A\\)\", \\(Y\\): \"\\(f(y)\\in A\\)\", \\(Z\\): \"\\(f(z)\\in A\\)\". The conditions are</p>\n\\[\\text{(i) } X\\Rightarrow Y,\\qquad \\text{(ii) } \\lnot Z\\Rightarrow\\lnot Y\\ \\equiv\\ Y\\Rightarrow Z\\ \\text{(contrapositive)}.\\]\n<p>Chaining them gives \\(X\\Rightarrow Z\\).</p>\n<ul><li>(A) <b>True:</b> this is exactly \\(X\\Rightarrow Z\\).</li><li>(D) <b>True:</b> \\(\\lnot Z\\Rightarrow\\lnot X\\) is the contrapositive of \\(X\\Rightarrow Z\\), so it is equivalent.</li><li>(B) <b>False:</b> \\(\\lnot X\\Rightarrow\\lnot Z\\) is the inverse, which does not follow. Counterexample: \\(f(x)\\notin A\\) while \\(f(y),f(z)\\in A\\). Both (i) and (ii) hold, yet \\(f(z)\\in A\\).</li><li>(C) <b>False:</b> \\(Z\\Rightarrow X\\) is the converse. The same counterexample breaks it.</li></ul><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "49": {
+   "html": "<p><b>When does a solution exist?</b> \\(\\mathbf a\\times\\mathbf v\\) is always perpendicular to \\(\\mathbf a\\), so \\(\\mathbf a\\cdot\\mathbf b=0\\) is necessary. Conversely, if \\(\\mathbf a\\cdot\\mathbf b=0\\), try \\(\\mathbf v_0=\\dfrac{\\mathbf b\\times\\mathbf a}{|\\mathbf a|^2}\\):</p>\n\\[\\mathbf a\\times(\\mathbf b\\times\\mathbf a)=\\mathbf b(\\mathbf a\\cdot\\mathbf a)-\\mathbf a(\\mathbf a\\cdot\\mathbf b)=|\\mathbf a|^2\\mathbf b,\\]\n<p>so \\(\\mathbf a\\times\\mathbf v_0=\\mathbf b\\).</p>\n<p><b>All solutions:</b> if \\(\\mathbf a\\times\\mathbf v_1=\\mathbf a\\times\\mathbf v_2=\\mathbf b\\), then \\(\\mathbf a\\times(\\mathbf v_1-\\mathbf v_2)=\\mathbf 0\\), so \\(\\mathbf v_1-\\mathbf v_2=\\lambda\\mathbf a\\). Hence \\(S=\\{\\mathbf v_0+\\lambda\\mathbf a:\\lambda\\in\\mathbb R\\}\\), a line (or empty).</p>\n<ul><li>(A) <b>False:</b> \\(|\\mathbf v_0+\\lambda\\mathbf a|\\to\\infty\\) as \\(\\lambda\\to\\infty\\), so \\(S\\) is unbounded whenever it is non-empty.</li><li>(B) <b>True:</b> shown above.</li><li>(C) <b>True:</b> a line (or the empty set) lies in a plane.</li><li>(D) <b>True:</b> shown above.</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "50": {
+   "html": "<p>The centres \\(O_1,O_2,O_3\\) form an equilateral triangle of side \\(2r\\). \"\\(C_i\\) touches \\(C\\) internally\" means \\(C_i\\) lies inside \\(C\\) and is tangent to it, so the centre of \\(C\\) is at distance \\(R-r\\) from \\(O_i\\).</p>\n<ul><li>(C) <b>True</b>, (B) <b>False:</b> if all three touch \\(C\\) internally, the centre of \\(C\\) is equidistant from \\(O_1,O_2,O_3\\), so it is the centroid. Its distance to each vertex is \\(\\dfrac{2r}{\\sqrt3}\\). Hence such a circle exists, with \\[R=r+\\frac{2r}{\\sqrt3}=\\left(1+\\frac2{\\sqrt3}\\right)r.\\]</li><li>(D) <b>True:</b> \\(C\\) contains \\(C_1\\) and \\(C_2\\). Along the line \\(O_1O_2\\) these two discs together span a segment of length \\(4r\\), which must fit inside a chord of \\(C\\), so \\(2R\\ge 4r\\), i.e. \\(R\\ge 2r\\). Equality holds for the circle centred at the point of contact of \\(C_1\\) and \\(C_2\\).</li><li>(A) <b>False:</b> take exactly that circle, radius \\(2r\\), centred at the contact point \\(M\\) of \\(C_1,C_2\\). \\(O_3\\) is at distance \\(\\sqrt3\\,r\\) from \\(M\\), so \\(C_3\\) reaches \\(\\sqrt3 r+r\\approx2.73r\\gt 2r\\) from \\(M\\) and sticks out of \\(C\\).</li></ul><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "51": {
+   "html": "<p>\\(F(a,b)\\) is the set of integer points \\((c,d)\\) on the circle \\(c^2+d^2=n\\), where \\(n=a^2+b^2\\).</p>\n<ul><li>(A) <b>True:</b> \\(n=0\\) gives only \\((0,0)\\), so \\(F(0,0)\\) has 1 element.</li><li>(B) <b>True:</b> \\(n=1\\) gives \\((\\pm1,0),(0,\\pm1)\\), so \\(F(1,0)\\) has exactly 4 elements.</li><li>(C) <b>False:</b> for \\(n\\ge1\\), the rotation \\((c,d)\\mapsto(-d,c)\\) maps the solution set to itself, and it splits the solutions into groups of exactly 4 distinct points (no non-zero point is fixed by a quarter or half turn). So \\(|F|\\) is a multiple of 4 and cannot be 6. (A computer check of all \\(n\\le400\\) gives only the counts 1, 4, 8, 12, 16, 24.)</li><li>(D) <b>False:</b> \\(|c|,|d|\\le\\sqrt n\\), so only finitely many integer points lie on the circle.</li></ul><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "52": {
+   "html": "<p>Key ideas: a string can only pull, so \\(T\\ge 0\\). And a strung bow is under strain even at rest, so a straight bowstring still carries a non-zero \"brace\" tension \\(T_0\\).</p>\n<ul><li>At \\(t=0\\) the string is drawn back as far as it goes, so \\(T\\) is largest.</li><li>As the arrow is pushed forward, the string straightens and \\(T\\) falls towards \\(T_0\\). The arrow leaves near the straight position.</li><li>The bow limbs and string overshoot and vibrate about the straight position. The string is stretched on either side of straight, so \\(T\\) rises again on <i>both</i> half-swings and returns to \\(T_0\\) each time it passes through straight. That gives oscillations whose minima sit on the dashed level \\(T_0\\) and whose peaks decay as energy is damped away. In the end \\(T\\to T_0\\).</li></ul>\n<p>(A) and (B) miss the oscillation. (A) also wrongly drops to zero. (C) goes negative, which would mean the string pushes, and that is impossible.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "53": {
+   "html": "<p>Each bubble goes from the high pressure \\(p_1\\) at the bottom to the lower pressure \\(p_2\\) at the surface, starting from the same volume \\(V_0\\).</p>\n\\[\\text{Isothermal: } pV=\\text{const}\\ \\Rightarrow\\ V_T=V_0\\frac{p_1}{p_2}.\\]\n\\[\\text{Adiabatic: } pV^\\gamma=\\text{const}\\ \\Rightarrow\\ V_A=V_0\\left(\\frac{p_1}{p_2}\\right)^{1/\\gamma}.\\]\n<p>With \\(p_1/p_2\\gt 1\\) and \\(\\gamma\\gt1\\), \\((p_1/p_2)^{1/\\gamma}\\lt p_1/p_2\\), so \\(V_A\\lt V_T\\). Physically, the adiabatic gas does work while expanding and cools, so at the same final pressure it occupies less volume.</p>\n<p>(D) has no basis: the ratio is \\((p_1/p_2)^{1/\\gamma-1}\\), not \\(\\gamma\\).</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "54": {
+   "html": "<p>Use the field of a finite straight wire at perpendicular distance \\(d\\):</p>\n\\[B=\\frac{\\mu_0 I}{4\\pi d}(\\sin\\phi_1+\\sin\\phi_2).\\]\n<p>For a regular hexagon the centre is at distance \\(d=\\dfrac{\\sqrt3}{2}l\\) (the apothem) from each side, and each side subtends \\(60^\\circ\\) at the centre, so \\(\\phi_1=\\phi_2=30^\\circ\\):</p>\n\\[B_{\\text{side}}=\\frac{\\mu_0 I}{4\\pi\\cdot\\frac{\\sqrt3}{2}l}\\left(\\tfrac12+\\tfrac12\\right)=\\frac{\\mu_0 I}{2\\sqrt3\\,\\pi l}.\\]\n<p>All six sides give fields in the same direction (perpendicular to the loop), so</p>\n\\[B=6\\cdot\\frac{\\mu_0 I}{2\\sqrt3\\,\\pi l}=\\frac{3\\mu_0 I}{\\sqrt3\\,\\pi l}=\\frac{\\sqrt3\\,\\mu_0 I}{\\pi l}.\\]\n<p>(B) is the field of a single side, and (D) comes from using \\(l\\) instead of the apothem.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "55": {
+   "html": "<p>Because the ejection is spherically symmetric, the shell theorem says that the star's pull on the planet is always \\(GM(t)m/r^2\\), directed towards the centre, where \\(M(t)\\) is the mass still inside. The force stays central, so the planet's angular momentum is conserved.</p>\n<p>For a circular orbit, \\(\\dfrac{mv^2}{r}=\\dfrac{GMm}{r^2}\\) gives \\(v=\\sqrt{GM/r}\\) and</p>\n\\[L=mvr=m\\sqrt{GMr}.\\]\n<p>Setting \\(L\\) equal before (mass \\(\\alpha m\\), radius \\(r\\)) and after (mass \\((\\alpha-\\lambda)m\\), radius \\(r'\\)):</p>\n\\[\\alpha m\\,r=(\\alpha-\\lambda)m\\,r'\\ \\Longrightarrow\\ r'=\\frac{\\alpha}{\\alpha-\\lambda}r=\\left(1-\\frac{\\lambda}{\\alpha}\\right)^{-1}r.\\]\n<p>The orbit expands, as expected, because the star's pull weakens. (A) would shrink the orbit, and (B), (C) have the wrong combination \\(\\lambda\\alpha\\) (with \\(\\alpha\\gg1\\), \\(\\lambda\\alpha\\) need not even be small).</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "56": {
+   "html": "<p>The ladder is infinite, so removing the first section (top \\(C\\), bottom \\(C\\), first rung \\(C\\)) leaves a network identical to the whole one. Call its capacitance \\(X\\).</p>\n<p>Seen from P and Q, the first rung is in parallel with the rest (\\(C+X\\)), and this combination is in series with the two rail capacitors:</p>\n\\[\\frac1X=\\frac1C+\\frac1C+\\frac1{C+X}.\\]\n<p>Put \\(x=X/C\\):</p>\n\\[\\frac1x=2+\\frac1{1+x}\\ \\Longrightarrow\\ 1+x=2x(1+x)+x\\ \\Longrightarrow\\ 2x^2+2x-1=0.\\]\n\\[x=\\frac{-2+\\sqrt{4+8}}{4}=\\frac{\\sqrt3-1}{2}\\approx0.366\\quad(\\text{taking the positive root}).\\]\n<p>So \\(X=\\dfrac C2(\\sqrt3-1)\\). Sanity check: \\(X\\) must be less than \\(C/2\\), the value for the two rail capacitors in series with a short. Option (A) is about \\(1.37C\\), which is too large.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "57": {
+   "html": "<p>For an ideal gas \\(p=nk_BT\\), so the number density is \\(n=\\dfrac{p}{k_BT}\\). Use absolute temperatures: summit \\(T=243\\ \\text{K}\\), sea level \\(T=300\\ \\text{K}\\).</p>\n\\[\\frac{n_{\\text{summit}}}{n_{\\text{sea}}}=\\frac{p_s}{p_0}\\cdot\\frac{T_0}{T_s}=0.27\\times\\frac{300}{243}=0.333\\approx\\frac13.\\]\n<p>(C) 27:100 takes the pressure ratio alone and forgets that the colder summit air is denser for a given pressure. Using Celsius temperatures would be meaningless.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "58": {
+   "html": "<p>From the figure, P and Q are closed at the bottom and open at the top (closed pipes), and R and S are open at both ends. Fundamental frequencies, with \\(v\\) the speed of sound:</p>\n\\[\\text{open pipe: }\\nu=\\frac{v}{2L},\\qquad\\text{closed pipe: }\\nu=\\frac{v}{4L}.\\]\n<table><tr><th>Tube</th><th>Type, length</th><th>\\(\\nu\\)</th></tr><tr><td>R</td><td>open, \\(l\\)</td><td>\\(v/2l=0.50\\,v/l\\)</td></tr><tr><td>S</td><td>open, \\(1.5l\\)</td><td>\\(v/3l\\approx0.33\\,v/l\\)</td></tr><tr><td>Q</td><td>closed, \\(l\\)</td><td>\\(v/4l=0.25\\,v/l\\)</td></tr><tr><td>P</td><td>closed, \\(1.5l\\)</td><td>\\(v/6l\\approx0.17\\,v/l\\)</td></tr></table>\n<p>So \\(\\nu_R\\gt\\nu_S\\gt\\nu_Q\\gt\\nu_P\\). (Equal radii mean end corrections do not change the order.) (A) and (D) put the long closed tube P above the short closed tube Q, but a longer pipe of the same type is always lower in pitch.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "59": {
+   "html": "<p>Two refractions, taking light travelling upward from O.</p>\n<p><b>1. Plane glass–water interface at E.</b> Seen from the water, the object in the glass appears at a depth</p>\n\\[OE'=t\\cdot\\frac{n_w}{n_g}=0.50\\times\\frac{1.33}{1.50}=0.443\\ \\text{cm below }E.\\]\n<p><b>2. Spherical water–air surface at Q</b> (radius 0.33 cm, centre E). Measure from Q, positive upward (the direction of the light): \\(u=-(0.33+0.443)=-0.773\\) cm, \\(R=-0.33\\) cm (the centre is below Q), \\(n_1=1.33\\), \\(n_2=1\\).</p>\n\\[\\frac{n_2}{v}-\\frac{n_1}{u}=\\frac{n_2-n_1}{R}\\ \\Longrightarrow\\ \\frac1v+\\frac{1.33}{0.773}=\\frac{-0.33}{-0.33}=1.\\]\n\\[\\frac1v=1-1.720=-0.720\\ \\text{cm}^{-1}\\ \\Longrightarrow\\ v=-1.39\\ \\text{cm}.\\]\n<p>The image is virtual, about 1.39 cm \\(\\approx\\) 1.40 cm below Q. The other options come from sign slips: for example, 0.72 is \\(|1/v|\\) rather than \\(v\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "60": {
+   "html": "<p>Refraction at the first face (Snell's law):</p>\n\\[\\sin r_1=\\frac{\\sin 60^\\circ}{\\sqrt3}=\\frac{\\sqrt3/2}{\\sqrt3}=\\frac12\\ \\Rightarrow\\ r_1=30^\\circ.\\]\n<p>Prism geometry, \\(r_1+r_2=A\\), gives the angle of incidence on the second face:</p>\n\\[r_2=75^\\circ-30^\\circ=45^\\circ.\\]\n<p>Critical angle in the glass: \\(\\sin\\theta_c=\\dfrac1{\\sqrt3}\\approx0.577\\), so \\(\\theta_c\\approx35.3^\\circ\\).</p>\n<p>Since \\(r_2=45^\\circ\\gt\\theta_c\\), the ray is totally internally reflected at the second face: it does not emerge. Trying Snell's law there would need \\(\\sin e=\\sqrt3\\sin45^\\circ\\approx1.22\\gt1\\), which is impossible. Grazing emergence (B) would need \\(r_2\\) to equal \\(\\theta_c\\) exactly.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "61": {
+   "html": "<p>The mean spacing \\(d\\) is related to volume per molecule by \\(V/N\\propto d^3\\). Quadrupling \\(d\\) multiplies \\(V\\) by \\(4^3=64\\).</p>\n<p>At constant pressure, \\(pV=Nk_BT\\) gives \\(T\\propto V\\), so \\(T\\) also goes up 64 times. The speed of sound in an ideal gas is</p>\n\\[v=\\sqrt{\\frac{\\gamma RT}{M}}\\propto\\sqrt T\\ \\Longrightarrow\\ \\frac{v_f}{v_i}=\\sqrt{64}=8.\\]\n<p>(D) 4 comes from wrongly taking \\(V\\propto d\\) (giving \\(\\sqrt{16}\\)). (B) 2 comes from \\(\\sqrt 4\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "62": {
+   "html": "<p>Use \\(N=N_0e^{-\\lambda t}\\), with half-life \\(\\tau_{1/2}=\\ln2/\\lambda\\) and mean life \\(\\tau=1/\\lambda\\).</p>\n<p>Given \\(\\tau^x_{1/2}=\\tfrac12\\tau_Y\\), so \\(\\tau_Y=2\\tau^x_{1/2}\\) and \\(\\lambda_Y=\\dfrac1{2\\tau^x_{1/2}}\\).</p>\n<p>At \\(t=\\tau^x_{1/2}\\):</p>\n\\[N_X=\\frac{N_0}{2},\\qquad N_Y=N_0e^{-\\lambda_Y t}=N_0e^{-1/2}=0.607\\,N_0.\\]\n\\[\\frac{N_Y}{N_X}=2e^{-1/2}\\approx1.21\\approx1.2.\\]\n<p>Y decays more slowly (its half-life is \\(2\\ln2\\,\\tau^x_{1/2}\\approx1.39\\,\\tau^x_{1/2}\\)), so the ratio must exceed 1. That rules out (A) and (B).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "63": {
+   "html": "<p>Bohr model with nuclear charge \\(Ze\\) (here \\(Z=1.1\\)):</p>\n\\[\\frac{mv^2}{r}=\\frac{kZe^2}{r^2},\\qquad mvr=n\\hbar.\\]\n<p>Solving these: \\(v=\\dfrac{kZe^2}{n\\hbar}\\) and \\(r=\\dfrac{n^2\\hbar^2}{mkZe^2}\\). Hence</p>\n\\[\\omega=\\frac vr=\\frac{mk^2Z^2e^4}{n^3\\hbar^3}\\propto Z^2.\\]\n<p>With \\(Z=1.1\\): \\(\\omega'=(1.1)^2\\omega_B=1.21\\,\\omega_B\\). The speed rises by a factor 1.1 and the radius shrinks by a factor 1.1, and the two effects multiply. Answers (B) and (C) catch only part of this.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "64": {
+   "html": "<p>The coin (at \\(R/2\\)) moves with the disc as long as static friction can supply its whole acceleration. With \\(\\omega=\\alpha t\\):</p>\n\\[a_t=\\alpha\\frac R2\\ (\\text{tangential}),\\qquad a_c=\\omega^2\\frac R2=\\alpha^2t^2\\frac R2\\ (\\text{radial, inward}).\\]\n\\[f_s=m\\frac R2\\sqrt{\\alpha^2+\\alpha^4t^4}\\le\\mu_s mg.\\]\n<p>In the usual simplified treatment the tangential part is neglected (\\(\\alpha\\ll\\omega^2\\) near slipping). Then friction is the centripetal force, and slipping starts when</p>\n\\[m\\alpha^2t^2\\frac R2=\\mu_s mg\\ \\Longrightarrow\\ t=\\frac1\\alpha\\sqrt{\\frac{2\\mu_s g}{R}}.\\]\n<ul><li>(A) <b>True in this approximation:</b> friction points radially inward, supplying the centripetal force.</li><li>(B) <b>False:</b> \\(\\mu_s mg\\) is only the maximum. Static friction starts small (only \\(m\\alpha R/2\\) at \\(t=0\\)) and reaches \\(\\mu_s mg\\) only at the onset of slipping.</li><li>(C) <b>True in this approximation</b> (derived above).</li><li>(D) <b>False:</b> \\(\\mu_d\\lt\\mu_s\\), so \\(\\mu_d-\\mu_s\\lt0\\) and the expression is not even real. Also, after slipping starts the coin's motion is not described by such a simple formula.</li></ul>\n<p><b>Note on the official key:</b> strictly, a tangential friction component \\(m\\alpha R/2\\) is needed from \\(t=0^+\\) to make the coin speed up with the disc. At very small \\(t\\) the friction is almost purely tangential, never purely radial, so (A) is only approximately true at later times. Including it, slipping starts slightly earlier, at \\(t=\\frac1\\alpha\\left[(2\\mu_s g/R)^2-\\alpha^2\\right]^{1/4}\\), which reduces to (C) when \\(\\alpha\\ll 2\\mu_s g/R\\). The official key (A), (C) assumes this approximation and is used for scoring.</p><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "65": {
+   "html": "<p>The phase \\(kz-\\omega t\\) means the wave travels along \\(+z\\). For a plane EM wave in vacuum, \\(\\vec B\\) is perpendicular to both \\(\\vec E\\) and \\(\\hat k\\), with \\(|\\vec B|=|\\vec E|/c\\), and \\(\\vec E\\times\\vec B\\) points along \\(\\hat k\\).</p>\n<p>\\(\\hat y\\times\\hat B=\\hat z\\) requires \\(\\hat B=-\\hat x\\) (since \\(\\hat y\\times(-\\hat x)=\\hat z\\)). So</p>\n\\[\\vec B=-\\frac{E_0}{c}\\cos(kz-\\omega t)\\,\\hat x.\\]\n<ul><li>(A) <b>True:</b> this is \\(B_0\\cos(kz-\\omega t)\\hat x\\) with the signed amplitude \\(B_0=-E_0/c\\).</li><li>(B) <b>False:</b> \\(\\vec E\\) points along \\(y\\), but the wave travels along \\(z\\).</li><li>(C) <b>True:</b> a loop in the \\(xz\\) plane has its normal along \\(\\hat y\\). \\(\\vec B\\) along \\(\\hat x\\) lies in the loop's plane, so the flux is always zero and there is no emf. (Equivalently, \\(\\vec E\\) along \\(\\hat y\\) is perpendicular to every side, so \\(\\oint\\vec E\\cdot d\\vec l=0\\).)</li><li>(D) <b>True:</b> a loop in the \\(yz\\) plane has its normal along \\(\\hat x\\). The flux \\(\\Phi\\approx B_0a^2\\cos(kz-\\omega t)\\) varies in time (because \\(a\\ll\\lambda\\), the field is nearly uniform over the loop), giving an emf of amplitude about \\(\\omega a^2E_0/c\\). This is finite and non-zero.</li></ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "66": {
+   "html": "<p>The prism's apex touches the underside of the glass slab. Its two upper faces are each tilted by \\(\\phi=\\dfrac{\\pi-\\theta}{2}\\) from the horizontal, so they form two thin air wedges with the slab. Light reflected from the top and bottom of each air wedge interferes (Fizeau fringes, seen in reflection via the semi-reflecting mirror). The blackened top stops reflections from the slab's upper surface.</p>\n<p>For an air wedge, a bright fringe appears where \\(2t=m\\lambda\\) (plus a fixed phase), and \\(t=x\\tan\\phi\\approx x\\phi\\). Hence the fringe width is</p>\n\\[\\beta=\\frac{\\lambda}{2\\phi}=\\frac{\\lambda}{\\pi-\\theta}.\\]\n<ul><li>(A) <b>True:</b> increasing \\(\\theta\\) towards \\(\\pi\\) makes \\(\\phi\\) smaller, so \\(\\beta\\) increases.</li><li>(B) <b>False:</b> there is no lens. The interference happens in the air film, so \\(\\beta\\) depends on the film's index (air, 1), not on the glass's.</li><li>(C) <b>False:</b> lifting the slab adds the same thickness everywhere, so the wedge angle and hence \\(\\beta\\) are unchanged. The fringes only shift.</li><li>(D) <b>True:</b> lifting the slab by \\(\\Delta y\\) changes the path difference at a fixed point by \\(2\\Delta y\\). Every \\(\\lambda/2\\) of lift, that point goes through bright and dark once, so the fringes alternate (the pattern moves across the field).</li></ul><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "67": {
+   "html": "<p>In steady state all the Joule heat \\(P\\) produced in the copper flows down through the diamond to the bottom at \\(0^\\circ\\)C. Copper is an excellent thermal conductor, so it is at a nearly uniform temperature \\(T\\). Fourier's law across the diamond (thickness \\(d\\), area \\(A\\), conductivity \\(k\\)) gives</p>\n\\[P=\\frac{kA\\,(T-0)}{d}\\ \\Longrightarrow\\ T=\\frac{P\\,d}{kA}.\\]\n<p>The copper's electrical resistance is \\(R=\\dfrac{\\rho L}{w\\,h}\\), where \\(h\\) is its thickness.</p>\n<ul><li>(A) <b>True:</b> \\(T\\propto d\\) for fixed \\(P\\).</li><li>(B) <b>False:</b> specific heat only sets how quickly the steady state is reached. The steady-state temperature does not depend on it.</li><li>(C) <b>True:</b> at constant voltage \\(P=V^2/R\\propto h\\). Doubling \\(h\\) halves \\(R\\), doubles \\(P\\) and doubles \\(T\\).</li><li>(D) <b>True:</b> at constant current \\(P=I^2R\\propto 1/h\\). Doubling \\(h\\) halves \\(P\\) and halves \\(T\\).</li></ul>\n<p>(The contact area with the diamond is unchanged when the copper is made thicker, so \\(kA/d\\) stays fixed.)</p><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "68": {
+   "html": "<p>Write each quantity in terms of M, L, T:</p>\n<ul><li>(A) <b>Same.</b> Pressure is force/area, \\([ML^{-1}T^{-2}]\\). Young's modulus is stress/strain, and strain is dimensionless, so it is also \\([ML^{-1}T^{-2}]\\).</li><li>(B) <b>Different.</b> Power is energy/time, \\([ML^2T^{-3}]\\). Energy flux (intensity) is power per unit area, W m\\(^{-2}\\), which is \\([MT^{-3}]\\).</li><li>(C) <b>Same.</b> Gravitational potential is energy per unit mass, J kg\\(^{-1}\\). Latent heat is also J kg\\(^{-1}\\). Both are \\([L^2T^{-2}]\\).</li><li>(D) <b>Same.</b> Rotational (angular) impulse is torque \\(\\times\\) time, which equals change in angular momentum: \\([ML^2T^{-1}]\\). Planck's constant has units J s, \\([ML^2T^{-1}]\\), as \\(E=h\\nu\\) shows.</li></ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

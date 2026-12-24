@@ -1,0 +1,282 @@
+{
+ "paper": "2015",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p><b>Idea:</b> classify the pyramid by its shape, using the three types defined in the passage.</p>\n<p>Read the bars of the US 2014 pyramid. From 0&ndash;4 up to about 55&ndash;59, every five-year cohort has roughly the same size, about 10&ndash;12 million on each side. The bars shrink only in the older groups (60 and above), where mortality takes over. This is the column-like shape the passage calls a <b>stationary pyramid</b>: low fertility and low mortality, with an unchanging pattern except in the older age groups.</p>\n<ul>\n<li>(A) An expansive pyramid has a very wide base that narrows steadily from the youngest cohort upwards. Here the base is no wider than the 20&ndash;50 cohorts.</li>\n<li>(C), (D) The passage uses &ldquo;constrictive&rdquo; and &ldquo;onion shaped&rdquo; for the <i>same</i> type, so neither can be the single right answer. That type also needs a base that is clearly narrower than the middle, which this figure does not show.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p><b>Idea:</b> a constrictive pyramid is narrow at the base. By the passage, that means a <b>low birth rate</b> together with a low death rate and long life expectancy, typical of very developed countries.</p>\n<p>The traits that go with it are the ones that lower fertility and mortality: a high level of education (especially of women), economic prosperity, and access to good health care. All of (A), (B) and (C) are therefore indicated by such a pyramid.</p>\n<p>A <b>ban on contraceptives</b> would push the birth rate <i>up</i> and widen the base of the pyramid. That is the opposite of a constricted base, so it is the trait the pyramid would <b>not</b> indicate.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p><b>Step 1: shape.</b> The base is the widest part and every older cohort is smaller than the one below it. This is an <b>expansive</b> pyramid: high birth rate and lower life expectancy. Germany and Japan are classic constrictive (ageing) populations, so (B) and (C) are out.</p>\n<p><b>Step 2: scale.</b> The axis runs to 65 million <i>on each side</i>. The 0&ndash;4 cohort is about 60 million males plus about 55 million females:</p>\n\\[ \\text{0–4 cohort} \\approx 60 + 55 \\approx 115\\ \\text{million}. \\]\n<p>Afghanistan's whole population in 2015 was only about 30 million, smaller than this one cohort. Only a country of well over a billion people with a young, growing population fits: <b>India</b>.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p><b>Idea:</b> use the passage. Coal grades in order of increasing carbon content (and so quality as fuel) are lignite &lt; sub-bituminous &lt; bituminous &lt; anthracite.</p>\n<p>The passage says that <b>Asia</b> has a significantly higher proportion of bituminous coal, while sub-bituminous coal and lignite are more common in <b>European</b> reserves. So the better-quality (higher-carbon) coal is more likely in an Asian country.</p>\n<ul>\n<li>(A) Germany is European, so its reserves lean towards lignite.</li>\n<li>(B) Russia spans Europe and Asia and is usually grouped with European reserves, so the passage gives no reason to prefer it.</li>\n<li>(C) Saudi Arabia is an oil country with no significant coal reserves.</li>\n<li>(D) India is clearly Asian, so by the passage it is the best choice.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p><b>Idea:</b> follow the stages exactly as the passage lists them.</p>\n<ol>\n<li>Plant debris collects in a peat swamp. The material from such a swamp is <b>humic coal</b>.</li>\n<li>Aerobic, then anaerobic, bacteria decompose it until the pH reaches about 4. The product is the gel-like <b>Gytta</b>.</li>\n<li>Gytta is buried 2,000&ndash;3,000 ft deep (about 100 &deg;C). Bituminisation drives off water and volatiles, and further heat and pressure give hard, carbon-rich <b>coal</b>.</li>\n<li>Under extreme pressure and temperature, coal can become <b>graphite</b>.</li>\n</ol>\n<p>So the sequence is Humic coal &rarr; Gytta &rarr; Coal &rarr; Graphite.</p>\n<ul>\n<li>(A) This puts Gytta at the end, after lignite and humic coal. Gytta comes before any coal.</li>\n<li>(B) This jumps from lignite, the lowest grade of coal, straight to graphite.</li>\n<li>(C) This puts humic coal after Gytta. The passage puts it before.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p><b>Idea:</b> sulphur in coal burns to sulphur oxides, and these are acid anhydrides.</p>\n\\[ \\mathrm{S + O_2 \\rightarrow SO_2}, \\qquad \\mathrm{2SO_2 + O_2 \\rightarrow 2SO_3} \\]\n\\[ \\mathrm{SO_2 + H_2O \\rightarrow H_2SO_3}, \\qquad \\mathrm{SO_3 + H_2O \\rightarrow H_2SO_4} \\]\n<p>The sulphurous and sulphuric acids formed in clouds fall as acid rain. Nitrogen oxides from combustion add nitric acid in the same way.</p>\n<ul>\n<li>(B) Hydrides of sulphur (H<sub>2</sub>S) form under reducing conditions, not in combustion, which is oxidation.</li>\n<li>(C) Sulphur does not react with other greenhouse gases to make acids. The acid comes from its own oxides plus water.</li>\n<li>(D) Carbon monoxide is not an acidic oxide and does not give acid with water. Sulphur does not catalyse such a reaction.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p><b>Idea:</b> sidereal and solar days, as for the Earth. When a planet spins and orbits in the same sense, each orbit &ldquo;uses up&rdquo; one turn. The planet makes one more turn relative to the distant stars than the number of times the star returns overhead:</p>\n\\[ N_{\\text{sidereal}} = N_{\\text{solar}} + 1. \\]\n<p>The Earth makes 366.25 turns relative to the stars per year but has 365.25 solar days.</p>\n<p><b>Working (the key's reading).</b> The 196 rotations are true rotations relative to the stars. The quoted 0.1 day is the day as seen on the planet, from star-rise to star-rise. Then the number of such days in one revolution is</p>\n\\[ N_{\\text{solar}} = 196 - 1 = 195, \\]\n\\[ T = 195 \\times 0.1\\ \\text{day} = 19.5\\ \\text{earth days}. \\]\n<p>Check with \\( \\frac{1}{\\tau} = \\frac{1}{S} + \\frac{1}{T} \\), where \\(\\tau\\) is the sidereal rotation period and \\(S = 0.1\\) d is the solar day. Then \\( \\frac{T}{\\tau} = \\frac{T}{S} + 1 = 195 + 1 = 196 \\). &#10003;</p>\n<p>(A) 19.6 ignores the difference between the two kinds of rotation, which is why the question states the sense of rotation.</p>\n<p><b>Note on the official key:</b> the wording does not say which count is relative to the star. If 0.1 day were the true (sidereal) period and the 196 rotations were counted relative to the star, the result would be \\(197 \\times 0.1 = 19.7\\) days, option (C). The official key takes the first reading, (B), and that key is used for scoring.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p><b>Idea:</b> the Julian calendar year was slightly too long, so the error built up over the centuries.</p>\n\\[ 365\\,\\text{d}\\,6\\,\\text{h} - 365\\,\\text{d}\\,5\\,\\text{h}\\,48.75\\,\\text{min} = 11.25\\ \\text{min per year} \\]\n\\[ 400 \\times 11.25\\ \\text{min} = 4500\\ \\text{min} = 75\\ \\text{h} = 3.125\\ \\text{days}. \\]\n<p>So the Julian calendar gains about 3 days every 400 years. The 1582 (Gregorian) reform removed 3 leap days per 400 years. Century years are leap years only if divisible by 400, so 1700, 1800 and 1900 are not leap years but 2000 is. This brings the average year to 365.2425 days.</p>\n<ul>\n<li>(D) Ten days were indeed dropped in October 1582. That was a one-time realignment of the error already built up; it does not change the length of the year, so the drift would start again.</li>\n<li>(B), (C) These change every year by whole days, far more than the 11.25-minute error.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p><b>Method:</b> the figure is an equilateral triangle with each side cut into 4 equal parts and all grid lines drawn. Count triangles by size and orientation. Side length is measured in small units.</p>\n<table>\n<tr><th>Size</th><th>Pointing up</th><th>Pointing down</th></tr>\n<tr><td>1</td><td>1+2+3+4 = 10</td><td>1+2+3 = 6</td></tr>\n<tr><td>2</td><td>1+2+3 = 6</td><td>1</td></tr>\n<tr><td>3</td><td>1+2 = 3</td><td>0</td></tr>\n<tr><td>4</td><td>1</td><td>0</td></tr>\n<tr><td><b>Total</b></td><td>20</td><td>7</td></tr>\n</table>\n<p>Total = 20 + 7 = <b>27</b>. The easy ones to miss are the single inverted triangle of size 2 in the middle and the size-3 triangles.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p><b>Idea:</b> in a river's upper reaches, flowing through forested mountains like the Nilgiris, the channel is narrow, fast and shaded by trees.</p>\n<p>Little light reaches the water and the current sweeps away floating producers, so photosynthesis in the stream is low. Most of the energy and nutrients come from <b>outside</b> the stream (allochthonous input): leaf litter, twigs and other organic matter falling or washing in from the forest along the banks, broken down by microbes and shredding insects. This is the River Continuum Concept.</p>\n<ul>\n<li>(A) Chemoautotrophic bacteria eroded from soil add negligible biomass.</li>\n<li>(B) Bedrock releases dissolved minerals slowly. It is a minor source compared with organic input.</li>\n<li>(D) Phytoplankton and floating plants matter in slow, wide, sunlit lower reaches and lakes, not in a fast mountain stream.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p><b>Idea:</b> treat the group as family trees, where each man's father (if present) is one other man in the group.</p>\n<p><b>Lower bound.</b> 15 men are fathers. Of these, 5 are grandfathers, so 10 are fathers but <i>not</i> grandfathers. None of the children of such a man is a father (otherwise he would be a grandfather). So each of these 10 men has at least one son who is not a father, and these sons are different men. So there are at least 10 men who are not fathers.</p>\n\\[ N \\ge 15\\ (\\text{fathers}) + 10\\ (\\text{non-fathers}) = 25. \\]\n<p><b>25 is achievable.</b></p>\n<ul>\n<li>5 three-generation chains (grandfather &rarr; father &rarr; son): 15 men, giving 5 grandfathers, 10 fathers and 10 sons.</li>\n<li>5 father&ndash;son pairs: 10 more men, giving 5 more fathers and 5 more sons.</li>\n</ul>\n<p>Totals: grandfathers 5, fathers 10 + 5 = 15, sons 10 + 5 = 15, men 15 + 10 = 25.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p><b>Idea:</b> heat flows through a window mainly by conduction. The rate is \\( \\frac{Q}{t} = \\frac{kA\\,\\Delta T}{d} \\), so the best insulator puts a layer of the lowest thermal conductivity \\(k\\) in the path.</p>\n<table>\n<tr><th>Material</th><th>\\(k\\) (W m<sup>&minus;1</sup> K<sup>&minus;1</sup>, approx.)</th></tr>\n<tr><td>Glass</td><td>0.8&ndash;1.0</td></tr>\n<tr><td>Water</td><td>0.6</td></tr>\n<tr><td>Polythene</td><td>0.3&ndash;0.4</td></tr>\n<tr><td>Air (still)</td><td>0.025</td></tr>\n</table>\n<p>Still air conducts about 25&ndash;40 times less heat than glass, water or plastic. A thin, sealed air gap is also too narrow for much convection. So double glazing with air between the panes insulates best.</p>\n<p>(A) Two panes pressed together just act as one thicker pane of glass.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p><b>Step 1: opposite faces.</b> In the net, the middle row is 1, 2, 3, 4, with 5 above the 2 and 6 below it. Faces one apart in a row of four are opposite, and the faces above and below a square are opposite. So the opposite pairs are</p>\n\\[ 1 \\leftrightarrow 3, \\qquad 2 \\leftrightarrow 4, \\qquad 5 \\leftrightarrow 6. \\]\n<p>Cube (A) shows 1 and 3 next to each other, so it is impossible.</p>\n<p><b>Step 2: handedness of a corner.</b> Fold with 2 at the front. Then 5 is on top, 6 at the bottom, 1 on the left, 3 on the right and 4 at the back. Read the three visible faces clockwise as top &rarr; right &rarr; front. The real cube allows the clockwise cycles</p>\n<ul>\n<li>(5, 3, 2) at the top-right-front corner,</li>\n<li>(5, 4, 3) at the top-back-right corner (turn the cube so 3 is in front),</li>\n<li>(6, 1, 2) at the bottom-left-front corner (turn it upside down),</li>\n</ul>\n<p>and their cyclic rotations. The reverse cycles belong to the mirror-image cube.</p>\n<ul>\n<li>(B) top 3, right 4, front 5: the cycle (3, 4, 5) is the reverse of (5, 4, 3), a mirror image. Not possible.</li>\n<li>(C) top 6, right 2, front 1: the cycle (6, 2, 1) is the reverse of (6, 1, 2). Not possible.</li>\n<li>(D) top 5, right 4, front 3: exactly (5, 4, 3). This is the folded cube seen with face 3 in front.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p><b>Idea:</b> on a position&ndash;time graph the slope is the velocity, and the curvature shows acceleration.</p>\n<ul>\n<li><b>0&ndash;1 s:</b> uniform acceleration from rest, \\( a = 1\\ \\mathrm{m\\,s^{-2}} \\). Here \\( x = \\tfrac12 t^2 \\): a parabola opening upward, starting with zero slope. Distance 0.5 m.</li>\n<li><b>1&ndash;2 s:</b> constant velocity 1 m/s, so a straight line of slope 1. Distance 1 m.</li>\n<li><b>2&ndash;3 s:</b> uniform deceleration to rest, a parabola curving downward until the slope is zero. Distance 0.5 m.</li>\n<li><b>After 3 s:</b> at rest, so a horizontal line at \\( x = 0.5 + 1 + 0.5 = 2\\ \\mathrm{m} \\).</li>\n</ul>\n<p>The velocity is never negative, so the position never decreases. The graph is smooth, with no sudden change of slope, because the velocity changes continuously. Graph (C) has exactly this shape: curve up, straight segment, curve flattening, then constant.</p>\n<ul>\n<li>(A) The position goes back to zero, and it has sharp corners, which would need jumps in velocity. Its flat middle means rest, not 1 m/s.</li>\n<li>(B) It has vertical tangents (infinite speed), goes back to the start, and has a flat (resting) middle.</li>\n<li>(D) It goes back to the start, which needs negative velocity.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p><b>Idea:</b> data is quantitative only if arithmetic on it means something. Being written in digits is not enough.</p>\n<ul>\n<li>(A) <b>Age</b> is a measured quantity. Average age, age differences and ranges are all meaningful, so it is quantitative.</li>\n<li>(B) A <b>phone number</b> is a label made of digits. Adding two phone numbers or averaging them means nothing, so it is qualitative (nominal).</li>\n<li>(C) <b>Gender</b> is a category, so it is qualitative.</li>\n<li>(D) A <b>PIN code</b> is also an identifying label. Its digits encode a region, not an amount, so it is qualitative.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p><b>Idea:</b> Vieta's formula. For \\( ax^3 + bx^2 + cx + d = 0 \\), the sum of the roots (real and complex, counted with multiplicity) is \\( -\\frac{b}{a} \\).</p>\n<p>Here \\( a = 2,\\ b = -6 \\), so</p>\n\\[ \\alpha + \\beta + \\gamma = -\\frac{-6}{2} = 3. \\]\n<p>Why it works: \\( 2(x-\\alpha)(x-\\beta)(x-\\gamma) = 2x^3 - 2(\\alpha+\\beta+\\gamma)x^2 + \\dots \\). Comparing the \\(x^2\\) terms gives \\( -2(\\alpha+\\beta+\\gamma) = -6 \\).</p>\n<p>The wrong options come from sign slips: &minus;3 forgets the minus sign, and &plusmn;6 forgets to divide by \\(a\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p><b>Idea:</b> combine the statements as sets (draw a Venn diagram).</p>\n<ul>\n<li>P: Scientists \\(\\subseteq\\) Teachers.</li>\n<li>R: some scientists are musicians.</li>\n</ul>\n<p>Take a scientist who is a musician (one exists by R). By P that person is also a teacher. So <b>some scientists are teachers as well as musicians</b>, which is (D). Statement Q adds nothing new, since it already follows from P.</p>\n<ul>\n<li>(A) Nothing is said about <i>all</i> musicians. There may be musicians outside the teacher circle.</li>\n<li>(B) All scientists are teachers, and some are also musicians, so &ldquo;not both&rdquo; is false.</li>\n<li>(C) The statements are consistent with every teacher-musician being a scientist, so this cannot be inferred.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p><b>Idea:</b> at every vertex of a gap-free tiling, the angles of the tiles that meet must add up to exactly \\(360^\\circ\\). The interior angle of a regular \\(n\\)-gon is \\( \\frac{(n-2)\\,180^\\circ}{n} \\).</p>\n<table>\n<tr><th>Tiles</th><th>Angle</th><th>At a vertex</th></tr>\n<tr><td>Triangles</td><td>\\(60^\\circ\\)</td><td>\\(6 \\times 60^\\circ = 360^\\circ\\) &#10003;</td></tr>\n<tr><td>Hexagons</td><td>\\(120^\\circ\\)</td><td>\\(3 \\times 120^\\circ = 360^\\circ\\) &#10003;</td></tr>\n<tr><td>Octagons + squares</td><td>\\(135^\\circ, 90^\\circ\\)</td><td>\\(135^\\circ + 135^\\circ + 90^\\circ = 360^\\circ\\) &#10003;</td></tr>\n<tr><td>Pentagons</td><td>\\(108^\\circ\\)</td><td>\\(360/108 = 3.33\\) &#10007;</td></tr>\n</table>\n<p>Three pentagons leave a \\(36^\\circ\\) gap and four overlap, so regular pentagons alone cannot tile the floor.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.19": {
+   "html": "<p><b>Helium</b> (from Greek <i>helios</i>, sun) was found in 1868. During a solar eclipse, Janssen and Lockyer saw a bright yellow line near 587.6 nm in the spectrum of the Sun's chromosphere. It matched no known element. Ramsay first isolated helium on Earth only in 1895, from the uranium mineral cleveite.</p>\n<p>Lithium (1817, Arfwedson), beryllium (1798, Vauquelin) and argon (1894, Rayleigh and Ramsay, from air) were all discovered on Earth.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.20": {
+   "html": "<p><b>Vikram Sarabhai</b> is regarded as the father of India's space programme. He led the setting up of INCOSPAR (1962) and the Thumba rocket launching station, from which the first sounding rocket flew in 1963. INCOSPAR became ISRO in 1969.</p>\n<p>Meghnad Saha was an astrophysicist known for the Saha ionisation equation. A. P. J. Abdul Kalam came later, leading the SLV-3 project and the missile programme. Jayant Narlikar is a cosmologist.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.21": {
+   "html": "<p><b>Idea:</b> poor vision in dim light is <b>night blindness</b>, a sign of vitamin A deficiency. The rods of the retina need rhodopsin for dim-light vision. Rhodopsin is made from the protein opsin plus retinal, which comes from vitamin A. Without enough retinal, rhodopsin is not regenerated and dim-light vision fails.</p>\n<p>Plants supply vitamin A as <b>&beta;-carotene</b> (provitamin A), which the body splits into retinal. Dark green leafy vegetables are among the richest sources. <b>Spinach</b> has roughly 5&ndash;6 mg &beta;-carotene per 100 g, far more than green peas, green capsicum (a fraction of a milligram) or cucumber (almost none).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.1": {
+   "html": "<p><b>Animal cells lack:</b></p>\n<ul>\n<li>a <b>cell wall</b>: plants have cellulose walls, fungi chitin walls, bacteria peptidoglycan walls;</li>\n<li><b>glyoxysomes</b>: specialised peroxisomes in plant cells, especially in germinating oil seeds. They run the glyoxylate cycle, which turns stored fats into carbohydrate. Animals lack this cycle's key enzymes, isocitrate lyase and malate synthase.</li>\n</ul>\n<ul>\n<li>(B), (D) Mitochondria, Golgi bodies and the cell membrane are present in animal cells.</li>\n<li>(C) Centrioles are typical of animal cells. It is higher plants that lack them.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p><b>Idea:</b> the disease shows only in males, and both parents are unaffected. That is the pattern of an <b>X-linked recessive</b> disorder, like haemophilia.</p>\n<ul>\n<li>Father: unaffected, and males have one X, so he is \\( X^P Y \\).</li>\n<li>Mother: unaffected but has affected sons, so she is a carrier \\( X^P X^p \\), i.e. heterozygous Pp.</li>\n</ul>\n<p>Cross: \\( X^P X^p \\times X^P Y \\)</p>\n<ul>\n<li>Sons: \\( \\tfrac12 X^P Y \\) (normal), \\( \\tfrac12 X^p Y \\) (affected). 2 of the 4 sons affected fits this.</li>\n<li>Daughters: \\( \\tfrac12 X^P X^P,\\ \\tfrac12 X^P X^p \\). None affected.</li>\n</ul>\n<ul>\n<li>(A) True: the mother is heterozygous, Pp.</li>\n<li>(B) The father is hemizygous, \\( X^P Y \\). He has only one copy, so he cannot be PP.</li>\n<li>(C) An autosomal gene would affect daughters as often as sons.</li>\n<li>(D) A Y-linked trait would show in the father and in all his sons.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p><b>Idea:</b> epinephrine (adrenaline) prepares the body for &ldquo;fight or flight&rdquo;. The liver exports glucose, and the muscles burn it.</p>\n<ul>\n<li><b>Liver: glycolysis low.</b> Epinephrine raises cAMP and activates protein kinase A. PKA phosphorylates the liver's bifunctional enzyme PFK-2/FBPase-2, switching off its kinase activity, so fructose-2,6-bisphosphate falls. This slows PFK-1 (glycolysis) and favours gluconeogenesis. Glycogen breakdown is also switched on, so the liver releases glucose into the blood rather than using it.</li>\n<li><b>Heart: glycolysis high.</b> The cardiac isoform of PFK-2 is <i>activated</i> by phosphorylation. Fructose-2,6-bisphosphate rises and glycolysis speeds up to fuel the faster, stronger heartbeat.</li>\n<li><b>Skeletal muscle: glycolysis high.</b> Glycogen phosphorylase is activated, supplying glucose-6-phosphate, and glycolysis speeds up to make ATP for contraction. Muscle lacks glucose-6-phosphatase, so it keeps this glucose for itself.</li>\n</ul>\n<p>Only (D) has this low&ndash;high&ndash;high pattern. Every other option has the heart or skeletal muscle going down, or the liver unaffected.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p>Stems in different plants are modified for all four functions:</p>\n<ul>\n<li>(i) <b>Photosynthesis:</b> green flattened stems (phylloclades) of <i>Opuntia</i> and other cacti, and the cladodes of <i>Asparagus</i>, take over from reduced leaves.</li>\n<li>(ii) <b>Support:</b> the main job of an ordinary stem is to hold up leaves, flowers and fruits. Stem tendrils (grapevine, passion flower) and thorns (<i>Bougainvillea</i>) help climbing.</li>\n<li>(iii) <b>Storage:</b> underground stems such as the potato tuber, ginger rhizome and <i>Colocasia</i> corm store food. Fleshy cactus stems store water.</li>\n<li>(iv) <b>Spread and dispersal:</b> runners (lawn grasses), stolons (strawberry), suckers (mint, <i>Chrysanthemum</i>) and offsets (<i>Pistia</i>, <i>Eichhornia</i>) spread the plant vegetatively.</li>\n</ul>\n<p>So all four, (i)&ndash;(iv), are stem functions.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>Night blindness is caused by vitamin A deficiency. Rice grains (endosperm) make no provitamin A. <b>Golden Rice</b> carries the phytoene synthase gene (<i>psy</i>, from daffodil, later maize) and the bacterial phytoene desaturase gene (<i>crtI</i>, from <i>Erwinia</i>). Together they complete the pathway to <b>&beta;-carotene</b> in the grain, which gives it its golden colour. The body splits &beta;-carotene into retinal (vitamin A).</p>\n<p>Curcumin is the yellow pigment of turmeric. Tocopherol is vitamin E. Omega-3 fatty acids are fats with no vitamin A activity.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p>Frogs hardly drink through the mouth. They take in water through their thin, permeable skin, especially a highly vascular area of the belly and thighs called the &ldquo;pelvic patch&rdquo; or &ldquo;seat patch&rdquo;. When the frog is dehydrated, the hormone arginine vasotocin inserts <b>aquaporin water channels</b> into these skin cells, and the frog presses its belly on damp soil to absorb water. This is option (B).</p>\n<p>The other options describe structures frogs do not have. The frog's tongue catches prey and is not a sponge. Frogs have no water-separating ciliated oesophagus. Adult frogs are carnivores, not plant feeders.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p><b>Idea:</b> both bonds are formed by <b>condensation (dehydration) reactions</b>.</p>\n<ul>\n<li>Peptide bond: \\( \\mathrm{R_1{-}COOH + H_2N{-}R_2 \\rightarrow R_1{-}CO{-}NH{-}R_2 + H_2O} \\)</li>\n<li>Glycosidic bond: \\( \\mathrm{Sugar_1{-}OH + HO{-}Sugar_2 \\rightarrow Sugar_1{-}O{-}Sugar_2 + H_2O} \\)</li>\n</ul>\n<p>In each case one molecule of water is removed. Hydrolysis (adding water back) breaks both bonds.</p>\n<ul>\n<li>(A) Cells do activate the building blocks first, as aminoacyl-tRNAs and UDP-sugars, to supply energy. But that is a coupling step, and the finished bond contains no phosphate. The feature common to both bonds as such is the loss of water.</li>\n<li>(B) In cells both reactions need catalysts: the ribosome's peptidyl transferase for peptides, and glycosyltransferases for sugars.</li>\n<li>(D) No carboxyl group is added. In peptide-bond formation an existing carboxyl group is used up.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Idea:</b> radioactive sulphur (<sup>35</sup>S) ends up only in molecules that contain sulphur. Among the amino acids, only <b>cysteine</b> (&ndash;SH thiol group) and <b>methionine</b> (&ndash;S&ndash;CH<sub>3</sub> thioether) contain sulphur. Bacteria make both from sulphate in the medium.</p>\n<p>Only tetrapeptide (A), Ser-<b>Cys</b>-Tyr-<b>Met</b>, contains them. The amino acids in (B), (C) and (D) are made only of C, H, O and N. This is why Hershey and Chase used <sup>35</sup>S to label protein: DNA contains no sulphur.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>Idea:</b> treat the cause. In blind loop syndrome a stagnant loop of bowel lets the gut bacteria <b>overgrow</b>. The excess bacteria disturb digestion (for example by breaking down bile salts) and take up vitamin B12 in the gut themselves, before the B12&ndash;Intrinsic Factor complex can be absorbed. So the patient becomes B12-deficient.</p>\n<p>The right treatment is to cut the bacterial population back with an <b>appropriate antibiotic</b>, which restores both normal absorption and B12 status.</p>\n<ul>\n<li>(A) Oral B12 would largely be taken up by the excess bacteria, and it would leave the digestive disturbance untouched.</li>\n<li>(B) Intrinsic Factor is not lacking. The problem is the bacteria competing for B12.</li>\n<li>(D) Adding more of the same bacteria would make the overgrowth worse.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p><b>Idea:</b> an allele spreads through a population only if it is passed on to offspring. In a self-pollinated plant, offspring come from the plant's own pollen fertilising its own ovules.</p>\n<p>If the allele is tightly linked to a gene that stops <b>pollen mother cells</b> from developing, plants carrying it make no pollen (male sterility). They cannot self-pollinate, so they set no seed, and the allele is not passed on. Tight linkage means recombination rarely separates the two genes. So even a vigorous, profusely flowering plant leaves no descendants carrying the allele, and the allele does not spread.</p>\n<ul>\n<li>(A) A dominant lethal allele would kill its carriers, so the enhanced growth and flowering would never be seen.</li>\n<li>(B) Linkage to a gene for more seeds would make the allele spread faster.</li>\n<li>(C) Fewer axillary branches might lower fertility somewhat, but the plant would still reproduce. With loose (not tight) linkage, the allele would soon recombine away.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p><b>Idea:</b> this is <b>heterophylly</b>, a form of phenotypic plasticity. One genotype produces different leaf forms in response to its environment: under water versus in air, with differences in light, gas exchange and mechanical stress.</p>\n<p>All the leaves come from the same shoot meristem, so they carry the same genome. The difference comes from environmental signals (such as ethylene and abscisic acid levels, which differ under water) that switch structural and regulatory genes on or off differently in developing submerged and floating leaves. So (D) is correct.</p>\n<ul>\n<li>(A) The genome content is identical in every somatic cell of the plant.</li>\n<li>(B) The variation is caused by the different growth conditions.</li>\n<li>(C) Somatic mutations are random and rare. They could not reliably produce feathery leaves under water and padded leaves at the surface every time.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p><b>Idea:</b> antivenom gives <b>passive immunity</b> with <b>polyclonal antibodies</b>.</p>\n<p>Venom is a mixture of many different peptides, and each peptide has several antigenic sites (epitopes). With repeated small doses, the horse's immune system activates many different B-cell clones. Its serum therefore contains many types of antibody against the various venom components. These antibodies are purified, still free and unbound, and injected into the bitten person. There they bind and neutralise the toxins circulating in the patient's blood straight away, without waiting for the person's own immune response.</p>\n<ul>\n<li>(B) One antibody type recognises one epitope, so it could not neutralise many different peptides.</li>\n<li>(C) Antibodies already bound to venom in the horse would be used up and useless. The antidote must contain free antibodies.</li>\n<li>(D) Antivenom works passively. It does not depend on stimulating the patient's own immune system, which would take days to weeks.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<ul>\n<li>(A) False. Prokaryotic cells (bacteria, archaea) have no nucleus, and mature mammalian red blood cells lose theirs.</li>\n<li>(B) True. A mature mRNA always contains parts that are not translated into amino acids: the 5&prime; untranslated region before the start codon, the stop codon (which codes for no amino acid), the 3&prime; untranslated region, and in eukaryotes the 5&prime; cap and poly-A tail. So the protein never represents the whole mRNA sequence.</li>\n<li>(C) False. Anticodons are on <b>tRNA</b>. rRNA forms the structure and the catalytic core of the ribosome.</li>\n<li>(D) False. Typical prokaryotic genes have no introns, so there is no routine splicing. In eukaryotes, introns are spliced out in the <b>nucleus</b>, not in the cytoplasm. The rare self-splicing introns of some bacteria and phages do not make splicing a general feature of prokaryotes.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p><b>Method:</b> work out the offspring of each cross and add up the homozygous classes.</p>\n<table>\n<tr><th>Cross</th><th>F1</th><th>Homozygotes</th></tr>\n<tr><td>(i) BB &times; Bb</td><td>&frac12; BB, &frac12; Bb</td><td>50%</td></tr>\n<tr><td>(ii) AAbb &times; aaBB</td><td>all AaBb</td><td>0%</td></tr>\n<tr><td>(iii) BB &times; bb</td><td>all Bb</td><td>0%</td></tr>\n<tr><td>(iv) Bb &times; Bb</td><td>&frac14; BB, &frac12; Bb, &frac14; bb</td><td>&frac14; + &frac14; = 50%</td></tr>\n<tr><td>(v) AA &times; AA</td><td>all AA</td><td>100%</td></tr>\n<tr><td>(vi) bb &times; Bb</td><td>&frac12; Bb, &frac12; bb</td><td>50%</td></tr>\n</table>\n<p>Crosses (i), (iv) and (vi) give 50% homozygotes. In (iv) both homozygous classes count: dominant BB and recessive bb.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.15": {
+   "html": "<p>Colostrum is rich in <b>secretory IgA</b>. These antibodies coat the infant's gut lining and block bacteria and viruses from attaching, giving the newborn <b>passive immunity</b> while its own immune system matures.</p>\n<p>Humans have only five antibody classes: IgG, IgA, IgM, IgD and IgE. &ldquo;IgF&rdquo;, &ldquo;IgC&rdquo; and &ldquo;IgB&rdquo; do not exist. (IgG, by contrast, is the class that crosses the placenta before birth.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.16": {
+   "html": "<p><b>Idea:</b> Michaelis&ndash;Menten kinetics. The velocity is</p>\n\\[ v = \\frac{V_{\\max}[S]}{K_m + [S]}, \\]\n<p>where \\(K_m\\) is the substrate concentration at which \\( v = V_{\\max}/2 \\). With a competitive inhibitor (concentration \\([I]\\), inhibition constant \\(K_i\\)):</p>\n\\[ v = \\frac{V_{\\max}[S]}{K_m\\left(1 + \\frac{[I]}{K_i}\\right) + [S]}. \\]\n<ul>\n<li>(A) False. The curve rises steeply at low [S] but only <i>approaches</i> \\(V_{\\max}\\) at high, saturating [S], once nearly all the enzyme is bound to substrate.</li>\n<li>(B) True. A competitive inhibitor competes with substrate for the active site. At very high [S], substrate outcompetes it. As \\([S] \\to \\infty\\), \\( v \\to V_{\\max} \\), so \\(V_{\\max}\\) is unchanged.</li>\n<li>(C) True. An inhibitor that resembles the substrate and binds the active site is competitive. The apparent \\(K_m\\) becomes \\( K_m\\left(1 + \\frac{[I]}{K_i}\\right) \\gt K_m \\), so more substrate is needed to reach half of \\(V_{\\max}\\).</li>\n<li>(D) False. Raising [S] displaces the competitive inhibitor and increases the velocity. That is the defining feature of competitive inhibition.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.17": {
+   "html": "<p><b>Idea:</b> chloroplasts move to adjust how much light they catch. The blue-light receptors called phototropins direct the movement.</p>\n<ul>\n<li><b>Figure 1:</b> chloroplasts line the top and bottom walls, at right angles to the light. Seen from above, they cover the whole face of the cell. This is the <b>accumulation response</b>, which maximises light capture in <b>weak light</b>.</li>\n<li><b>Figure 2:</b> chloroplasts line the side walls, parallel to the light. Seen from above, they form only a ring around the edge. This is the <b>avoidance response</b>, which minimises light absorbed in <b>strong light</b>.</li>\n</ul>\n<ul>\n<li>(A) True: Figure 1 is weak light and Figure 2 is strong light.</li>\n<li>(B) False: this reverses the two responses.</li>\n<li>(C) True: in strong light, excess absorbed energy produces reactive oxygen species that damage the photosynthetic machinery (photo-oxidation, photoinhibition). Moving to the side walls, edge-on to the light, protects the chloroplasts.</li>\n<li>(D) False: the movement is directed and depends on the direction and strength of the light, as the two different arrangements show.</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.18": {
+   "html": "<p><b>Observations to explain:</b> (1) colonies with the insert grow on kanamycin but <i>not</i> on spectinomycin; (2) colonies that resist <i>both</i> antibiotics lack the insert. So having the insert is what makes the cells lose spectinomycin resistance.</p>\n<ul>\n<li>(A) False. A stop codon inside spec<sup>R</sup> would make <i>every</i> plasmid spectinomycin-sensitive, with or without the insert. That contradicts observation (2).</li>\n<li>(B) True. This is <b>insertional inactivation</b>. If the EcoRI site lies inside spec<sup>R</sup>, the inserted fragment interrupts that gene, so recombinant cells are kan<sup>R</sup> but spectinomycin-sensitive. Vectors that closed up without the insert keep an intact spec<sup>R</sup> and resist both antibiotics.</li>\n<li>(C) False. A lethal fragment would kill every cell that took it up, so there would be no positive clones at all.</li>\n<li>(D) True. If the insert makes a protein that binds and inactivates the spec<sup>R</sup> enzyme, cells with the insert lose spectinomycin resistance, while insert-free cells keep it. This explains both observations on its own, even if the insertion site is outside spec<sup>R</sup>.</li>\n</ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

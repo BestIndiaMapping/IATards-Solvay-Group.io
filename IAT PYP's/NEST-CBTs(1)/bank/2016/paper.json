@@ -1,0 +1,2667 @@
+{
+ "id": "2016",
+ "title": "NEST 2016",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains five sections. Each section carries 50 marks.</li><li>Section 1 is the General section. Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Attempt the General section <b>and any three</b> of the four subject sections.</li><li>Read the instructions given at the beginning of each section carefully.</li><li><b>Calculator, cell phone, log table, etc. are NOT permitted in the examination hall.</b></li></ol>",
+ "constants_html": "<table><tbody><tr><td>Planck constant</td><td>\\(h\\)</td><td>\\(6.63 \\times 10^{-34}\\,\\mathrm{Js}\\)</td></tr><tr><td>Universal gas constant</td><td>\\(R\\)</td><td>\\(8.31\\,\\mathrm{Jmol^{-1}K^{-1}}\\)</td></tr><tr><td>Permittivity of free space</td><td>\\(\\epsilon_0\\)</td><td>\\(8.85 \\times 10^{-12}\\,\\mathrm{C^2N^{-1}m^{-2}}\\)</td></tr><tr><td>Magnitude of charge of an electron</td><td>\\(e\\)</td><td>\\(1.60 \\times 10^{-19}\\,\\mathrm{C}\\)</td></tr><tr><td>Mass of the electron</td><td>\\(m_e\\)</td><td>\\(9.11 \\times 10^{-31}\\,\\mathrm{kg}\\)</td></tr><tr><td>Speed of light in vacuum</td><td>\\(c\\)</td><td>\\(3.00 \\times 10^{8}\\,\\mathrm{ms^{-1}}\\)</td></tr><tr><td>Rydberg constant</td><td>\\(R_\\infty\\)</td><td>\\(1.10 \\times 10^{7}\\,\\mathrm{m^{-1}}\\)</td></tr><tr><td>Refractive index of water w.r.t. air</td><td>\\({}_a\\mu_w\\)</td><td>\\(\\frac{4}{3}\\)</td></tr></tbody></table>",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 200,
+  "source": "Cover page, General instructions 1-2: \"This question booklet contains five sections. Each section carries 50 marks.\" and \"Section 1 is the General section. Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Attempt the General section and any three of the four subject sections.\" Total Marks: 200 (= 50 General + 3 x 50)."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For each question, <b>only one</b> of the four options is a correct answer. For questions, 1.1 to 1.10, a correct answer will earn 3 marks. For questions, 1.11 to 1.15, a correct answer will earn 4 marks. For this <b>GENERAL</b> section, a wrong answer or an unattempted question will earn 0 marks.</i></p><p><i>For rest of the questions in this section, each correct answer will earn 4 marks.</i> (printed before question 1.11)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 2.1 to 2.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (\\(-1\\)) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 2.11 to 2.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 3.1 to 3.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (\\(-1\\)) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 3.11 to 3.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 4.1 to 4.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (\\(-1\\)) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 4.11 to 4.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 5.1 to 5.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (\\(-1\\)) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 5.11 to 5.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><i>Analyse the following data table carefully and answer questions 1.11 and 1.12.</i></p><p>In the game of cricket, a test match is played between teams of two countries, where the home team (H. T.) hosts the matches in its country. The table below gives the statistics of the teams that won the test matches after winning the toss, for the period January 2001 to December 2015. The table is grouped into two parts. Columns 2 and 3 list match won/ match lost record for the home team, when the home team won the toss. Columns 4 and 5 list match won/ match lost record for the guest team (G. T.), when the guest team won the toss. Drawn matches are not included in the win/loss ratio.</p><table><thead><tr><th></th><th colspan=\"2\">Toss Won - H. T.</th><th colspan=\"2\">Toss Won - G. T.</th></tr><tr><th>Hosts</th><th>H.T. Won</th><th>H. T. Lost</th><th>G. T. Won</th><th>G. T. Lost</th></tr></thead><tbody><tr><td>Australia</td><td>28</td><td>6</td><td>4</td><td>27</td></tr><tr><td>Pakistan</td><td>12</td><td>3</td><td>7</td><td>10</td></tr><tr><td>India</td><td>15</td><td>4</td><td>5</td><td>20</td></tr><tr><td>England</td><td>28</td><td>9</td><td>13</td><td>24</td></tr><tr><td>Sri Lanka</td><td>14</td><td>5</td><td>12</td><td>15</td></tr><tr><td>South Africa</td><td>21</td><td>10</td><td>8</td><td>16</td></tr><tr><td>New Zealand</td><td>8</td><td>6</td><td>9</td><td>8</td></tr><tr><td>West Indies</td><td>7</td><td>14</td><td>14</td><td>6</td></tr></tbody></table>",
+  "P2": "<p><i>Read the following passage carefully and answer questions 1.13 to 1.15.</i></p><p>The ‘Milgram experiment’ was a series of psychology experiments conducted by Yale University psychologist Stanley Milgram. Milgram described results of his experiments in his book, ‘Obedience to Authority: An Experimental View’. In each setup, three individuals were involved: the researcher who was running the experiment, a volunteer who was assigned the role of a teacher, and an actor pretending to be another volunteer, who would assume the role of a learner. The teacher was then given a list of word pairs that he was to teach the learner, who was sitting in another room. The teacher would read the first word of each pair and read four possible answers. The learner would press a button to indicate his response. The teacher was instructed to administer a shock to the learner, if the answer was incorrect. The level of shock was increased in steps of 15 V with each wrong answer.</p><p>The teacher believed that the learner was receiving actual shocks. In reality, no shocks were given. The ‘learner’ had set up a tape recorder, which played prerecorded sounds for each shock level. After the voltage was increased beyond 135 V, the actor would start to bang on the wall that separated him from the teacher and would complain about his heart condition. After several such high voltage shocks all responses by the learner would stop.</p><p>When the ‘teachers’ heard the screams of pain coming from the learner, many of them indicated their desire to stop the experiment and check on the learner. Some ‘teachers’ began to question the purpose of the experiment. If at any time the teacher indicated his desire to halt the experiment, he was ordered by the researcher to continue. Most teachers continued after being assured that they would not be held responsible, but they began to exhibit signs of extreme stress like sweating, stuttering, biting their lips, and even having nervous laughing fits. If after four orders to continue, the teacher still wished to stop, the experiment was halted. Otherwise, it was halted after the teacher had given the maximum shock of 450 V three times in succession.</p><p>Before conducting the experiment, Milgram asked many psychology students and professors to predict the behaviour of 100 teachers. All of the poll respondents believed that only a very small fraction of teachers (three or less out of 100) would be prepared to inflict the maximum voltage. In Milgram’s first set of experiments, 26 out of 40 teachers administered the final 450 V shock. Later, Milgram and other psychologists performed variations of the experiment throughout the world, with similar results.</p>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The lengths of all sides of triangle \\(ABC\\) are in integral units. If \\(l(AB) = 10\\) units and \\(l(BC) = 15\\) units, the number of distinct possible values for \\(l(AC)\\) are</p>",
+   "opts": [
+    [
+     "A",
+     "5"
+    ],
+    [
+     "B",
+     "19"
+    ],
+    [
+     "C",
+     "21"
+    ],
+    [
+     "D",
+     "25"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following figures <b>cannot</b> be made from the pieces in figure I by arranging them side-by-side?</p><p style=\"text-align:center\"><img src=\"img/1_2_figI.png\" alt=\"Figure I: three pieces - a small right triangle, a pentagon (rectangle with one corner cut off) and an isosceles triangle\"><br>I</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/1_2_optA.png\" alt=\"Figure A: rectangle with a V-shaped notch cut into the top\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/1_2_optB.png\" alt=\"Figure B: house-shaped pentagon\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/1_2_optC.png\" alt=\"Figure C: irregular shape with slanted top-left, triangular wedge to the right and slanted bottom-left extension\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/1_2_optD.png\" alt=\"Figure D: rectangle with the top-right corner step cut out\">"
+    ]
+   ],
+   "flags": [
+    "Options are the four drawn figures, cropped individually from the printed figure without their (A)-(D) captions."
+   ]
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The recently published results of the LIGO experiment are related to</p>",
+   "opts": [
+    [
+     "A",
+     "sequencing of the human genome."
+    ],
+    [
+     "B",
+     "discovery of gravitational waves."
+    ],
+    [
+     "C",
+     "comprehensive model of geomagnetism."
+    ],
+    [
+     "D",
+     "identification of greenhouse gasses."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>To which human activity is the poet, John Milton, referring in the lines below:</p><p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;... By him first<br>Men also, and by his suggestion taught,<br>Ransacked the centre, and with impious hands<br>Rifled the bowels of their mother Earth<br>For treasures better hid. Soon had his crew<br>Opened into the hill a spacious wound<br>And digged out ribs of gold</p>",
+   "opts": [
+    [
+     "A",
+     "Laying railway tracks."
+    ],
+    [
+     "B",
+     "Clearing forests."
+    ],
+    [
+     "C",
+     "Guerilla warfare."
+    ],
+    [
+     "D",
+     "Mining."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the product of two two-digit numbers \\((\\underline{\\phantom{0}}7) \\times (7\\underline{\\phantom{0}})\\), there is same digit at both the blank spaces. A possible answer to this multiplication can be</p>",
+   "opts": [
+    [
+     "A",
+     "807"
+    ],
+    [
+     "B",
+     "1844"
+    ],
+    [
+     "C",
+     "2701"
+    ],
+    [
+     "D",
+     "6686"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A glass of water at \\(50\\,^\\circ\\mathrm{C}\\) is placed in a refrigerator (maintained at \\(0\\,^\\circ\\mathrm{C}\\)) for half an hour and then brought out and kept in a room at \\(25\\,^\\circ\\mathrm{C}\\). Which of the panels in the figure below best describes the temperature variation of the water as a function of time (in minutes)? Note that the rate of change of temperature of a body is proportional to the difference between the temperature of the body and temperature of the surroundings.</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/1_6_optA.png\" alt=\"Panel A: T falls linearly from 50 to near 0 at t = 30, then rises linearly to 25 and stays flat\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/1_6_optB.png\" alt=\"Panel B: T decays exponentially from 50 towards 0 until t = 30, then rises exponentially, levelling off approaching 25\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/1_6_optC.png\" alt=\"Panel C: T falls from 50 with increasing steepness (concave down) to near 0 at t = 30, then rises and levels off approaching 25\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/1_6_optD.png\" alt=\"Panel D: T decays exponentially from 50 until t = 30, then rises with increasing steepness to 25 and stays flat\">"
+    ]
+   ],
+   "flags": [
+    "Options are the four graph panels, cropped individually; the in-panel captions (A)-(D) were blanked so the letter is not repeated."
+   ]
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>There was a depository of gold bars at the centre of a bank vault, which was protected by seven concentric, concrete walls with exactly one door in each wall. Each door was protected by a guard. One day a man made a deal with the first guard, which allowed him to pass on the condition that he would give the guard half of the gold bars that he was carrying back with him. However, the guard was required to return one gold bar to him. He made the same deal with the remaining guards at each door. How many gold bars should he have originally taken if he ended up getting two for himself?</p>",
+   "opts": [
+    [
+     "A",
+     "2"
+    ],
+    [
+     "B",
+     "6"
+    ],
+    [
+     "C",
+     "66"
+    ],
+    [
+     "D",
+     "130"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A protective protein that is produced in humans in response to a bacterial infection is called</p>",
+   "opts": [
+    [
+     "A",
+     "Haemoglobin."
+    ],
+    [
+     "B",
+     "Antigen."
+    ],
+    [
+     "C",
+     "Antibody."
+    ],
+    [
+     "D",
+     "Serum albumin."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose you wanted to design your own temperature scale based on methyl alcohol (methanol). On the Celsius scale, methanol has a melting point of \\(-96\\,^\\circ\\mathrm{C}\\) and a boiling point of \\(64\\,^\\circ\\mathrm{C}\\), but on your new scale calibrated in units of degrees methanol, \\(^\\circ\\mathrm{M}\\), you define methanol to melt at \\(0^\\circ\\mathrm{M}\\) and boil at \\(200^\\circ\\mathrm{M}\\). On the methanol scale, the melting and boiling points of water are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0^\\circ\\mathrm{M}\\) and \\(200^\\circ\\mathrm{M}\\)"
+    ],
+    [
+     "B",
+     "\\(60^\\circ\\mathrm{M}\\) and \\(222.5^\\circ\\mathrm{M}\\)"
+    ],
+    [
+     "C",
+     "\\(76.8^\\circ\\mathrm{M}\\) and \\(228.8^\\circ\\mathrm{M}\\)"
+    ],
+    [
+     "D",
+     "\\(120^\\circ\\mathrm{M}\\) and \\(245^\\circ\\mathrm{M}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The Chicxulub meteor impact event, believed to have caused the mass-extinction of the Cretaceous dinosaurs, is estimated to have occurred</p>",
+   "opts": [
+    [
+     "A",
+     "100 million years ago."
+    ],
+    [
+     "B",
+     "78 million years ago."
+    ],
+    [
+     "C",
+     "65 million years ago."
+    ],
+    [
+     "D",
+     "43 million years ago."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.11",
+   "section": "General",
+   "type": "single",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>When playing at home, the teams which performed equally well irrespective of the outcome of the toss are</p>",
+   "opts": [
+    [
+     "A",
+     "India and South Africa."
+    ],
+    [
+     "B",
+     "South Africa and Sri Lanka."
+    ],
+    [
+     "C",
+     "India and New Zealand."
+    ],
+    [
+     "D",
+     "Australia and West Indies."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.12",
+   "section": "General",
+   "type": "single",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>The team that seems to lose equally frequently regardless of whether it wins or loses the toss at home is</p>",
+   "opts": [
+    [
+     "A",
+     "West Indies."
+    ],
+    [
+     "B",
+     "Australia."
+    ],
+    [
+     "C",
+     "India."
+    ],
+    [
+     "D",
+     "South Africa."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.13",
+   "section": "General",
+   "type": "single",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In the original experiment, the percentage of teachers administering the maximum shock was</p>",
+   "opts": [
+    [
+     "A",
+     "3%."
+    ],
+    [
+     "B",
+     "26%."
+    ],
+    [
+     "C",
+     "40%."
+    ],
+    [
+     "D",
+     "65%."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.14",
+   "section": "General",
+   "type": "single",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>The primary purpose of Milgram experiment was to test if</p>",
+   "opts": [
+    [
+     "A",
+     "electric shocks could help in learning word-pairs."
+    ],
+    [
+     "B",
+     "ordinary people would obey orders to torture others."
+    ],
+    [
+     "C",
+     "human beings could withstand electric shocks of \\(450\\,\\mathrm{V}\\)."
+    ],
+    [
+     "D",
+     "people are psychologically affected by participating in such an experiment."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.15",
+   "section": "General",
+   "type": "single",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>After “receiving” increasing levels of high voltage shocks, the initial response of the learner was to</p>",
+   "opts": [
+    [
+     "A",
+     "bang on the wall."
+    ],
+    [
+     "B",
+     "laugh nervously."
+    ],
+    [
+     "C",
+     "sweat profusely."
+    ],
+    [
+     "D",
+     "stutter and bite his lips."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A pedigree chart of a family with an autosomal recessive disease Z is given. Assume that inheritance is Mendelian, and that all individuals with homozygous recessive genotype have the disease. Circles in the pedigree represent females and squares represent males. Filled shapes indicate affected individuals, while unfilled shapes indicate unaffected individuals. If J does not have the recessive allele, the probability that I is a ‘carrier of disease Z’ is</p><p style=\"text-align:center\"><img src=\"img/2_1_fig.png\" alt=\"Pedigree: unaffected parents have daughter I (unaffected) and an affected daughter who with J has two unaffected sons; one son with the unaffected daughter of an affected male and unaffected female has an unaffected daughter\"></p>",
+   "opts": [
+    [
+     "A",
+     "0.67"
+    ],
+    [
+     "B",
+     "0.5"
+    ],
+    [
+     "C",
+     "0.25"
+    ],
+    [
+     "D",
+     "0"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following pairs is an <b>incorrect</b> match?</p>",
+   "opts": [
+    [
+     "A",
+     "Transcriptional repression — gene regulation"
+    ],
+    [
+     "B",
+     "Post-translational modifications — phosphorylation"
+    ],
+    [
+     "C",
+     "Cytoplasm — exon splicing of eukaryotic pre-mRNA"
+    ],
+    [
+     "D",
+     "Enhancers — increased transcription"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A simplified model of the carbon cycle is depicted below.</p><p style=\"text-align:center\"><img src=\"img/2_3_fig.png\" alt=\"Carbon cycle diagram with boxes: CO2 in the atmosphere and water bodies; carbon-containing compounds in Y; carbon-containing compounds in X; carbon-containing compounds due to Z; fossil fuels; arrows between them including combustion\"></p><p>X, Y and Z in the figure could represent</p>",
+   "opts": [
+    [
+     "A",
+     "X: rice plants, Y: locusts and Z: bacteria."
+    ],
+    [
+     "B",
+     "X: goats, Y: grass and Z: fungi."
+    ],
+    [
+     "C",
+     "X: saprophytic bacteria, Y: horses and Z: shrubs."
+    ],
+    [
+     "D",
+     "X: cows, Y: saprophytic fungi and Z: bacteria."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Changes in certain parameters of the Castor-oil seed during germination in the dark are graphically represented. The curves I, II and III could indicate</p><p style=\"text-align:center\"><img src=\"img/2_4_fig.png\" alt=\"Graph of mass per 100 seedlings (g) versus time from sowing (days, 0 to 10+): curve I starts near 38, rises to about 43 at day 7 then falls to about 35; curve II stays near 25 until day 5 then falls to near 0 by day 10; curve III rises from about 1, peaks near 33 at day 9 then falls\"></p>",
+   "opts": [
+    [
+     "A",
+     "I: Embryo, II: sugar content and III: endosperm."
+    ],
+    [
+     "B",
+     "I: Dry mass of endosperm, II: sugar content and III: lipid content."
+    ],
+    [
+     "C",
+     "I: Total dry mass, II: lipid content and III: sugar content."
+    ],
+    [
+     "D",
+     "I: Embryo, II: lipid content and III: total dry mass."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Students in a biology laboratory were asked to view certain cells microscopically and measure the size of a single cell. They were given a compound microscope with an eyepiece of 15X magnification and an objective lens of 10X magnification. The eyepiece has a scale with a least count of 10 µm. When the students focused the cells under the given microscope, they found that one cell measured 60 divisions on the eyepiece scale. What is the approximate size of that cell?</p>",
+   "opts": [
+    [
+     "A",
+     "0.47 µm"
+    ],
+    [
+     "B",
+     "2.8 µm"
+    ],
+    [
+     "C",
+     "4.0 µm"
+    ],
+    [
+     "D",
+     "24 µm"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three features of nitrogenous excretory products (M, N and O) of animals are tabulated below.</p><table><thead><tr><th>Features of excretory products</th><th>M</th><th>N</th><th>O</th></tr></thead><tbody><tr><td>Toxicity</td><td>High</td><td>Very low</td><td>Low</td></tr><tr><td>Energy cost to produce</td><td>Low</td><td>Moderate</td><td>High</td></tr><tr><td>Water loss to excretion</td><td>High</td><td>Moderate</td><td>Low</td></tr></tbody></table><p>The animals that secrete M, N and O as their major excretory product would be</p>",
+   "opts": [
+    [
+     "A",
+     "M: human, N: pigeon, O: tadpole."
+    ],
+    [
+     "B",
+     "M: cockroach, N: cat, O: snake."
+    ],
+    [
+     "C",
+     "M: crow, N: lizard, O: dog."
+    ],
+    [
+     "D",
+     "M: goldfish, N: rat, O: lizard."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For the peptide sequence (from N to C terminus) Lys-Arg-Ser-Cys-Tyr-Tyr-Trp-His-Lys (KRSCYYWHK), which of the following is the correct coding sequence of the gene encoding this peptide?</p>",
+   "opts": [
+    [
+     "A",
+     "3’-aaa tac ggt tat tat cgt cga cgc aaa-5’"
+    ],
+    [
+     "B",
+     "3’-aaa cgc agc tgc tat tat tgg cat aaa-5’"
+    ],
+    [
+     "C",
+     "3’-ttt gtagta gtc gta gca act gcg ctt-5’"
+    ],
+    [
+     "D",
+     "3’-ttc gcg tca acg ctg ctg att gcg ttc-5’"
+    ]
+   ],
+   "flags": [
+    "Option (C) is printed with \"gtagta\" run together (no space); reproduced as printed."
+   ]
+  },
+  {
+   "num": "2.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A glass plate is coated with a layer of agarose gel. A central well and four surrounding wells (M, N, O, P) are cut on the agarose as shown in the figure on the right side. A mixture of x and y antibodies is added in the central well that react specifically with antigens X and Y, respectively. Wells M and N contain the antigen X. Wells P and O contain antigens of unknown identity. All the antigens and antibodies can diffuse through the agarose. The plate is then incubated for 48 hours. White lines of precipitates are formed in between the antigen and antibody wells as shown in the figure. Which of the following is likely to cause this?</p><p style=\"text-align:center\"><img src=\"img/2_8_fig.png\" alt=\"Agarose plate: central well xy; wells M (left, X), N (top, X), O (right, ?), P (bottom, ?); white precipitate lines between the centre and wells M, N, O and P, with the lines toward N/O and O/P crossing each other\"></p>",
+   "opts": [
+    [
+     "A",
+     "antigen Y in both O and P"
+    ],
+    [
+     "B",
+     "antigen X in both O and P"
+    ],
+    [
+     "C",
+     "antigen X in O and Y in P"
+    ],
+    [
+     "D",
+     "antigen Y in O and X in P"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three promising candidate compounds (X, Y and Z) were analysed in a drug-screening project to identify a novel potent compound against lung cancer. The following graph shows efficacies of these compounds in killing cancerous and normal cells.</p><p style=\"text-align:center\"><img src=\"img/2_9_fig.png\" alt=\"Graph of % cells alive versus compound concentration (nM): lines 1 to 6 drop from 100% to 0%; line 1 reaches 0 near 10 nM, line 4 near 13, line 2 near 18, line 3 near 27, line 6 near 39, line 5 near 46 nM\"></p><p>Conditions:</p><ol><li>Cancer cells + Compound X</li><li>Cancer cells + Compound Y</li><li>Cancer cells + Compound Z</li><li>Normal cells + Compound X</li><li>Normal cells + Compound Y</li><li>Normal cells + Compound Z</li></ol><p>Based on the above data, which of the following has the best prospect to be a useful drug?</p>",
+   "opts": [
+    [
+     "A",
+     "Compound X"
+    ],
+    [
+     "B",
+     "Compound Y"
+    ],
+    [
+     "C",
+     "Mixture of compounds X and Y"
+    ],
+    [
+     "D",
+     "Compound Z"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Cladograms are branched diagrams representing evolutionary relationships. A cladogram with representative animals is shown below.</p><p style=\"text-align:center\"><img src=\"img/2_10_fig.png\" alt=\"Cladogram: Salmon fish, Salamander, Lizard, Mouse and Chimpanzee branch off a main line in that order; trait M is marked between salmon and salamander, N between salamander and lizard, O between lizard and mouse, P between mouse and chimpanzee\"></p><p>The traits M, N, O and P would represent:</p>",
+   "opts": [
+    [
+     "A",
+     "M: Nails, N: Jaws, O: Fur, P: Opposable thumb"
+    ],
+    [
+     "B",
+     "M: Lungs, N: Vertebral column, O: Bipedal locomotion, P: Mammary glands"
+    ],
+    [
+     "C",
+     "M: Vertebral column, N: Jaws, O: Mammary glands, P: Nails"
+    ],
+    [
+     "D",
+     "M: Lungs, N: Claws, O: Fur, P: Opposable thumb"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In order to study the lysine biosynthetic pathway in yeast, lysine auxotrophs (mutants that are unable to grow without lysine supplementation to the minimal growth medium) were screened. Four mutants (m1 to m4) were isolated, which were all recessive compared to the wild-type (WT). To find out the number of genes affected by these mutations, haploid mutants were mated and the ability of the resultant diploid progeny to grow on medium lacking lysine was tested. The results are shown in the table below.</p><table><thead><tr><th></th><th>m1</th><th>m2</th><th>m3</th><th>m4</th><th>WT</th></tr></thead><tbody><tr><th>m1</th><td>-</td><td>+</td><td>-</td><td>+</td><td>+</td></tr><tr><th>m2</th><td></td><td>-</td><td>+</td><td>-</td><td>+</td></tr><tr><th>m3</th><td></td><td></td><td>-</td><td>+</td><td>+</td></tr><tr><th>m4</th><td></td><td></td><td></td><td>-</td><td>+</td></tr></tbody></table><p>(‘+’ indicates growth and ‘-’ indicates no growth) Based on these results, which of the following statement(s) is/are correct?</p>",
+   "opts": [
+    [
+     "A",
+     "There are three genes affected by the mutations."
+    ],
+    [
+     "B",
+     "m1 and m3 are mutations on the same gene."
+    ],
+    [
+     "C",
+     "m2 and m4 are likely to display the same phenotypic defect."
+    ],
+    [
+     "D",
+     "m1 and m2 are mutations on different genes."
+    ]
+   ],
+   "flags": [
+    "Blank cells below the diagonal of the table are grey-shaded (not applicable) in the original.",
+    "Multiple-correct questions (x.11-x.15 of each subject section) are all-or-nothing: 4 marks only if all correct and no incorrect options are chosen, otherwise 0; no partial marks and no negative marks."
+   ]
+  },
+  {
+   "num": "2.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two unique reptilian species (P and Q) reproduce in ambient temperature range (\\(31\\,^\\circ\\mathrm{C}\\) to \\(35\\,^\\circ\\mathrm{C}\\) only). A group of scientists found a strange observation regarding the “male to female ratio” as obtained from fertilized eggs artificially hatched within laboratory incubators, as shown in the figure below.</p><p style=\"text-align:center\"><img src=\"img/2_12_fig.png\" alt=\"Two graphs of % of males versus temperature (31 to 35 degrees C). Species P: 100% at 31, falling steeply around 33 (about 50%) to 0% at 35. Species Q: 100% at 31, dropping sharply to 0% at exactly 33, then rising back to about 100% at 35\"></p><p>The maximum life span of these reptiles is 5 years. 50 male and 50 female adults each of species P and Q were used to start a 10 year long study. The eggs were always hatched in incubators during this study. In the absence of any other factors, which of the following possible outcome(s) is/are correct?</p>",
+   "opts": [
+    [
+     "A",
+     "If the temperature of the incubator is strictly maintained at \\(33\\,^\\circ\\mathrm{C}\\) for 10 consecutive years, the species P is expected to have more males than in species Q."
+    ],
+    [
+     "B",
+     "If the temperature of the incubator is strictly maintained at \\(31\\,^\\circ\\mathrm{C}\\) for 10 consecutive years, there will be more males in species P than in species Q."
+    ],
+    [
+     "C",
+     "If the temperature of the incubator is strictly maintained at \\(31\\,^\\circ\\mathrm{C}\\) for 10 consecutive years, then both P and Q will not survive in the lab."
+    ],
+    [
+     "D",
+     "If the temperature of the incubator is strictly maintained at \\(31\\,^\\circ\\mathrm{C}\\) and \\(35\\,^\\circ\\mathrm{C}\\) for every alternate year (for a total of 10 years), there will be more males in species P than species Q."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Over fifty percent of swallows living on cliffs in Nebraska were killed when a cold spell hit the area in 1996. Scientists collected nearly 2000 dead swallows from the base of the cliffs and captured about 1000 live ones. By measuring the body mass of these birds, they found that birds with larger than average body mass survived the cold spell better than the ones with smaller than average body mass. The data collected suggests that</p>",
+   "opts": [
+    [
+     "A",
+     "The population is undergoing natural selection."
+    ],
+    [
+     "B",
+     "The population is undergoing disruptive selection."
+    ],
+    [
+     "C",
+     "There is directional selection acting on the population."
+    ],
+    [
+     "D",
+     "Stabilizing selection is acting on the population."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The diagram below shows the relationships among the midge larvae (<i>Chaoborus nyblaei</i>), larval salamander (<i>Ambystoma tigrinum</i>) and two species of the crustacean <i>Daphnia</i> (<i>D. rosea</i> and the larger <i>D. pulex</i>) that inhabit certain pond communities. Study the relationships and deduce which of the following is/are correct.</p><p style=\"text-align:center\"><img src=\"img/2_14_fig.png\" alt=\"Interaction diagram: Midge larvae and Daphnia rosea linked by direct arrows (+ up, - down); Larval salamander and Daphnia pulex linked by direct arrows (+ up, - down); D. rosea and D. pulex linked by two direct negative arrows; dashed indirect arrows from larval salamander to midge larvae and to D. rosea\"></p>",
+   "opts": [
+    [
+     "A",
+     "Presence of high numbers of larval salamander has an indirect effect on <i>D. rosea</i> and it is a positive effect."
+    ],
+    [
+     "B",
+     "When larval salamanders are present, predation reduces the population growth rate of the larger <i>Daphnia</i>, facilitating the coexistence of the two species of <i>Daphnia</i>."
+    ],
+    [
+     "C",
+     "The two species of <i>Daphnia</i> compete for the same resources and hence increase in resource availability will reduce the number of midge larvae and larval salamander."
+    ],
+    [
+     "D",
+     "Increase in the number of <i>D. pulex</i> would lead to a decrease in the number of midge larvae."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Assume that the coat colour in a mammal is dictated by a genetically controlled biosynthetic pathway as depicted in the diagram below</p><p style=\"text-align:center\"><img src=\"img/2_15_fig.png\" alt=\"Pathway: Precursor (white) to P1 (grey) catalysed by Enzyme X from Gene X; P1 to P2 (black) catalysed by Enzyme Y from Gene Y; Enzyme Z from Gene Z inhibits the precursor to P1 step\"></p><p>The pigment gene ‘\\(X\\)’ makes an enzyme ‘X’ that catalyzes the conversion of the precursor to the grey pigment (P1). The dominant allele ‘\\(X\\)’ produces the enzyme necessary for this conversion. Similarly a dominant gene ‘\\(Y\\)’ produces an enzyme ‘Y’ that controls the conversion of the P1 to a black pigment (P2). On the other hand, the dominant allele ‘\\(Z\\)’ produces an active enzyme ‘Z’ that can completely inhibit the conversion of precursor to P1. In all cases, the recessive alleles respectively produce defective enzymes with no activity. All the three genes assort independently with no interference from other genes. State the colour of a male with the genotype \\(XXyyZZ\\) and a female with the genotype \\(xxYYzz\\).</p>",
+   "opts": [
+    [
+     "A",
+     "Male is black and female is white."
+    ],
+    [
+     "B",
+     "Both male and female are white."
+    ],
+    [
+     "C",
+     "Male is white and female is black."
+    ],
+    [
+     "D",
+     "Male is grey and female is white."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a base catalyzed elimination reaction the base takes away a proton from the \\(\\beta\\) position of the leaving group (the group that goes away with the bonding pair of electrons) and a double bond is formed. When the base is bulky it prefers to take away the proton from less hindered position.</p><p style=\"text-align:center\"><img src=\"img/3_1_scheme.png\" alt=\"2-Bromobutane (skeletal) treated with (CH3)3COK/(CH3)3COH gives X (major); X with (i) O3, (ii) reduction gives Y + Z\"></p><p>In the above process, <b>Y</b> and <b>Z</b> are</p>",
+   "opts": [
+    [
+     "A",
+     "two molecules of ethanal."
+    ],
+    [
+     "B",
+     "propanal and ethanol."
+    ],
+    [
+     "C",
+     "propanoic acid and carbon dioxide."
+    ],
+    [
+     "D",
+     "propanal and methanal."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Compound <b>X</b> (\\(\\ce{C4H6OCl2}\\)) reacts with cold water to form <b>Y</b> (\\(\\ce{C4H7O2Cl}\\)). <b>X</b> on heating with aq. KOH, followed by acidification, gives <b>Z</b> (\\(\\ce{C4H8O3}\\)), which can be resolved into enantiomers. <b>X</b> is-</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{CH3-CCl2-CH2-CHO}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{ClCH2-CH2-CH2-COCl}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Cl{-}}\\begin{array}[t]{@{}l@{}}\\mathrm{CH}\\\\ \\;|\\\\ \\rlap{\\mathrm{CH_3}}\\end{array}\\mathrm{{-}CO{-}CH_2Cl}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{CH3-CH2-CHCl-COCl}\\)"
+    ]
+   ],
+   "flags": [
+    "Option (C) is a condensed formula with a CH3 branch drawn below the CH carbon; reproduced with an under-set CH3."
+   ]
+  },
+  {
+   "num": "3.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>4-Amino salicylic acid, called PAS, is an anti-tuberculosis drug. The proper method for its preparation involves a reaction of</p>",
+   "opts": [
+    [
+     "A",
+     "3-aminophenol with chloroform in an alkaline medium."
+    ],
+    [
+     "B",
+     "3-aminophenol with carbon dioxide in an alkaline medium under pressure."
+    ],
+    [
+     "C",
+     "conc. \\(\\ce{HNO3}\\) and conc. \\(\\ce{H2SO4}\\) on salicylic acid followed by catalytic reduction using \\(\\ce{H2}/\\mathrm{Ni}\\)."
+    ],
+    [
+     "D",
+     "chlorine (limited amount) with 4-aminobenzoic acid in the presence of \\(\\ce{FeCl3}\\), followed by boiling the product in aq. alkali."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reaction.</p><p style=\"text-align:center\"><img src=\"img/3_4_scheme.png\" alt=\"Heptane chain (skeletal) with Br on a wedge at C3 and F on a hashed bond at C5, reacting with EtSNa in a solvent to give P\"></p><p>The major product (<b>P</b>) of the reaction is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_4_optA.png\" alt=\"Heptane chain with SEt on a hashed bond at C3 and F on a hashed bond at C5\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_4_optB.png\" alt=\"Heptane chain with Br on a wedge at C3 and SEt on a wedge at C5\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_4_optC.png\" alt=\"Heptane chain with SEt on a wedge at C3 and F on a hashed bond at C5\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_4_optD.png\" alt=\"Heptane chain with SEt on a hashed bond at C3 and SEt on a wedge at C5\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the equilibrium \\(\\ce{N2O4(g) <=> 2NO2(g)}\\), established from pure \\(\\ce{N2O4(g)}\\), at a suitable temperature \\(T\\). Keeping the temperature constant, the equilibrium is studied as a function of the total pressure \\(P\\) of the gas mixture. Let \\(V\\) be the volume of the gas mixture. For one mole as the initial amount of \\(\\ce{N2O4(g)}\\), the correct plot (among a, b, c, d) in the given figure, assuming ideal gas behaviour, is</p><p style=\"text-align:center\"><img src=\"img/3_5_fig.png\" alt=\"Plot of PV/RT (0 to 2) versus P: curve a constant at 1; b falls from 1 towards 0; c falls from 2 towards 1; d rises from 1 towards 2\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(a\\)"
+    ],
+    [
+     "B",
+     "\\(b\\)"
+    ],
+    [
+     "C",
+     "\\(c\\)"
+    ],
+    [
+     "D",
+     "\\(d\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An aqueous solution containing a nonvolatile solute is heated in an open vessel till the boiling point is reached. Thereafter, the boiling is continued and the temperature and the vapour pressure of the solution are recorded at 5 min, 10 min, and 15 min. The corresponding temperatures and pressures are \\(T_5\\), \\(T_{10}\\), \\(T_{15}\\) and \\(P_5\\), \\(P_{10}\\), \\(P_{15}\\), respectively. The correct relationship among them is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(T_5 < T_{10} < T_{15}\\) and \\(P_5 = P_{10} = P_{15}\\)"
+    ],
+    [
+     "B",
+     "\\(T_5 = T_{10} = T_{15}\\) and \\(P_5 = P_{10} = P_{15}\\)"
+    ],
+    [
+     "C",
+     "\\(T_5 = T_{10} = T_{15}\\) and \\(P_5 < P_{10} < P_{15}\\)"
+    ],
+    [
+     "D",
+     "\\(T_5 < T_{10} < T_{15}\\) and \\(P_5 < P_{10} < P_{15}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>One mole of an ideal mono-atomic gas is subjected to a cyclic process connecting the states L, M and N as shown in the pressure - temperature diagram given below. The line LM passes through the origin, while MN and LN are parallel to the pressure and temperature axes respectively.</p><p style=\"text-align:center\"><img src=\"img/3_7_fig.png\" alt=\"Pressure (atm) versus temperature (K) diagram: L at 300 K, M at 600 K and 2 atm, N at 600 K at the same pressure as L; cycle L to M (straight line) to N (vertical, downward) to L (horizontal, leftward)\"></p><p>The correct statement is (\\(R\\) is the universal gas constant)</p>",
+   "opts": [
+    [
+     "A",
+     "Work done along the path LM is \\(300R\\)."
+    ],
+    [
+     "B",
+     "Work done along the path NL is \\(750R\\)."
+    ],
+    [
+     "C",
+     "Work done along the path LM is zero."
+    ],
+    [
+     "D",
+     "Enthalpy change along the path MN is greater than zero."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Correct order of bond angle, \\(\\angle\\mathrm{XOX}\\) (X = H, O or F) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{H2O > O3 > F2O}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{O3 > H2O > F2O}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{F2O > H2O > O3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{O3 > F2O > H2O}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A metal of density \\(7.08\\ \\mathrm{g\\ cm^{-3}}\\) at 298 K crystallizes in a body centered cubic lattice with lattice constant \\(2.9\\ \\text{Å}\\). The metal is (atomic mass is given in parenthesis)</p>",
+   "opts": [
+    [
+     "A",
+     "Cr (52.0)"
+    ],
+    [
+     "B",
+     "Zn (65.4)"
+    ],
+    [
+     "C",
+     "Sc (45.0)"
+    ],
+    [
+     "D",
+     "Rh (102.9)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The ore that can be concentrated by magnetic separation method is</p>",
+   "opts": [
+    [
+     "A",
+     "Bauxite (\\(\\mathrm{Al_2O_3}.x\\mathrm{H_2O}\\))"
+    ],
+    [
+     "B",
+     "Pyrolusite (\\(\\ce{MnO2}\\))"
+    ],
+    [
+     "C",
+     "Cuprite (\\(\\ce{Cu2O}\\))"
+    ],
+    [
+     "D",
+     "Zincite (\\(\\ce{ZnO}\\))"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Several octahedral complexes are possible from combinations of \\(\\ce{Co^{3+}}\\), \\(\\ce{Cl-}\\) and \\(\\ce{NH3}\\). The correct statement(s) regarding the octahedral coordination entities having the formulae \\([\\mathrm{Co(NH_3)}_n\\mathrm{Cl}_{6-n}]^{(n-3)+}\\) with \\(n \\ge 3\\), is/are</p>",
+   "opts": [
+    [
+     "A",
+     "At most six octahedral complexes are possible."
+    ],
+    [
+     "B",
+     "One of the complexes is homoleptic."
+    ],
+    [
+     "C",
+     "All the complexes are paramagnetic."
+    ],
+    [
+     "D",
+     "Some of the complexes dissociate in water to give \\(\\ce{Co^{3+}}\\) and \\(\\ce{Cl-}\\) ions."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A carboxylic acid ester is prepared commonly by reacting a carboxylic acid with excess of an alcohol in the presence of a small quantity of a strong acid such as conc. \\(\\ce{H2SO4}\\) as a catalyst. The reaction is reversible and generally the equilibrium constant for the esterification is close to 1. As it is a reversible reaction, different methods are used to increase the yield of ester. It is established that the mechanism of esterification under such conditions involves initial protonation of the acid followed by the attack of the alcohol as a nucleophile.</p><p style=\"text-align:center\"><img src=\"img/3_12_scheme.png\" alt=\"RCOOH + R'OH in equilibrium (H+) with RCOOR' + H2O; in the ester, the R-C(=O) part is labelled acyl and the O-R' part is labelled alkoxy\"></p><p>The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "When esterification is carried out using molar ratio of acid and alcohol as 1:10, the yield of the ester with respect to the acid should be close to 90%."
+    ],
+    [
+     "B",
+     "The function of conc. \\(\\ce{H2SO4}\\) is also to increase the free energy change of the reaction and thereby increasing the equilibrium constant."
+    ],
+    [
+     "C",
+     "When an ester is heated with acidified water the protonation will be more favourable at the acyl oxygen atom than at the alkoxy oxygen atom."
+    ],
+    [
+     "D",
+     "When butyl hexanoate is heated with a large excess of methanol in the presence of a small quantity of conc. \\(\\ce{H2SO4}\\), methyl hexanoate is the major product."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following sequence of reactions.</p><p style=\"text-align:center\"><img src=\"img/3_13_scheme.png\" alt=\"1,2-Dimethoxybenzene with ClCH2COCl / Lewis acid gives X; X with 1 equivalent CH3NH2 / base gives Y; Y with NaBH4 gives Z; X with (i) aq. NaOH/I2, (ii) HCl, H2O gives Q\"></p><p>The correct statement(s) is / are</p>",
+   "opts": [
+    [
+     "A",
+     "<b>X</b> is a mixture of almost equal amounts of two isomers."
+    ],
+    [
+     "B",
+     "<b>Y</b> is a basic compound."
+    ],
+    [
+     "C",
+     "<b>Z</b> is a racemic mixture."
+    ],
+    [
+     "D",
+     "<b>Q</b> is 3,4-dimethoxybenzoic acid."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The decomposition reaction \\(\\ce{X(g) -> 3Y(g)}\\) is studied at constant volume and temperature. For pure \\(\\ce{X(g)}\\) as the starting material, the first few readings of the observed total pressure \\(P\\) as a function of time are given below:</p><table><tbody><tr><td>Time (min)</td><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><td>Total Pressure \\(P\\) (atm)</td><td>8</td><td>16</td><td>20</td><td>P<sub>1</sub></td></tr></tbody></table><p>The correct statement(s), assuming ideal gas behaviour, is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "P<sub>1</sub> is 23 atm."
+    ],
+    [
+     "B",
+     "The total pressure, on completion of reaction, will be 24 atm."
+    ],
+    [
+     "C",
+     "The partial pressure of \\(Y\\) will exceed that of \\(X\\) in less than 1 min."
+    ],
+    [
+     "D",
+     "The partial pressures of \\(X\\) and \\(Y\\) will be equal when the total pressure is 12 atm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.15",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>One mole of an ideal gas is expanded irreversibly from an initial pressure of 2 atm to a final pressure of 1 atm at a temperature of 300 K. Let \\(q_{\\mathrm{irr}}\\), \\(\\Delta S_{\\mathrm{sys}}\\) and \\(\\Delta S_{\\mathrm{surr}}\\) represent the magnitude of the heat transfer, the entropy change of the system, and the entropy change of the surrounding respectively. Assuming that the surrounding does not perform any work, the correct relation(s) is/are (\\(R\\) is the universal gas constant)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\Delta S_{\\mathrm{surr}} = -q_{\\mathrm{irr}}/300\\)"
+    ],
+    [
+     "B",
+     "\\(\\Delta S_{\\mathrm{sys}} = R\\ln 2\\)"
+    ],
+    [
+     "C",
+     "\\(\\Delta S_{\\mathrm{sys}} = q_{\\mathrm{irr}}/300\\)"
+    ],
+    [
+     "D",
+     "\\(q_{\\mathrm{irr}} < 300\\,R\\ln 2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(A\\) be a \\(3 \\times 2\\) matrix with real entries. Let \\(H = A(A^TA)^{-1}A^T\\) where \\(A^T\\) is the transpose of \\(A\\) and let \\(I\\) be the identity matrix of order \\(3 \\times 3\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(H^2 = I\\)."
+    ],
+    [
+     "B",
+     "\\(H^2 = -I\\)."
+    ],
+    [
+     "C",
+     "\\(H^2 = H\\)."
+    ],
+    [
+     "D",
+     "\\(H^2 = -H\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of terms that are integers in the binomial expansion of \\((\\sqrt{7} + \\sqrt[3]{5})^{35}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "4"
+    ],
+    [
+     "B",
+     "5"
+    ],
+    [
+     "C",
+     "6"
+    ],
+    [
+     "D",
+     "7"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose \\(f : [0, \\pi] \\to \\mathbb{R}\\) satisfies \\(f(x) + f(\\pi - x) = 1\\) for all \\(x\\). Then \\(\\int_0^{\\pi} f(x)\\sin x\\, dx\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "1/4"
+    ],
+    [
+     "B",
+     "1/2"
+    ],
+    [
+     "C",
+     "3/4"
+    ],
+    [
+     "D",
+     "1"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let an acute-angled triangle \\(ABC\\) be inscribed in a circle whose centre is the origin. Let \\(B = (3, 4)\\) and \\(C = (-4, 3)\\). Then \\(\\angle BAC\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\pi/5\\)"
+    ],
+    [
+     "B",
+     "\\(\\pi/4\\)"
+    ],
+    [
+     "C",
+     "\\(\\pi/3\\)"
+    ],
+    [
+     "D",
+     "\\(\\pi/2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let positive real numbers \\(x\\) and \\(y\\) be such that \\(3x + 4y = 14\\). The maximum value of \\(x^3y^4\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "4"
+    ],
+    [
+     "B",
+     "128"
+    ],
+    [
+     "C",
+     "216"
+    ],
+    [
+     "D",
+     "432"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(A, G, H\\) be the arithmetic mean, geometric mean and harmonic mean respectively of two distinct positive real numbers. The roots of the quadratic equation \\(Ax^2 - 2Gx + H = 0\\) lie in the interval</p>",
+   "opts": [
+    [
+     "A",
+     "(0,1)"
+    ],
+    [
+     "B",
+     "(1,2)"
+    ],
+    [
+     "C",
+     "(2,3)"
+    ],
+    [
+     "D",
+     "(3,4)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of real solutions of \\(e^x = 1 + \\sin x\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "0"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "2"
+    ],
+    [
+     "D",
+     "not finite"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an office, 30% of the employees have scooters and 25% have cars. Among those who have scooters, 90% do not have cars. The probability that an employee has a car given that he does not have a scooter is</p>",
+   "opts": [
+    [
+     "A",
+     "11/35"
+    ],
+    [
+     "B",
+     "33/100"
+    ],
+    [
+     "C",
+     "11/50"
+    ],
+    [
+     "D",
+     "9/10"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let a function \\(f : [0, \\infty) \\to \\mathbb{R}\\) be defined as follows.</p>\\[f(x) = \\begin{cases} |x - a| - 1, & 0 \\le x < 2\\\\ b(x - 2)^2, & x \\ge 2\\end{cases}\\]<p>where \\(a\\) and \\(b\\) are real numbers with \\(a \\in (0, 2)\\) and \\(b \\ne 0\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "there is exactly one value of \\(a\\) which makes \\(f\\) a continuous function."
+    ],
+    [
+     "B",
+     "the continuity of \\(f\\) depends on the values of both \\(a\\) and \\(b\\)."
+    ],
+    [
+     "C",
+     "\\(f\\) is continuous if and only if \\(a + b = 1\\)."
+    ],
+    [
+     "D",
+     "\\(f\\) is not differentiable at exactly one point in its domain."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Among the following equations the one that most accurately describes the graph shown below is</p><p style=\"text-align:center\"><img src=\"img/4_10_fig.png\" alt=\"Graph of y(x) for x from 0 to about 1.1: rapidly oscillating with small amplitude near x = 0, oscillations widening, a peak of about 0.5 near x = 0.52, crossing zero near x = 0.67 and falling to about -1.05 at x = 1.1\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(y = x\\sin\\frac{\\pi}{x};\\quad 0 < x < 1\\)"
+    ],
+    [
+     "B",
+     "\\(y = x\\cos\\frac{\\pi}{x};\\quad 0 < x < 1\\)"
+    ],
+    [
+     "C",
+     "\\(y = \\frac{1}{x}\\sin(\\pi x);\\quad 0 < x < 1\\)"
+    ],
+    [
+     "D",
+     "\\(y = \\frac{1}{x}\\cos(\\pi x);\\quad 0 < x < 1\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a positive real number \\(k\\) let \\(E_k\\) be the ellipse with equation</p>\\[\\frac{x^2}{a^2 + k} + \\frac{y^2}{b^2 + k} = 1\\]<p>where \\(a > b > 0\\). All members of the family of ellipses \\(\\{E_k : k > 0\\}\\) have the same</p>",
+   "opts": [
+    [
+     "A",
+     "foci."
+    ],
+    [
+     "B",
+     "eccentricity."
+    ],
+    [
+     "C",
+     "pair of directrices."
+    ],
+    [
+     "D",
+     "centre."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\overrightarrow{a}\\) and \\(\\overrightarrow{b}\\) be two non-collinear vectors and \\(|\\overrightarrow{a}| = |\\overrightarrow{b}| = 1\\). If \\(\\overrightarrow{U} = \\overrightarrow{a} - (\\overrightarrow{a}\\,.\\,\\overrightarrow{b})\\,\\overrightarrow{b}\\) then \\(\\sqrt{\\overrightarrow{U}\\,.\\,\\overrightarrow{a}}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(|\\overrightarrow{a} \\times \\overrightarrow{b}|\\)"
+    ],
+    [
+     "B",
+     "\\(|\\overrightarrow{U}|\\)"
+    ],
+    [
+     "C",
+     "\\(|\\overrightarrow{U} \\times \\overrightarrow{a}|\\)"
+    ],
+    [
+     "D",
+     "\\(|\\overrightarrow{U} \\times \\overrightarrow{b}|\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The real and imaginary part of the complex number \\(1 + \\sqrt{i}\\) where \\(i = \\sqrt{-1}\\) are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1 - \\dfrac{1}{\\sqrt{2}}\\) and \\(-\\dfrac{1}{\\sqrt{2}}\\) respectively."
+    ],
+    [
+     "B",
+     "\\(1 - \\dfrac{1}{\\sqrt{2}}\\) and \\(\\dfrac{1}{\\sqrt{2}}\\) respectively."
+    ],
+    [
+     "C",
+     "\\(1 + \\dfrac{1}{\\sqrt{2}}\\) and \\(\\dfrac{1}{\\sqrt{2}}\\) respectively."
+    ],
+    [
+     "D",
+     "\\(1 + \\dfrac{1}{\\sqrt{2}}\\) and \\(-\\dfrac{1}{\\sqrt{2}}\\) respectively."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>There are 100 students in a class. It is found that 60 students study Mathematics, 45 students study Physics and 35 students study Chemistry. Moreover, 20 students study Mathematics and Physics, 15 students study Physics and Chemistry, 25 students study Chemistry and Mathematics and 10 students study none of these subjects. Then</p>",
+   "opts": [
+    [
+     "A",
+     "95 students study at least one of Mathematics, Physics and Chemistry."
+    ],
+    [
+     "B",
+     "10 students study each of Mathematics, Physics and Chemistry."
+    ],
+    [
+     "C",
+     "70 students study either Mathematics or Chemistry."
+    ],
+    [
+     "D",
+     "35 students study Mathematics along with either Physics or Chemistry."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.15",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a given positive integer \\(n\\) let \\(f : (0, \\infty) \\to \\mathbb{R}\\) be defined as</p>\\[f(x) = x^n \\ln x.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)\\) is an increasing function on \\((0, \\infty)\\)."
+    ],
+    [
+     "B",
+     "\\(f\\) has only one zero in \\((0, \\infty)\\)."
+    ],
+    [
+     "C",
+     "\\(f(x)\\) has a minimum at \\(x = 1/\\sqrt[n]{e}\\)."
+    ],
+    [
+     "D",
+     "the line \\(y = x - 1\\) is a tangent to the graph of \\(f(x)\\) at the point \\((1, 0)\\) ."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A certain quaternary star system consists of a central star of mass \\(M\\) and three smaller stars, each of mass \\(m\\). The three smaller stars orbit the central star in the same circular orbit of radius \\(r\\) and have the same sense of revolution. They are positioned one-third of a revolution apart from one another in the orbit. The period of revolution of each smaller star is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2\\pi\\sqrt{\\dfrac{r^3}{G(m + M)}}\\)"
+    ],
+    [
+     "B",
+     "\\(2\\pi\\sqrt{\\dfrac{r^3}{G(m + \\frac{M}{\\sqrt{3}})}}\\)"
+    ],
+    [
+     "C",
+     "\\(2\\pi\\sqrt{\\dfrac{r^3}{G(M - m)}}\\)"
+    ],
+    [
+     "D",
+     "\\(2\\pi\\sqrt{\\dfrac{r^3}{G(M + \\frac{m}{\\sqrt{3}})}}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A uniform block of mass \\(m\\) resting on a rough horizontal plane just starts moving when pulled by a string with a force of magnitude \\(mg\\) making an angle of \\(45^\\circ\\) with the horizontal. Then the block will move if it is</p>",
+   "opts": [
+    [
+     "A",
+     "<i>pulled</i> by a horizontal force of magnitude \\(mg\\)."
+    ],
+    [
+     "B",
+     "<i>pulled</i> by a force of magnitude \\(mg\\) making an angle of \\(30^\\circ\\) with the horizontal."
+    ],
+    [
+     "C",
+     "<i>pushed</i> by a force of magnitude \\(mg\\) making an angle of \\(45^\\circ\\) with the horizontal."
+    ],
+    [
+     "D",
+     "<i>pulled</i> by a force of magnitude \\(mg\\) making an angle \\(60^\\circ\\) with the horizontal."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A fan of moment of inertia \\(I\\) is set into rotation at time \\(t = 0\\) with constant power \\(P\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "the angular speed of the fan is proportional to \\(t\\)."
+    ],
+    [
+     "B",
+     "the angular acceleration of the fan remains constant."
+    ],
+    [
+     "C",
+     "the magnitude of the angular displacement is proportional to \\(t^2\\)."
+    ],
+    [
+     "D",
+     "the magnitude of the torque is proportional to \\(t^{-1/2}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two persons are playing <i>shehnai</i> made of the same material. <i>Shehnai</i> I is 1.5 times the length of <i>shehnai</i> II. Let \\(f_0^{(I)}\\) and \\(f_0^{(II)}\\) be the fundamental frequencies of <i>shehnai</i> I and <i>shehnai</i> II respectively. Then,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(3f_0^{(II)} = f_0^{(I)}\\)"
+    ],
+    [
+     "B",
+     "\\(3f_0^{(II)} = 2f_0^{(I)}\\)"
+    ],
+    [
+     "C",
+     "\\(2f_0^{(II)} = 3f_0^{(I)}\\)"
+    ],
+    [
+     "D",
+     "\\(f_0^{(II)} = 3f_0^{(I)}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A hole of radius \\(2.12\\,\\mathrm{cm}\\) is drilled in a metal sheet maintained at \\(30\\,^\\circ\\mathrm{C}\\). The coefficient of linear expansion of the metal is \\(1.7 \\times 10^{-5}\\,\\mathrm{K^{-1}}\\). The sheet is now heated to \\(230\\,^\\circ\\mathrm{C}\\). Then,</p>",
+   "opts": [
+    [
+     "A",
+     "area of the hole decreases to \\(9.31 \\times 10^{-2}\\,\\mathrm{cm^2}\\)."
+    ],
+    [
+     "B",
+     "the change in the radius of the hole is \\(7.00 \\times 10^{-3}\\,\\mathrm{cm}\\)."
+    ],
+    [
+     "C",
+     "area of the hole increases by \\(6.65 \\times 10^{-2}\\,\\mathrm{cm^2}\\)."
+    ],
+    [
+     "D",
+     "the change in the radius of the hole is \\(5.00 \\times 10^{-3}\\,\\mathrm{cm}\\)."
+    ]
+   ],
+   "flags": [
+    "Key (B) is the nearest option: computed change in radius is 2.12 x 1.7e-5 x 200 = 7.21e-3 cm, printed as 7.00e-3 cm. Official key kept."
+   ]
+  },
+  {
+   "num": "5.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A sphere, a cylinder and a very thin disk are made out of the same material. Each one of them carry the same amount of charge \\(Q\\), spread uniformly over their surfaces. The radius of the cylinder is identical to its height. The radii of sphere, cylinder and disk are in the ratio 1:2:3. I, II and III are points in space, very close to the sphere, curved surface of the cylinder (away from the edges) and centre of flat surface of the disk, respectively. Then magnitudes of electric fields at the points I, II and III are approximately in the ratio</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1{:}\\dfrac{1}{4}{:}\\dfrac{2}{9}\\)"
+    ],
+    [
+     "B",
+     "\\(1{:}\\dfrac{1}{2}{:}\\dfrac{2}{3}\\)"
+    ],
+    [
+     "C",
+     "1:2:3"
+    ],
+    [
+     "D",
+     "1:4:9"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A series LCR circuit is built with a variable resistor. The resonant frequency of the circuit is \\(\\omega_0\\). The circuit response (\\(I_m\\)-\\(R\\) profile, where, \\(I_m\\) is peak current and \\(R\\) is resistance) is recorded for three different values of frequencies (\\(\\omega\\)) of input signal, and these are depicted schematically in the accompanying figures, I, II and III. The figures respectively correspond to</p><p style=\"text-align:center\"><img src=\"img/5_7_fig.png\" alt=\"Three plots of Im versus R starting at 0: I falls steeply like 1/R from a very high value; II starts at a finite value and decreases gradually; III is a horizontal line (constant Im)\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\omega = \\omega_0\\), \\(\\omega \\approx \\omega_0\\) and \\(\\omega \\gg \\omega_0\\)."
+    ],
+    [
+     "B",
+     "\\(\\omega \\approx \\omega_0\\), \\(\\omega = \\omega_0\\) and \\(\\omega \\gg \\omega_0\\)."
+    ],
+    [
+     "C",
+     "\\(\\omega \\approx \\omega_0\\), \\(\\omega = \\omega_0\\) and \\(\\omega \\ll \\omega_0\\)."
+    ],
+    [
+     "D",
+     "\\(\\omega = \\omega_0\\), \\(\\omega \\ll \\omega_0\\) and \\(\\omega \\gg \\omega_0\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Four ideal diodes are connected to form a circuit as shown in the figure. An AC signal \\(V_{in} = 10\\sin(100\\pi\\, t)\\) volt is applied across points 1 and 2 and the output is measured across points 5 and 6. The output voltage (\\(V_{out}\\)) is</p><p style=\"text-align:center\"><img src=\"img/5_8_fig.png\" alt=\"Circuit: AC source Vin between points 1 and 2; four diodes form a bridge between nodes 1, 2, 3 and 4 (diodes from 1 to 3 and from 2 to 3, and from 4 to 1 and from 4 to 2); a 100 nF capacitor and a 33 kilo-ohm resistor are in parallel between node 3 (output 5) and node 4 (grounded, output 6)\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(10\\sin(100\\pi\\, t)\\) V"
+    ],
+    [
+     "B",
+     "10 V"
+    ],
+    [
+     "C",
+     "6.4 V"
+    ],
+    [
+     "D",
+     "3.2 V"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A fish is 10.0 cm from the front surface of a spherical fish bowl of radius 20.0 cm, as shown in the figure. The walls of the bowl are thin, and their effects can be neglected. As observed from the point P (see figure), the fish is at a distance of</p><p style=\"text-align:center\"><img src=\"img/5_9_fig.png\" alt=\"Spherical fish bowl filled with water; a fish on the horizontal line through the centre, 10.0 cm inside the front surface; observer point P outside on the same line\"></p>",
+   "opts": [
+    [
+     "A",
+     "6.7 cm from the surface and appears magnified in size."
+    ],
+    [
+     "B",
+     "8.6 cm from the surface and appears magnified in size."
+    ],
+    [
+     "C",
+     "10.3 cm from the surface and appears diminished in size."
+    ],
+    [
+     "D",
+     "11.4 cm from the surface and appears diminished in size."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an experiment on photoelectric effect photons of wavelength 300 nm eject electrons from a metal of work function 2.25 eV. A photon of energy equal to that of the most energetic electron corresponds to the following transition in the hydrogen atom:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(n = 2\\) to \\(n = 1\\) state."
+    ],
+    [
+     "B",
+     "\\(n = 3\\) to \\(n = 1\\) state."
+    ],
+    [
+     "C",
+     "\\(n = 3\\) to \\(n = 2\\) state."
+    ],
+    [
+     "D",
+     "\\(n = 4\\) to \\(n = 3\\) state."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle performs uniform circular motion of radius \\(R\\) and speed \\(v\\) about the origin \\(O\\). Then the angular speed of the particle about</p>",
+   "opts": [
+    [
+     "A",
+     "\\(O\\) is \\(v/R\\)."
+    ],
+    [
+     "B",
+     "a point close to the circumference and inside the circle exhibits a sharp maximum."
+    ],
+    [
+     "C",
+     "a point on the circumference is \\(2v/R\\)."
+    ],
+    [
+     "D",
+     "a point outside the circle is zero at two instants during the motion of the particle around the circle."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two bodies each of mass \\(M\\) and temperature independent specific heat \\(C\\) are initially at temperatures 100 K and 400 K. A reversible engine is used to extract heat with the hotter body as the source and cooler body as the sink. Both the bodies attain the same final temperature. Then,</p>",
+   "opts": [
+    [
+     "A",
+     "the final temperature of the two bodies is 250 K."
+    ],
+    [
+     "B",
+     "the work done by the engine is 100 \\(MC\\)"
+    ],
+    [
+     "C",
+     "total change in entropy of the system is zero."
+    ],
+    [
+     "D",
+     "the total heat extracted from the hotter body is 150 \\(MC\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An electrostatic field line leaves at an angle \\(\\alpha\\) from point charge \\(q_1\\), and connects with point charge \\(-q_2\\) at an angle \\(\\beta\\) (\\(q_1\\) and \\(q_2\\) are positive), as shown schematically in the figure. We have \\(q_1 = 2q_2\\) and \\(\\alpha = 60^\\circ\\). Then,</p><p style=\"text-align:center\"><img src=\"img/5_13_fig.png\" alt=\"Charges +q1 (left) and -q2 (right) on a dashed horizontal line with midpoint O; a curved field line leaves +q1 at angle alpha above the line and enters -q2 at angle beta above the line\"></p>",
+   "opts": [
+    [
+     "A",
+     "a test charge placed at the midpoint \\(O\\) will be in equilibrium"
+    ],
+    [
+     "B",
+     "\\(\\beta = 90^\\circ\\)"
+    ],
+    [
+     "C",
+     "the magnitude of the electric field at a distance \\(r\\) far away from O (see figure) is \\(q_2/4\\pi\\epsilon_o r^2\\)."
+    ],
+    [
+     "D",
+     "for a negative test charge, the electrostatic potential energy is lower near \\(q_1\\) as compared to that near \\(q_2\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A student did an experiment to determine the Young’s modulus (\\(Y\\)) of a nylon thread, 2.00 m in length, using Searle’s method. A Vernier callipers having a least count of 0.01 mm was used to measure the diameter of the thread. The length and extensions were measured by using a scale with a least count of 1 mm. The data obtained by the student are shown in the table below. Assume the uncertainty in force to be 0.01 N.</p><table><tbody><tr><td>Length of the thread</td><td>1994 mm</td></tr><tr><td>Force</td><td>0.32 N</td></tr><tr><td>Extension of the thread</td><td>95 mm</td></tr><tr><td>Diameter of the thread</td><td>0.04 mm</td></tr></tbody></table><p>Choose the correct alternative(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The student reports \\(Y\\) to be about 5 GPa."
+    ],
+    [
+     "B",
+     "The reported uncertainty in \\(Y\\) is 54%."
+    ],
+    [
+     "C",
+     "Measuring the extension using a travelling microscope with a least count of 0.1 mm would improve the accuracy of the result by at most 1%."
+    ],
+    [
+     "D",
+     "The stress is 1.8 GPa."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.15",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key, Set A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two speakers are driven by the same oscillator of frequency \\(f\\). They are located a distance \\(d\\) from each other on a vertical pole. An observer far away walks slowly, straight towards the lower speaker and his ears are at the same level as the lower speaker. Let \\(v\\) represent the speed of sound and assume that there is no reflection from the ground. Let \\(n_{max}\\) be the number of times the observer hears the minimum in sound intensity and let \\(\\lambda = v/f\\) be wavelength of the sound emitted. Choose the correct alternative(s).</p>",
+   "opts": [
+    [
+     "A",
+     "\\(n_{max} \\le \\dfrac{d}{\\lambda} + 0.5\\)."
+    ],
+    [
+     "B",
+     "A minimum occurs at \\(\\dfrac{4d^2 + 9\\lambda^2}{12\\lambda}\\)."
+    ],
+    [
+     "C",
+     "\\(n_{max} \\le \\dfrac{d}{\\lambda} - 0.5\\)."
+    ],
+    [
+     "D",
+     "A minimum occurs at \\(\\dfrac{4d^2 - \\lambda^2}{4\\lambda}\\)."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

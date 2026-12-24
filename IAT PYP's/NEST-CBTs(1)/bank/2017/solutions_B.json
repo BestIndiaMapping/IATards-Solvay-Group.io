@@ -1,0 +1,230 @@
+{
+ "paper": "2017",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> describe each set explicitly.</p>\n<p>\\(P\\) is the unit circle: every complex number of modulus 1, an infinite set. \\(Q\\) is the solution set of \\(z^2=1\\), i.e. \\((z-1)(z+1)=0\\), so \\(Q=\\{1,-1\\}\\).</p>\n<p>Both \\(1\\) and \\(-1\\) have modulus 1, so \\(Q\\subseteq P\\). But \\(P\\) contains other points such as \\(i\\) (since \\(|i|=1\\) while \\(i^2=-1\\neq1\\)), so \\(Q\\neq P\\). Hence \\(Q\\) is a proper subset of \\(P\\).</p>\n<p>(A) and (B) fail because \\(P\\) is infinite and \\(Q\\) has two elements; (C) fails because \\(P\\cap Q=Q\\neq\\varnothing\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Idea:</b> the sign of a quadratic is fixed by its leading coefficient and discriminant.</p>\n<p>Since \\(a,b,c\\) are in GP, \\(b^2=ac\\). The discriminant of \\(ax^2+bx+c\\) is</p>\n\\[D=b^2-4ac=ac-4ac=-3ac.\\]\n<p>As \\(a,c\\gt 0\\), \\(D\\lt 0\\): the parabola has no real roots, so it never meets the \\(x\\)-axis (ruling out (A) and (D)). With \\(a\\gt 0\\) it opens upward, so \\(y\\gt 0\\) for every \\(x\\): the curve lies entirely above the \\(x\\)-axis, not below it (B).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Idea:</b> \\(x\\) is an \\(n\\)-th root of unity other than 1.</p>\n<p>Multiply the given relation by \\(x-1\\): \\((x-1)(1+x+\\cdots+x^{n-1})=x^n-1=0\\), so \\(x^n=1\\). Also \\(x\\neq1\\), because at \\(x=1\\) the left side equals \\(n\\neq0\\).</p>\n<p>Split the required sum:</p>\n\\[\\sum_{k=0}^{n}x^k=\\underbrace{(1+x+\\cdots+x^{n-1})}_{=0}+x^n=0+1=1.\\]\n<p>Now \\(y=1/x\\) also satisfies \\(y^n=1\\), \\(y\\neq1\\), so \\(1+y+\\cdots+y^{n-1}=0\\) too, and by the same step \\(\\sum_{k=0}^{n}x^{-k}=1\\).</p>\n\\[\\sum_{k=0}^{n}\\left(x^k+\\frac1{x^k}\\right)=1+1=2.\\]\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> \\([\\sin x]\\) can only take the values \\(-1,0,1\\). It is continuous at a point exactly when it takes the same value in a whole neighbourhood of that point.</p>\n<ul>\n<li>\\(x=\\pi/2\\): \\(f=[1]=1\\), but nearby \\(0\\lt\\sin x\\lt1\\), so \\(f=0\\). Jump: discontinuous.</li>\n<li>\\(x=\\pi\\): \\(f=[0]=0\\); just left \\(\\sin x\\gt0\\) gives 0, just right \\(\\sin x\\lt0\\) gives \\(-1\\). Discontinuous.</li>\n<li>\\(x=3\\pi/2\\): \\(\\sin x=-1\\), and nearby \\(-1\\le\\sin x\\lt0\\), so \\(f=-1\\) throughout a neighbourhood. Continuous.</li>\n<li>\\(x=2\\pi\\): \\(f=0\\), but just left \\(\\sin x\\lt0\\) gives \\(-1\\). Discontinuous.</li>\n</ul>\n<p>At \\(3\\pi/2\\), \\(\\sin x\\) reaches its minimum \\(-1\\) and never crosses an integer nearby, so the floor does not jump.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> the score depends only on how many answers are correct; then count the answer sheets.</p>\n<p>If \\(c\\) answers are correct, the other \\(10-c\\) are wrong, so</p>\n\\[\\text{score}=3c-(10-c)=4c-10.\\]\n<p>We need \\(15\\le 4c-10\\le 20\\), i.e. \\(25\\le4c\\le30\\). The only integer is \\(c=7\\) (score 18). So the candidate must get exactly 7 right.</p>\n<p>Choose which 7 questions are right: \\(\\binom{10}{7}=120\\) ways. Each of the 3 wrong questions can be any of 3 wrong options: \\(3^3=27\\) ways.</p>\n\\[120\\times27=3240.\\]\n<p>(A) 27 and (B) 120 are each only one factor of this count; (D) 6480 double-counts.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Idea:</b> expand the determinant, then use Vieta's relations for \\(x^3+0\\cdot x^2+px+q\\).</p>\n<p>Vieta: \\(a+b+c=0\\), \\(ab+bc+ca=p\\), \\(abc=-q\\).</p>\n<p>Expanding along the first row:</p>\n\\[\\begin{aligned}\\Delta&=(1+a)\\big[(1+b)(1+c)-1\\big]-1\\big[(1+c)-1\\big]+1\\big[1-(1+b)\\big]\\\\&=(1+a)(b+c+bc)-c-b\\\\&=bc+ab+ca+abc.\\end{aligned}\\]\n<p>(This is the general fact \\(\\det(\\mathrm{diag}(a,b,c)+J)=abc+ab+bc+ca\\), where \\(J\\) is the all-ones matrix.) Substituting,</p>\n\\[\\Delta=p+(-q)=p-q.\\]\n<p>Option (A) results from the sign slip \\(abc=q\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Idea:</b> continuity is only asked about at points of the domain \\(X=\\mathbb{R}\\setminus\\{-3\\}\\). The suspicious point is \\(x=3\\).</p>\n<p>For \\(x\\neq\\pm3\\), factor:</p>\n\\[f(x)=\\frac{(x-3)(x^2+3x+9)}{(x-3)(x+3)}=\\frac{x^2+3x+9}{x+3},\\]\n<p>a rational function with nonzero denominator on \\(X\\), hence continuous there. At \\(x=3\\):</p>\n\\[\\lim_{x\\to3}f(x)=\\frac{9+9+9}{6}=\\frac{9}{2}=f(3).\\]\n<p>So \\(f\\) is continuous at every point of its domain.</p>\n<p>(A) is wrong because \\(-3\\) is not in the domain, so \\(f\\) is not defined (let alone continuous) at every real number. (C) is wrong for the same reason: continuity or discontinuity is not defined at a point outside the domain. (D) fails because the value \\(9/2\\) at 3 matches the limit.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Idea:</b> use oddness to get \\(f(0)=0\\), then feed the functional equation step by step.</p>\n<p>Odd: \\(f(-0)=-f(0)\\Rightarrow f(0)=0\\).</p>\n<ul>\n<li>\\(x=0\\): \\(f(e^0)=f(1)=e^{f(0)}=e^0=1\\).</li>\n<li>\\(x=1\\): \\(f(e)=e^{f(1)}=e^1=e\\).</li>\n<li>\\(x=-1\\): \\(f(1/e)=e^{f(-1)}=e^{-f(1)}=e^{-1}=1/e\\).</li>\n</ul>\n<p>So \\(f(1/e)=1/e\\approx0.37\\), \\(f(1)=1\\), \\(f(e)=e\\approx2.72\\), giving \\(f(1/e)\\lt f(1)\\lt f(e)\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Idea:</b> split the integrand and spot an exact derivative.</p>\n\\[\\frac{(x^2+2)\\cos x}{x^3}=\\frac{\\cos x}{x}+\\frac{2\\cos x}{x^3}.\\]\n<p>Try \\(F(x)=\\dfrac{\\sin x}{x}-\\dfrac{\\cos x}{x^2}\\):</p>\n\\[F'(x)=\\frac{\\cos x}{x}-\\frac{\\sin x}{x^2}+\\frac{\\sin x}{x^2}+\\frac{2\\cos x}{x^3}=\\frac{\\cos x}{x}+\\frac{2\\cos x}{x^3}.\\]\n<p>Exactly the integrand. Evaluate, using \\(\\sin\\pi=\\sin2\\pi=0\\), \\(\\cos\\pi=-1\\), \\(\\cos2\\pi=1\\):</p>\n\\[F(2\\pi)=0-\\frac{1}{4\\pi^2},\\qquad F(\\pi)=0-\\frac{-1}{\\pi^2}=\\frac{1}{\\pi^2}.\\]\n\\[\\int_\\pi^{2\\pi}=F(2\\pi)-F(\\pi)=-\\frac{1}{4\\pi^2}-\\frac{1}{\\pi^2}=-\\frac{5}{4\\pi^2}.\\]\n<p>(B) keeps only the \\(F(2\\pi)\\) term; (C), (D) have the wrong sign.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Idea:</b> the volume of water is the same in both positions.</p>\n<p>Upright: radius 1, depth \\(h\\), so \\(V=\\pi(1)^2h=\\pi h\\).</p>\n<p>Horizontal: the water fills a circular segment of the radius-1 cross-section, times the length 3. Depth \\(\\tfrac12\\) means the water surface is a chord at distance \\(1-\\tfrac12=\\tfrac12\\) from the centre. The half-angle it subtends satisfies \\(\\cos(\\theta/2)=\\tfrac12\\), so \\(\\theta=\\tfrac{2\\pi}{3}\\).</p>\n\\[\\text{segment area}=\\tfrac12r^2(\\theta-\\sin\\theta)=\\tfrac12\\left(\\tfrac{2\\pi}{3}-\\tfrac{\\sqrt3}{2}\\right)=\\frac{\\pi}{3}-\\frac{\\sqrt3}{4}.\\]\n\\[V=3\\left(\\frac{\\pi}{3}-\\frac{\\sqrt3}{4}\\right)=\\pi-\\frac{3\\sqrt3}{4}.\\]\n<p>Equate: \\(\\pi h=\\pi-\\dfrac{3\\sqrt3}{4}\\Rightarrow h=1-\\dfrac{3\\sqrt3}{4\\pi}\\approx0.587\\).</p>\n<p>(C) comes from forgetting the \\(\\tfrac12\\) in the segment formula; (B), (D) drop the \\(\\sqrt3\\) from \\(\\sin(2\\pi/3)\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p><b>Idea:</b> if \\(g\\circ f\\) is the identity on \\(X\\), then \\(f\\) has a left inverse and \\(g\\) has a right inverse.</p>\n<p>(A) False. Counterexample: \\(X=\\{1\\}\\), \\(Y=\\{1,2\\}\\), \\(f(1)=1\\), \\(g(1)=g(2)=1\\). Then \\(g(f(1))=1\\), but \\(2\\) is not in the range of \\(f\\).</p>\n<p>(B) True. If \\(f(x_1)=f(x_2)\\), apply \\(g\\): \\(x_1=g(f(x_1))=g(f(x_2))=x_2\\).</p>\n<p>(C) True. Any \\(x\\in X\\) equals \\(g(f(x))\\), so \\(x\\) is the image under \\(g\\) of \\(f(x)\\in Y\\).</p>\n<p>(D) False. In the same counterexample \\(g(1)=g(2)\\), so \\(g\\) is not one-one.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>Idea:</b> matrix multiplication is not commutative, so expand carefully:</p>\n\\[(P+Q)(P-Q)=P^2-PQ+QP-Q^2.\\]\n<p>This equals \\(P^2-Q^2\\) exactly when \\(QP=PQ\\).</p>\n<p>(A) False. Equal determinants do not force commuting. Take \\(P=\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}\\), \\(Q=\\begin{pmatrix}1&0\\\\1&1\\end{pmatrix}\\), both with determinant 1: \\(PQ=\\begin{pmatrix}2&1\\\\1&1\\end{pmatrix}\\neq QP=\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}\\).</p>\n<p>(B) True. The identity commutes with every matrix: \\(IQ=QI\\).</p>\n<p>(C) True. The zero matrix commutes with every matrix (both products are zero).</p>\n<p>(D) True. This is precisely the condition derived above.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Idea:</b> for any point on the ellipse, the sum of distances to the foci is \\(2a\\). Also \\(F_1\\) lies on chord \\(PQ\\) and \\(F_2\\) lies on chord \\(PR\\).</p>\n<p>(A) True. Since \\(F_2\\) lies between \\(P\\) and \\(R\\), \\(PR=PF_2+F_2R\\). So</p>\n\\[\\text{perimeter}(PF_1R)=PF_1+F_1R+PF_2+F_2R=(PF_1+PF_2)+(RF_1+RF_2)=2a+2a=4a.\\]\n<p>Likewise \\(QP=QF_1+F_1P\\) gives perimeter\\((PF_2Q)=(PF_1+PF_2)+(QF_1+QF_2)=4a\\). Equal.</p>\n<p>(C) True. The line \\(F_1F_2\\) meets triangle \\(PF_1R\\) at \\(F_1\\) and at \\(F_2\\) (on side \\(PR\\)). It cuts the boundary into the path \\(F_1\\to P\\to F_2\\), of length \\(PF_1+PF_2=2a\\), and the path \\(F_1\\to R\\to F_2\\), of length \\(RF_1+RF_2=2a\\): exactly half of \\(4a\\) each. The same holds for \\(PF_2Q\\).</p>\n<p>(D) False. Use the focal-chord property \\(\\frac{1}{PF}+\\frac{1}{FQ}=\\frac{2}{\\ell}\\), where \\(\\ell=b^2/a\\). Writing \\(r_1=PF_1\\), this gives \\(\\frac{PF_1}{PQ}=1-\\frac{\\ell}{2r_1}\\), and similarly \\(\\frac{PF_2}{PR}=1-\\frac{\\ell}{2r_2}\\). By Thales, \\(QR\\parallel F_1F_2\\) iff these ratios are equal, iff \\(r_1=r_2\\), i.e. iff \\(P\\) is on the minor axis. That case is excluded.</p>\n<p>(B) The two triangles share the angle at \\(P\\), so their areas are \\(\\tfrac12PF_1\\cdot PR\\sin P\\) and \\(\\tfrac12PF_2\\cdot PQ\\sin P\\). They are equal iff \\(\\frac{PF_1}{PQ}=\\frac{PF_2}{PR}\\), iff \\(QR\\parallel F_1F_2\\). As shown in (D), neither condition can happen for an admissible \\(P\\). The official key counts (B) as false, because it describes an equal-area situation that never occurs.</p>\n<p><b>Note on the official key:</b> read as pure logic, (B) is true. Both sides reduce to \\(\\frac{PF_1}{PQ}=\\frac{PF_2}{PR}\\), so they are equivalent, and for admissible \\(P\\) they are both always false. The revised official key (A), (C) treats (B) as false, presumably because the areas are never equal. On a strict reading I would accept (A), (B), (C). The official key is used for scoring.</p>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Idea:</b> coplanar \\(\\iff\\) scalar triple product is zero.</p>\n\\[[\\vec u\\,\\vec v\\,\\vec w]=\\begin{vmatrix}x&y&z\\\\y&z&x\\\\z&x&y\\end{vmatrix}=-(x^3+y^3+z^3-3xyz)=-(x+y+z)\\cdot\\tfrac12\\left[(x-y)^2+(y-z)^2+(z-x)^2\\right].\\]\n<p>With \\(x,y,z\\) distinct, the bracket is positive, so coplanarity forces \\(x+y+z=0\\).</p>\n<p>(A) True. \\(\\vec u+\\vec v+\\vec w=(x+y+z)(\\hat i+\\hat j+\\hat k)=\\vec 0\\).</p>\n<p>(B) True. \\((\\hat i+\\hat j+\\hat k)\\cdot\\vec u=x+y+z=0\\), and the same holds for \\(\\vec v\\) and \\(\\vec w\\). The vectors are nonzero and not all parallel, so they span the plane, and \\(\\hat i+\\hat j+\\hat k\\) is normal to it.</p>\n<p>(C) True. All three have the same length \\(\\sqrt{x^2+y^2+z^2}\\). From \\((x+y+z)^2=0\\), \\(xy+yz+zx=-\\tfrac12(x^2+y^2+z^2)\\), so</p>\n\\[\\cos\\theta_{uv}=\\frac{xy+yz+zx}{x^2+y^2+z^2}=-\\frac12\\Rightarrow\\theta=120^\\circ,\\]\n<p>and the same holds for the other pairs. Geometrically, three equal vectors summing to zero form an equilateral triangle.</p>\n<p>(D) True. With \\(\\vec w=-(\\vec u+\\vec v)\\): \\(\\vec v\\times\\vec w=-\\vec v\\times\\vec u=\\vec u\\times\\vec v\\), and \\(\\vec w\\times\\vec u=-\\vec v\\times\\vec u=\\vec u\\times\\vec v\\).</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p><b>Idea:</b> write the means explicitly. The \\(i\\)-th AM and the \\((n+1-i)\\)-th HM are \"mirror\" terms whose product is \\(kl\\).</p>\n<p>With \\(n+1\\) equal steps,</p>\n\\[a_i=\\frac{(n+1-i)k+il}{n+1},\\qquad \\frac{1}{h_j}=\\frac{(n+1-j)\\frac1k+j\\frac1l}{n+1}=\\frac{(n+1-j)l+jk}{kl(n+1)}.\\]\n<p>Put \\(j=n+1-i\\): \\(\\dfrac1{h_j}=\\dfrac{il+(n+1-i)k}{kl(n+1)}=\\dfrac{a_i}{kl}\\), so \\(a_ih_{n+1-i}=kl\\).</p>\n<p>Uniqueness: the \\(h_j\\) are strictly monotonic in \\(j\\) (because \\(k\\neq l\\)), so for each \\(i\\) at most one \\(j\\) gives \\(a_ih_j=kl\\). Hence the solutions are exactly the \\(n\\) pairs \\((i,\\,n+1-i)\\).</p>\n<p>(A) True. For example \\((1,n)\\) works, since \\(n\\ge1\\).</p>\n<p>(B) True. There are exactly \\(n\\) such pairs, an even number when \\(n\\) is even.</p>\n<p>(C) False. When \\(n\\) is odd, the number of pairs, \\(n\\), is odd.</p>\n<p>(D) True. For odd \\(n\\), \\(i=\\frac{n+1}{2}\\) gives \\(j=n+1-i=i\\), so \\(p(i,i)=kl\\). This is the middle AM times the middle HM, which equals \\(\\text{AM}\\times\\text{HM}=\\text{GM}^2=kl\\).</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea:</b> dimensional analysis. Write \\([P]=[E]^\\alpha[J]^\\beta[c]^\\gamma\\) and match powers of M, L, T.</p>\n<p>\\([E]=ML^2T^{-2}\\), \\([J]=ML^2T^{-1}\\), \\([c]=LT^{-1}\\), \\([P]=ML^{-1}T^{-2}\\).</p>\n\\[\\begin{aligned}M:&\\ \\alpha+\\beta=1\\\\ L:&\\ 2\\alpha+2\\beta+\\gamma=-1\\ \\Rightarrow\\ \\gamma=-3\\\\ T:&\\ -2\\alpha-\\beta-\\gamma=-2\\ \\Rightarrow\\ 2\\alpha+\\beta=5\\end{aligned}\\]\n<p>Subtracting the M equation gives \\(\\alpha=4\\), and then \\(\\beta=-3\\). So</p>\n\\[[P]=\\frac{[E]^4}{[J]^3[c]^3}.\\]\n<p>Check: pressure is energy per volume. A natural length here is \\(Jc/E\\), so \\(E/(Jc/E)^3=E^4/(J^3c^3)\\). Each of the other options fails at least one of the three power equations.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Idea:</b> continuity (conservation of mass for an incompressible fluid). The volume flow rate \\(Av\\) into the junction equals the rate out.</p>\n<p>Take \\(A_1=A\\), \\(v_1=v\\). Then</p>\n\\[A_4v_4=A_1v_1+A_2v_2+A_3v_3=A v+2A\\cdot\\tfrac{v}{2}+3A\\cdot\\tfrac{v}{3}=3Av.\\]\n<p>With \\(A_4=A_1=A\\): \\(v_4=3v\\), so \\(v_4:v_1=3:1\\).</p>\n<p>Each tributary carries the same flow \\(Av\\), and the merged river carries three times that through the same area.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Idea:</b> Moseley's law for \\(K_\\alpha\\) lines: \\(\\frac1\\lambda\\propto(Z-1)^2\\).</p>\n\\[\\frac{\\lambda_P}{\\lambda_Q}=\\frac{(Z_Q-1)^2}{(Z_P-1)^2}=\\frac{1.50}{0.75}=2\\ \\Rightarrow\\ Z_Q-1=\\sqrt2\\,(Z_P-1).\\]\n<p>The shorter wavelength (Q) must come from the heavier element, which rules out (A) and (D).</p>\n<ul>\n<li>(C) \\(P=\\)Cu (\\(Z-1=28\\)): \\(Z_Q-1=28\\sqrt2\\approx39.6\\), so \\(Z_Q\\approx40.6\\approx41\\) (Nb). Consistent. Also Cu \\(K_\\alpha\\approx1.54\\) Å is well known.</li>\n<li>(B) Cu and Ag: \\((46/28)^2\\approx2.70\\), so the ratio would be 2.7, not 2.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Idea:</b> the magnetic force does work; static friction (rolling without slipping) does none. Use the work–energy theorem with rolling kinetic energy.</p>\n<p>The current \\(i\\) flows across the rails along the cylinder (length \\(l\\)), and \\(\\vec B\\) is vertical, so the force \\(F=ilB\\) is horizontal, along the rails. It acts at the axis, since the current is spread uniformly along it.</p>\n<p>Work over distance \\(a\\): \\(W=ilBa\\).</p>\n<p>KE of a rolling solid cylinder (\\(I=\\tfrac12mR^2\\), \\(\\omega=v/R\\)):</p>\n\\[K=\\tfrac12mv^2+\\tfrac12\\cdot\\tfrac12mR^2\\cdot\\frac{v^2}{R^2}=\\tfrac34mv^2.\\]\n\\[\\tfrac34mv^2=ilBa\\ \\Rightarrow\\ v=\\sqrt{\\frac{4ilaB}{3m}}.\\]\n<p>(C) ignores rotation (\\(K=\\tfrac12mv^2\\)). (A) and (D) have the wrong factors.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> the same wire has the same torsion constant \\(\\kappa\\), and \\(T=2\\pi\\sqrt{I/\\kappa}\\), so \\(I\\propto T^2\\).</p>\n<p>Rod about a perpendicular axis through its centre:</p>\n\\[I_{\\text{rod}}=\\frac{mL^2}{12}=\\frac{0.3\\times0.2^2}{12}=1.0\\times10^{-3}\\ \\mathrm{kg\\,m^2}.\\]\n\\[I_{\\text{lamina}}=I_{\\text{rod}}\\left(\\frac{T_2}{T_1}\\right)^2=1.0\\times10^{-3}\\times\\left(\\frac{10}{2}\\right)^2=2.5\\times10^{-2}\\ \\mathrm{kg\\,m^2}.\\]\n<p>(A) uses a factor of 5 instead of \\(5^2\\); (B) and (C) are off by further powers of ten.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> the three diodes are in parallel between \\(V_0\\) and \\(V_A\\). Only forward-biased diodes can conduct, and the one with the lowest barrier turns on first and clamps the voltage.</p>\n<ul>\n<li>Left Ge (arrow pointing down, from \\(V_0\\) to \\(V_A\\)): forward biased.</li>\n<li>Middle Ge (arrow pointing up): reverse biased, no current.</li>\n<li>Right Si (arrow pointing down): would be forward biased, but it needs 0.7 V.</li>\n</ul>\n<p>Once the forward Ge diode conducts, the voltage across the parallel combination is fixed at 0.3 V. That is less than 0.7 V, so the Si diode stays off. Therefore</p>\n\\[V_A=V_0-V_{\\mathrm{Ge}}=20-0.3=19.7\\ \\mathrm{V}.\\]\n<p>(B) wrongly uses the Si drop (\\(20-0.7\\)); (C) and (D) add drops as if the diodes were in series.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Idea:</b> a polariser passes half of unpolarised light at any angle, and \\(I_p\\cos^2\\theta\\) of polarised light (Malus's law).</p>\n<p>Let the incident intensities be \\(I_u\\) (unpolarised) and \\(I_p\\) (polarised). Then</p>\n\\[I(\\theta)=\\frac{I_u}{2}+I_p\\cos^2\\theta,\\qquad I_{\\min}=\\frac{I_u}{2},\\quad I_{\\max}=\\frac{I_u}{2}+I_p.\\]\n<p>Given \\(I_{\\max}=qI_{\\min}\\):</p>\n\\[\\frac{I_u}{2}+I_p=q\\frac{I_u}{2}\\ \\Rightarrow\\ I_p=\\frac{q-1}{2}I_u\\ \\Rightarrow\\ I_p:I_u=\\tfrac12(q-1):1.\\]\n<p>Check: \\(q=1\\) (no variation) gives no polarised light, as it should. (B) is the inverse ratio; (C), (D) forget to subtract the unpolarised half from the maximum.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Idea:</b> in steady state all 100 W must be conducted out through the walls. Fourier's law: \\(P=\\dfrac{KA\\,\\Delta T}{d}\\).</p>\n<p>Area of six faces (using the 0.20 m side and ignoring edge effects): \\(A=6\\times0.20^2=0.24\\ \\mathrm{m^2}\\).</p>\n\\[\\Delta T=\\frac{Pd}{KA}=\\frac{100\\times0.012}{0.8\\times0.24}=\\frac{1.2}{0.192}=6.25\\ \\mathrm{K}.\\]\n<p>Inside temperature \\(\\approx20+6.25\\approx26\\ ^\\circ\\mathrm{C}\\).</p>\n<p>(The inner faces are slightly smaller, so the true value is a little higher, but 26 °C is the closest option. 20 °C would need infinite conductance.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea:</b> for a mixture, the heat capacities add mole-weighted. Then \\(\\gamma=C_p/C_v\\) with \\(C_p=C_v+R\\).</p>\n<p>\\(\\gamma=1.5\\) means \\(C_p=1.5C_v\\), so \\(C_v+R=1.5C_v\\), giving \\(C_v=2R\\) per mole of mixture.</p>\n<p>Monatomic \\(C_v=\\tfrac32R\\); rigid diatomic \\(C_v=\\tfrac52R\\). With \\(n_1\\), \\(n_2\\) moles:</p>\n\\[\\frac{\\tfrac32n_1+\\tfrac52n_2}{n_1+n_2}R=2R\\ \\Rightarrow\\ 1.5n_1+2.5n_2=2n_1+2n_2\\ \\Rightarrow\\ 0.5n_2=0.5n_1.\\]\n<p>So \\(n_1:n_2=1:1\\). Note: averaging the \\(\\gamma\\) values directly would be wrong. The heat capacities average, not their ratio.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Idea:</b> with equal slits (the minimum is exactly zero), \\(I=I_{\\max}\\cos^2(\\phi/2)\\), where \\(\\phi\\) is the phase difference. One fringe width \\(w\\) corresponds to \\(\\phi=2\\pi\\).</p>\n\\[4I\\cos^2\\frac{\\phi}{2}=I\\ \\Rightarrow\\ \\cos\\frac{\\phi}{2}=\\frac12\\ \\Rightarrow\\ \\frac{\\phi}{2}=\\frac{\\pi}{3}\\ \\Rightarrow\\ \\phi=\\frac{2\\pi}{3}.\\]\n<p>Position is proportional to phase: \\(y=\\dfrac{\\phi}{2\\pi}w=\\dfrac{2\\pi/3}{2\\pi}w=\\dfrac{w}{3}\\).</p>\n<p>(B) \\(w/4\\) is where \\(I=2I\\) (half the maximum); (C) \\(w/2\\) is the first minimum.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Idea:</b> the field on the axis of a charged ring, with \\(Q=2\\pi R\\lambda\\), is</p>\n\\[E(z)=\\frac{kQz}{(R^2+z^2)^{3/2}},\\]\n<p>which is zero at the centre and at infinity and maximum at \\(z=R/\\sqrt2\\).</p>\n<p>(A) False. The charge oscillates between \\(\\pm h\\) about the centre, but the force is linear in \\(z\\) only for \\(z\\ll R\\). With amplitude \\(h\\gt2R\\) the motion is periodic but not simple harmonic.</p>\n<p>(B) True. Moving from \\(z=h\\gt2R\\) (beyond \\(R/\\sqrt2\\)) to \\(z=0\\), \\(|E|\\) rises to its maximum at \\(z=R/\\sqrt2\\) and then falls to zero.</p>\n<p>(C) True. Near the centre, \\(F\\approx\\dfrac{kQz}{R^3}=\\dfrac{2\\pi k\\lambda z}{R^2}\\). At fixed \\(\\lambda\\), this decreases as \\(R\\) increases.</p>\n<p>(D) False. Energy conservation gives \\(\\tfrac12mv^2=|q|\\,[V(0)-V(h)]\\), with \\(V(z)=\\dfrac{2\\pi k\\lambda R}{\\sqrt{R^2+z^2}}\\propto\\lambda\\). Hence \\(v\\propto\\sqrt\\lambda\\), not \\(\\lambda\\).</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Idea:</b> static equilibrium of the bar. Torques about the pivot \\(P\\) fix \\(M\\); force balance fixes the pivot reaction. The cable makes a negligible angle with the vertical rod, so treat the tension as vertical. Take \\(g=10\\ \\mathrm{m\\,s^{-2}}\\) (given).</p>\n<p>Torques about \\(P\\) (bar weight at its midpoint, 0.15 m; \\(M\\) at 0.30 m; cable at 0.05 m):</p>\n\\[T(0.05)=5g(0.15)+Mg(0.30).\\]\n<p>(A) True. With \\(T_{\\max}=1050\\) N: \\(52.5=7.5+3M\\Rightarrow M_{\\max}=15\\ \\mathrm{kg}\\).</p>\n<p>(D) True. Vertical balance: \\(T+N=(5+M)g\\Rightarrow N=200-1050=-850\\) N. The pivot pushes down on the bar with 850 N.</p>\n<p>(C) False. The cable is vertical and no other horizontal force acts, so the horizontal pivot force is about 0, not 1050 N.</p>\n<p>(B) False. The effort (cable, 0.05 m) acts much closer to the fulcrum than the load (0.30 m). This is a third-class lever with mechanical advantage \\(0.05/0.30\\approx0.17\\lt1\\): a disadvantage, the opposite of maximal.</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Idea:</b> slow pushing means the air stays at water temperature, so the compression is isothermal: \\(P_0V_0=PV\\). The air pressure equals the water pressure at the depth of the air–water interface.</p>\n<p>Let the trapped column have length \\(L\\). The top is at the surface, so the interface is at depth \\(L\\) and \\(P=P_0+\\rho gL\\). With cross-section \\(A\\):</p>\n\\[P_0(3A)=(P_0+\\rho gL)LA\\ \\Rightarrow\\ 10^5\\times3=(10^5+10^4L)L\\ \\Rightarrow\\ L^2+10L-30=0.\\]\n\\[L=\\frac{-10+\\sqrt{220}}{2}\\approx2.42\\ \\mathrm{m}.\\]\n<p>(A) False. \\(L\\approx2.42\\) m, not 2.8 m.</p>\n<p>(B) True. \\(P/P_0=3/L=3/2.416\\approx1.24\\).</p>\n<p>(C) True. For an isothermal compression, \\(\\Delta S=nR\\ln(V_f/V_i)=nR\\ln(0.805)\\lt0\\). Heat flows out of the air into the water.</p>\n<p>(D) False. The equilibrium is unstable, like a Cartesian diver. If the pipe moves down, the air is compressed more, buoyancy falls and it sinks further. If it moves up, the air expands and it rises further. There is no restoring force, so no SHM.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Idea:</b> draw the level scheme. Hg ground state is 0, Y is at 0.412 MeV, X is at 1.088 MeV. Each \\(\\gamma\\) energy is the gap between the levels it connects. The \\(\\beta^-\\) end-point energy is the parent level minus the daughter level. With atomic masses, \\(Q_{\\beta^-}=(M_{\\mathrm{Au}}-M_{\\mathrm{Hg}})c^2\\).</p>\n\\[Q=(197.968-197.966)\\times931=0.002\\times931\\approx1.862\\ \\mathrm{MeV}.\\]\n<p>So Au sits about 1.86 MeV above Hg ground.</p>\n<p>(A) True. \\(\\gamma_1\\): X\\(\\to\\)Hg \\(=1.088\\) MeV. \\(\\gamma_2\\): Y\\(\\to\\)Hg \\(=0.412\\) MeV.</p>\n<p>(B) False. \\(\\gamma_3\\): X\\(\\to\\)Y \\(=1.088-0.412=0.676\\) MeV, not 0.412 MeV.</p>\n<p>(C) True. \\(K_{\\max}(\\beta_1)=1.862-1.088=0.774\\approx0.77\\) MeV, and \\(K_{\\max}(\\beta_2)=1.862-0.412=1.450\\) MeV.</p>\n<p>(D) False. Au lies at about 1.86 MeV, not 1.50 MeV.</p>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p><b>Idea:</b> this is a relaxation oscillator, like a 555 astable. Find the RC path in each phase and use \\(t=\\tau\\ln\\dfrac{V_\\infty-V_{\\text{start}}}{V_\\infty-V_{\\text{end}}}\\).</p>\n<p><b>Charging (S open):</b> \\(C\\) charges from the battery through \\(R_1+R_2\\) towards \\(V\\), from \\(V/3\\) to \\(2V/3\\):</p>\n\\[t_{\\text{rise}}=(R_1+R_2)C\\ln\\frac{V-V/3}{V-2V/3}=(R_1+R_2)C\\ln2.\\]\n<p><b>Discharging (S closed):</b> S grounds the \\(R_1\\)–\\(R_2\\) junction, so \\(C\\) discharges through \\(R_2\\) alone towards 0, from \\(2V/3\\) to \\(V/3\\). The battery current through \\(R_1\\) goes straight through S and does not affect \\(C\\).</p>\n\\[t_{\\text{fall}}=R_2C\\ln\\frac{2V/3}{V/3}=R_2C\\ln2.\\]\n<p>(A) False. The discharge time is \\(R_2C\\ln2\\).</p>\n<p>(B) True. \\(T=t_{\\text{rise}}+t_{\\text{fall}}=(R_1+2R_2)C\\ln2\\).</p>\n<p>(C) False. The times are unequal unless \\(R_1=0\\). The graph also shows a slow rise and a faster fall.</p>\n<p>(D) True. Rising from the minimum to the maximum takes \\((R_1+R_2)C\\ln2\\).</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,2410 @@
+{
+ "id": "2023-2",
+ "title": "NEST 2023 (Session 2, 24 Jun 2023, Shift 2)",
+ "set": null,
+ "mode": "CBT",
+ "duration_min": 210,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<p>(Instructions as given in the official NEST 2023 information brochure; the CBT master sheet itself prints no general instructions.)</p><ol><li>The question paper consists of 4 (four) sections of objective (MCQ) type questions: Biology, Chemistry, Mathematics and Physics.</li><li>Each section is of 50 marks and contains 17 questions, out of which 12 questions are of single correct answer MCQs, and the remaining 5 questions are of multiple correct answer MCQs.</li><li>The examination is of 3 hours and 30 minutes in duration.</li><li>Single correct answer MCQs: 2.5 marks for each correct answer, &#8722;1 for each wrong answer, and 0 marks for unattempted questions.</li><li>Multiple correct answer MCQs: full marks, i.e., 4 marks, by choosing all correct answers and no wrong answers; otherwise 0 marks.</li><li>The merit list is prepared using the best three scores out of the four sections; the section with the worst score is omitted, so the total for merit is 150.</li></ol>",
+ "constants_html": "",
+ "merit": {
+  "rule": "best_three_of_four",
+  "general": null,
+  "max": 150,
+  "source": "Not printed on the CBT sheet (it lists four mandatory sections of 50 marks each, \"No of Optional sections to be attempted: 0\", Group Marks 200). Official NEST 2023 information brochure (https://www.nestexam.in/docs/23/NEST2023-Brochure-Syllabus.pdf): \"The merit list of NEST 2023 is prepared using the best three qualifying scores out of four sections, and the section with the worst score is omitted. As merit list calculation will be performed on marks obtained in the best three sections, the 'total' marks for NEST 2023 becomes 150.\""
+ },
+ "sections": [
+  {
+   "name": "Biology",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 17 questions: 12 single-correct-answer MCQs followed by 5 multiple-correct-answer MCQs (Section Marks: 50).</p><p>Single correct answer MCQs: Correct Marks 2.5, Wrong Marks 1. One will earn 2.5 marks for each correct answer, &#8722;1 for each wrong answer, and 0 marks for unattempted questions.</p><p>Multiple correct answer MCQs: Correct Marks 4, Wrong Marks 0. One will earn full marks, i.e., 4 marks, by choosing all correct answers and no wrong answers; otherwise, she/he will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 17 questions: 12 single-correct-answer MCQs followed by 5 multiple-correct-answer MCQs (Section Marks: 50).</p><p>Single correct answer MCQs: Correct Marks 2.5, Wrong Marks 1. One will earn 2.5 marks for each correct answer, &#8722;1 for each wrong answer, and 0 marks for unattempted questions.</p><p>Multiple correct answer MCQs: Correct Marks 4, Wrong Marks 0. One will earn full marks, i.e., 4 marks, by choosing all correct answers and no wrong answers; otherwise, she/he will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 17 questions: 12 single-correct-answer MCQs followed by 5 multiple-correct-answer MCQs (Section Marks: 50).</p><p>Single correct answer MCQs: Correct Marks 2.5, Wrong Marks 1. One will earn 2.5 marks for each correct answer, &#8722;1 for each wrong answer, and 0 marks for unattempted questions.</p><p>Multiple correct answer MCQs: Correct Marks 4, Wrong Marks 0. One will earn full marks, i.e., 4 marks, by choosing all correct answers and no wrong answers; otherwise, she/he will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 17 questions: 12 single-correct-answer MCQs followed by 5 multiple-correct-answer MCQs (Section Marks: 50).</p><p>Single correct answer MCQs: Correct Marks 2.5, Wrong Marks 1. One will earn 2.5 marks for each correct answer, &#8722;1 for each wrong answer, and 0 marks for unattempted questions.</p><p>Multiple correct answer MCQs: Correct Marks 4, Wrong Marks 0. One will earn full marks, i.e., 4 marks, by choosing all correct answers and no wrong answers; otherwise, she/he will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {},
+ "questions": [
+  {
+   "num": "1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 3-4",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An example of multiple alleles is seen at a locus that determines the feather pattern of mallard ducks. One allele \\(\\mathbf{M}\\) produces the wild-type mallard pattern. A second allele \\(\\mathbf{M^{R}}\\) produces a different pattern called restricted, and a third allele, \\(\\mathbf{m^{d}}\\), produces a pattern termed dusky. In this allelic series, the dominance pattern is \\(\\mathbf{M^{R}} &gt; \\mathbf{M} &gt; \\mathbf{m^{d}}\\). In a cross between restricted and mallard ducks it was found that only dusky ducks were absent in the F1 generation. This indicates that the genotypes of the parents most likely could be</p>",
+   "opts": [
+    [
+     "A",
+     "\\((\\mathrm{M^{R}M}\\times\\mathrm{Mm^{d}})\\) and \\((\\mathrm{M^{R}m^{d}}\\times\\mathrm{Mm^{d}})\\)"
+    ],
+    [
+     "B",
+     "\\((\\mathrm{M^{R}M^{R}}\\times\\mathrm{MM})\\) and \\((\\mathrm{M^{R}m^{d}}\\times\\mathrm{Mm^{d}})\\)"
+    ],
+    [
+     "C",
+     "\\((\\mathrm{M^{R}M}\\times\\mathrm{Mm^{d}})\\) and \\((\\mathrm{M^{R}m^{d}}\\times\\mathrm{MM})\\)"
+    ],
+    [
+     "D",
+     "\\((\\mathrm{M^{R}M^{R}}\\times\\mathrm{MM})\\) only"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 4-5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>UPGMA is a method of constructing phylogenetic trees using distance matrices between organisms. The following matrix depicts distance (measured as the difference in characters) between five organisms. The distance between a pair of organisms (say, <b>P</b> and <b>Q</b>) and a third organism (<b>R</b>) is calculated as an average of their individual distances from the third organism (example: New average distance between <b>PQ</b> and <b>R</b> is <b>R</b> to <b>PQ</b> = (60 + 50) / 2 = 55).</p>\n<table style=\"text-align:center\"><tr><th></th><th>P</th><th>Q</th><th>R</th><th>S</th><th>T</th></tr>\n<tr><th>P</th><td>0</td><td></td><td></td><td></td><td></td></tr>\n<tr><th>Q</th><td>20</td><td>0</td><td></td><td></td><td></td></tr>\n<tr><th>R</th><td>60</td><td>50</td><td>0</td><td></td><td></td></tr>\n<tr><th>S</th><td>100</td><td>90</td><td>40</td><td>0</td><td></td></tr>\n<tr><th>T</th><td>90</td><td>80</td><td>50</td><td>20</td><td>0</td></tr></table>\n<p>Based on the distance matrix, the correct phylogenetic tree is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/2_optA.png\" alt=\"Tree: (P,Q) joined at 20; (S,T) joined at 20, R joins (S,T) at 45; the two clusters join at 72.5\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/2_optB.png\" alt=\"Tree: (P,Q) joined at 20; (S,T) joined at 20, R joins (S,T) at 42.5; the two clusters join at 70\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/2_optC.png\" alt=\"Tree: (S,T) joined at 20; (P,Q) joined at 20, R joins (P,Q) at 45; the two clusters join at 72.5\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/2_optD.png\" alt=\"Tree: (S,T) joined at 20; (P,Q) joined at 20, R joins (P,Q) at 42.5; the two clusters join at 70\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 5-6",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the given pedigree, circles represent females and squares represent males. Filled shapes indicate affected individuals while unfilled shapes indicate unaffected individuals. Based on the pedigree information provided below, identify the inheritance pattern.</p><p style=\"text-align:center\"><img src=\"img/3_pedigree.png\" alt=\"Four-generation pedigree, generations I to IV\"></p>",
+   "opts": [
+    [
+     "A",
+     "Autosomal dominant"
+    ],
+    [
+     "B",
+     "Autosomal recessive"
+    ],
+    [
+     "C",
+     "X-linked dominant"
+    ],
+    [
+     "D",
+     "X-linked recessive"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 6-9",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an experiment with a facultative aerobic bacterial species, identical number of cells were inoculated in two 500 ml jars (<b>M</b> and <b>N</b>) with 250 ml volume of media in each. Both the jars contained the same concentration of glucose as the only energy source. Jar <b>M</b> was incubated in airtight conditions while <b>N</b> was maintained in aerobic conditions. Both the jars were kept in a sterile chamber and all other conditions of incubation were kept the same. The correct plot that depicts the growth patterns of these bacterial cultures in <b>M</b> (grey dotted line) and <b>N</b> (blue solid line) is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/4_optA.png\" alt=\"Plot of number of cells versus time (hours) for M (grey dotted) and N (blue solid), option A\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/4_optB.png\" alt=\"Plot of number of cells versus time (hours) for M (grey dotted) and N (blue solid), option B\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/4_optC.png\" alt=\"Plot of number of cells versus time (hours) for M (grey dotted) and N (blue solid), option C\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/4_optD.png\" alt=\"Plot of number of cells versus time (hours) for M (grey dotted) and N (blue solid), option D\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 9-11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Restriction enzymes recognize certain sequences within the DNA and cleave them. If a DNA fragment is cleaved with <i>Bam</i>HI restriction enzyme, it generates sticky ends. If the same DNA fragment is cleaved with <i>Sau</i>3A restriction enzyme, it generates sticky ends. The cleaved fragments can be joined using DNA ligase. The recognition and cleavage site (red arrows) for <i>Bam</i>HI and <i>Sau</i>3A are given below. N represents any of the nucleotides.</p><p style=\"text-align:center\"><img src=\"img/5_sites.png\" alt=\"BamHI: 5'-G^GATCC-3' / 3'-CCTAG^G-5'; Sau3A: 5'-N^GATCN-3' / 3'-NCTAG^N-5'\"></p><p>Based on this information and assuming there is only a single cleavage site, choose the correct option.</p>",
+   "opts": [
+    [
+     "A",
+     "If a <i>Sau</i>3A cleaved end is ligated to a <i>Bam</i>HI cleaved end, the ligated fragment can be further digested using <i>Sau</i>3A irrespective of the neighbouring sequence."
+    ],
+    [
+     "B",
+     "If a <i>Bam</i>HI cleaved end is ligated to a <i>Sau</i>3A cleaved end, the ligated fragment can be further digested using <i>Bam</i>HI irrespective of the neighbouring sequence."
+    ],
+    [
+     "C",
+     "If both the recognition sequences are reverse complemented then it cannot be cleaved using either <i>Bam</i>HI or <i>Sau</i>3A."
+    ],
+    [
+     "D",
+     "If a <i>Bam</i>HI cleaved end is ligated to a <i>Sau</i>3A cleaved end and reverse complemented then the ligated fragment can be digested using <i>Bam</i>HI irrespective of the neighbouring sequence."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 11-11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mutant bacterial strain having a shorter glycolytic pathway was discovered. If the mutant bacteria are grown aerobically, the net ATP yield was lowered to 28 (compared to the net ATP yield of 34 from Kreb&#8217;s cycle for wild type bacteria). Except for the reaction that is bypassed in the mutant, assume that the other reactions of the pathway remain unaffected. The step that is most likely bypassed is</p>",
+   "opts": [
+    [
+     "A",
+     "phosphoenolpyruvate to pyruvate."
+    ],
+    [
+     "B",
+     "glyceraldehyde-3-phosphate to 1,3-bisphosphoglycerate."
+    ],
+    [
+     "C",
+     "fructose 6-phosphate to Fructose 1,6-bisphosphate."
+    ],
+    [
+     "D",
+     "1,3-bisphosphoglycerate to 3-phosphoglycerate."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 11-12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The table below presents the kinetic data obtained for an enzyme in the absence and presence of two different inhibitors <b>P</b> and <b>Q</b>, each at a concentration of 10.0 mM.</p>\n<table style=\"text-align:center\"><tr><th>Substrate<br>(1/S)<br>\\((\\mathrm{mM})^{-1}\\)</th><th>Without Inhibitor<br>\\((1/\\mathrm{V_0})\\)<br>\\((\\mathrm{\\mu mol/mL.s})^{-1}\\)</th><th>With Inhibitor <b>P</b><br>\\((1/\\mathrm{V_0})\\)<br>\\((\\mathrm{\\mu mol/mL.s})^{-1}\\)</th><th>With Inhibitor <b>Q</b><br>\\((1/\\mathrm{V_0})\\)<br>\\((\\mathrm{\\mu mol/mL.s})^{-1}\\)</th></tr>\n<tr><td>1.000</td><td>0.28</td><td>0.31</td><td>0.39</td></tr>\n<tr><td>0.500</td><td>0.16</td><td>0.19</td><td>0.22</td></tr>\n<tr><td>0.250</td><td>0.10</td><td>0.13</td><td>0.14</td></tr>\n<tr><td>0.125</td><td>0.07</td><td>0.09</td><td>0.09</td></tr>\n<tr><td>0.083</td><td>0.06</td><td>0.08</td><td>0.08</td></tr></table>\n<p>Consider that the total enzyme concentration \\([\\mathrm{E}]_\\mathrm{T}\\) is the same for all the experimental conditions. <b>P</b> and <b>Q</b> respectively, are</p>",
+   "opts": [
+    [
+     "A",
+     "competitive and non-competitive inhibitors."
+    ],
+    [
+     "B",
+     "uncompetitive and competitive inhibitors."
+    ],
+    [
+     "C",
+     "uncompetitive and non-competitive inhibitors."
+    ],
+    [
+     "D",
+     "competitive and uncompetitive inhibitors."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 12-14",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Tissue damage alters the surface-adhesive behaviour of leukocytes resulting in leukocyte rolling. This involves several cycles of attachment and detachment of leukocytes on the surface of endothelial cells. Given that the typical rupture force for a ligand&#8211;receptor pair is 25 pN, multiple bonds must be formed at the same time to provide the necessary counterbalance to the shear force exerted by the flowing blood. The general schematic is depicted below.</p>\n<p style=\"text-align:center\"><img src=\"img/8_schematic.png\" alt=\"Schematic: shear flow due to blood exerts force Fs on leukocytes rolling over endothelial cells, held by receptor-ligand pairs\"></p>\n<p>Consider the effective cross-sectional area of the cell that experiences the shear and the following parameters.</p>\n<table><tr><td>Leukocyte radius (approximated to be a sphere)</td><td style=\"text-align:center\">\\(5\\,\\mu\\mathrm{m}\\)</td></tr>\n<tr><td>Rolling velocity</td><td style=\"text-align:center\">\\(10\\,\\mu\\mathrm{m/s}\\)</td></tr>\n<tr><td>Shear Stress due to blood flow</td><td style=\"text-align:center\">\\(1\\,\\mathrm{N/m^2}\\)</td></tr></table>\n<p>Among the given options, the minimum number of ligand-receptor pairs (bonds) that need to form at the same time to provide the counterforce against the shear force to stop the leukocyte rolling is</p>",
+   "opts": [
+    [
+     "A",
+     "15 ligand-receptor pair"
+    ],
+    [
+     "B",
+     "10 ligand-receptor pair"
+    ],
+    [
+     "C",
+     "2 ligand-receptor pair"
+    ],
+    [
+     "D",
+     "5 ligand-receptor pair"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 14-16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Clutch size in birds refers to the number of eggs laid in a single nesting attempt by a nesting pair of birds while number in brood refers to the number of young hatched. The graphs below represent the relationship between these parameters (clutch size and number in brood) and fitness in bird populations of the Great tit.</p>\n<p style=\"text-align:center\"><img src=\"img/9_graphs.png\" alt=\"Graph I: y-axis 17.5 to 19.5 decreasing with No. in brood (0 to 14). Graph II: bar chart over clutch size 5 to 12, peaking at 8 (about 130)\"></p>\n<p>The Y-axes for graphs <b>I</b> and <b>II</b> could respectively be</p>",
+   "opts": [
+    [
+     "A",
+     "Average nest dimension; Average weight of young"
+    ],
+    [
+     "B",
+     "Average number of clutches; Average adult survival"
+    ],
+    [
+     "C",
+     "Average adult survival; Average nest dimension"
+    ],
+    [
+     "D",
+     "Average weight of young; Average number of clutches"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 16-16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A population has three genotypes, <b>XX</b>, <b>XY</b> and <b>YY</b>, where <b>X</b> is dominant over the <b>Y</b> allele. The number of each genotype in the population is as follows, <b>XX</b> = 1185, <b>XY</b> = 3045 and <b>YY</b> = 1300 individuals. Consider that there is random mating, no gene flow, no mutation and selection, and the population size is sufficiently large. The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "The population is in Hardy-Weinberg equilibrium and will remain the same if random mating is allowed for one generation."
+    ],
+    [
+     "B",
+     "The population is not in Hardy-Weinberg equilibrium but will come to equilibrium if random mating is allowed for one generation."
+    ],
+    [
+     "C",
+     "The population is in Hardy-Weinberg equilibrium and will deviate from equilibrium if selection is acting against any one genotype."
+    ],
+    [
+     "D",
+     "The population is not in Hardy-Weinberg equilibrium and will come to equilibrium if selection is acting against the dominant genotype."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "11",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 17-18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The life cycle of yeast <i>Saccharomyces cerevisiae</i> which reproduces both sexually as well as asexually is depicted below.</p><p style=\"text-align:center\"><img src=\"img/11_lifecycle.png\" alt=\"Yeast life cycle with stages labelled M, N, O, P, Bud and Ascus formation\"></p><p><b>M</b>, <b>N</b>, <b>O</b> and <b>P</b> represent</p>",
+   "opts": [
+    [
+     "A",
+     "<b>M</b> - Germination; <b>N</b> - Vegetative growth of haploid cells; <b>O</b> - Vegetative growth of diploid cells; <b>P</b> - Starvation"
+    ],
+    [
+     "B",
+     "<b>M</b> - Vegetative growth of haploid cells; <b>N</b> - Starvation; <b>O</b> - Germination; <b>P</b> - Vegetative growth of diploid cells"
+    ],
+    [
+     "C",
+     "<b>M</b> - Germination; <b>N</b> - Vegetative growth of diploid cells; <b>O</b> - Vegetative growth of haploid cells; <b>P</b> - Starvation"
+    ],
+    [
+     "D",
+     "<b>M</b> - Vegetative growth of diploid cells; <b>N</b> - Starvation; <b>O</b> - Germination; <b>P</b> - Vegetative growth of haploid cells"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "12",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 18-19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The population sizes of two organisms <b>P</b> and <b>Q</b> growing in a given habitat is shown.</p><p style=\"text-align:center\"><img src=\"img/12_graph.png\" alt=\"No. of individuals versus Years for P (thick line) and Q (thin line), oscillating with Q peaks following P peaks\"></p><p>If <b>P</b> and <b>Q</b> share ecological relationship, then they most likely represent</p>",
+   "opts": [
+    [
+     "A",
+     "<b>P</b>: Predator; <b>Q</b>: Prey"
+    ],
+    [
+     "B",
+     "<b>P</b>: Parasite; <b>Q</b>: Host"
+    ],
+    [
+     "C",
+     "<b>P</b>: Herbivore; <b>Q</b>: Carnivore"
+    ],
+    [
+     "D",
+     "<b>P</b>: Competitor of <b>Q</b>; <b>Q</b>: Competitor of <b>P</b>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 20-21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Female beetles are known to prefer males with bigger mandibles. In an experiment, a population of these beetles were picked and divided into two groups. For one group, only those males who had larger than average mandible size were allowed to mate to produce next-generation offspring (group 1). For the other group, the males and females were allowed to mate randomly (group 2). These populations were maintained using this regime for 50 generations. After this, it was found that the male mandible size in group 1 was significantly larger than that of group 2. However, the females in group 1 produced fewer offspring than females in group 2. Possible explanation(s) of this observation is(are)</p>",
+   "opts": [
+    [
+     "A",
+     "In the experiment, as selection on female reproduction was not imposed in group 1, female reproductive capability declined over time."
+    ],
+    [
+     "B",
+     "Group 1 males produced offspring with larger thorax (to support larger mandible) and hence smaller abdomen, which influenced the egg-carrying capacity in female offspring leading to a decline in female reproductive ability."
+    ],
+    [
+     "C",
+     "Under unlimited food condition, males with larger mandibles in group 1, preferred females with lesser reproductive ability as that allowed dominant individual males to have more resources for themselves."
+    ],
+    [
+     "D",
+     "Under limited food condition, females producing fitter offspring after mating with males with larger mandibles started producing fewer offspring to nourish them better."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 21-23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Autoradiography of a green leaf of summer squash (upper panel) showed import of \\(^{14}\\mathrm{C}\\) carbon from the source over a period of time. A similar experiment was carried out with an albino tobacco leaf (lower panel) which do not photosynthesize. Shaded portions denote \\(^{14}\\mathrm{C}\\) labelling.</p><p style=\"text-align:center\"><img src=\"img/14_autorad.png\" alt=\"Upper panel: four squash leaves of increasing size with decreasing 14C labelling; lower panel: four albino tobacco leaves of increasing size with decreasing labelling\"></p><p>Based on these observations the correct option(s) is(are)</p>",
+   "opts": [
+    [
+     "A",
+     "In the early stages of development, the leaf acts as a source."
+    ],
+    [
+     "B",
+     "Mature leaf gains the ability to load and export sugar."
+    ],
+    [
+     "C",
+     "The import to export transition is dependent on the developmental stage of leaves irrespective of photosynthesis."
+    ],
+    [
+     "D",
+     "Import cessation and export initiation are two separate events."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 23-23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a true-breeding homozygous lines of snapdragon, <i>Antirrhinium majus</i>, white coloured flower of personate shape was crossed with red coloured flower with peloric shape. The F1 flowers were pink and personate-shaped. Assuming that both these genes segregate independently, choose the correct option(s).</p>",
+   "opts": [
+    [
+     "A",
+     "F2 progeny will have \\(\\frac{1}{4}\\) probability of showing the parental phenotype."
+    ],
+    [
+     "B",
+     "50% of the progeny in the F2 generation will be pink in colour."
+    ],
+    [
+     "C",
+     "In F2 progeny, peloric-shaped flowers with pink colour are expected to be in \\(\\frac{1}{8}\\) ratio."
+    ],
+    [
+     "D",
+     "In F2 progeny, the ratio of red-coloured personate-shaped flowers would be \\(\\frac{1}{4}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "16",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 23-25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Specific fluorescence probes are used to label proteins present on the surface of specific immune cell type. A scientist labelled protein <b>P</b> with a green probe and protein <b>Q</b> with a red probe. A machine can provide quantitative information about the amount of these two proteins present on the surface of each cell by quantifying 10000 cells. This experiment is repeated for cells present in blood of multiple individuals who are healthy young, healthy aged, with cancer, and with auto-immune disorder. The data of 10 individuals per group is provided below.</p><p style=\"text-align:center\"><img src=\"img/16_flow.png\" alt=\"Distribution of 10 x 10000 cells in each group: fluorescence intensity of Q (red) versus P (green), log axes 10^0 to 10^5, clouds for Autoimmune disorder, Healthy young, Healthy aged and Cancer\"></p><p>If there are no other confounding factors, then based on this data, the correct inference(s) is(are)</p>",
+   "opts": [
+    [
+     "A",
+     "In healthy aged individuals, the expression of <b>P</b> reduces drastically as compared to <b>Q</b>."
+    ],
+    [
+     "B",
+     "Reduction of <b>Q</b> protein can be correlated with the development of cancer."
+    ],
+    [
+     "C",
+     "Increased expression of <b>Q</b> protein can be correlated with the autoimmune disorder."
+    ],
+    [
+     "D",
+     "In comparison to healthy individuals, the expression of <b>Q</b> in autoimmune condition is negatively regulated by expression of <b>P</b>."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "17",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 25-26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The following graphs depict three different scenarios where the average body size of a population (assuming a normal distribution with a single mean) of a study organism has been plotted over several generations. If body size is heritable and there is no genetic drift present in the population, the correct option(s) that can give rise to the observed patterns would be</p><p style=\"text-align:center\"><img src=\"img/17_graphs.png\" alt=\"Average size (in population) versus Generations (0 to about 500) for three scenarios: P decreasing, Q constant, R splitting into two diverging lines\"></p>",
+   "opts": [
+    [
+     "A",
+     "<b>P</b> - Directional selection, <b>Q</b> - Stabilizing selection"
+    ],
+    [
+     "B",
+     "<b>Q</b> - No selection, <b>R</b> - Disruptive selection"
+    ],
+    [
+     "C",
+     "<b>P</b> - No selection, <b>R</b> - Disruptive selection"
+    ],
+    [
+     "D",
+     "<b>P</b> - No selection, <b>Q</b> - Directional selection"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "18",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 27-28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct statement regarding the halides and monoxides of the alkaline earth metals is:</p>",
+   "opts": [
+    [
+     "A",
+     "All the oxides and halides are ionic in nature."
+    ],
+    [
+     "B",
+     "All the halides are always monomeric."
+    ],
+    [
+     "C",
+     "Hydrated chlorides of all the alkaline earth metals give dehydrated products at high temperature."
+    ],
+    [
+     "D",
+     "Beryllium monoxide reacts with water to give beryllium hydroxide which further reacts with an alkali metal hydroxide to give \\(\\ce{[Be(OH)4]^{2-}}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "19",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 28-28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The reaction of methyl chloride with silicon at 573 K in the presence of copper as a catalyst produces substituted chlorosilanes. Hydrolysis of chlorosilanes produces silanols. The silanols with appropriate substitution, thus formed, are used to make silicone polymers. The correct statement in this context is:</p>",
+   "opts": [
+    [
+     "A",
+     "Only two different chlorosilanes are produced in the reaction of methyl chloride with silicon."
+    ],
+    [
+     "B",
+     "A silicate is formed on condensation polymerization of silanols."
+    ],
+    [
+     "C",
+     "The chain length of the silcone polymer can be controlled by adding trimethylchlorosilane."
+    ],
+    [
+     "D",
+     "Trimethylsilanol upon condensation yields a straight chain polymer."
+    ]
+   ],
+   "flags": [
+    "Option C: \"silcone\" is a typo on the original sheet (for \"silicone\"); kept as printed."
+   ]
+  },
+  {
+   "num": "20",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 28-30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct graph representing the trend in the atomic radius of the boron family is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/20_optA.png\" alt=\"Graph of atomic radius for B, Al, Ga, In, Tl, option A\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/20_optB.png\" alt=\"Graph of atomic radius for B, Al, Ga, In, Tl, option B\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/20_optC.png\" alt=\"Graph of atomic radius for B, Al, Ga, In, Tl, option C\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/20_optD.png\" alt=\"Graph of atomic radius for B, Al, Ga, In, Tl, option D\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "21",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 30-31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The largest crystal field stabilization energy is for</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{[Cr(H2O)6]^{3+}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{[Ti(H2O)6]^{3+}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{[V(H2O)6]^{3+}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{[Fe(H2O)6]^{3+}}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "22",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 31-31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The equation appropriate for the exact calculation of pH of an aqueous solution of HCl at a concentration \\((c_\\mathrm{HCl})\\), close to \\(10^{-6}\\) M, is given by</p>",
+   "opts": [
+    [
+     "A",
+     "\\([\\mathrm{H^+}] = c_\\mathrm{HCl}\\)"
+    ],
+    [
+     "B",
+     "\\([\\mathrm{H^+}] = c_\\mathrm{HCl} + K_w/[\\mathrm{H^+}]\\)"
+    ],
+    [
+     "C",
+     "\\([\\mathrm{H^+}] = c_\\mathrm{HCl} + \\sqrt{K_w}\\)"
+    ],
+    [
+     "D",
+     "\\([\\mathrm{H^+}] = c_\\mathrm{HCl} + K_w/(2c_\\mathrm{HCl})\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "23",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 31-32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a hypothetical one-electron atom, where the nucleus and the electron interact with a force \\(F = -kr\\). Here, \\(r\\) is the distance between the electron and the nucleus, and \\(k\\) is a constant. If this atom is studied using the Bohr model, the electron is assumed to move around the nucleus in selected stable orbits of fixed radii, characterized by quantum number \\(n\\). The radius of the orbiting electron (of mass \\(m_\\mathrm{e}\\)) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\left(\\dfrac{n^2h^2}{4\\pi^2km_\\mathrm{e}}\\right)^{1/4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\left(\\dfrac{n^2h^2}{4\\pi^2km_\\mathrm{e}}\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(\\left(\\dfrac{n^2h^2}{4\\pi^2km_\\mathrm{e}}\\right)^{1/3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\left(\\dfrac{n^2h^2}{4\\pi^2km_\\mathrm{e}}\\right)^{1/2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "24",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 32-33",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Biological standard potential \\((E^*)\\) is defined as the potential measured at pH = 7.0. The species nicotinamide adenine dinucleotide (NADH) and its oxidised form \\(\\mathrm{NAD^+}\\) play an important role in respiratory process. Given, the standard potential \\(E^0 = -0.099\\) V for the reaction \\(\\mathrm{NAD^+(aq) + H^+(aq) + 2e^- \\longrightarrow NADH\\,(aq)}\\), the value of \\(E^*\\) for the conversion of \\(\\mathrm{NAD^+}\\) (aq) to NADH (aq) in 1.0 M \\(\\mathrm{NAD^+}\\) solution, at room temperature (25&#176; C), is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-0.31\\) V"
+    ],
+    [
+     "B",
+     "\\(-0.99\\) V"
+    ],
+    [
+     "C",
+     "\\(-0.51\\) V"
+    ],
+    [
+     "D",
+     "\\(-0.41\\) V"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "25",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 33-35",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The temperature dependence of the rate constants \\((k)\\) of a chemical reaction can be expressed in terms of Arrhenius equation, which contains the corresponding activation energy \\((E_\\mathrm{a})\\) term. The correct plot of the ratio of the rate constants (not drawn to scale) of different chemical reactions, at two temperatures 300 K and 400 K, as a function of their \\(E_\\mathrm{a}\\) values (in \\(\\mathrm{kJ\\,mol^{-1}}\\)) is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/25_optA.png\" alt=\"ln(k400/k300) versus Ea/ln 2: straight line through origin; 0.69 at 10, 1.38 at 20\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/25_optB.png\" alt=\"ln(k400/k300) versus Ea/ln 4: straight line through origin; 1.38 at 10, 2.07 at 20\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/25_optC.png\" alt=\"ln(k400/k300) versus Ea/ln 2: line with intercept 0.69; 1.38 at 5, 2.07 at 10\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/25_optD.png\" alt=\"ln(k400/k300) versus Ea/ln 2: line with intercept 0.23; 0.69 at 5, 2.07 at 10\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "26",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 35-37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the reaction shown below,</p><p style=\"text-align:center\"><img src=\"img/26_reaction.png\" alt=\"A benzene ring bearing a CH=CH-CH2Br group, an aryl Br, a CH2Br group and a CH=CHBr group, treated with aq. KOH at 60 degrees C to give X\"></p><p>the major product <b>X</b> is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/26_optA.png\" alt=\"Structure, option A\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/26_optB.png\" alt=\"Structure, option B\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/26_optC.png\" alt=\"Structure, option C\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/26_optD.png\" alt=\"Structure, option D\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "27",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 38-38",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an aqueous solution, glucose exists in cyclic and open-chain forms, in equilibrium, as shown below. Glucose solution does not give positive Schiff test.</p><p style=\"text-align:center\"><img src=\"img/27_glucose.png\" alt=\"Fischer projections: alpha-D(+)-Glucose, open-chain D-glucose and beta-D(+)-Glucose in equilibrium\"></p><p>The correct statement is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha\\)-D(+)-glucose and \\(\\beta\\)-D(+)-glucose are enantiomers."
+    ],
+    [
+     "B",
+     "\\(\\alpha\\)-D(+)-glucose and \\(\\beta\\)-D(+)-glucose are anomers."
+    ],
+    [
+     "C",
+     "In solution, the open-chain form predominates over the cyclic forms."
+    ],
+    [
+     "D",
+     "Glucose reacts with sodium bisulphite to form an addition product."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "28",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 39-40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>One mole of toluene on reaction with 2 moles of \\(\\mathrm{Cl_2}\\) in the presence of light gives <b>X</b>, which on hydrolysis at 100&#176; C gives <b>Y</b>. <b>Y</b> on reaction with conc.\\(\\mathrm{HNO_3/H_2SO_4}\\) at 0-10&#176; C provides <b>Z</b> as the major product. The compound <b>Z</b> is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/28_optA.png\" alt=\"3-nitrobenzaldehyde (CHO and meta NO2)\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/28_optB.png\" alt=\"2-methyl-4-nitrophenol drawn as CH3, OH and NO2 on a benzene ring\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/28_optC.png\" alt=\"4-nitrobenzyl alcohol (CH2OH and para NO2)\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/28_optD.png\" alt=\"3-nitrobenzoic acid (COOH and meta NO2)\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "29",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 40-40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following sequence of reactions.</p><p style=\"text-align:center\"><img src=\"img/29_scheme.png\" alt=\"CH3CH2COOH --(P, Q)--> CH3CHBrCOOH --(R)--> CH3CHBrCOCl --(S)--> CH3CHBrCHO\"></p><p>The correct reagents (<b>P</b>, <b>Q</b>, <b>R</b> and <b>S</b>) required are:</p>",
+   "opts": [
+    [
+     "A",
+     "<b>P</b> = \\(\\mathrm{Br_2}\\)/red phosphorous; <b>Q</b> = \\(\\mathrm{H_2O}\\); <b>R</b> = \\(\\mathrm{SOCl_2}\\); <b>S</b> = \\(\\mathrm{H_2}\\), Pd-\\(\\mathrm{BaSO_4}\\)"
+    ],
+    [
+     "B",
+     "<b>P</b> = \\(\\mathrm{Br_2}\\)/red phosphorous; <b>Q</b> = \\(\\mathrm{H_3O^+}\\); <b>R</b> = \\(\\mathrm{SOCl_2}\\); <b>S</b> = \\(\\mathrm{LiAlH_4}\\)"
+    ],
+    [
+     "C",
+     "<b>P</b> = \\(\\mathrm{Br_2}\\)/NaOH; <b>Q</b> = \\(\\mathrm{H_2O}\\); <b>R</b> = \\(\\mathrm{PCl_3}\\); <b>S</b> = DIBAL-H"
+    ],
+    [
+     "D",
+     "<b>P</b> = \\(\\mathrm{PBr_3}\\); <b>Q</b> = \\(\\mathrm{H_3O^+}\\); <b>R</b> =\\(\\mathrm{Cl_2/FeCl_3}\\); <b>S</b> = Pd-\\(\\mathrm{BaSO_4}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "30",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 41-41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Ammonium sulfate on reaction with sodium hydroxide produces compounds <b>Q</b> and <b>R</b> along with water. Catalytic oxidation of <b>Q</b> by atmospheric oxygen yields <b>T</b> (an oxide of nitrogen) and water. <b>T</b> reacts with oxygen to produce compound <b>X</b>, which dissolves in water giving <b>Y</b> and <b>T</b>. The correct statement(s) is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "The geometry of compound <b>X</b> is bent."
+    ],
+    [
+     "B",
+     "Compound <b>T</b> on reaction with hexaaqua iron(II) complex gives brown color."
+    ],
+    [
+     "C",
+     "The conversion of <b>X</b> to <b>Y</b> is a reduction process."
+    ],
+    [
+     "D",
+     "Compound <b>Y</b> on reaction with carbon yields compound <b>X</b>, \\(\\mathrm{CO_2}\\) and water."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "31",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 41-43",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider three liquids: water, dilute aqueous solution of glucose, and dilute aqueous solution of NaCl. The aqueous solutions of glucose and NaCl are of the same molal concentrations. The vapour pressures \\((p)\\) of the three liquids are plotted (not drawn to scale) as a function of temperature \\((T)\\) in the figure below.</p><p style=\"text-align:center\"><img src=\"img/31_vp.png\" alt=\"Vapour pressure p versus temperature T for curves X, Y, Z (left to right); pressures p1 > p2 > p3 and temperatures T1 < T2 < T3 marked with dotted lines\"></p><p>The three values of pressure, \\(p_1\\) (= 1 atm), \\(p_2\\) and \\(p_3\\) and three temperatures \\(T_1\\), \\(T_2\\) and \\(T_3\\) are indicated in the figure. The correct statement(s) is (are):</p>",
+   "opts": [
+    [
+     "A",
+     "Curves X , Y and Z correspond to pure water, glucose solution and NaCl solution respectively."
+    ],
+    [
+     "B",
+     "The temperatures \\(T_1, T_2\\) and \\(T_3\\) represent the boiling points of the solutions corresponding to the curves X, Y and Z, respectively."
+    ],
+    [
+     "C",
+     "The pressures, \\(p_1\\), \\(p_2\\) and \\(p_3\\) are related as \\(2p_2 = p_1 + p_3\\)."
+    ],
+    [
+     "D",
+     "The temperatures, \\(T_1\\), \\(T_2\\) and \\(T_3\\) are related as \\(3T_2 = 2T_1 + T_3\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "32",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 43-43",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the three electrodes \\(\\mathrm{Fe/Fe^{2+}}\\), \\(\\mathrm{Fe/Fe^{3+}}\\), and \\(\\mathrm{Fe^{2+}/Fe^{3+}}\\), for which the standard electrode (oxidation) potentials are: \\(E_1^0, E_2^0\\), and \\(E_3^0\\), respectively. The standard EMF of the cell, \\(\\mathrm{Fe/Fe^{2+}||Fe^{3+}/Fe}\\), is \\(E_4^0\\). The correct expression(s) is (are):</p>",
+   "opts": [
+    [
+     "A",
+     "\\(E_3^0 = (3E_2^0 - 2E_1^0)\\)"
+    ],
+    [
+     "B",
+     "\\(E_3^0 = (E_2^0 - E_1^0)\\)"
+    ],
+    [
+     "C",
+     "\\(E_4^0 = (2E_1^0 - 3E_2^0)\\)"
+    ],
+    [
+     "D",
+     "\\(E_4^0 = (E_1^0 - E_2^0)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "33",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 43-44",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an electrophilic addition reaction of olefins, the stability of carbocations plays a crucial role. Consider the compounds <b>P</b> and <b>Q</b> that can undergo such reactions with different reagents.</p><p style=\"text-align:center\"><img src=\"img/33_PQ.png\" alt=\"P: CH2=CH-OCH3 (methyl vinyl ether); Q: CH2=CH-CH3 (propene)\"></p><p>With reference to the above reactions, the correct statement(s) is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "In the HBr addition, the rate of the reaction is faster for <b>Q</b> than for <b>P</b>."
+    ],
+    [
+     "B",
+     "HBr addition to P gives an equal mixture of enantiomers as a major product."
+    ],
+    [
+     "C",
+     "<b>P</b> reacts with diborane followed by oxidation with \\(\\mathrm{H_2O_2}\\)/NaOH gives racemic alcohol as a major product."
+    ],
+    [
+     "D",
+     "Reaction of <b>P</b> with \\(\\mathrm{O_3}\\) followed by treatment with \\(\\mathrm{Zn/H_2O}\\) gives methyl formate and formaldehyde."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "34",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 44-45",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following acid hydrolysis of esters.</p><p style=\"text-align:center\"><img src=\"img/34_reactions.png\" alt=\"Reaction I: PhCH=CH-OCOCH3 with H3O+, heat gives X + CH3COOH. Reaction II: PhCH=C(CH3)-OCOCH3 with H3O+, heat gives Y + CH3COOH\"></p><p>The correct statement(s) about <b>X</b> and <b>Y</b> is(are):</p>",
+   "opts": [
+    [
+     "A",
+     "Both <b>X</b> and <b>Y</b> on reaction with Lucas reagent (\\(\\mathrm{ZnCl_2}\\) + conc. HCl) give turbid solutions."
+    ],
+    [
+     "B",
+     "<b>Y</b> on reaction with \\(\\mathrm{Br_2}\\)/NaOH gives sodium salt of phenyl acetic acid."
+    ],
+    [
+     "C",
+     "<b>X</b> forms silver mirror with ammonical silver nitrate solution."
+    ],
+    [
+     "D",
+     "The reaction of <b>Y</b> with \\(\\mathrm{NH_2NH_2}\\) followed by heating with KOH in ethylene glycol gives n-propylbenzene."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "35",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 46-47",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f\\) be the function on \\(\\mathbb{R}\\) defined by \\(f(x) = x^3 - 3x^2 + ax - 1\\), where \\(a \\in \\mathbb{R}\\). Then the set of all possible values of \\(a\\) for which \\(f\\) is strictly increasing is</p>",
+   "opts": [
+    [
+     "A",
+     "\\([3, \\infty)\\)"
+    ],
+    [
+     "B",
+     "\\((-\\infty, 3]\\)"
+    ],
+    [
+     "C",
+     "\\([-3, 0]\\)"
+    ],
+    [
+     "D",
+     "\\([0, 3]\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "36",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 47-47",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(\\dfrac{1}{(1+i)^{2023}} = te^{i\\theta}\\), where \\(t \\in \\mathbb{R}\\) and \\(0 \\le \\theta &lt; 2\\pi\\), then the value of \\(\\theta\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{\\pi}{4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{3\\pi}{4}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{5\\pi}{4}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{7\\pi}{4}\\)"
+    ]
+   ],
+   "flags": [
+    "Key looks incomplete: since t is only required to be real (not positive), t<0 with theta = 5pi/4 (option C) also satisfies the equation; the official key A corresponds to t>0 (principal argument). Official key kept."
+   ]
+  },
+  {
+   "num": "37",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 47-48",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S\\) be the set of all 4-digit natural numbers with the following properties:</p><p>(i) every digit of any element of \\(S\\) belongs to the set \\(\\{0, 1, 3, 5, 7, 9\\}\\),</p><p>(ii) every element of \\(S\\) is divisible by 5, and</p><p>(iii) no element of \\(S\\) is divisible by 2.</p><p>Then the number of elements in \\(S\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "180"
+    ],
+    [
+     "B",
+     "216"
+    ],
+    [
+     "C",
+     "360"
+    ],
+    [
+     "D",
+     "250"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "38",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 48-49",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If a teacher assigns homework on the \\(n\\)th day, the probability that she will assign homework on the \\((n+1)\\)th day is \\(\\frac{1}{3}\\). If she does not assign homework on the \\(n\\)th day, the probability that she will assign homework on the \\((n+1)\\)th day is \\(\\frac{2}{3}\\). If she assigned homework on a Monday then the probability that she will assign homework on the Thursday of the week is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{3}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{7}{27}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{13}{27}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{2}{3}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "39",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 49-50",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of \\(\\sin\\dfrac{2\\pi}{23} + \\sin\\dfrac{4\\pi}{23} + \\cdots + \\sin\\dfrac{42\\pi}{23} + \\sin\\dfrac{44\\pi}{23}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-1\\)"
+    ],
+    [
+     "B",
+     "\\(0\\)"
+    ],
+    [
+     "C",
+     "\\(1\\)"
+    ],
+    [
+     "D",
+     "\\(2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "40",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 50-50",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P = (a, b)\\) be a point in the Euclidean plane, with \\(a\\) and \\(b\\) nonzero. For any point \\(S\\) on the \\(x\\)-axis, let \\(T\\) be the point of intersection of the line \\(PS\\) with the \\(y\\)-axis. Let \\(M\\) be the midpoint of the segment \\(ST\\). Then the locus of \\(M\\), as \\(S\\) varies on the \\(x\\)-axis, is given by</p>",
+   "opts": [
+    [
+     "A",
+     "\\(xy = ab\\)"
+    ],
+    [
+     "B",
+     "\\(xy = \\dfrac{ab}{4}\\)"
+    ],
+    [
+     "C",
+     "\\(xy = ay + bx\\)"
+    ],
+    [
+     "D",
+     "\\(2xy = ay + bx\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "41",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 50-51",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f\\) be a differentiable function on \\(\\mathbb{R}\\) satisfying the conditions</p><p>(i) \\(f(x) = \\displaystyle\\int_0^x (f(t))^{\\frac{1}{3}}\\,dt\\) for all \\(x \\in \\mathbb{R}\\), and</p><p>(ii) \\(f(x) &gt; 0\\) for all \\(x &gt; 0\\).</p><p>Then the value of \\(f(3)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2\\sqrt{2}\\)"
+    ],
+    [
+     "B",
+     "\\(3\\sqrt{3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{3}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "42",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 51-52",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f(x) = \\ln x - 2023x + 2023\\) for all \\(x \\in (0, \\infty)\\). Then the number of points at which the graph of \\(f\\) cuts the \\(x\\) axis is</p>",
+   "opts": [
+    [
+     "A",
+     "0"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "1"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "43",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 52-52",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(N\\) be the number of integers \\(n\\) such that</p><p>(i) \\(n = 2^a 3^b 5^c\\) where \\(a, b, c\\) are non-negative integers \\(\\le 10\\), and</p><p>(ii) \\(n\\) is neither a square nor a cube of a natural number.</p><p>Then \\(N\\) is equal to</p>",
+   "opts": [
+    [
+     "A",
+     "848"
+    ],
+    [
+     "B",
+     "849"
+    ],
+    [
+     "C",
+     "1051"
+    ],
+    [
+     "D",
+     "1059"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "44",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 53-53",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(ABC\\) be a triangle and let \\(a\\), \\(b\\) and \\(c\\) denote the lengths of the sides \\(BC\\), \\(CA\\) and \\(AB\\) respectively. Let \\(\\alpha\\) and \\(\\beta\\) be positive real numbers such that</p>\\[\\alpha(\\angle A) + \\beta(\\angle B) = (\\alpha+\\beta)(\\angle C).\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha a + \\beta b = (\\alpha+\\beta)c\\)"
+    ],
+    [
+     "B",
+     "\\(\\alpha a + \\beta b = (\\alpha+\\beta)c\\) implies \\(a = b\\)"
+    ],
+    [
+     "C",
+     "\\(\\alpha a + \\beta b &gt; (\\alpha+\\beta)c\\)"
+    ],
+    [
+     "D",
+     "\\(\\alpha a + \\beta b = (\\alpha+\\beta)c\\) implies \\(\\alpha a = \\beta b\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "45",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 53-54",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(a, b \\in \\mathbb{R}\\), with \\(a &gt; 0\\), let \\(N(a, b)\\) denote the number of elements in the set \\(\\{x \\in \\mathbb{R} \\mid x + a\\sin x = b\\}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(N(a, b) = 1\\) for all \\(a, b\\)."
+    ],
+    [
+     "B",
+     "there does not exist any \\(a\\) such that \\(N(a, b) = 1\\) for all \\(b\\)."
+    ],
+    [
+     "C",
+     "\\(N(a, b)\\) is finite for all \\(a, b\\)."
+    ],
+    [
+     "D",
+     "there exist \\(a, b\\) such that \\(N(a, b)\\) is infinite."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "46",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 54-54",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(N\\) be the number of solutions of the equation</p>\\[x_0 + 2x_1 + 2x_2 + 2x_3 + 2x_4 + x_5 = 6,\\]<p>with \\(x_0, x_1, x_2, x_3, x_4\\) and \\(x_5\\) taking non-negative integer values. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(N &lt; 50\\)"
+    ],
+    [
+     "B",
+     "\\(50 \\le N &lt; 100\\)"
+    ],
+    [
+     "C",
+     "\\(100 \\le N &lt; 1000\\)"
+    ],
+    [
+     "D",
+     "\\(1000 \\le N\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "47",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 55-55",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(a, b &gt; 0\\) let \\(F(a, b) = \\displaystyle\\int_a^b |\\sin 2\\pi x|\\,dx\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(F(10, 11) = 2F(0, \\frac{1}{2})\\)"
+    ],
+    [
+     "B",
+     "\\(F(\\frac{41}{4}, \\frac{43}{4}) = \\frac{1}{2}F(\\frac{1}{2}, 1)\\)"
+    ],
+    [
+     "C",
+     "\\(F(\\frac{1}{8}, \\frac{1}{4}) = F(1, 2)\\)"
+    ],
+    [
+     "D",
+     "\\(F(\\frac{41}{4}, \\frac{43}{4}) = \\frac{2}{3}F(0, \\frac{3}{4})\\)"
+    ]
+   ],
+   "flags": [
+    "Stem says a, b > 0 but options A and D use F(0, ...); printed as on the sheet."
+   ]
+  },
+  {
+   "num": "48",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 55-56",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S = \\{x, y, z\\}\\) and \\(f : S \\to \\mathbb{N}\\) be a function. Let \\(A\\) be a subset of \\(\\mathbb{N}\\) such that the following conditions are satisfied:</p><p>(i) if \\(f(x) \\in A\\) then \\(f(y) \\in A\\), and</p><p>(ii) if \\(f(z) \\notin A\\) then \\(f(y) \\notin A\\).</p><p>Then it follows that</p>",
+   "opts": [
+    [
+     "A",
+     "whenever \\(f(x) \\in A\\), \\(f(z) \\in A\\)."
+    ],
+    [
+     "B",
+     "whenever \\(f(x) \\notin A\\), \\(f(z) \\notin A\\)."
+    ],
+    [
+     "C",
+     "whenever \\(f(z) \\in A\\), \\(f(x) \\in A\\)."
+    ],
+    [
+     "D",
+     "whenever \\(f(z) \\notin A\\), \\(f(x) \\notin A\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "49",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 56-57",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) be non-zero vectors. Let \\(S\\) be the set of vectors \\(\\mathbf{v}\\) such that \\(\\mathbf{a} \\times \\mathbf{v} = \\mathbf{b}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "there exists a positive real number \\(r\\) such that \\(||\\mathbf{v}|| &lt; r\\) for all \\(\\mathbf{v} \\in S\\)."
+    ],
+    [
+     "B",
+     "\\(S\\) is non-empty if and only if \\(\\mathbf{a} \\cdot \\mathbf{b} = 0\\)."
+    ],
+    [
+     "C",
+     "\\(S\\) is contained in a plane."
+    ],
+    [
+     "D",
+     "if \\(\\mathbf{v}_1\\) and \\(\\mathbf{v}_2\\) are in \\(S\\), then there exists \\(\\lambda \\in \\mathbb{R}\\) such that \\(\\mathbf{v}_1 - \\mathbf{v}_2 = \\lambda\\mathbf{a}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "50",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 57-57",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(C_1\\), \\(C_2\\) and \\(C_3\\), be three circles having the same radius \\(r\\), which touch each other externally. Then</p>",
+   "opts": [
+    [
+     "A",
+     "for any circle \\(C\\) which is touched internally by \\(C_1\\) and \\(C_2\\), \\(C_3\\) lies within \\(C\\)."
+    ],
+    [
+     "B",
+     "there is no circle \\(C\\) touched internally by \\(C_1\\), \\(C_2\\) and \\(C_3\\)."
+    ],
+    [
+     "C",
+     "a circle \\(C\\) touched internally by \\(C_1\\), \\(C_2\\) and \\(C_3\\) has radius \\(\\left(1 + \\frac{2}{\\sqrt{3}}\\right)r\\)."
+    ],
+    [
+     "D",
+     "the radius of any circle \\(C\\) touched internally by \\(C_1\\) and \\(C_2\\) is at least \\(2r\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "51",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 57-58",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S = \\{(a, b) \\mid a, b \\in \\mathbb{Z}\\}\\). Let \\(R\\) be the equivalence relation on \\(S\\) defined by \\((a, b)R(c, d)\\) if \\(a^2 + b^2 = c^2 + d^2\\). For \\((a, b) \\in S\\) let \\(F(a, b)\\) denote the equivalence class \\(\\{(c, d) \\in S \\mid (a, b)R(c, d)\\}\\) of \\((a, b)\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "there exists \\((a, b) \\in S\\) such that \\(F(a, b)\\) has only one element."
+    ],
+    [
+     "B",
+     "there exists \\((a, b) \\in S\\) such that \\(F(a, b)\\) has exactly 4 elements."
+    ],
+    [
+     "C",
+     "there exists \\((a, b) \\in S\\) such that \\(F(a, b)\\) has exactly 6 elements."
+    ],
+    [
+     "D",
+     "there exists \\((a, b) \\in S\\) such that \\(F(a, b)\\) has infinitely many elements."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "52",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 59-60",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An arrow is released from a rigid bow at time \\(t = 0\\). The magnitude of the tension \\((T)\\) in the bowstring as a function of time is best desribed by</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/52_optA.png\" alt=\"T versus t: decays monotonically from an initial value towards zero\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/52_optB.png\" alt=\"T versus t: decays monotonically from an initial value towards a nonzero constant (dashed line)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/52_optC.png\" alt=\"T versus t: damped oscillation about zero, going negative\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/52_optD.png\" alt=\"T versus t: damped oscillation with minima touching a nonzero constant level (dashed line), never below it\">"
+    ]
+   ],
+   "flags": [
+    "Stem: \"desribed\" is a typo on the original sheet; kept as printed."
+   ]
+  },
+  {
+   "num": "53",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 60-61",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two air bubbles of equal initial volume rise from the bottom of a lake to the surface. One bubble ascends and expands adiabatically while the other bubble ascends and expands isothermally. Let \\(V_A\\) and \\(V_T\\) be the final volumes of the bubbles with adiabatic and isothermal expansions, respectively. Consider an ideal gas behaviour and note that \\(\\gamma\\) is the adiabatic constant. Then,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(V_A &gt; V_T\\)"
+    ],
+    [
+     "B",
+     "\\(V_A &lt; V_T\\)"
+    ],
+    [
+     "C",
+     "\\(V_A = V_T\\)"
+    ],
+    [
+     "D",
+     "\\(V_A = \\gamma V_T\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "54",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 61-61",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A current \\(I\\) flows through a regular hexagonal loop of side length \\(l\\). The magnitude of the magnetic field at the centre is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{\\mu_0 I}{3\\pi l}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{\\mu_0 I}{2\\sqrt{3}\\pi l}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{\\sqrt{3}\\mu_0 I}{\\pi l}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{3\\mu_0 I}{\\pi l}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "55",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 62-62",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A planet of mass \\(m\\) is orbiting around a non-rotating star of mass \\(\\alpha m\\) \\((\\alpha \\gg 1)\\) with an orbital radius \\(r\\). The star ejects mass \\(\\lambda m\\) \\((\\lambda \\ll 1)\\) radially outwards in a spherically symmetric fashion. Neglecting any impact of ejected mass on the planet, the radius of new circular orbit of the planet is</p>",
+   "opts": [
+    [
+     "A",
+     "\\((1 + \\frac{\\lambda}{\\alpha})^{-1} r\\)"
+    ],
+    [
+     "B",
+     "\\((1 - \\lambda\\alpha)^{-1} r\\)"
+    ],
+    [
+     "C",
+     "\\((1 + \\lambda\\alpha) r\\)"
+    ],
+    [
+     "D",
+     "\\((1 - \\frac{\\lambda}{\\alpha})^{-1} r\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "56",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 62-63",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The equivalent capacitance between P and Q for the infinite series of capacitors shown in the figure is</p><p style=\"text-align:center\"><img src=\"img/56_ladder.png\" alt=\"Infinite ladder: capacitors C in series along the top (from P) and bottom (from Q) rails, with a capacitor C connecting the rails after each pair\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{\\mathrm{C}}{2}(\\sqrt{3} + 1)\\)"
+    ],
+    [
+     "B",
+     "\\(\\frac{\\mathrm{C}}{3}\\)"
+    ],
+    [
+     "C",
+     "\\(3\\mathrm{C}\\)"
+    ],
+    [
+     "D",
+     "\\(\\frac{\\mathrm{C}}{2}(\\sqrt{3} - 1)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "57",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 63-64",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The temperature and pressure at the summit of Mt. Everest is \\(-30^\\circ\\mathrm{C}\\) and \\(0.27 \\times 10^5\\) \\(\\mathrm{N.m^{-2}}\\), respectively. The corresponding values at sea-level are \\(27^\\circ\\mathrm{C}\\) and \\(1 \\times 10^5\\) \\(\\mathrm{N.m^{-2}}\\). Considering air to be an ideal gas, the ratio between the molecular number density at the summit of Mt. Everest to that at sea level is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "1:30"
+    ],
+    [
+     "B",
+     "81:100"
+    ],
+    [
+     "C",
+     "27:100"
+    ],
+    [
+     "D",
+     "1:3"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "58",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 64-65",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following four cylindrical tubes (P,Q,R,S) all of equal radii. The tubes Q and R are of length \\(l\\). The tubes P and S are of length \\(1.5l\\). If the fundamental frequencies are \\(\\nu_P, \\nu_Q, \\nu_R\\) and \\(\\nu_S\\), respectively, then the correct option is</p><p style=\"text-align:center\"><img src=\"img/58_tubes.png\" alt=\"Four tubes: P (long, closed at bottom), Q (short, closed at bottom), R (short, open at both ends), S (long, open at both ends)\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\nu_R &gt; \\nu_S &gt; \\nu_P &gt; \\nu_Q\\)"
+    ],
+    [
+     "B",
+     "\\(\\nu_R &gt; \\nu_S &gt; \\nu_Q &gt; \\nu_P\\)"
+    ],
+    [
+     "C",
+     "\\(\\nu_S &gt; \\nu_R &gt; \\nu_Q &gt; \\nu_P\\)"
+    ],
+    [
+     "D",
+     "\\(\\nu_R &gt; \\nu_P &gt; \\nu_S &gt; \\nu_Q\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "59",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 65-67",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A transparent glass slab of thickness \\(t = 0.50\\) cm is placed with its face \\(AB\\) on a horizontal table. A hemispherical water drop of radius \\(R = 0.33\\) cm condenses on the glass slab as shown in figure. The refractive indices of the slab and the water drop are respectively 1.50 and 1.33. The image of the object at \\(O\\) on the face \\(AB\\) is viewed after refraction from the drop. Taking \\(OEQ\\) as the optical axis, the distance (cm) of the image from the point \\(Q\\) is</p><p style=\"text-align:center\"><img src=\"img/59_slab.png\" alt=\"Glass slab ABDC of thickness t with a hemispherical drop on face CD centred at E; optical axis through O (on AB), E and Q (top of drop)\"></p>",
+   "opts": [
+    [
+     "A",
+     "1.40"
+    ],
+    [
+     "B",
+     "0.60"
+    ],
+    [
+     "C",
+     "0.72"
+    ],
+    [
+     "D",
+     "2.00"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "60",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 67-67",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A beam of monochromatic light is incident on one face of a prism of angle \\(75^\\circ\\). If the angle of incidence is \\(60^\\circ\\) and the refractive index of the prism is \\(\\sqrt{3}\\), then the correct option about the emergence of the beam from the opposite face is</p>",
+   "opts": [
+    [
+     "A",
+     "no emergence."
+    ],
+    [
+     "B",
+     "grazing emergence."
+    ],
+    [
+     "C",
+     "emergence with an angle of \\(60^\\circ\\) from the normal."
+    ],
+    [
+     "D",
+     "emergence with an angle of \\(30^\\circ\\) from the normal."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "61",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 67-68",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an isobaric process involving an ideal gas the mean distance between the molecules is quadrupled (four times). Then, the ratio of final to initial sound speeds is</p>",
+   "opts": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "8"
+    ],
+    [
+     "D",
+     "4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "62",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 68-68",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two radioactive samples \\(X\\) and \\(Y\\) have the same number of atoms initially \\([N_X(t=0) = N_Y(t=0)]\\). The half life \\(\\tau^x_{1/2}\\) of \\(X\\) is half the mean life of \\(Y\\). Then the ratio \\(N_Y(t)/N_X(t)\\) when \\(t = \\tau^x_{1/2}\\) is close to</p>",
+   "opts": [
+    [
+     "A",
+     "0.8"
+    ],
+    [
+     "B",
+     "1.0"
+    ],
+    [
+     "C",
+     "1.2"
+    ],
+    [
+     "D",
+     "1.4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "63",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 69-69",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the Bohr model of the hydrogen atom. Suppose that the charge of the proton were \\(1.1e\\) while the electron charge continued to be \\(-e\\) but the masses for both remained unchanged. Then, the angular frequency of revolution \\(\\omega_B\\) of the electron would have</p>",
+   "opts": [
+    [
+     "A",
+     "remain unchanged."
+    ],
+    [
+     "B",
+     "change to \\(\\sqrt{1.1}\\omega_B\\)."
+    ],
+    [
+     "C",
+     "change to \\(1.1\\,\\omega_B\\)."
+    ],
+    [
+     "D",
+     "change to \\(1.21\\,\\omega_B\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "64",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 69-70",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A heavy disc of radius \\(R\\) and mass \\(M\\) is placed horizontally. A small coin of mass \\(m\\) placed at a radial distance \\(R/2\\) from the centre. The disc is now \\((t = 0)\\) given a constant angular acceleration of magnitude \\(\\alpha\\) \\(\\mathrm{rad\\cdot s^{-2}}\\) about a vertical axis passing through its centre . If \\(\\mu_s\\) and \\(\\mu_d\\) are the coefficients of static and dynamic friction, respectively, between the coin and the rotating disc, then</p>",
+   "opts": [
+    [
+     "A",
+     "at \\(t &gt; 0\\), the force due to static friction acts radially inwards."
+    ],
+    [
+     "B",
+     "at \\(t &gt; 0\\), the magnitude of force due to static friction is always \\(F_s = \\mu_s mg\\)."
+    ],
+    [
+     "C",
+     "the coin starts sliding at time \\(t = \\dfrac{1}{\\alpha}\\sqrt{\\dfrac{2\\mu_s g}{R}}\\)."
+    ],
+    [
+     "D",
+     "the coin reaches the edge of the disc at time \\(t = \\dfrac{2}{\\alpha}\\sqrt{\\dfrac{(\\mu_d - \\mu_s)g}{R}}\\)."
+    ]
+   ],
+   "flags": [
+    "Key (A, C) appears to ignore the tangential friction component m*alpha*R/2 needed for the angular acceleration: strictly, static friction is not purely radial for t > 0, and slipping would start slightly earlier than (1/alpha)sqrt(2 mu_s g/R). Official key kept."
+   ]
+  },
+  {
+   "num": "65",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 70-71",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An electromagnetic wave, travelling in vacuum, is represented by \\(\\vec{E} = E_0\\cos(kz - wt)\\hat{y}\\) where \\(E_0\\) is the amplitude of the electric field. A square loop of side \\(a\\) \\((a \\ll 2\\pi/k)\\) is placed in its path. Then, the correct option(s) is (are)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\vec{B} = B_0\\cos(kz - wt)\\hat{x}\\) where \\(B_0 = -E_0/c\\)"
+    ],
+    [
+     "B",
+     "The wave is travelling in the \\(y\\)-direction."
+    ],
+    [
+     "C",
+     "The induced emf is zero if the loop lies in the \\(xz\\) plane."
+    ],
+    [
+     "D",
+     "The induced emf is finite if the loop lies in the \\(yz\\) plane."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "66",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 71-72",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the experimental set-up shown in the figure to observe the interference pattern. Note that the prism angle \\(\\theta\\) is close to \\(\\pi\\). The correct option(s) regarding this experiment is (are)</p><p style=\"text-align:center\"><img src=\"img/66_setup.png\" alt=\"Source below a semi-reflecting mirror; light goes up to a glass prism of angle theta under a glass slab with blackened top surface; reflected light goes along x to the eye piece; axes x (right) and y (up)\"></p>",
+   "opts": [
+    [
+     "A",
+     "fringe width will increase with increasing angle \\(\\theta\\)."
+    ],
+    [
+     "B",
+     "fringe width will decrease with the refractive index of the lens."
+    ],
+    [
+     "C",
+     "fringe width will increase if the glass slab is lifted along y direction."
+    ],
+    [
+     "D",
+     "fringes will alternate between dark and bright if glass slab is lifted along y direction."
+    ]
+   ],
+   "flags": [
+    "Option B refers to \"the lens\", although the set-up shows no lens; printed as on the sheet."
+   ]
+  },
+  {
+   "num": "67",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 72-73",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A current \\(I\\) is passing flowing through a thin copper slab placed on a diamond slab. The bottom surface of the diamond slab is maintained at \\(0^\\circ\\) C and the remaining arrangment is thermally insulated from the surroundings. Note that diamond is an excellent thermal conductor but a poor electrical conductor. Then, the correct option(s) is(are)</p>",
+   "opts": [
+    [
+     "A",
+     "the steady-state temperature of the copper slab is directly proportional to the thickness of the diamond slab."
+    ],
+    [
+     "B",
+     "the steady-state temperature of the copper slab depends upon the specific heat of the copper."
+    ],
+    [
+     "C",
+     "if the current is supplied from a constant voltage source, the steady-state temperature of the copper slab will double when the its thickness is doubled."
+    ],
+    [
+     "D",
+     "if the current is held constant, the steady-state temperature of the copper slab will be halved if its thickness is doubled."
+    ]
+   ],
+   "flags": [
+    "Typos on the original sheet (\"is passing flowing\", \"arrangment\", \"when the its\") kept as printed."
+   ]
+  },
+  {
+   "num": "68",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks on the official CBT master question paper / answer key sheet, PDF pp. 73-73",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The pair(s) with same dimensions is(are)</p>",
+   "opts": [
+    [
+     "A",
+     "Pressure and Young&#8217;s modulus"
+    ],
+    [
+     "B",
+     "Power and energy flux"
+    ],
+    [
+     "C",
+     "Gravitational potential and latent heat"
+    ],
+    [
+     "D",
+     "Rotational impulse and Planck&#8217;s constant"
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

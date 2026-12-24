@@ -1,0 +1,557 @@
+{
+ "paper": "2008",
+ "solver": "B",
+ "answers": {
+  "1.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Transverse waves need a solid (shear modulus); light is ~10^6 times faster than sound and ether pervades everything, so very high elasticity with very low density."
+  },
+  "1.2": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Polarization means light is transverse, so its speed is set by the shear modulus of the ether."
+  },
+  "1.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Per the passage sound is longitudinal (no polarization) and light is transverse (shows polarization)."
+  },
+  "1.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Central projection maps lines to lines and preserves incidence, so concurrency is preserved for any planes; lengths, angles and circles are not preserved in general."
+  },
+  "1.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "1/r = Km/(k[E]T)(1/[R]) + 1/(k[E]T): Lineweaver-Burk straight line with non-zero intercept; rate tends to k[E]T, slope decreases."
+  },
+  "1.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Fermat's Last Theorem: no positive integer solutions of a^n+b^n=c^n for n>2."
+  },
+  "1.7": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Stimulated emission introduced in Einstein's 1917 A and B coefficient derivation of Planck's law."
+  },
+  "1.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Moseley's X-ray spectra (sqrt(f) linear in Z) established atomic number as the basis."
+  },
+  "1.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Darwin-Wallace 1858, Mendel 1865, de Vries ~1901, Gould-Eldredge 1972."
+  },
+  "1.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Hubble's redshift-distance relation for distant galaxies."
+  },
+  "2.1": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Stem has a typo (px should be px^2). With x^3+px^2+qx+r: roots 1±i, t give p=-(2+t), q=2+2t, r=-2t; 2p+q+2r=-2-4t=0 so t=-1/2. As literally typed the third root would be -2 (not an option)."
+  },
+  "2.2": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "A+k = p_n!+(k+1) with 2<=k+1<=n+1<=p_n, so each term is divisible by k+1 and composite; probability 0."
+  },
+  "2.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Vertex (s,s): s^2(1/16+1/9)=1 gives s=12/5, side 24/5=4.8, between 4 3/4 and 5."
+  },
+  "2.4": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "f'(0): left beta, right 5 so beta=5; f''(0): left 2alpha, right 2beta so alpha=5."
+  },
+  "2.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Normal at (1,2) is x+y=3 meeting x-axis at 3; area = int_0^1 2sqrt(x)dx + triangle 2 = 4/3+2 = 10/3."
+  },
+  "2.6": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "omega=e^{i pi/3}; 1, omega^2, omega^4 are the cube roots of unity, product = k^3-1."
+  },
+  "2.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "1-cos(a theta) ~ a^2 theta^2/2, ratio -> m^2/n^2."
+  },
+  "2.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "(1-2x+x^2) * sum (-1)^k (k+1) x^k: coefficient of x^4 = 5+8+3 = 16."
+  },
+  "2.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "sum (k+1)C(n,k) = n2^{n-1} + 2^n."
+  },
+  "2.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "A+B+C=pi gives tanA+tanB+tanC = tanA tanB tanC."
+  },
+  "2.11": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Diagonals meet at the centre (A). Directions (±1,±1,1)/sqrt3: sum of cos^2 over all four = (1/3)*4|u|^2 = 4/3 (C true, D false); three-term sums depend on the line, not 1/3 (B false)."
+  },
+  "2.12": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "AD perp BC and BD perp CA imply CD perp AB (orthocentric system), so each of the four points is the orthocentre of the triangle of the other three."
+  },
+  "2.13": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "f=x on [0,1], (x-2)^2 on [1,4], x on [4,inf): continuous (A); corner at x=4 (slopes 4 and 1) so B false; on (1,4) f=(x-2)^2 smooth so C and D true."
+  },
+  "2.14": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "x*y=10^{log x log y}: commutative and associative (10^{logx logy logz}); x*z=y fails for x=1,y!=1 (C false); a=10 is a right identity (D)."
+  },
+  "2.15": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Pauli-y matrix: eigenvalues ±1 (A); eigenvectors (1,±i) so x can be real (B false); eigenvectors defined up to a scalar (C); normalization still leaves a phase, not unique (D false)."
+  },
+  "2.16": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Cauchy-Euler: x=e^t gives y''+y=0, y=a cos(log x)+b sin(log x): A, B true; C not a solution form; D false (complex constants allowed)."
+  },
+  "3.1": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "a_x=Fg/P; H=u^2 sin^2/(2g), R=2u^2 sin cos/g + 2F u^2 sin^2/(Pg). H=R gives tan theta = 4P/(P-4F)."
+  },
+  "3.2": {
+   "key": [
+    "A"
+   ],
+   "confidence": "medium",
+   "why": "Using setters' convention g = omega^2 R cos^2(lambda) (radial component of centrifugal term): (4/3)pi G rho R = (4pi^2/T^2) R/4 gives rho = 3pi/(4GT^2). Using cos(lambda) instead would give B; strictly, exact weightlessness at 60 deg is impossible."
+  },
+  "3.3": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "n2 = 30 x 0.75 x 320/300 = 24 mol, so 6 mol leaked."
+  },
+  "3.4": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "T^4 = S/(4 sigma) gives T = 280 K, about 7 C."
+  },
+  "3.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Br2: M=0.16 kg/mol, gamma=1.4: v=sqrt(1.4 x 8.31 x 300/0.16)=147.7 m/s; node spacing v/(2f)=0.148 m."
+  },
+  "3.6": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Q->27q, R->3r, V ∝ Q/R -> 9 times."
+  },
+  "3.7": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Spherical aberration: marginal rays cross the axis closer to the mirror than R/2."
+  },
+  "3.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "eE (+x) balances evB (v_z x B_y gives -x). Higher speed makes the magnetic force dominate, so deflection is -x."
+  },
+  "3.9": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "1/T = 1/24+1/36 gives T = 14.4 min."
+  },
+  "3.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "lambda' = h/sqrt(2m(E-V)) = lambda (1-V/E)^{-1/2}."
+  },
+  "3.11": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Tension is perpendicular to the velocity, so speed and KE are constant (C); torque about the axis is non-zero, so L is not conserved (D false). Length b - a theta gives omega = omega0/(1-a theta/b) (A false) and T = m omega0^2 b/(1-a theta/b) (B)."
+  },
+  "3.12": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Speed rises monotonically to v_t=mg/(6 pi eta r) ∝ r^2 (B); net work = KE = (1/2)m v_t^2 ∝ r^3 r^4 = r^7 (C); gravity work exceeds viscous work by the KE (D false)."
+  },
+  "3.13": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "high",
+   "why": "PV at C = 1000 kJ, so V_B = 5 m^3 (A); isothermal means dU=0 (B); T falls on CA and rises on AB (C false); net work = 6e5 - 1e6 ln2.5 = -3.2e5 J (D false)."
+  },
+  "3.14": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Beams: 0.5 I0 and 0.5 x 0.5 x 0.5 = 0.125 I0 (D). Amplitude ratio 2:1 gives Imax = 9 x 0.125 = 1.125 I0 (A false) and Imin/Imax = 1/9 (B); reflection from denser medium gives phase pi, not pi/2 (C false)."
+  },
+  "3.15": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Q: R_est = R + R_A, so dR_Q = R_A, independent of R and R_V (A true, C false). P: R_est = R R_V/(R+R_V), dR_P ~ R^2/R_V depends on R (B false); if R^2 = R_A R_V then dR_P ~ R_A = dR_Q (D)."
+  },
+  "3.16": {
+   "key": [
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "hc/lambda = 875 eV = 13.6 Z^2 gives Z=8 (A false); r1 = 0.053/8 nm (B false); L = h/2pi = 1.05e-34 J s (C); capture of a free electron at rest emits the same 1.42 nm photon (D)."
+  },
+  "4.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "IUPAC buta-1,2-diene: C1 = terminal =CH2 (sp2), C2 = central allenic C (sp). Numbering from CH3 would give B."
+  },
+  "4.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "i: K3Fe(CN)6 4 > K2CO3 3 > KBr 2 > sucrose 1."
+  },
+  "4.3": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "1-propanol (97 C, H-bonding) > propanal (48) > methoxyethane (7) > n-butane (-0.5)."
+  },
+  "4.4": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Anti-Markovnikov HBr gives 2-bromo-3-methylbutane; Grignard + CH3CHO gives 3,4-dimethylpentan-2-ol; dehydration (Saytzeff) gives CH3CH=C(CH3)CH(CH3)2 = option B."
+  },
+  "4.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "IE1: Al 5.99 < B 8.30 < S 10.36 < P 10.49 eV."
+  },
+  "4.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Methyl ketone undergoes haloform reaction with NaOCl, giving PhCH=C(CH3)COONa + CHCl3."
+  },
+  "4.7": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Temperature rises, holds constant during melting (latent heat), then rises again."
+  },
+  "4.8": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "pH: 0.1 M AcOH about 2.9; diluted HCl 2e-5 M about 4.7; buffer 4.74; dilute phenol about 6 or higher."
+  },
+  "4.9": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "NO3- and SO3 are both trigonal planar; ClF3 T-shaped, SO3^2- pyramidal, ClO2- bent."
+  },
+  "4.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "1/32 = 5 half-lives = 5 x 3.9e4 = 1.95e5 y."
+  },
+  "4.11": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Per 1000 mL, recovered = 10 x (S_X - S_Y) g read from graph: 90->70: 640 g; 90->55: ~1070 g; 60->10: ~870 g; 70->20: ~1030 g. B and D give at least 1 kg (D marginal on graph reading)."
+  },
+  "4.12": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Cr 3d5 4s1 and Si 3s2 3p2 are ground states; Na+ 2p5 3p1 and C 2s1 2p3 are excited."
+  },
+  "4.13": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Exothermic: raising T shifts left (A). Lower pressure or inert gas at constant P shifts toward more moles (left, 5 vs 4), lowering Cl2 (B, C false). A catalyst does not shift equilibrium (D)."
+  },
+  "4.14": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Assigned CIP: B pair is (S)+(R)-2-chloropropanoic acid, a racemate; D pair is (R)+(S)-2-chloro-2-iodobutane, a racemate. A pair is pentan-3-ol + hexan-3-ol (different compounds). The C spiro pair are both (S), so identical as drawn."
+  },
+  "4.15": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Crossings at pH about 1.2 and 4.2 give pKa1 and pKa2 (A); H2Ox fraction falls from about 0.6 to about 0.13 between pH 1 and 2, about 80% not 20% (B false); HOx-/Ox2- buffers around pKa2 4.2±1 (C); Ox2- dominates at pH 5-7, suited to oxalate precipitation (D, likely intended true)."
+  },
+  "4.16": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "I heptanamide with Br2/NaOH gives hexan-1-amine, the same as full reduction of III (hex-3-enenitrile) (A). Raney Ni/H2 does not reduce ether IV (B false). LiAlH4 on III leaves C=C, so the product adds Br2 (C). II methyl hexanoate with LiAlH4 gives hexan-1-ol + MeOH, the same as hydrolysis of 1-methoxyhexane with dil H2SO4 under heat/pressure (D)."
+  },
+  "5.1": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Migratory birds store fat (most energy-dense fuel); glycogen stores are small and phospholipids are not fuel stores."
+  },
+  "5.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Trait 1 shared by all vertebrates (vertebrae), trait 2 by tetrapods (limbs), trait 3 by amniotes (amniotic membrane)."
+  },
+  "5.3": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "I: early viraemia peak then late rise (virus); II: CD4 helper T cells declining; III: antibodies appearing after weeks."
+  },
+  "5.4": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Textbook explanation: lysosomal enzymes fold so that their susceptible peptide bonds are protected or not exposed, making them resistant to the proteases."
+  },
+  "5.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Heterozygotes are mildly affected and homozygote severe (incomplete dominance); male-to-male transmission excludes X-linkage, so autosomal dominant."
+  },
+  "5.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Ammonia needs the most water and is most toxic; uric acid is least toxic (birds/reptiles); ammonia formation costs the least energy."
+  },
+  "5.7": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Mature RBCs lack mitochondria, so no TCA cycle."
+  },
+  "5.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "II has higher Tm (83 vs 77 C), so higher GC content and higher buoyant density."
+  },
+  "5.9": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Alcohol (cannot be stored) first, then protein, then carbohydrate (limited glycogen storage), fat (easily stored) last: 3,2,1,4."
+  },
+  "5.10": {
+   "key": [
+    "B"
+   ],
+   "confidence": "low",
+   "why": "Facilitated diffusion approaches equilibrium monotonically with no oscillation or overshoot, so the intended answer is B. As printed, the legend (solid = inside) has inside starting at 10 mM, which contradicts the setup; the legend appears swapped in the original paper."
+  },
+  "5.11": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Cold roots take up less water because water viscosity increases and membrane permeability falls. Water movement is not enzyme-catalysed (B), and photosynthesis is not a root-temperature effect (D)."
+  },
+  "5.12": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "In germinating (oil) seeds, glyoxysomes are highly active, converting stored fat to sugar. Chloroplasts are not yet developed; nuclei were judged not the intended answer."
+  },
+  "5.13": {
+   "key": [
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Whale fin and bat wing are homologous forelimbs; hair of mammals is homologous. Bird vs bat wings (as wings) and duck vs platypus bills are analogous."
+  },
+  "5.14": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Soil dries progressively, and leaf potential dips each day and later fails to recover, showing wilting (A). Dips in a = light (transpiration) and recovery in b = dark (C). Not well-watered (B); a CAM succulent would lose water at night (D)."
+  },
+  "5.15": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Full sibs 0.5; first cousins 0.125; half sibs 6 and 7 0.25; parent-offspring 0.5."
+  },
+  "5.16": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "-70 to -80 mV is hyperpolarization; all-or-none response; overshoot to about +30 mV; Na channel inactivation (refractory period) makes conduction one-way. D is worded loosely ('closed' for inactivated) but is intended true."
+  }
+ }
+}

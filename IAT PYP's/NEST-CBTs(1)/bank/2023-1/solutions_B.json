@@ -1,0 +1,254 @@
+{
+ "paper": "2023-1",
+ "part": "B",
+ "solutions": {
+  "35": {
+   "html": "<p><b>Idea:</b> differentiate \\(g^2\\), which equals \\(|g|^2\\).</p>\n<p>\\[\\frac{d}{dx}\\,g(x)^2 = 2g(x)g'(x) \\gt 0 \\quad\\text{for all } x,\\]\nso \\(g^2\\) is strictly increasing. Also \\(g(x)\\neq 0\\) anywhere (otherwise \\(gg'=0\\) there). Since \\(|g| = \\sqrt{g^2}\\) and the square root is increasing, \\(|g|\\) is strictly increasing.</p>\n<p>The sign of \\(g\\) itself is not fixed: \\(g=e^{x}\\) gives \\(gg' = e^{2x}\\gt 0\\) and \\(g\\) increasing, while \\(g=-e^{x}\\) gives \\(gg'=e^{2x}\\gt 0\\) and \\(g\\) decreasing. So neither (A) nor (B) must hold, and (D) contradicts what we proved.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "36": {
+   "html": "<p><b>Idea:</b> substitute \\(t = x^3\\). The map \\(x\\mapsto x^3\\) is a bijection of \\(\\mathbb{R}\\), so each real \\(t\\) gives exactly one real \\(x\\).</p>\n<p>\\[t^2 + t - 1 = 0 \\;\\Rightarrow\\; t = \\frac{-1\\pm\\sqrt{5}}{2} \\approx 0.618,\\ -1.618.\\]\nBoth values of \\(t\\) are real and distinct, so \\(x = \\sqrt[3]{t}\\) gives two real roots, \\(x\\approx 0.852\\) and \\(x\\approx -1.174\\). The other four roots of the sextic are the non-real cube roots of these \\(t\\) values.</p>\n<p>(A) would need negative discriminant; (C) and (D) forget that a real number has only one real cube root.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "37": {
+   "html": "<p><b>Probabilities per throw:</b> there are three even faces and three odd faces, so\n\\[P(\\text{even}) = 3\\cdot\\tfrac14 = \\tfrac34,\\qquad P(\\text{odd}) = 3\\cdot\\tfrac1{12} = \\tfrac14.\\]\n(Check: they add to 1.)</p>\n<p>The sum of two outcomes is even exactly when both are even or both are odd. The throws are independent, so\n\\[P(\\text{sum even}) = \\left(\\tfrac34\\right)^2 + \\left(\\tfrac14\\right)^2 = \\tfrac{9}{16}+\\tfrac{1}{16} = \\tfrac{10}{16} = \\tfrac58.\\]</p>\n<p>\\(\\tfrac12\\) would be the answer for a fair die; \\(\\tfrac38\\) is the probability of an odd sum.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "38": {
+   "html": "<p>Write \\(x^2-5 = (x-\\sqrt5)(x+\\sqrt5)\\). The factor \\(\\operatorname{sgn}(x^2-5)\\) jumps only at \\(x=\\pm\\sqrt5\\), so \\(f\\) is continuous everywhere else; check those two points.</p>\n<p><b>At \\(x=\\sqrt5\\):</b> near this point \\(x+\\sqrt5\\gt 0\\), so \\(\\operatorname{sgn}(x^2-5)=\\operatorname{sgn}(x-\\sqrt5)\\) and \\(f(x) = (x-\\sqrt5)\\operatorname{sgn}(x-\\sqrt5) = |x-\\sqrt5|\\). This tends to \\(0 = f(\\sqrt5)\\): continuous. The vanishing factor \\(x-\\sqrt5\\) kills the jump.</p>\n<p><b>At \\(x=-\\sqrt5\\):</b> here \\(x-\\sqrt5 \\to -2\\sqrt5 \\neq 0\\).\n\\[\\lim_{x\\to-\\sqrt5^-} f = (-2\\sqrt5)(+1) = -2\\sqrt5,\\qquad \\lim_{x\\to-\\sqrt5^+} f = (-2\\sqrt5)(-1) = 2\\sqrt5,\\]\nand \\(f(-\\sqrt5)=0\\). The one-sided limits differ: discontinuous.</p>\n<p>So there is exactly one discontinuity.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "39": {
+   "html": "<p>Let \\(x = \\overline{abc}\\) with \\(a\\ge 1\\) and \\(a+b+c=10\\), with at least one zero digit.</p>\n<ul><li>Two zeros is impossible: \\(b=c=0\\) forces \\(a=10\\).</li>\n<li><b>\\(b=0\\), \\(c\\neq0\\):</b> \\(a+c=10\\) with \\(a,c\\in\\{1,\\dots,9\\}\\): \\(a=1,\\dots,9\\), so 9 numbers (109, 208, …, 901).</li>\n<li><b>\\(c=0\\), \\(b\\neq0\\):</b> \\(a+b=10\\), likewise 9 numbers (190, 280, …, 910).</li></ul>\n<p>These cases do not overlap, so \\(|S| = 9+9 = 18\\).</p>\n<p>Counting 10 ways per case (allowing \\(a\\) or the other digit to be 0 or 10) is the usual slip that leads to 20.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "40": {
+   "html": "<p>The parabola \\(y = 2(x-4)(x-6)\\) is symmetric about \\(x = 5\\). A horizontal chord of length 8 is therefore centred on \\(x=5\\), with ends at \\(x = 5\\pm4\\), i.e. \\(x=1\\) and \\(x=9\\).</p>\n<p>\\[k = 2(1-4)(1-6) = 2(-3)(-5) = 30.\\]</p>\n<p><b>Check by roots:</b> \\(2x^2-20x+48-k=0\\) has roots differing by\n\\[|x_1-x_2| = \\sqrt{(x_1+x_2)^2-4x_1x_2} = \\sqrt{100-2(48-k)} = \\sqrt{4+2k}.\\]\nSetting \\(\\sqrt{4+2k}=8\\) gives \\(2k = 60\\), \\(k=30\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "41": {
+   "html": "<p>Expand the summand: \\((l+2)(l+4)(l+6) = l^3 + 12l^2 + 44l + 48\\). Using\n\\[\\sum_{l=1}^n l^3 = \\frac{n^2(n+1)^2}{4},\\quad \\sum l^2 = \\frac{n(n+1)(2n+1)}{6},\\quad \\sum l = \\frac{n(n+1)}{2},\\]\nthe sum is \\(\\frac{n^4}{4} + (\\text{terms of degree} \\le 3\\text{ in } n)\\).</p>\n<p>Dividing by \\(n^4\\):\n\\[\\lim_{n\\to\\infty} S(n) = \\frac14.\\]\nOnly the leading cube matters, because \\(\\frac{1}{n^4}\\sum l^k \\to 0\\) for \\(k\\le2\\). (Equivalently, \\(\\frac1n\\sum \\left(\\frac ln\\right)^3 \\to \\int_0^1 t^3\\,dt = \\frac14\\).) A numerical check at \\(n=10^4\\) gives \\(0.2505\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "42": {
+   "html": "<p>Write \\(A = \\alpha J\\) with \\(J = \\begin{pmatrix}0&0&1\\\\0&1&0\\\\1&0&0\\end{pmatrix}\\). \\(J\\) swaps the first and third coordinates, so \\(J^2 = I\\). Hence\n\\[A^k = \\alpha^k J^k = \\begin{cases}\\alpha^k I, & k \\text{ even},\\\\ \\alpha^k J, & k \\text{ odd}.\\end{cases}\\]\n\\[I + A + A^2 + A^3 + A^4 = (1+\\alpha^2+\\alpha^4)\\,I + (\\alpha+\\alpha^3)\\,J.\\]</p>\n<p>Since \\(\\alpha^5=1\\), \\(\\alpha\\neq1\\), we have \\(1+\\alpha+\\alpha^2+\\alpha^3+\\alpha^4 = \\frac{\\alpha^5-1}{\\alpha-1}=0\\), so \\(\\alpha+\\alpha^3 = -(1+\\alpha^2+\\alpha^4)\\). With \\(s = 1+\\alpha^2+\\alpha^4\\):\n\\[\\text{Sum} = s\\,(I - J) = (1+\\alpha^2+\\alpha^4)\\begin{pmatrix}1&0&-1\\\\0&0&0\\\\-1&0&1\\end{pmatrix}.\\]</p>\n<p>(C) is the negative of this. (B) equals \\((\\alpha+\\alpha^3)(I-J) = -s(I-J)\\), again the wrong sign (and \\(s\\neq0\\), because \\(\\alpha^2\\) is a primitive fifth root of unity, not a cube root). (D) has the wrong middle entry: the middle entries of \\(I\\) and \\(J\\) cancel.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "43": {
+   "html": "<p><b>Idea:</b> any point lying on both curves also satisfies any combination of their equations.</p>\n<p>At an intersection point,\n\\[y = x^2+bx+c \\quad\\text{and}\\quad y = -x^2+dx+e.\\]\nAdding them removes \\(x^2\\):\n\\[2y = (b+d)x + (c+e) \\;\\Rightarrow\\; y = \\frac{b+d}{2}\\,x + \\frac{c+e}{2}.\\]\nThis is a straight line, and both intersection points \\(P\\) and \\(Q\\) lie on it. Two distinct points fix a line, so this is the line \\(PQ\\), and its slope is \\(\\dfrac{b+d}{2}\\).</p>\n<p>(A) is the intercept of this line, not its slope. The fact that \\(P\\) and \\(Q\\) are the vertices is not needed for the slope.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "44": {
+   "html": "<p>Use vectors from \\(A\\): let \\(\\vec{AB} = \\mathbf b\\) and \\(\\vec{AC} = \\mathbf c\\).</p>\n<p>\\(AP = 1 = \\frac{1}{512}AB\\), so \\(\\vec{AP} = \\frac{\\mathbf b}{512}\\). \\(AQ = 1024 = \\frac12 AC\\), so \\(\\vec{AQ} = \\frac{\\mathbf c}{2}\\). The midpoint \\(R\\) gives\n\\[\\vec{AR} = \\frac12\\left(\\frac{\\mathbf b}{512}+\\frac{\\mathbf c}{2}\\right) = \\frac{\\mathbf b}{1024} + \\frac{\\mathbf c}{4}.\\]</p>\n<p>\\(Z\\) lies on line \\(AR\\), so \\(\\vec{AZ} = t\\left(\\frac{\\mathbf b}{1024}+\\frac{\\mathbf c}{4}\\right)\\). \\(Z\\) also lies on \\(BC\\), so its coefficients of \\(\\mathbf b\\) and \\(\\mathbf c\\) add to 1:\n\\[t\\left(\\frac{1}{1024}+\\frac{256}{1024}\\right)=1 \\;\\Rightarrow\\; t = \\frac{1024}{257}.\\]\n\\[\\vec{AZ} = \\frac{1}{257}\\mathbf b + \\frac{256}{257}\\mathbf c.\\]\nSo \\(Z\\) divides \\(BC\\) with \\(BZ : ZC = 256 : 1\\), and\n\\[ZC = \\frac{1}{257}\\cdot BC = \\frac{2000}{257}.\\]</p>\n<p>The \\(\\frac{2000}{256}\\) option comes from using the ratio \\(256:1\\) as if \\(ZC\\) were \\(\\frac{1}{256}\\) of \\(BC\\).</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "45": {
+   "html": "<p><b>Step 1: \\(f\\) is constant.</b> Since \\(|\\sin u|\\le|u|\\),\n\\[|f(x)-f(y)| \\le (x-y)^2 \\;\\Rightarrow\\; \\left|\\frac{f(x)-f(y)}{x-y}\\right| \\le |x-y|.\\]\nLetting \\(y\\to x\\) gives \\(f'(x) = 0\\) for every \\(x\\), so \\(f\\) is constant: \\(f(x) = f(0) = 1\\).</p>\n<p><b>Step 2:</b> \\(g(x) = x^2 f(x^2) = x^2\\), so \\(g'(x) = 2x\\) and \\(g'(2) = 4\\).</p>\n<p>A blind chain rule, \\(g' = 2xf(x^2) + 2x^3 f'(x^2)\\), gives the same \\(4\\) once you know \\(f(4)=1\\) and \\(f'(4)=0\\). Answer (D) 0 comes from wrongly treating \\(g\\) as constant too.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "46": {
+   "html": "<p><b>Key fact:</b> a triangle inscribed in a circle is obtuse exactly when all three vertices lie in an open semicircle, i.e. on an arc shorter than \\(180^\\circ\\). It is right-angled when one side is a diameter.</p>\n<p><b>Counting.</b> Adjacent vertices of the \\(2n\\)-gon are \\(\\frac{180^\\circ}{n}\\) apart. For an obtuse triangle, take the vertex that comes first going counter-clockwise along that short arc; call it \\(P_i\\). The other two vertices must lie among \\(P_{i+1},\\dots,P_{i+n-1}\\): these \\(n-1\\) vertices are within \\(180^\\circ\\) of \\(P_i\\), while \\(P_{i+n}\\) is diametrically opposite. Each obtuse triangle has exactly one such first vertex, so\n\\[N_{\\text{obtuse}} = 2n\\binom{n-1}{2} = 2n\\cdot\\frac{(n-1)(n-2)}{2} = n(n-1)(n-2).\\]</p>\n<p><b>Check with \\(n=3\\) (hexagon):</b> \\(\\binom63 = 20\\) triangles in total. Right triangles: \\(3\\) diameters \\(\\times 4\\) third vertices \\(=12\\). Acute: the 2 equilateral triangles. Obtuse: \\(20-12-2 = 6 = 3\\cdot2\\cdot1\\). ✓</p>\n<p>(D) is larger than \\(\\binom{2n}{3}\\) itself, so it is impossible.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "47": {
+   "html": "<p>\\(AB = AC\\) means \\(A(B-C) = 0\\). Judge each option.</p>\n<p><b>(A) False.</b> Take \\(A=B=C=I\\): then \\(AB=AC\\) but \\(\\det(AB)=1\\).</p>\n<p><b>(B) False.</b> Take \\(A=\\operatorname{diag}(1,0,0)\\), \\(B=\\operatorname{diag}(0,1,0)\\), \\(C=0\\). Then \\(AB = 0 = AC\\), but \\(A\\neq0\\) and \\(B\\neq C\\). Matrix multiplication has zero divisors.</p>\n<p><b>(C) True.</b> If \\(A\\) is invertible, multiply \\(A(B-C)=0\\) on the left by \\(A^{-1}\\) to get \\(B=C\\). So either \\(A\\) is not invertible or \\(B=C\\).</p>\n<p><b>(D) True.</b> Suppose \\(\\det(B-C)\\neq0\\). Then \\(B-C\\) is invertible, and multiplying \\(A(B-C)=0\\) on the right by \\((B-C)^{-1}\\) gives \\(A=0\\). So either \\(A=0\\) or \\(\\det(B-C)=0\\).</p><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "48": {
+   "html": "<p><b>(A) True.</b> If \\(f(x_1)=f(x_2)\\), then \\(g(f(x_1)) = g(f(x_2))\\), and injectivity of \\(g\\circ f\\) gives \\(x_1=x_2\\).</p>\n<p><b>(B) True.</b> For any \\(z\\in Z\\), surjectivity of \\(g\\circ f\\) gives some \\(x\\) with \\(g(f(x))=z\\). Then \\(y=f(x)\\) satisfies \\(g(y)=z\\), so \\(g\\) is onto.</p>\n<p><b>(C) False.</b> Take \\(X=\\{1\\}\\), \\(Y=\\{1,2\\}\\), \\(Z=\\{1\\}\\), \\(f(1)=1\\), and \\(g\\) constant. Then \\(g\\circ f\\) is injective (its domain has one point), but \\(g(1)=g(2)\\). Only the part of \\(g\\) on \\(f(X)\\) has to be injective.</p>\n<p><b>(D) False.</b> Take \\(X=\\{1\\}\\), \\(Y=Z=\\{1,2\\}\\), \\(f(1)=1\\), \\(g=\\) identity. Then \\(g\\) is onto, but \\(g\\circ f\\) misses \\(2\\). It fails because \\(f\\) need not reach all of \\(Y\\).</p><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "49": {
+   "html": "<p>The domain is two separate intervals. On each one \\(f'=\\frac12\\), so (by the mean value theorem on each interval)\n\\[f(x) = \\tfrac{x}{2} + c_1 \\text{ on } (0,3),\\qquad f(x) = \\tfrac{x}{2} + c_2 \\text{ on } (6,9),\\]\nwith unrelated constants \\(c_1, c_2\\).</p>\n<p><b>(A) False.</b> Take \\(c_1 = 100\\), \\(c_2 = 0\\): \\(f(1) = 100.5 \\gt f(7) = 3.5\\) although \\(1\\lt7\\). Increasing on each piece does not make \\(f\\) increasing on the whole domain.</p>\n<p><b>(B) False.</b> The ranges are \\((c_1, c_1+1.5)\\) and \\((c_2+3, c_2+4.5)\\). With \\(c_1 = 3.5\\), \\(c_2=0\\) both contain \\(4\\): \\(f(1)=4=f(8)\\).</p>\n<p><b>(C) True.</b> \\(f(8)-f(7) = \\frac12 = f(2)-f(1)\\): each is a unit step within one interval at slope \\(\\frac12\\).</p>\n<p><b>(D) True.</b> For \\(x\\in(0,3)\\), \\(f(x+6)-f(x) = \\frac{x+6}{2}+c_2-\\frac x2-c_1 = 3+c_2-c_1\\), a constant \\(c\\).</p><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "50": {
+   "html": "<p>Points on the parabola are \\((x, 2x^2)\\), and \\(OA^2 = x^2 + 4x^4\\), which increases with \\(|x|\\). So \\(OA = OB\\) forces \\(|x_A|=|x_B|\\), i.e. \\(x_B = -x_A\\) (for distinct points), and \\(A, B\\) are mirror images in the \\(y\\)-axis.</p>\n<p><b>(B) True.</b> Equilateral implies \\(OA=OB\\), so \\(A=(a,2a^2)\\), \\(B=(-a,2a^2)\\). Each of \\(OA, OB\\) makes \\(30^\\circ\\) with the \\(y\\)-axis:\n\\[\\frac{a}{2a^2} = \\tan30^\\circ = \\frac{1}{\\sqrt3} \\;\\Rightarrow\\; a = \\frac{\\sqrt3}{2}.\\]\nSide \\(= AB = 2a = \\sqrt3\\). (Check: \\(OA^2 = \\frac34 + 4\\cdot\\frac{9}{16} = 3\\).)</p>\n<p><b>(D) False.</b> The altitude from \\(O\\) is the common \\(y\\)-coordinate \\(2a^2 = \\frac32\\), not \\(\\sqrt3\\). (Equivalently \\(\\frac{\\sqrt3}{2}\\times\\sqrt3 = \\frac32\\).)</p>\n<p><b>(A) False.</b> \"Isosceles\" need not mean \\(OA=OB\\). Take \\(A = \\left(\\frac{\\sqrt3}{2}, \\frac32\\right)\\), so \\(OA=\\sqrt3\\). The condition \\(AB = \\sqrt3\\) gives \\(x(4x^2 - 2\\sqrt3x - 2)(x + \\frac{\\sqrt3}{2})=0\\), with root \\(x_B = \\frac{\\sqrt3+\\sqrt{11}}{4}\\approx1.262\\), \\(B\\approx(1.262,\\,3.186)\\). Then \\(AO=AB=\\sqrt3\\) (isosceles), but the \\(y\\)-coordinates differ.</p>\n<p><b>(C) False.</b> The same triangle has equal sides \\(\\sqrt3\\), but \\(OB\\approx3.43\\neq\\sqrt3\\), so it is not equilateral. (C) is true only when the equal sides are \\(OA\\) and \\(OB\\).</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "51": {
+   "html": "<p>The stem says \"for all \\(x\\in\\mathbb R\\)\", but \\(f\\) is defined only on \\([0,1]\\); read it as for all \\(x\\) in \\([0,1]\\) (likewise in (A)).</p>\n<p><b>Key fact:</b> \\(P\\) has degree 4, so it has at most 4 real roots. Every value \\(f(x)\\) is a root of \\(P\\), so the range of \\(f\\) lies in this finite set. But the range of a continuous function on an interval is an interval (intermediate value theorem). An interval inside a finite set is a single point.</p>\n<p><b>(B) True.</b> \\(f\\) is constant, equal to some real root \\(r\\) of \\(P\\).</p>\n<p><b>(A) False.</b> \\(r\\) need not be 0: \\(P(x) = (x-1)^4\\), \\(f\\equiv1\\) satisfies everything.</p>\n<p><b>(C) False.</b> Take \\(g\\) constant equal to a number that is not a root of \\(P\\), e.g. \\(g\\equiv 2\\) with \\(P=(x-1)^4\\). Then \\(P(g(x)) = 1 \\neq 0\\) for every \\(x\\).</p>\n<p><b>(D) True.</b> \\(P\\) has at least one real root (the value of \\(f\\)). Its non-real roots come in conjugate pairs because the coefficients are real. Out of 4 roots with at least 1 real, at most 3 are non-real, and pairing makes that at most 2.</p><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "52": {
+   "html": "<p><b>Principle:</b> conservation of angular momentum about the axis. The leak is at the bottom, on the rotation axis, and the fluid drips vertically, so the escaping fluid carries away no angular momentum about the axis. The viscous fluid co-rotates with the shell, so \\(L = (I_s + I_f)\\,\\omega\\) stays fixed while \\(I_f\\) drops to 0.</p>\n<p>\\[(I_s+I_f)\\,\\omega_0 = I_s\\,\\omega_f \\;\\Rightarrow\\; \\delta\\omega = \\omega_f - \\omega_0 = \\omega_0\\frac{I_f}{I_s}.\\]</p>\n<p>For a thin shell of thickness \\(t\\) and density \\(\\rho_c\\): \\(m_s = 4\\pi R^2 t\\rho_c\\), so \\(I_s = \\frac23 m_sR^2 \\propto R^4\\).<br>\nFor the fluid sphere of density \\(\\rho\\): \\(m_f = \\frac43\\pi R^3\\rho\\), so \\(I_f = \\frac25 m_fR^2 \\propto R^5\\).</p>\n<p>\\[\\delta\\omega = \\omega_0\\,\\frac{\\frac25\\cdot\\frac43\\pi R^5\\rho}{\\frac23\\cdot4\\pi R^4t\\rho_c} = \\frac{\\rho R}{5\\,t\\,\\rho_c}\\,\\omega_0 \\;\\propto\\; R.\\]\nThe shell speeds up, by an amount proportional to \\(R\\). (C) or (A) result from treating both moments of inertia with the same mass scaling.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "53": {
+   "html": "<p><b>Set-up:</b> distance planet–\\(A\\) is \\(d-r\\), planet–\\(B\\) is \\(d+r\\). Take \"towards the planet\" as positive.</p>\n<ul><li>At \\(A\\): the planet pulls towards the planet, the comet pulls away from it. Net \\(= \\frac{GM_pm}{(d-r)^2} - \\frac{GM_sm}{r^2}\\).</li>\n<li>At \\(B\\): both pull towards the planet. Net \\(= \\frac{GM_pm}{(d+r)^2} + \\frac{GM_sm}{r^2}\\).</li></ul>\n<p>Equal magnitudes (equal and opposite forces, the tidal balance) require\n\\[\\frac{GM_pm}{(d-r)^2} - \\frac{GM_sm}{r^2} = \\frac{GM_pm}{(d+r)^2} + \\frac{GM_sm}{r^2}.\\]\n(Equality with the same sign is impossible.) So\n\\[M_p\\left[\\frac{1}{(d-r)^2}-\\frac{1}{(d+r)^2}\\right] = \\frac{2M_s}{r^2}.\\]\nFor \\(d\\gg r\\), the bracket \\(\\approx \\frac{4r}{d^3}\\):\n\\[\\frac{4M_pr}{d^3} = \\frac{2M_s}{r^2} \\;\\Rightarrow\\; d = r\\left(\\frac{2M_p}{M_s}\\right)^{1/3}.\\]</p>\n<p>So \\(d\\propto M_p^{1/3}\\) (A). It goes as \\(M_s^{-1/3}\\), not \\(M_s^{\\pm2/3}\\) (B, D), and it is proportional to \\(r\\) (C false). This is the Roche-limit type of scaling.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "54": {
+   "html": "<p><b>Steady state:</b> Joule heating = radiated power. The surroundings are negligibly cold, so Stefan's law gives\n\\[I^2R = \\varepsilon\\sigma A\\,T^4 \\;\\Rightarrow\\; T \\propto I^{1/2}\\]\n(since \\(R\\), \\(A\\), \\(\\varepsilon\\) are constant).</p>\n<p><b>Wien's displacement law:</b> \\(\\lambda_{\\max}T = b\\), so\n\\[\\lambda \\propto \\frac1T \\propto I^{-1/2},\\qquad \\alpha = -0.5.\\]</p>\n<p>\\(\\alpha=-1\\) would follow from wrongly taking \\(T\\propto I\\). Positive values ignore that a hotter body radiates at shorter wavelengths.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "55": {
+   "html": "<p><b>Read off the states in \\(P_1\\)</b> (\\(P\\)–\\(V\\)):</p>\n<ul><li>1→3 horizontal: \\(P_1=P_3\\), \\(V_3\\gt V_1\\), so \\(T_3\\gt T_1\\) (isobaric expansion).</li>\n<li>3→2 vertical: \\(V_2=V_3\\), \\(P_2\\lt P_3\\), so \\(T_2\\lt T_3\\) (isochoric).</li>\n<li>2→1 a falling hyperbola-like curve, consistent with an isotherm: \\(T_1=T_2\\).</li></ul>\n<p>So 1 and 2 are on the same (lower) isotherm and 3 is the hottest state. Also \\(P_1=P_3\\) and \\(V_2=V_3\\). On \\(T\\)–\\(V\\) or \\(T\\)–\\(P\\) axes, an isobar or isochore is a straight line through the origin.</p>\n<p><b>\\(P_4\\)</b> (\\(T\\)–\\(V\\)): 1→2 horizontal (\\(T_1=T_2\\), \\(V_2\\gt V_1\\)); 2→3 vertical (\\(V_2=V_3\\), \\(T_3\\gt T_2\\)); 3→1 a straight line towards the origin, \\(T\\propto V\\), i.e. isobaric (\\(P_3=P_1\\)). Every relation matches \\(P_1\\): identical.</p>\n<p><b>\\(P_3\\)</b> (\\(P\\)–\\(T\\)): 3→1 horizontal gives \\(P_1=P_3\\) but \\(T_1\\gt T_3\\), the opposite of \\(P_1\\). Also 1→2 towards the origin means \\(V_1=V_2\\), but in \\(P_1\\) \\(V_2\\gt V_1\\). Not identical with these labels.</p>\n<p><b>\\(P_2\\)</b> (\\(T\\)–\\(P\\)): 2→1 horizontal gives \\(T_1=T_2\\) with \\(P_1\\gt P_2\\) ✓. But 1→3 vertical goes <i>down</i> at constant \\(P\\), so \\(T_3\\lt T_1\\), whereas in \\(P_1\\) state 3 is the hottest. And 3→2 is a line of negative slope that does not pass through the origin, so it is not isochoric, whereas \\(V_2=V_3\\) in \\(P_1\\).</p>\n<p>So the diagram that represents \\(P_1\\) is \\(P_4\\).</p>\n<p><b>Note on the official key:</b> the official key is (D), \"\\(P_2\\) and \\(P_4\\) only\". \\(P_4\\) certainly matches. But as printed, \\(P_2\\) puts state 3 below state 1 on the isobar and joins 3 to 2 by a non-isochoric line, which contradicts \\(T_3\\gt T_1\\) and \\(V_3=V_2\\) in \\(P_1\\). By this analysis only \\(P_4\\) matches, and no option says \"\\(P_4\\) only\". (D) is the only option containing \\(P_4\\) and not the clearly wrong \\(P_3\\), which is presumably the intended answer. The official key (D) is used for scoring.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "56": {
+   "html": "<p><b>De Broglie wavelength after acceleration from rest</b> through potential \\(V\\): kinetic energy \\(qV = \\frac{p^2}{2m}\\), so\n\\[\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mqV}}.\\]</p>\n<p>Fully ionized helium (\\(\\alpha\\) particle): mass \\(\\approx 4m_p\\), charge \\(2e\\), accelerated through \\(2V\\). So\n\\[\\frac{\\lambda_{\\text{He}}}{\\lambda_p} = \\sqrt{\\frac{m_p\\,e\\,V}{(4m_p)(2e)(2V)}} = \\frac{1}{\\sqrt{16}} = \\frac14,\\]\n\\[\\lambda_{\\text{He}} = \\frac{0.20}{4} = 0.05\\ \\text{Å}.\\]</p>\n<p>0.10 Å would come from forgetting either the doubled charge or the doubled voltage.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "57": {
+   "html": "<p><b>Bohr radius:</b> quantising angular momentum \\(\\mu vr = \\hbar\\) and balancing the Coulomb force gives\n\\[a_B = \\frac{4\\pi\\varepsilon_0\\hbar^2}{\\mu e^2},\\qquad \\mu = \\frac{m_em_p}{m_e+m_p},\\]\nwhere \\(\\mu\\) is the reduced mass (\\(\\approx m_e\\)).</p>\n<p>Doubling both masses doubles the reduced mass: \\(\\mu' = \\frac{(2m_e)(2m_p)}{2m_e+2m_p} = 2\\mu\\). Since \\(a_B\\propto 1/\\mu\\),\n\\[a_B' = \\frac{a_B}{2}.\\]</p>\n<p>Even ignoring the proton (infinite-mass nucleus), \\(a_B\\propto1/m_e\\) halves. The radius does not grow with mass (B, D), and it does change (A).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "58": {
+   "html": "<p>Let \\(\\tau = \\tau_{1/2}^{x}\\). Then\n\\[\\lambda_X = \\frac{\\ln2}{\\tau}.\\]\nThe mean life of \\(Y\\) is \\(2\\tau\\), so\n\\[\\lambda_Y = \\frac{1}{2\\tau}.\\]</p>\n<p>With equal initial numbers,\n\\[\\frac{N_Y}{N_X} = e^{(\\lambda_X-\\lambda_Y)t} = 7 \\;\\Rightarrow\\; \\left(\\ln2 - \\tfrac12\\right)\\frac{t}{\\tau} = \\ln 7.\\]\n\\[\\frac{t}{\\tau} = \\frac{1.9459}{0.6931-0.5} = \\frac{1.9459}{0.1931} \\approx 10.1.\\]\nClosest option: 10.</p>\n<p>The trap is to confuse mean life with half-life. If \\(Y\\)'s half-life were \\(2\\tau\\), you would get \\(\\frac{t}{\\tau}\\cdot\\frac{\\ln2}{2} = \\ln7\\), i.e. \\(t/\\tau \\approx 5.6\\), suggesting 5.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "59": {
+   "html": "<p><b>Faraday's law.</b> The flux through the ring is \\(\\Phi = B\\pi r^2\\), and \\(\\frac{dr}{dt}=v\\), so\n\\[\\mathcal{E} = \\frac{d\\Phi}{dt} = 2\\pi Brv.\\]\n\\(R\\) is constant, so the induced current is\n\\[I = \\frac{\\mathcal E}{R} = \\frac{2\\pi Brv}{R}.\\]</p>\n<p><b>Magnetic moment</b> of a current loop: \\(\\mu = I\\times\\text{area}\\):\n\\[\\mu = \\frac{2\\pi Brv}{R}\\cdot\\pi r^2 = \\frac{2\\pi^2Bv}{R}\\,r^3.\\]\nSo \\(K = \\frac{2\\pi^2Bv}{R}\\) and \\(\\alpha = 3\\). The mass \\(m\\) plays no role.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "60": {
+   "html": "<p>The vertical wire's field at distance \\(x\\) is \\(B = \\frac{\\mu_0I}{2\\pi x}\\), perpendicular to the plane, i.e. perpendicular to the horizontal wire everywhere along it. An element \\(dx\\) of the horizontal wire feels \\(dF = I\\,B\\,dx\\), all in the same direction (along the vertical wire), so the elements add:\n\\[F = \\int_{2a}^{3a} \\frac{\\mu_0 I^2}{2\\pi x}\\,dx = \\frac{\\mu_0I^2}{2\\pi}\\ln\\frac{3a}{2a} = \\frac{\\mu_0I^2\\ln(3/2)}{2\\pi}.\\]</p>\n<p>The force is not zero (B), because the field does not vanish on the wire. (C) and (D) use the wrong limits: the wire runs from \\(2a\\) to \\(3a\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "61": {
+   "html": "<p>The stem gives no dimensions, so a model has to be assumed. The one that reproduces the numbers in the options: each lens has the largest possible aperture for its surface radius \\(R\\) (diameter \\(D=2R\\)), and the numerical aperture is taken as \\(\\mathrm{NA}\\approx n\\,\\frac{D}{2f}\\) (small-angle form of \\(n\\sin\\theta\\)), with \\(n=1.3\\).</p>\n<p><b>Plano-convex:</b> lens-maker's formula \\(\\frac1f = (n-1)\\frac1R\\), so \\(f = \\frac{R}{0.3}\\). Then\n\\[\\frac{D}{f} = \\frac{2R(0.3)}{R} = 0.6,\\qquad \\mathrm{NA} \\approx 1.3\\times\\frac{0.6}{2} = 0.39.\\]\nThat is option (B).</p>\n<p><b>Double convex</b> (\\(R_1=R\\), \\(R_2=-R\\)): \\(\\frac1f = (n-1)\\frac2R\\), so \\(\\frac Df = 4(n-1) = 1.2\\) and \\(\\mathrm{NA}\\approx 1.3\\times0.6 = 0.78\\).</p>\n<ul><li>(A) False: 1.3 is the refractive index, not the NA (0.78 in this model).</li>\n<li>(C) False: \\(D/f = 1.2\\) belongs to the double convex lens. The plano-convex has 0.6.</li>\n<li>(D) False: the critical angle depends only on \\(n\\), \\(\\sin^{-1}(1/1.3) \\approx 50.3^\\circ\\), not \\(60^\\circ\\).</li></ul>\n<p>(With the exact \\(\\sin\\theta\\) in place of \\(\\tan\\theta\\), the NA would be about 0.37; 0.39 is the paraxial value. The printed data do not fix the geometry, so this is a reconstruction of the intended reasoning.)</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "62": {
+   "html": "<p><b>Long-wavelength limit</b> \\(ka\\ll1\\): \\(\\cos ka \\approx 1-\\frac{(ka)^2}{2}\\), so\n\\[\\omega \\approx \\omega_0\\sqrt{\\frac{k^2a^2}{2}} = \\frac{\\omega_0a}{\\sqrt2}\\,k.\\]\nThe dispersion becomes linear, with wave speed\n\\[v = \\frac{\\omega}{k} = \\frac{\\omega_0a}{\\sqrt2}.\\]</p>\n<p>For transverse waves on a wire under tension \\(N\\) with linear density \\(\\mu\\), \\(v = \\sqrt{N/\\mu}\\). So\n\\[\\mu = \\frac{N}{v^2} = \\frac{2N}{(\\omega_0a)^2}.\\]</p>\n<p>(The stem calls \\(N\\) a \"stress\", but the options require it to be the tension force, as in \\(v=\\sqrt{N/\\mu}\\).) (A) and (B) are dimensionally wrong. (D) loses the factor 2 and one power of \\(a\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "63": {
+   "html": "<p><b>Physics:</b> the sound is dominated by resonance of the air column above the water. It acts as a pipe closed at the water surface and open at the top, of length \\(L\\). Its fundamental is\n\\[f = \\frac{v}{4L}.\\]</p>\n<p>A steady stream into a cylinder raises the water level at a constant rate, so \\(L = L_0 - ut\\) and\n\\[f(t) = \\frac{v}{4(L_0-ut)},\\qquad \\frac{df}{dt} = \\frac{vu}{4(L_0-ut)^2}.\\]\n\\(f\\) increases, and its slope also increases as \\(L\\) shrinks: a rising, upward-curving graph. That is P.</p>\n<p>Q has \\(f\\) falling, R ignores the shortening column, and S has no physical basis for oscillation. The familiar rising pitch as a bottle fills is the same effect.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "64": {
+   "html": "<p><b>Tensions.</b> The engine (\\(nM\\), at the front) pulls everything. The cable just behind block \\(kM\\) (between \\(kM\\) and \\((k+1)M\\)) drags blocks \\(1,\\dots,k\\):\n\\[T_k = a(M+2M+\\dots+kM) = \\frac{aMk(k+1)}{2},\\qquad k = 1,\\dots,n-1.\\]</p>\n<p><b>(A) False.</b> \\(T_k\\) grows with \\(k\\), and strain \\(= T_k/(AY)\\), so the strains differ.</p>\n<p><b>(B) True.</b> The difference of stress in consecutive cables is \\(\\frac{T_k-T_{k-1}}{A} = \\frac{aMk}{A}\\), which goes up by \\(\\frac{aM}{A}\\) each step: an arithmetic progression.</p>\n<p><b>(C) True.</b> The largest tension is \\(T_{n-1} = \\frac{aMn(n-1)}{2}\\). Maximum allowed stress is \\(Y\\varepsilon = 7\\times10^{10}\\times10^{-3} = 7\\times10^7\\ \\text{Pa}\\). With \\(A = 10\\ \\text{cm}^2 = 10^{-3}\\ \\text{m}^2\\), the maximum tension is \\(7\\times10^4\\) N.\n\\[\\frac{1\\times1000\\times n(n-1)}{2}\\le 7\\times10^4 \\;\\Rightarrow\\; n(n-1)\\le140.\\]\n\\(n=12\\): \\(132\\le140\\) ✓. \\(n=13\\): \\(156\\gt140\\) ✗. So at most 12 blocks.</p>\n<p><b>(D) False.</b> The cable between \\(M\\) and \\(2M\\) carries the least tension (\\(aM\\)). The maximum is between \\((n-1)M\\) and the engine \\(nM\\).</p><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "65": {
+   "html": "<p><b>Radial fall under an inverse-square pull.</b> Q is stationary (held fixed). If P's acceleration towards Q is \\(k/x^2\\), starting from rest at \\(x=r\\), energy conservation gives \\(\\dot x^2 = 2k\\left(\\frac1x-\\frac1r\\right)\\). Integrating,\n\\[T = \\frac{\\pi}{2}\\sqrt{\\frac{r^3}{2k}}\\;\\Rightarrow\\; T^2 \\propto \\frac{1}{k}.\\]\n(This is half the period of a degenerate Kepler ellipse of semi-major axis \\(r/2\\).)</p>\n<p><b>Gravity:</b> \\(m\\ddot x = -\\frac{GMm}{x^2}\\), so \\(k = GM\\) and \\(T_g = \\frac\\pi2\\sqrt{\\frac{r^3}{2GM}}\\).</p>\n<ul><li><b>(A) True:</b> \\(m\\) cancels, and \\(T_g\\) depends on \\(M\\).</li>\n<li><b>(C) False:</b> \\(T_g^2\\propto 1/G\\), inverse, not direct.</li></ul>\n<p><b>Electrostatics:</b> \\(m\\ddot x = -\\frac{q^2}{4\\pi\\varepsilon_0x^2}\\), so \\(k = \\frac{q^2}{4\\pi\\varepsilon_0 m}\\) and\n\\[T_e^2 = \\frac{\\pi^2}{4}\\cdot\\frac{4\\pi\\varepsilon_0\\,m\\,r^3}{2q^2}.\\]</p>\n<ul><li><b>(B) True:</b> \\(T_e\\) depends on \\(m\\) (inertia), and the fixed source's mass \\(M\\) does not enter.</li>\n<li><b>(D) True:</b> \\(T_e^2\\propto\\varepsilon_0\\).</li></ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "66": {
+   "html": "<p><b>(A) True.</b> Adiabatic means \\(Q=0\\), so \\(W = -\\Delta U\\). For an ideal gas \\(U\\) depends only on the state (on \\(T\\)), so the work between given end states is the same for any adiabatic path.</p>\n<p><b>(B) True.</b> \\(H = U+PV\\). At constant \\(P\\), \\(dH = dU + P\\,dV = \\delta Q\\), so \\(\\Delta H = Q_p\\).</p>\n<p><b>(C) False.</b> An ideal gas has no intermolecular forces, so its total potential energy is zero (constant), not a function of time. All its internal energy is kinetic.</p>\n<p><b>(D) False.</b> For an isothermal change \\(\\Delta S = nR\\ln\\frac{V_2}{V_1}\\), which is nonzero unless the volume is unchanged. Entropy is constant in a reversible adiabatic process, not an isothermal one.</p><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "67": {
+   "html": "<p><b>Field:</b>\n\\[\\vec E = -\\frac{d\\phi}{dr}\\hat r = -\\frac{\\alpha}{r}\\hat r.\\]\n<b>(D) True.</b> With \\(\\alpha\\gt0\\) the field points inward.</p>\n<p><b>Charge on the inner cylinder.</b> Gauss's law on a coaxial cylinder of radius \\(r\\) and length \\(\\ell\\): \\(E_r\\cdot2\\pi r\\ell = \\frac{\\lambda\\ell}{\\varepsilon_0}\\), so\n\\[\\lambda = 2\\pi\\varepsilon_0 rE_r = -2\\pi\\varepsilon_0\\alpha.\\]\n<b>(A) True.</b></p>\n<p><b>(B) False.</b> The potential difference is \\(|\\Delta\\phi| = \\alpha\\ln\\frac ba\\), so \\(C/\\ell = \\frac{|\\lambda|}{|\\Delta\\phi|} = \\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}\\). The option gives the reciprocal, which has the wrong dimensions.</p>\n<p><b>(C) False.</b> The outer cylinder carries \\(+2\\pi\\varepsilon_0\\alpha\\) per unit length on its inner surface, so its surface density is\n\\[\\sigma_b = \\frac{2\\pi\\varepsilon_0\\alpha}{2\\pi b} = \\frac{\\varepsilon_0\\alpha}{b}.\\]\nThis is positive and goes as \\(1/b\\), not \\(-\\varepsilon_0\\alpha/b^2\\) (which is not even a surface charge density dimensionally).</p><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "68": {
+   "html": "<p>With \\(|\\vec k| = k = 2\\pi/\\lambda\\): \\(\\vec k_1 = \\frac{k}{\\sqrt2}(1,1,0)\\), \\(\\vec k_2 = \\frac{k}{\\sqrt2}(1,-1,0)\\). In the plane \\(x=0\\),\n\\[E_z = E_0\\left[\\cos\\!\\left(\\tfrac{ky}{\\sqrt2}-\\omega t\\right) + \\cos\\!\\left(-\\tfrac{ky}{\\sqrt2}-\\omega t\\right)\\right] = 2E_0\\cos\\!\\left(\\tfrac{ky}{\\sqrt2}\\right)\\cos\\omega t.\\]\nThis is a standing pattern along \\(y\\), uniform along \\(z\\). At \\(t=0\\) it is \\(2E_0\\cos(ky/\\sqrt2)\\).</p>\n<p><b>(A) True (as keyed).</b> The field pattern \\(\\cos(ky/\\sqrt2)\\) repeats when \\(\\frac{k\\,\\Delta y}{\\sqrt2} = 2\\pi\\), i.e. \\(\\Delta y = \\sqrt2\\lambda\\).</p>\n<p><b>(B) True.</b> The resultant amplitude reaches \\(2E_0\\) (in magnitude, at \\(y = m\\lambda/\\sqrt2\\), \\(m\\) an integer).</p>\n<p><b>(C) False.</b> Both waves are polarized along \\(\\hat z\\), so the sum is always along \\(\\hat z\\).</p>\n<p><b>(D) False.</b> Intensity \\(\\propto E^2\\), so the maximum is \\(\\propto (2E_0)^2 = 4E_0^2\\), four times one wave's, not \\(E_0^2\\).</p>\n<p><b>Note on the official key:</b> the intensity varies as \\(\\cos^2(ky/\\sqrt2)\\), so the bright and dark fringes (the usual meaning of \"interference pattern\") repeat every \\(\\lambda/\\sqrt2\\), not \\(\\sqrt2\\lambda\\). Statement (A) is true only if \"periodicity\" means the period of the field amplitude. Read strictly as the intensity pattern, I would mark only (B). The official key (A), (B) is used for scoring.</p><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  }
+ }
+}

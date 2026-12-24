@@ -1,0 +1,214 @@
+{
+ "paper": "2014",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> the first two digits are fixed; only the tail varies.</p>\n<p>Every element has the form</p>\n\\[x=0.53+\\sum_{n\\ge 3}\\frac{a_n}{10^n},\\qquad 0\\le \\sum_{n\\ge 3}\\frac{a_n}{10^n}\\le \\sum_{n\\ge 3}\\frac{9}{10^n}=\\frac{9/1000}{1-1/10}=0.01 .\\]\n<p>So \\(0.53\\le x\\le 0.54\\). Conversely, every number \\(t\\in[0,0.01]\\) has a decimal expansion \\(t=\\sum_{n\\ge3}a_n10^{-n}\\) (for \\(t=0.01\\) use \\(0.00999\\ldots\\)), so every \\(x\\in[0.53,0.54]\\) is reached. In particular \\(0.54=0.53999\\ldots\\) (all \\(a_n=9\\)) belongs to the set.</p>\n<p>(C) wrongly leaves out \\(0.54\\), which is reached by the recurring 9s. (A) and (B) go up to 0.6, but with \\(a_2=3\\) fixed nothing above 0.54 is possible.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p>Identify each region.</p>\n<ul><li>\\(C_1:\\ |x|+|y|\\le1\\) is a square (rhombus) with vertices \\((\\pm1,0),(0,\\pm1)\\); its diagonals are 2 and 2, so \\(A(C_1)=\\tfrac12\\cdot2\\cdot2=2\\).</li>\n<li>\\(C_2\\) is the unit disc: \\(A(C_2)=\\pi\\approx3.14\\).</li>\n<li>\\(C_3:\\ \\max(|x|,|y|)\\le1\\) means \\(|x|\\le1\\) and \\(|y|\\le1\\), the square of side 2: \\(A(C_3)=4\\).</li></ul>\n<p>Hence \\(4\\gt\\pi\\gt2\\), i.e. \\(A(C_3)\\gt A(C_2)\\gt A(C_1)\\). Geometrically the diamond is inscribed in the circle, which is inscribed in the square.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p>The parabola \\(y^2=4bx\\) has latus rectum \\(4b\\). The major axis of the ellipse is \\(2a\\) if \\(a\\gt b\\), or \\(2b\\) if \\(b\\gt a\\). The case \\(b\\gt a\\) would need \\(2b=4b\\), impossible for \\(b\\gt0\\), so \\(a\\gt b\\) and</p>\n\\[2a=4b\\ \\Rightarrow\\ a=2b .\\]\n<p>Eccentricity:</p>\n\\[e=\\sqrt{1-\\frac{b^2}{a^2}}=\\sqrt{1-\\frac14}=\\frac{\\sqrt3}{2}.\\]\n<p>(D) \\(1/\\sqrt2\\) would need \\(a=\\sqrt2\\,b\\), and (C) \\(1/2\\) would need \\(b^2/a^2=3/4\\); neither matches \\(a=2b\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> on \\([0,\\pi/2]\\), the substitution \\(x\\to\\frac{\\pi}{2}-x\\) swaps \\(\\sin x\\) and \\(\\cos x\\) without changing the integral.</p>\n<p>Use \\(\\cos^2u-\\sin^2u=\\cos 2u\\):</p>\n\\[I-J=\\int_0^{\\pi/2}\\Big[\\big(\\cos^2(\\cos x)-\\sin^2(\\cos x)\\big)-\\big(\\cos^2(\\sin x)-\\sin^2(\\sin x)\\big)\\Big]dx=\\int_0^{\\pi/2}\\cos(2\\cos x)\\,dx-\\int_0^{\\pi/2}\\cos(2\\sin x)\\,dx .\\]\n<p>Putting \\(x=\\frac{\\pi}{2}-t\\) in the first integral turns \\(\\cos x\\) into \\(\\sin t\\), so the two integrals are equal and \\(I-J=0\\).</p>\n<p>Also \\(I+J=\\int_0^{\\pi/2}\\big[(\\cos^2+\\sin^2)(\\cos x)+(\\cos^2+\\sin^2)(\\sin x)\\big]dx=\\int_0^{\\pi/2}2\\,dx=\\pi\\), so in fact \\(I=J=\\pi/2\\). This rules out (A), (C) and (D), which all need \\(I\\ne J\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> \\(|z|\\) and \\(|z-1|\\) are the distances from \\(z\\) to the points \\(0\\) and \\(1\\).</p>\n<p>By the triangle inequality, for any \\(z\\),</p>\n\\[|z|+|z-1|\\ \\ge\\ |z-(z-1)|=1,\\]\n<p>with equality exactly when \\(z\\) lies on the segment joining 0 and 1 (the two distances add up to the distance between the points only if \\(z\\) is between them). So \\(X=\\{x+0i:0\\le x\\le1\\}\\), the line segment from \\(z_1=0\\) to \\(z_2=1\\).</p>\n<p>(It is a degenerate ellipse: the sum of focal distances equals the distance between the foci.) Points such as \\(1+i\\) in (A), (B), (D) give \\(|1+i|+|i|=\\sqrt2+1\\gt1\\), so those figures are not contained in \\(X\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p>With area \\(\\Delta\\), each altitude is \\(h_a=\\dfrac{2\\Delta}{a}\\), \\(h_b=\\dfrac{2\\Delta}{b}\\), \\(h_c=\\dfrac{2\\Delta}{c}\\).</p>\n<p>The AP condition \\(2(h_b+h_c)=(h_a+h_b)+(h_c+h_a)\\) simplifies to</p>\n\\[h_b+h_c=2h_a\\ \\Longrightarrow\\ \\frac{2\\Delta}{b}+\\frac{2\\Delta}{c}=\\frac{4\\Delta}{a}\\ \\Longrightarrow\\ \\frac1b+\\frac1c=\\frac2a .\\]\n<p>So \\(\\frac1b,\\frac1a,\\frac1c\\) are in AP, i.e. \\(b,a,c\\) (equivalently \\(c,a,b\\)) are in harmonic progression, with \\(a\\) the middle term.</p>\n<p>(A) and (B) are arithmetic progressions, which is the condition on the altitudes, not on the sides. (C) puts \\(b\\) in the middle, but the middle term must be \\(a\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p>Write \\(x=n+f\\) with \\(n=[x]\\in\\mathbb Z\\) and \\(f=\\{x\\}\\in[0,1)\\). Then</p>\n\\[7n+23f=191\\ \\Longrightarrow\\ f=\\frac{191-7n}{23}.\\]\n<p>We need \\(0\\le f\\lt 1\\):</p>\n\\[0\\le 191-7n\\lt 23\\ \\Longrightarrow\\ 168\\lt 7n\\le191\\ \\Longrightarrow\\ 24\\lt n\\le 27.28 .\\]\n<p>So \\(n=25,26,27\\), each giving one solution:</p>\n<ul><li>\\(n=25:\\ f=16/23,\\ x=25+\\tfrac{16}{23}\\)</li>\n<li>\\(n=26:\\ f=9/23,\\ x=26+\\tfrac{9}{23}\\)</li>\n<li>\\(n=27:\\ f=2/23,\\ x=27+\\tfrac{2}{23}\\)</li></ul>\n<p>Three real solutions.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p>Let \\(M=(0,m)\\). The slope of \\(LM\\) is</p>\n\\[\\frac{t-m}{t-0}=t\\ \\Longrightarrow\\ m=t-t^2 .\\]\n<p>Midpoint of \\(LM\\):</p>\n\\[h=\\frac{t}{2},\\qquad k=\\frac{t+(t-t^2)}{2}=t-\\frac{t^2}{2}.\\]\n<p>Eliminate \\(t=2h\\): \\(k=2h-\\dfrac{4h^2}{2}=2h-2h^2\\). The locus is</p>\n\\[y=-2x^2+2x .\\]\n<p>Check with \\(t=2\\): \\(L=(2,2)\\), \\(m=-2\\), midpoint \\((1,0)\\), and \\(-2+2=0\\). The point fits (C) and none of the other curves (for example (A) gives \\(y=0\\) too, but at \\(t=1\\) the midpoint \\((\\tfrac12,\\tfrac12)\\) gives \\(-\\tfrac12\\) in (A), \\(\\tfrac12\\) in (C)).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p>Let the hexagon have side \\(a\\), the post (height \\(h\\)) at vertex \\(P_0\\), and the next vertices \\(P_1,P_2,P_3\\). In a regular hexagon the distances from one vertex are</p>\n\\[P_0P_1=a,\\qquad P_0P_2=\\sqrt3\\,a\\ \\text{(short diagonal)},\\qquad P_0P_3=2a\\ \\text{(long diagonal)}.\\]\n<p>The angle of elevation from a point at distance \\(s\\) satisfies \\(\\cot=s/h\\), so</p>\n\\[\\cot\\alpha=\\frac{a}{h},\\quad \\cot\\beta=\\frac{\\sqrt3a}{h},\\quad \\cot\\gamma=\\frac{2a}{h}.\\]\n<p>Writing \\(k=a/h\\): \\(\\cot^2\\alpha=k^2,\\ \\cot^2\\beta=3k^2,\\ \\cot^2\\gamma=4k^2\\), so \\(\\cot^2\\gamma=\\cot^2\\alpha+\\cot^2\\beta\\). (A) is true. (Indeed \\(\\angle P_0P_1P_3=90^\\circ\\), since \\(P_0P_3\\) is a diameter of the circumcircle.)</p>\n<p>The others fail: (B) \\(2\\ne1+\\sqrt3\\); (C) \\(\\cot\\alpha\\cot\\gamma=2k^2\\lt3k^2=\\cot^2\\beta\\); (D) left side \\(8k^2\\), right side \\((\\sqrt3+2\\sqrt3+2)k^2\\approx7.20k^2\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p>Expand the vector triple product \\(\\vec a\\times(\\vec b\\times\\vec c)=(\\vec a\\cdot\\vec c)\\vec b-(\\vec a\\cdot\\vec b)\\vec c\\):</p>\n\\[\\vec a\\times(\\vec a\\times\\vec c)=(\\vec a\\cdot\\vec c)\\vec a-(\\vec a\\cdot\\vec a)\\vec c=\\cos\\theta\\,\\vec a-\\vec c,\\]\n<p>using \\(|\\vec a|=|\\vec c|=1\\). The condition gives \\(\\vec b=\\vec c-\\cos\\theta\\,\\vec a\\). This is the component of \\(\\vec c\\) perpendicular to \\(\\vec a\\), so</p>\n\\[|\\vec b|^2=|\\vec c|^2-\\cos^2\\theta=\\sin^2\\theta=\\frac14\\ \\Longrightarrow\\ \\sin\\theta=\\frac12 .\\]\n<p>The acute angle is \\(\\theta=30^\\circ\\). (The other solution, \\(150^\\circ\\), is obtuse.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p>A function is periodic if \\(f(x+p)=f(x)\\) for some \\(p\\gt0\\) and all \\(x\\). Any expression built only from periodic pieces with a common period is periodic.</p>\n<ul><li><b>(A) True.</b> \\(|\\sin x|\\) has period \\(\\pi\\), so \\(1-e^{|\\sin x|}\\) has period \\(\\pi\\).</li>\n<li><b>(B) True.</b> \\(\\sin^2x=\\frac{1-\\cos2x}{2}\\) has period \\(\\pi\\), so \\(e-e^{\\sin^2x}\\) has period \\(\\pi\\).</li>\n<li><b>(C) True.</b> \\(\\cos x\\) and \\(\\log(2+\\sin x)\\) (defined since \\(2+\\sin x\\ge1\\)) both have period \\(2\\pi\\), so their difference has period \\(2\\pi\\).</li>\n<li><b>(D) False.</b> At \\(x=\\frac{\\pi}{2}+2k\\pi\\), \\(f(x)=5-x\\to-\\infty\\) as \\(k\\to\\infty\\). A continuous periodic function is bounded (it repeats its values on one period), so this unbounded function cannot be periodic. The factor \\(x\\) destroys the periodicity.</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p>Take logs: \\(\\ln f(x)=\\dfrac{\\ln x}{x}\\), so</p>\n\\[\\frac{f'(x)}{f(x)}=\\frac{1-\\ln x}{x^2}.\\]\n<p>\\(f\\) increases on \\((0,e)\\) and decreases on \\((e,\\infty)\\): its only maximum is at \\(x=e\\), value \\(e^{1/e}\\approx1.445\\).</p>\n<ul><li><b>(A) False.</b> The maximum is at \\(e\\), not \\(1/e\\); in fact \\(f(1/e)=e^{-e}\\approx0.066\\) is small.</li>\n<li><b>(B) True.</b> \\(f(1)=1\\), \\(f(2)=\\sqrt2\\approx1.414\\), \\(f(3)=3^{1/3}\\approx1.442\\), \\(f(4)=4^{1/4}=\\sqrt2\\), \\(f(5)\\approx1.380\\). The largest is \\(f(3)\\), the integer closest to \\(e\\) (compare \\(3^{1/3}\\) and \\(2^{1/2}\\) by raising to the 6th power: \\(9\\gt8\\)).</li>\n<li><b>(C) False.</b> For \\(x\\ge1\\), \\(\\ln x/x\\ge0\\), so \\(f(x)\\ge1\\). Here \\(f(1)=1\\) and \\(f(e^k)=e^{k/e^k}\\gt1\\) for \\(k\\ge1\\). The minimum is exactly 1, not less than 1.</li>\n<li><b>(D) True.</b> Since \\(e\\) is the maximum of \\(\\ln x/x\\): \\(\\dfrac{\\ln\\pi}{\\pi}\\lt\\dfrac{\\ln e}{e}=\\dfrac1e\\), so \\(e\\ln\\pi\\lt\\pi\\), i.e. \\(\\pi^e\\lt e^\\pi\\). (Numerically \\(e^\\pi\\approx23.14\\), \\(\\pi^e\\approx22.46\\).)</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Key observation:</b> \\(g(x)=\\cos x\\,e^{\\sin x}=f\\!\\left(\\frac{\\pi}{2}-x\\right)\\). So \\(g\\) is the mirror image of \\(f\\) about \\(x=\\pi/4\\) on \\((0,\\pi/2)\\).</p>\n<p>Derivative of \\(f\\):</p>\n\\[f'(x)=e^{\\cos x}\\left(\\cos x-\\sin^2x\\right)=e^{\\cos x}\\left(\\cos^2x+\\cos x-1\\right),\\]\n<p>which vanishes where \\(\\cos x=\\frac{\\sqrt5-1}{2}\\approx0.618\\), i.e. \\(x_0\\approx0.905\\) rad, inside \\((0,\\pi/2)\\). \\(f'\\gt0\\) before \\(x_0\\) and \\(f'\\lt0\\) after it, so \\(f\\) has its maximum at \\(x_0\\).</p>\n<ul><li><b>(A) False.</b> \\(f\\) rises and then falls on \\((0,\\pi/2)\\); by the mirror symmetry \\(g\\) also rises and then falls.</li>\n<li><b>(B) False.</b> \\(g\\) peaks at \\(\\frac{\\pi}{2}-x_0\\approx0.666\\), not at \\(x_0\\approx0.905\\). The two points coincide only if \\(x_0=\\pi/4\\), which it is not.</li>\n<li><b>(C) True.</b> Mirror images have the same maximum value: \\(f(x_0)=g(\\frac{\\pi}{2}-x_0)\\approx1.459\\).</li>\n<li><b>(D) True.</b> \\(\\int_0^{\\pi/2}\\sin x\\,e^{\\cos x}dx=\\big[-e^{\\cos x}\\big]_0^{\\pi/2}=e-1\\) and \\(\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}dx=\\big[e^{\\sin x}\\big]_0^{\\pi/2}=e-1\\). (This also follows from the substitution \\(x\\to\\frac{\\pi}{2}-x\\).)</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p>The 8 outcomes (BBB, BBG, …, GGG) are equally likely. Events \\(X,Y\\) are independent when \\(P(X\\cap Y)=P(X)P(Y)\\).</p>\n<ul><li>\\(E=\\{BBB,GGG\\}\\): \\(P(E)=\\frac28=\\frac14\\).</li>\n<li>\\(F\\) (0 or 1 boy) \\(=\\{GGG,BGG,GBG,GGB\\}\\): \\(P(F)=\\frac12\\).</li>\n<li>\\(G\\) (both sexes) \\(=E^c\\): \\(P(G)=\\frac34\\).</li></ul>\n<p>Now each option:</p>\n<ul><li><b>(A) True.</b> \\(E\\cap F=\\{GGG\\}\\): \\(P=\\frac18=\\frac14\\cdot\\frac12\\).</li>\n<li><b>(B) False.</b> \\(E\\cap G=\\varnothing\\) (they are complements), so \\(P=0\\ne\\frac14\\cdot\\frac34\\). Mutually exclusive events with non-zero probabilities are never independent.</li>\n<li><b>(C) True.</b> \\(F\\cap G\\) = exactly one boy \\(=\\{BGG,GBG,GGB\\}\\): \\(P=\\frac38=\\frac12\\cdot\\frac34\\).</li>\n<li><b>(D) False.</b> Mutual independence needs every pair to be independent, and \\(E,G\\) are not. Also \\(P(E\\cap F\\cap G)=0\\ne\\frac14\\cdot\\frac12\\cdot\\frac34\\).</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Principles:</b> (1) In electrostatic equilibrium the field inside the conducting material is zero, and field lines meet a conductor's surface at right angles. (2) A cavity containing no charge, inside a conductor, is field-free: the conductor shields it completely (Faraday cage). (3) The conductor is neutral, so the induced negative charge on the near side is matched by an equal positive charge on the far side.</p>\n<p>So the correct picture has lines from \\(+q\\) ending on the near surface (on the induced \\(-\\) charge), new lines starting from the far surface (from the induced \\(+\\) charge) and going outward, and <i>no</i> lines in the metal or in the cavity. That is option (A).</p>\n<p>(B) draws a field inside the empty cavity, which violates shielding. (C) runs lines straight through the conductor, where \\(E=0\\). (D) has no lines leaving the far side, which would mean the conductor carries a net negative charge, but it is neutral.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p>The three springs stretch by \\(x_1\\) (left), \\(x_2-x_1\\) (middle) and \\(-x_2\\) (right), so</p>\n\\[U=\\tfrac12k\\left[x_1^2+(x_2-x_1)^2+x_2^2\\right].\\]\n<p>Let \\(x=x_0\\cos\\omega t\\).</p>\n<ul><li><b>Mode I</b> (\\(x_1=x_2=x\\)): the middle spring is never stretched, so \\(U_I=\\tfrac12k(x^2+0+x^2)=kx^2\\).</li>\n<li><b>Mode II</b> (\\(x_1=x,\\ x_2=-x\\)): the middle spring stretches by \\(2x\\), so \\(U_{II}=\\tfrac12k(x^2+4x^2+x^2)=3kx^2\\).</li></ul>\n<p>So \\(U_{II}=3U_I\\) whenever \\(x\\ne0\\). At \\(t=0,\\ \\pi/\\omega,\\ 2\\pi/\\omega\\), \\(|\\cos\\omega t|=1\\), giving \\(U_I=kx_0^2\\) and \\(U_{II}=3kx_0^2\\). The energy in I is smaller at every one of these instants. (A), (B) and (C) are therefore false, and (D) (\\(t=2\\pi/\\omega\\)) is true.</p>\n<p>(Physically the two normal modes have different frequencies, \\(\\sqrt{k/m}\\) and \\(\\sqrt{3k/m}\\). The comparison above only uses the instants where both displacements have magnitude \\(x_0\\), so the conclusion is the same.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p>Fringe width \\(\\beta=\\dfrac{\\lambda D}{d}\\), where \\(\\lambda\\) is the wavelength <i>in the medium</i> between slits and screen. In a medium of refractive index \\(\\mu\\), the wavelength becomes \\(\\lambda_{\\text{vac}}/\\mu\\).</p>\n<p>The same segment still holds 10 fringes, so \\(\\beta\\) is unchanged, and so is the wavelength in the medium:</p>\n\\[\\frac{\\lambda'_{\\text{vac}}}{1.2}=500.0\\ \\text{nm}\\ \\Longrightarrow\\ \\lambda'_{\\text{vac}}=600.0\\ \\text{nm}.\\]\n<p>The light used (its vacuum wavelength, the usual way a source is specified) is 600.0 nm.</p>\n<p>(A) 400 nm divides by 1.25 instead of multiplying by 1.2. (B) 417 nm is \\(500/1.2\\), the wavelength that 500 nm light would have <i>inside</i> the medium; that light would give 12 fringes, not 10. (C) keeps the same vacuum wavelength, which would change the fringe count.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p>The bodies are identical, so the final temperature is the mean: \\(T_f=\\dfrac{T_h+T_l}{2}\\).</p>\n<p>Entropy change of a body heated or cooled at constant specific heat: \\(\\Delta S=\\int\\frac{dQ}{T}=mC\\ln\\frac{T_f}{T_i}\\). Adding the two bodies:</p>\n\\[\\Delta S=mC\\ln\\frac{T_f}{T_h}+mC\\ln\\frac{T_f}{T_l}=mC\\ln\\frac{T_f^2}{T_hT_l}=mC\\ln\\frac{(T_h+T_l)^2}{4T_hT_l}.\\]\n<p>By AM ≥ GM, \\((T_h+T_l)^2\\ge4T_hT_l\\), so \\(\\Delta S\\gt0\\) for \\(T_h\\ne T_l\\), as the second law requires for this irreversible heat flow.</p>\n<p>(D) \\(0\\) would mean a reversible process; heat flow across a finite temperature difference is not reversible. (B) has a ratio below 1, which gives a negative entropy change. (C) is just \\(mC\\ln(T_h/T_l)\\) with no reference to \\(T_f\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Principle:</b> in a uniform field, the force on any current-carrying wire depends only on the straight line joining its ends: \\(\\vec F=I\\,\\vec L_{\\text{end-to-end}}\\times\\vec B\\).</p>\n<p>Only the upper half of the loop is in the field. That semicircle runs between the two ends of a diameter, so it feels the same force as a straight wire of length \\(2R\\) carrying \\(I\\), with \\(\\vec B\\) perpendicular to it:</p>\n\\[F=BI(2R)=2BIR,\\]\n<p>directed perpendicular to the diameter (in the plane of the loop). The lower half is outside the field and feels no force.</p>\n<p>(D) \\(2\\pi BIR\\) multiplies by the full circumference, as if every element pushed the same way. (C) \\(\\pi BIR\\) uses the arc length of the semicircle; but the elemental forces point in different directions, and their horizontal components cancel. (A) uses only \\(R\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p>Use Coulomb's law to link charge with energy and length: the energy of two charges \\(q\\) at separation \\(L\\) is</p>\n\\[E=\\frac{q^2}{4\\pi\\epsilon_0L}\\ \\Longrightarrow\\ [q^2]=[\\epsilon_0][E][L]\\ \\Longrightarrow\\ q=\\left[L^{1/2}E^{1/2}\\epsilon_0^{1/2}\\right].\\]\n<p>So \\(\\alpha=\\tfrac12,\\ \\beta=\\tfrac12,\\ \\gamma=0,\\ \\delta=\\tfrac12\\). Temperature does not enter (\\(\\gamma=0\\)).</p>\n<p>Check in SI: \\(\\epsilon_0\\) has units \\(\\mathrm{C^2\\,J^{-1}\\,m^{-1}}\\), so \\(\\epsilon_0\\cdot E\\cdot L\\) has units \\(\\mathrm{C^2}\\). ✓</p>\n<p>(D) has \\(\\beta=-\\tfrac12\\): that gives \\(\\mathrm{C}\\cdot\\mathrm{J^{-1}}\\), wrong. (B) brings in temperature, which no electrostatic relation needs. (A) does not even give \\(\\mathrm{C^2}\\) when squared.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Principle:</b> with no friction or drag, horizontal momentum of girl + boat is conserved in each jump. Take the direction away from the shore as positive. Girl \\(m=50\\) kg, boat \\(M=50\\) kg.</p>\n<p><b>Landing on the boat</b> (she moves with the boat afterwards):</p>\n\\[50(2)=(50+50)v\\ \\Longrightarrow\\ v=1\\ \\text{m/s}.\\]\n<p><b>Jumping back</b> at 2 m/s toward the shore (velocity \\(-2\\) m/s):</p>\n\\[(100)(1)=50(-2)+50V\\ \\Longrightarrow\\ 50V=200\\ \\Longrightarrow\\ V=4\\ \\text{m/s}\\]\n<p>(away from the shore).</p>\n<p>The boat ends up with 4 m/s. Her jump back reverses her momentum from \\(+100\\) to \\(-100\\ \\mathrm{kg\\,m/s}\\), and the boat takes up the difference. (A) 1 m/s is the speed after the first jump only. (B) and (C) come from leaving out one of the two momentum transfers.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Principle:</b> surface tension \\(T\\) pulls along the liquid surface with force \\(T\\) per unit length of the contact line. Only its vertical component holds the insect up.</p>\n<p>For each leg, the liquid surface leaves the spherical foot along a circle of radius about equal to the foot radius \\(r\\) (in the figure the depression wraps the sphere up to near its widest part). The pull makes angle \\(\\theta\\) with the vertical, so the upward force per leg is</p>\n\\[F_1=T\\,(2\\pi r)\\cos\\theta .\\]\n<p>For six legs, \\(6\\cdot2\\pi rT\\cos\\theta=mg\\):</p>\n\\[m=\\frac{6\\cdot2\\pi(3.2\\times10^{-5})(0.1)(0.5)}{9.8}=\\frac{6.03\\times10^{-5}\\ \\text{N}}{9.8\\ \\mathrm{m\\,s^{-2}}}\\approx6\\times10^{-6}\\ \\text{kg}.\\]\n<p>This is closest to \\(5\\times10^{-6}\\) kg. The options differ by factors of 5 to 10, so the estimate is robust: a contact circle somewhat smaller than \\(r\\) still lands nearest (B). (A) is ten times too large; (C) and (D) are too small by factors of 6 and 60.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Principles:</b> de Broglie \\(\\lambda=h/p\\), so the kinetic energy \\(K=\\dfrac{p^2}{2m}\\propto\\dfrac{1}{\\lambda^2}\\). Total energy \\(K+V\\) is conserved as the particle enters the region.</p>\n<p>New kinetic energy:</p>\n\\[K'=K\\left(\\frac{\\lambda}{\\lambda'}\\right)^2=9\\left(\\frac{1}{1.5}\\right)^2=9\\cdot\\frac{4}{9}=4\\ \\text{eV}.\\]\n<p>Energy conservation (with \\(V=0\\) outside):</p>\n\\[9=4+V_0\\ \\Longrightarrow\\ V_0=5\\ \\text{eV}.\\]\n<p>A longer wavelength means a smaller momentum, so the particle has climbed a potential step of 5 eV. (B) 6 eV uses \\(K\\propto1/\\lambda\\) (\\(K'=6\\), wrong scaling). (C) 13.5 eV and (D) 15 eV would exceed the particle's total energy of 9 eV, so it could not enter the region at all.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p>Let the ray hit the circle at \\(P\\). The normal there is the radius \\(OP\\). The ray is parallel to \\(FE\\) at distance \\(d\\), so the angle of incidence satisfies</p>\n\\[\\sin i=\\frac{d}{R},\\qquad \\angle POF=i .\\]\n<p>Inside, the ray travels along the chord \\(PE\\). Triangle \\(OPE\\) is isosceles (\\(OP=OE=R\\)), and the angle of refraction \\(r\\) is \\(\\angle OPE\\), so \\(\\angle OEP=r\\) and \\(\\angle POE=180^\\circ-2r\\). But \\(\\angle POE=180^\\circ-\\angle POF=180^\\circ-i\\). Hence</p>\n\\[i=2r .\\]\n<p>Snell's law, \\(\\sin i=\\sqrt3\\sin r\\), becomes</p>\n\\[\\sin2r=2\\sin r\\cos r=\\sqrt3\\sin r\\ \\Longrightarrow\\ \\cos r=\\frac{\\sqrt3}{2}\\ \\Longrightarrow\\ r=30^\\circ,\\ i=60^\\circ .\\]\n<p>Therefore \\(d=R\\sin60^\\circ=\\dfrac{\\sqrt3R}{2}\\).</p>\n<p>(A) \\(R/2\\) would give \\(i=30^\\circ\\), \\(r\\approx16.8^\\circ\\), and \\(i\\ne2r\\). (D) \\(d=R\\) is grazing incidence, at which the ray barely enters.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p>Constant speed along a straight line means constant velocity, so the net force is zero. Torque about any point is then zero, and the angular momentum about \\(O\\), \\(L=mvb\\) with \\(b=OP\\), is constant.</p>\n<p>Let \\(x\\) be the distance travelled from \\(P\\), so \\(r^2=b^2+x^2\\). The angle \\(\\phi\\) of \\(OA\\) from \\(OP\\) obeys \\(\\tan\\phi=x/b\\), so</p>\n\\[\\omega=\\dot\\phi=\\frac{vb}{b^2+x^2},\\qquad \\alpha=\\dot\\omega=-\\frac{2v^2bx}{(b^2+x^2)^2}.\\]\n<p>(The result \\(\\omega=L/(mr^2)\\) shows that constant \\(L\\) does not mean constant \\(\\omega\\).)</p>\n<ul><li><b>(A) False.</b> The torque is zero, but \\(\\alpha\\ne0\\) for \\(x\\gt0\\).</li>\n<li><b>(B) True.</b> \\(\\alpha\\ne0\\) while the torque is zero. Torque equals \\(dL/dt\\), not \\(I\\alpha\\), because the moment of inertia \\(mr^2\\) about \\(O\\) keeps changing.</li>\n<li><b>(C) True.</b> \\(|\\alpha|\\) is 0 at \\(P\\) (\\(x=0\\)), grows to a maximum at \\(x=b/\\sqrt3\\), then falls back toward 0 as \\(x\\to\\infty\\). It is not monotonic.</li>\n<li><b>(D) True.</b> \\(\\omega=vb/(b^2+x^2)\\) decreases steadily as \\(x\\) increases from \\(P\\) to \\(N\\).</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p>The current is \\(I(t)=I_0\\sin(\\pi t/T)\\) for \\(0\\le t\\le T\\).</p>\n<ul><li><b>(A) True.</b> Charge = area under the curve:\n\\[Q=\\int_0^T I_0\\sin\\frac{\\pi t}{T}\\,dt=\\frac{2I_0T}{\\pi}=\\frac{2(157\\times10^3)(0.2\\times10^{-3})}{\\pi}=\\frac{62.8}{\\pi}\\approx20\\ \\text{C}.\\]</li>\n<li><b>(C) True.</b> Average current \\(=Q/T=20/(0.2\\times10^{-3})=1.0\\times10^5\\) A \\(=100\\) kA, which is \\(2I_0/\\pi\\).</li>\n<li><b>(D) False.</b> Discharge starts when the field reaches breakdown, so the cloud-earth voltage is \\(V=E_bh=(3\\times10^5)(10^3)=3\\times10^8\\) V. Then \\(C=Q/V=20/(3\\times10^8)=6.67\\times10^{-8}\\) F, not \\(6.67\\times10^{-5}\\) F.</li>\n<li><b>(B) False.</b> Stored energy \\(U=\\tfrac12QV=\\tfrac12(20)(3\\times10^8)=3\\times10^9\\) J (3 GJ), far more than 10 kJ.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p>Rate equations: \\(\\dot N_A=-K_1N_A\\), \\(\\dot N_B=K_1N_A-K_2N_B\\), \\(\\dot N_C=K_2N_B\\). With \\(K_2=2K_1\\), \\(N_B(0)=0\\):</p>\n\\[N_A=N_0e^{-K_1t},\\qquad N_B=\\frac{N_0K_1}{K_2-K_1}\\left(e^{-K_1t}-e^{-K_2t}\\right)=N_0\\left(u-u^2\\right),\\quad u=e^{-K_1t}.\\]\n<ul><li><b>(A) True.</b> Adding the three rate equations gives \\(\\frac{d}{dt}(N_A+N_B+N_C)=0\\). Each decay turns one nucleus into another, so the total stays \\(N_0\\).</li>\n<li><b>(B) True.</b> \\(N_B\\) starts at 0, is positive, and returns to 0 as \\(t\\to\\infty\\), so it has a maximum. Here \\(u-u^2\\) peaks at \\(u=\\tfrac12\\), i.e. at \\(t=\\ln2/K_1\\), with \\(N_B^{\\max}=N_0/4\\).</li>\n<li><b>(C) True.</b> As \\(t\\to\\infty\\), \\(N_A,N_B\\to0\\), so \\(N_C\\to N_0\\) (C is stable).</li>\n<li><b>(D) False.</b> \\(N_B/N_A=1-u\\). Before the half-life of A, \\(u\\gt\\tfrac12\\), so \\(N_B/N_A\\lt\\tfrac12\\): \\(N_B\\) is <i>smaller</i> than \\(N_A\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p>Apply the first law \\(Q=\\Delta U+W\\) (W = work done by the gas) to each step, using that \\(U\\) of an ideal gas depends only on \\(T\\).</p>\n<table><tr><th>Process</th><th>\\(\\Delta U\\) (J)</th><th>\\(W\\) (J)</th><th>\\(Q\\) (J)</th></tr>\n<tr><td>1→2 isothermal</td><td>0</td><td>30</td><td>30</td></tr>\n<tr><td>2→3 isochoric</td><td>−20</td><td>0</td><td>−20</td></tr>\n<tr><td>3→1 adiabatic</td><td>+20</td><td>−20</td><td>0</td></tr>\n<tr><td>Cycle</td><td>0</td><td>10</td><td>10</td></tr></table>\n<p>How the table is filled: adiabatic means \\(Q=0\\), so \\(\\Delta U_{31}=-W_{31}=+20\\) J. The cycle total gives \\(W_{12}=10-0-(-20)=30\\) J. Isothermal means \\(\\Delta U_{12}=0\\), so \\(Q_{12}=30\\) J. Check: \\(0-20+20=0\\). ✓</p>\n<ul><li><b>(A) True.</b> \\(U\\) is a state function; around a closed cycle \\(\\Delta U=0\\).</li>\n<li><b>(B) True.</b> No volume change, so \\(W=\\int P\\,dV=0\\).</li>\n<li><b>(C) False.</b> \\(\\Delta U_{31}=+20\\) J, not 30 J.</li>\n<li><b>(D) True.</b> \\(Q_{12}=W_{12}=30\\) J.</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

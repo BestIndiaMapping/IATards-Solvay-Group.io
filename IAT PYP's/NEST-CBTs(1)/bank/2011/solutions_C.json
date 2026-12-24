@@ -1,0 +1,111 @@
+{
+ "paper": "2011",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> Activation energy \\(E_a\\) is the height of the energy barrier between reactants and the transition state. It is a property of the reaction pathway, not of the temperature. Temperature changes how many molecules can get over the barrier, not the barrier itself.</p>\n<ul>\n<li>(A) True. A catalyst opens a different pathway with a lower \\(E_a\\).</li>\n<li>(B) <b>Incorrect.</b> In the Arrhenius equation \\(k = A\\mathrm{e}^{-E_a/RT}\\), \\(E_a\\) is treated as a constant, essentially independent of \\(T\\). Heating speeds the reaction because more molecules reach \\(E_a\\), not because \\(E_a\\) gets smaller.</li>\n<li>(C) True. At the higher temperature \\(T_2\\) the distribution flattens and stretches to higher energy, so the area under the curve beyond \\(E_a\\) grows. That fraction is roughly \\(\\mathrm{e}^{-E_a/RT}\\), which rises with \\(T\\).</li>\n<li>(D) True. As \\(T\\) rises, \\(-E_a/RT\\) becomes less negative, so \\(k\\) increases.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Method (VSEPR):</b> count the electron pairs around Xe (8 valence electrons). Each F uses one Xe electron, and the O in \\(\\ce{XeOF4}\\) uses two. The remaining electrons form lone pairs. The total number of electron domains sets the geometry.</p>\n<table>\n<tr><th>Molecule</th><th>Bond pairs</th><th>Lone pairs</th><th>Domains</th><th>Shape</th></tr>\n<tr><td>\\(\\ce{XeF2}\\)</td><td>2</td><td>\\((8-2)/2=3\\)</td><td>5</td><td>linear (lone pairs equatorial)</td></tr>\n<tr><td>\\(\\ce{XeF4}\\)</td><td>4</td><td>\\((8-4)/2=2\\)</td><td>6</td><td>square planar (lone pairs trans)</td></tr>\n<tr><td>\\(\\ce{XeOF4}\\)</td><td>5 (Xe=O counted as one domain)</td><td>\\((8-6)/2=1\\)</td><td>6</td><td>square pyramidal</td></tr>\n<tr><td>\\(\\ce{XeF6}\\)</td><td>6</td><td>\\((8-6)/2=1\\)</td><td>7</td><td>distorted octahedral</td></tr>\n</table>\n<p>Statements (A), (B) and (C) match the table. (D) is <b>incorrect</b>: \\(\\ce{XeF6}\\) has one lone pair on Xe, which gives 7 electron domains and makes the molecule a distorted (capped) octahedron rather than a regular octahedron.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Idea:</b> When a liquid vaporizes, its molecules move from close contact, where intermolecular attraction is large, to the far-apart gas state, where it is almost zero. So \\(\\Delta U_{\\mathrm{m}}\\) of vaporization is the attraction energy that has to be overcome:</p>\n\\[\\Delta U_{\\mathrm{m}} = U_{\\mathrm{inter,m}}(\\text{gas}) - U_{\\mathrm{inter,m}}(\\text{liquid}).\\]\n<p><b>Liquid:</b> at \\(V_{\\mathrm{m}} = 110\\ \\mathrm{cm^3/mol}\\), the graph gives \\(U_{\\mathrm{inter,m}} \\approx -27\\ \\mathrm{kJ/mol}\\). (It lies between about \\(-30\\) at 100 and \\(-26\\) at 120.)</p>\n<p><b>Gas:</b> at 1 atm and 308 K, \\(V_{\\mathrm{m}} = RT/P \\approx 25.3\\ \\mathrm{L/mol} = 25\\,300\\ \\mathrm{cm^3/mol}\\). This is far to the right of the plot, where \\(-a/V_{\\mathrm{m}} \\to 0\\), so \\(U_{\\mathrm{inter,m}}(\\text{gas}) \\approx 0\\).</p>\n\\[\\Delta U_{\\mathrm{m}} \\approx 0 - (-27) = +27\\ \\mathrm{kJ/mol}.\\]\n<p><b>Enthalpy:</b> \\(\\Delta H_{\\mathrm{m}} = \\Delta U_{\\mathrm{m}} + P\\Delta V_{\\mathrm{m}} \\approx \\Delta U_{\\mathrm{m}} + RT\\). Vaporization absorbs energy, so both \\(\\Delta U\\) and \\(\\Delta H\\) must be positive. That rules out (B), (C) and (D), which each contain a negative value. Strictly, \\(RT = 8.314 \\times 308.15 \\approx 2.6\\ \\mathrm{kJ/mol}\\), so \\(\\Delta H_{\\mathrm{m}} \\approx 29.6\\ \\mathrm{kJ/mol}\\). The question treats the \\(P\\Delta V\\) term as small and takes \\(\\Delta H_{\\mathrm{m}} \\approx \\Delta U_{\\mathrm{m}} \\approx 27\\ \\mathrm{kJ/mol}\\). Option (A) is the only one with the right signs and the right size.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Rule:</b> a nuclear reaction must balance the mass number (top) and the atomic number (bottom) on both sides. \\(\\ce{^{1}_{0}n}\\) adds 1 to the mass and 0 to the charge.</p>\n<ul>\n<li>(A) \\(\\ce{^{23}_{11}Na + ^{1}_{1}H} \\rightarrow \\ce{^{23}_{12}Mg + ^{1}_{0}n}\\). Mass: \\(23+1 = 23+1\\). Charge: \\(11+1 = 12+0\\). Balanced.</li>\n<li>(B) Mass: \\(23+4=27\\), but the right side is \\(27+1=28\\). Not balanced.</li>\n<li>(C) Mass: \\(23+1=24\\), but the right side is \\(24+1=25\\). Not balanced.</li>\n<li>(D) Mass: \\(23+2=25\\), but the right side is \\(23+1=24\\). Not balanced.</li>\n</ul>\n<p>This is a (p, n) reaction: a proton goes in and a neutron comes out, which raises \\(Z\\) by one and leaves \\(A\\) unchanged.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Geometry:</b> in a body-centred cubic (bcc) cell, the atoms touch along the body diagonal. Here the centre atom touches the corner atoms. Note that bcc is not actually close-packed, despite the wording. The face diagonal is \\(\\sqrt2\\,a\\), and the body diagonal is \\(\\sqrt{a^2 + 2a^2} = \\sqrt3\\,a\\).</p>\n<p>The body diagonal spans one corner atom's radius, the full diameter of the centre atom, and the opposite corner atom's radius:</p>\n\\[\\sqrt3\\,a = r + 2r + r = 4r \\quad\\Rightarrow\\quad r = \\frac{\\sqrt3}{4}a \\approx 0.433\\,a.\\]\n<p>\\(r = a/2\\) is the simple cubic case, where atoms touch along an edge. \\(r = \\sqrt2 a/4\\) would be fcc, where they touch along a face diagonal. Options (A) and (B) give radii larger than the cell itself.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Idea:</b> In \\(\\ce{BX3}\\), boron has an empty 2p orbital, which makes it a Lewis acid. Each halogen can donate a lone pair into that orbital through \\(p\\pi\\)–\\(p\\pi\\) back-bonding. This partly fills the orbital and weakens the acidity.</p>\n<p>How well the orbitals overlap depends on their size match. F uses 2p orbitals, the same size as boron's 2p, so overlap and back-donation are strongest in \\(\\ce{BF3}\\). The 3p (Cl) and 4p (Br) orbitals are larger and diffuse, so they overlap poorly with B 2p. Back-bonding therefore falls in the order \\(\\ce{BF3} \\gt \\ce{BCl3} \\gt \\ce{BBr3}\\). Also, when an amine binds, the planar \\(\\ce{BX3}\\) must pyramidalise and lose this \\(\\pi\\) bonding. That costs the most for \\(\\ce{BF3}\\).</p>\n\\[\\ce{BF3} \\lt \\ce{BCl3} \\lt \\ce{BBr3}.\\]\n<p>This is the reverse of what electronegativity alone would predict (F is the most electron-withdrawing), so (D) is the tempting trap.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> Hydration energy grows with charge density, i.e. charge divided by size. All four ions are 2+, so the smallest ion is favoured. For transition metal ions, ligand-field stabilisation energy (LFSE) in the octahedral \\(\\ce{[M(H2O)6]^2+}\\) adds extra stabilisation. This gives the familiar \"double-humped\" curve across the 3d series.</p>\n<table>\n<tr><th>Ion</th><th>Config. (high spin)</th><th>LFSE</th><th>Radius (6-coord.)</th></tr>\n<tr><td>\\(\\ce{Ti^2+}\\)</td><td>\\(d^2\\), \\(t_{2g}^2\\)</td><td>\\(-0.8\\Delta_o\\)</td><td>~86 pm</td></tr>\n<tr><td>\\(\\ce{V^2+}\\)</td><td>\\(d^3\\), \\(t_{2g}^3\\)</td><td>\\(-1.2\\Delta_o\\)</td><td>~79 pm</td></tr>\n<tr><td>\\(\\ce{Mn^2+}\\)</td><td>\\(d^5\\), \\(t_{2g}^3e_g^2\\)</td><td>0</td><td>~83 pm</td></tr>\n<tr><td>\\(\\ce{Ni^2+}\\)</td><td>\\(d^8\\), \\(t_{2g}^6e_g^2\\)</td><td>\\(-1.2\\Delta_o\\)</td><td>~69 pm</td></tr>\n</table>\n<p>\\(\\ce{Ni^2+}\\) has the smallest radius, because the effective nuclear charge rises across the period. It also has the largest LFSE, tied with \\(\\ce{V^2+}\\). So its hydration energy is the largest, about \\(-2100\\ \\mathrm{kJ/mol}\\). \\(\\ce{Mn^2+}\\), with a half-filled \\(d^5\\) shell and zero LFSE, sits at the dip of the curve.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>Reaction type:</b> \\(\\ce{NH3}\\) is a nucleophile, so the question asks which halide undergoes nucleophilic substitution fastest. Two things decide this: the type of carbon bearing the halogen, and how good the leaving group is.</p>\n<ul>\n<li>(A) Benzyl bromide, \\(\\ce{C6H5CH2Br}\\). The C–Br carbon is \\(sp^3\\) and primary, so it is open to \\(\\mathrm{S_N2}\\) attack. The adjacent ring stabilises the \\(\\mathrm{S_N2}\\) transition state, and in \\(\\mathrm{S_N1}\\) it gives a resonance-stabilised benzyl cation. \\(\\ce{Br-}\\) is a good leaving group. Reacts fast and gives benzylamine.</li>\n<li>(B) Iodobenzene. The halogen is on an \\(sp^2\\) ring carbon. The C–I bond gains partial double-bond character from resonance, backside attack is blocked by the ring, and the phenyl cation is very unstable. No substitution under ordinary conditions.</li>\n<li>(C) 1-Fluorobutane. The carbon is primary \\(sp^3\\), but C–F is very strong (about 485 kJ/mol) and \\(\\ce{F-}\\) is a poor leaving group. Very slow.</li>\n<li>(D) 1-Bromocyclohexene. This is a vinylic halide: Br sits on an \\(sp^2\\) C=C carbon, with the same problems as (B). Essentially unreactive.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Mechanism (halohydrin formation):</b> \\(\\ce{Br2}\\) adds to the C=C of 2-methylpropene, \\(\\ce{(CH3)2C=CH2}\\), to form a cyclic bromonium ion. Water is present in large excess, so it is the nucleophile that opens the ring, not \\(\\ce{Br-}\\).</p>\n<p>The bromonium ion is unsymmetrical. The C–Br<sup>+</sup> bond to the tertiary carbon is longer and weaker, so that carbon carries more of the positive charge. Water attacks there, in a Markovnikov-type sense. Loss of \\(\\mathrm{H^+}\\) then gives:</p>\n\\[\\ce{(CH3)2C=CH2 + Br2 + H2O} \\rightarrow \\ce{(CH3)2C(OH)-CH2Br + HBr}\\]\n<p>The product is 1-bromo-2-methylpropan-2-ol: OH on the quaternary carbon, Br on the \\(\\ce{CH2}\\). That is option (C).</p>\n<p>(A), the dibromide, is the main product only without water, e.g. in \\(\\ce{CCl4}\\). (B) has the regiochemistry reversed. (D), the diol, would need a different reagent, such as \\(\\ce{OsO4}\\) or cold \\(\\ce{KMnO4}\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Naming an ester:</b> an ester R–COO–R′ is named \"alkyl alkanoate\". The alkyl group R′ comes from the alcohol, and the alkanoate part from the acid, counting the C=O carbon as C-1.</p>\n<p>In \\(\\ce{CH3CH=CH-COOCH3}\\):</p>\n<ul>\n<li>Alcohol part: \\(\\ce{-OCH3}\\) gives <i>methyl</i>.</li>\n<li>Acid part: \\(\\ce{CH3-CH=CH-COO-}\\) has 4 carbons with C-1 as the carbonyl. The double bond is between C-2 and C-3, so this is <i>but-2-enoate</i>.</li>\n</ul>\n<p>Name: methyl but-2-enoate (written in the option as methyl 2-butenoate; it is methyl crotonate).</p>\n<p>(A) is a ketone, \\(\\ce{CH3COCH=CHCH3}\\). (B) reverses the ester: it would be \\(\\ce{CH3COO-C4H7}\\). (C), methyl butanoate, is the saturated ester and ignores the C=C.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p>Judge each reaction separately.</p>\n<ul>\n<li><b>(A) False.</b> Tollens' reagent \\(\\ce{[Ag(NH3)2]+}\\) is a mild oxidant that oxidises aldehydes, not ketones. Only the CHO group of 4-oxocyclohexane-1-carbaldehyde reacts, giving the carboxylate. After acidification this is 4-oxocyclohexane-1-carboxylic acid, with silver deposited. Cyclohexane-1,4-dione would need the CHO carbon to be lost and replaced by C=O, which does not happen.</li>\n<li><b>(B) True.</b> Converting \\(\\ce{C6H10=CH2}\\) to \\(\\ce{C6H11-CHO}\\) puts oxygen on the <i>less</i> substituted terminal carbon. Hydroboration–oxidation does exactly this: (i) \\(\\ce{BH3}\\) adds with B on the \\(\\ce{CH2}\\) (anti-Markovnikov); (ii) \\(\\ce{H2O2/OH-}\\) replaces B with OH, giving cyclohexylmethanol, a primary alcohol; (iii) PCC oxidises the primary alcohol to the aldehyde and stops there, without going on to the acid.</li>\n<li><b>(C) True.</b> 3-Chloro-3-methylpentane is a tertiary halide. Backside \\(\\mathrm{S_N2}\\) attack is sterically blocked. Aqueous ethanol is a polar protic solvent that stabilises the tertiary carbocation and the leaving \\(\\ce{Cl-}\\). So the substitution goes through ionisation (\\(\\mathrm{S_N1}\\)), and then \\(\\ce{CN-}\\) captures the cation.</li>\n<li><b>(D) True.</b> Hot alcoholic KOH causes E2 elimination from 3-chloro-3,4-dimethylhexane. By Zaitsev's rule the most substituted, most stable alkene is major. X (3,4-dimethylhex-3-ene) is tetrasubstituted. Z (3,4-dimethylhex-2-ene) is trisubstituted. Y, with a terminal \\(\\ce{=CH2}\\), is only disubstituted. KOH is a small base, so it does not favour the Hofmann product. X is major.</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>Starting point:</b> \\(\\ln K_P^\\circ = -\\dfrac{\\Delta G^\\circ}{RT} = -\\dfrac{\\Delta H^\\circ}{RT} + \\dfrac{\\Delta S^\\circ}{R}\\), since \\(\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ\\).</p>\n<ul>\n<li><b>(A) True.</b> Differentiating, with \\(\\Delta H^\\circ,\\ \\Delta S^\\circ\\) roughly constant (or exactly, using Gibbs–Helmholtz), gives the van 't Hoff equation \\[\\frac{d\\ln K_P^\\circ}{dT} = \\frac{\\Delta H^\\circ}{RT^2}.\\] \\(RT^2 \\gt 0\\), so the sign of \\(\\Delta H^\\circ\\) alone decides the trend. Endothermic (\\(\\Delta H^\\circ\\gt0\\)): \\(K\\) rises with \\(T\\). Exothermic: \\(K\\) falls.</li>\n<li><b>(B) False.</b> The \\(\\Delta S^\\circ/R\\) term does not depend on \\(T\\), so it shifts the size of \\(K\\) but not how \\(K\\) changes with temperature. That trend is set by \\(\\Delta H^\\circ\\), as (A) shows.</li>\n<li><b>(C) True.</b> At low \\(T\\), the term \\(-\\Delta H^\\circ/RT\\) dominates \\(\\ln K\\), because it grows as \\(1/T\\). So the equilibrium is energy-controlled. Also \\(\\Delta H^\\circ = \\Delta U^\\circ + \\Delta n_g RT\\), and the \\(\\Delta n_g RT\\) term becomes negligible as \\(T\\) falls, so \\(\\Delta H^\\circ \\to \\Delta U^\\circ\\). The equilibrium favours the side with lower internal energy.</li>\n<li><b>(D) True.</b> At high \\(T\\), \\(-\\Delta H^\\circ/RT \\to 0\\) and \\(\\ln K \\to \\Delta S^\\circ/R\\). The \\(T\\Delta S^\\circ\\) term dominates \\(\\Delta G^\\circ\\), so the entropy change decides the equilibrium position.</li>\n</ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<ul>\n<li><b>(A) False.</b> Compound I is a primary alcohol, \\(\\ce{HOCH2-CH(CH3)-R}\\). Its stereocentre is C-2, not the \\(\\ce{CH2OH}\\) carbon. Lucas reagent (\\(\\ce{HCl/ZnCl2}\\)) reacts with primary alcohols only slowly, and replacing OH by Cl on C-1 does not touch any bond at the stereocentre. The configuration is kept and the chloride is still optically active. A racemate would need a planar carbocation <i>at the stereocentre</i>. Even if a primary cation formed and rearranged by a hydride shift, it would give a tertiary chloride with no stereocentre, not a racemate.</li>\n<li><b>(B) True.</b> In II (picryl chloride), three \\(\\ce{-NO2}\\) groups ortho and para to Cl strongly withdraw electrons and stabilise the Meisenheimer intermediate. This makes the C–Cl carbon so electrophilic that warm water alone substitutes Cl by OH through nucleophilic aromatic substitution (addition–elimination), giving 2,4,6-trinitrophenol (picric acid). Chlorobenzene itself needs about 623 K and NaOH.</li>\n<li><b>(C) True.</b> III, pent-1-yne, is a terminal alkyne. Its \\(sp\\) C–H is weakly acidic (p<i>K</i><sub>a</sub> about 25): \\[\\ce{2CH3CH2CH2C#CH + 2Na} \\rightarrow \\ce{2CH3CH2CH2C#C^-Na+ + H2}.\\]</li>\n<li><b>(D) False.</b> The Cannizzaro reaction (disproportionation to carboxylate + alcohol) needs an aldehyde with <i>no</i> \\(\\alpha\\)-hydrogen. IV, \\(\\ce{C6H5CH2CHO}\\), has two acidic \\(\\alpha\\)-H atoms, so base forms the enolate and aldol condensation takes place instead.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<ul>\n<li><b>(A) True.</b> In the Bessemer converter, air oxidises part of the \\(\\ce{Cu2S}\\) in the matte: \\(\\ce{2Cu2S + 3O2} \\rightarrow \\ce{2Cu2O + 2SO2}\\). The oxide then reacts with the remaining sulphide, with no outside reducing agent: \\[\\ce{2Cu2O + Cu2S} \\rightarrow \\ce{6Cu + SO2}.\\] This is autoreduction, or self-reduction. The product is blister copper.</li>\n<li><b>(B) True.</b> Al is highly electropositive (\\(E^\\circ = -1.66\\ \\mathrm{V}\\)) and \\(\\ce{Al2O3}\\) is extremely stable (\\(\\Delta_fG^\\circ\\) about \\(-1580\\ \\mathrm{kJ/mol}\\)). On the Ellingham diagram its line lies below carbon's at practical temperatures, so carbon cannot reduce it. Electrolysis of alumina dissolved in cryolite is used instead (Hall–Héroult).</li>\n<li><b>(C) False.</b> The Bayer process depends on amphoteric \\(\\ce{Al2O3}\\) dissolving in hot concentrated NaOH as sodium aluminate, \\(\\ce{Al2O3 + 2NaOH + 3H2O} \\rightarrow \\ce{2Na[Al(OH)4]}\\), which leaves \\(\\ce{Fe2O3}\\) and other impurities undissolved. Aqueous \\(\\ce{Na2CO3}\\) is too weakly basic to do this. (\\(\\ce{Na2CO3}\\) is used in the different, fusion-based Hall's process.)</li>\n<li><b>(D) True.</b> Cu is a fairly noble metal, and \\(\\ce{Cu2O}\\)/\\(\\ce{CuO}\\) lie high on the Ellingham diagram. Heating with coke reduces them easily: \\(\\ce{Cu2O + C} \\rightarrow \\ce{2Cu + CO}\\). Oxide ores such as cuprite are treated this way.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

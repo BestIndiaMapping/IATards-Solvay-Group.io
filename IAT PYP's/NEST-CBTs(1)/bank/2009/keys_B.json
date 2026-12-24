@@ -1,0 +1,576 @@
+{
+ "paper": "2009",
+ "solver": "B",
+ "answers": {
+  "1.1": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Reversible: entropy of universe constant, so dS_sys = -dS_env; neither is zero in general and dG need not be >0."
+  },
+  "1.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Spontaneous irreversible condensation: dS_sys<0, dS_env>0 and dS_univ>0, so |dS_env|>|dS_sys|."
+  },
+  "1.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Per passage, G increasing at constant T,P is non-spontaneous and must be driven by an external agency (coupled process); no law violated."
+  },
+  "1.4": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "C meets l1 at a point P; P lies in A, B and C so it lies on l2 and l3: the three lines are concurrent. Normals make 60 deg, not 30."
+  },
+  "1.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "RS men=3/8*2/3=1/4; RS women=2/5-1/4=3/20; LS women=1/3-3/20=11/60."
+  },
+  "1.6": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Triangle sqrt3 a^2/4 minus three 60-deg sectors of radius a/2 (pi a^2/8) = a^2(2sqrt3-pi)/8."
+  },
+  "1.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Clockwise colour order in (i) is white-black-hatched; (ii) and (v) have the same cyclic order, (iii) and (iv) are mirror order."
+  },
+  "1.8": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Group 1 grids go 4x4,3x3,2x2; Group 2 diamonds go 3x3,2x2, so next is an undivided diamond, Fig (iii)."
+  },
+  "1.9": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Alternate terms: 20,17,14,11,8 (-3) and 18,16,14,12,10 (-2)."
+  },
+  "1.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Differences are primes 2,3,5,7,11,13: 41+11=52, 52+13=65."
+  },
+  "1.11": {
+   "key": [
+    "A"
+   ],
+   "confidence": "medium",
+   "why": "Each group has one figure of each arm style (up, bar, down) and body-feet pairs triangle/plain, box/curled, half-circle/crossed; Group 3 lacks arms-up box with curled feet = Fig (i)."
+  },
+  "1.12": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Hoyle and Narlikar are known for the steady state cosmology (and Hoyle-Narlikar gravity)."
+  },
+  "1.13": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Proton = three quarks (uud); electron is an elementary lepton."
+  },
+  "1.14": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Rutherford 1919: alpha + 14N -> 17O + p."
+  },
+  "1.15": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Alfred Russel Wallace independently proposed natural selection."
+  },
+  "1.16": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Life appeared ~3.5-3.8 billion years ago; closest option 3 billion."
+  },
+  "1.17": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Haber process: N2 + 3H2 -> 2NH3 over iron catalyst."
+  },
+  "1.18": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Sanger determined the amino-acid sequence/structure of insulin (Nobel 1958)."
+  },
+  "1.19": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Euler characteristic V-E+F=2 is a foundational result of topology."
+  },
+  "1.20": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Maxwell gave the mathematical kinetic theory (Maxwell distribution); Boltzmann not listed."
+  },
+  "1.21": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Stem-cell biology: stem cells used to regenerate/replace defective tissue."
+  },
+  "1.22": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Radon is a radioactive noble (inert) gas."
+  },
+  "2.1": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "y=x^3 and y=x^(5/3) are odd, continuous, onto R and defined for all x, so every line meets them; parabola misses y=-1, y^2=x^3 misses x=-1."
+  },
+  "2.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "3,8 not in B; 5,9 in B; the other 5 elements of X are free: 2^5."
+  },
+  "2.3": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Sum probabilities (x36): 7:6, 6:5, 8:5, 5:4, 9:4 total 24/36=2/3 with 5 values; 4 values give at most 20/36."
+  },
+  "2.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "dV/dt=4piR^2 r', dS/dt=8piR r'; equal when R=2."
+  },
+  "2.5": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Centre (h,0) on axis; normal at (at^2,2at) gives h=2a+at^2; midpoint (at^2,0); distance 2a = semi-latus rectum."
+  },
+  "2.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Similar triangles ratio 1:2, so AOD=BOC=sqrt(10*40)=20; T=10+40+20+20=90."
+  },
+  "2.7": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "max f=1+b^2/4, min g=c-1, so c>=2+b^2/4; least c=2 (b=0)."
+  },
+  "2.8": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "det=(a-1)^2(a+2)=0 gives a=1 or -2."
+  },
+  "2.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "(x^2 pi/2)/(x^2 pi^2/4)=2/pi."
+  },
+  "2.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "f(0)=1 both sides; f'(0-)=3=f'(0+); f''(0-)=9, f''(0+)=6."
+  },
+  "2.11": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "A false: f'=1+cos x>=0 with isolated zeros, so f is strictly increasing everywhere incl. odd multiples of pi; B true (continuous, f->+-inf); C true (x+sin x>0 for x>0, <0 for x<0); D true (sin x=0 infinitely often)."
+  },
+  "2.12": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Centre (r,r): r^2-2(a+b)r+a^2+b^2=0, r=a+b+-sqrt(2ab), both positive and distinct for any a,b>0; smaller root >=(2-sqrt2)sqrt(ab)>9/16 sqrt(ab), larger < a+b+2sqrt(ab). A false."
+  },
+  "2.13": {
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "I(m,n)=m!n!/(m+n+1)!; A true (<1 except (0,0)); B false since I(m+1,n-1)/I(m,n)=(m+1)/n not always >1; C 2!1!/4!=1/12 true; D true as x^m decreases in m on (0,1)."
+  },
+  "2.14": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "A false: (z*w)*u=z wbar ubar but z*(w*u)=z wbar u; B w=conj(1/z) unique; C sqrt(z*z)=|z|, triangle inequality; D parallelogram law."
+  },
+  "3.1": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "A(x)-A(0)=cx^n so ln[A-A(0)]=ln c+n ln x: slope n, intercept ln c."
+  },
+  "3.2": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Battery disconnected: Q fixed, U=Q^2/2C decreases; connected: V fixed, U=CV^2/2 increases."
+  },
+  "3.3": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Brewster angle for light incident from medium I: tan i = n_II/n_I."
+  },
+  "3.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "15 min = 3 half-lives: 12000/8=1500."
+  },
+  "3.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Coils very close (d<<R): almost all flux of one links the other, so |M|~L; M12=M21 always and |M|<=L."
+  },
+  "3.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Energy dissipated = CV^2/2 regardless of R."
+  },
+  "3.7": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "At P the v-t curve is concave up (slope, i.e. acceleration, increasing) and v<0 so displacement decreasing; at Q acceleration decreasing; displacement at Q is lower than at P (large negative area between them)."
+  },
+  "3.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Drops at equal time intervals: mean fall distance = <g t^2/2> = H/3, so CM at 2H/3 above ground."
+  },
+  "3.9": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Backscattering needs a small impact parameter and m1<m2 (for m1>m2 the maximum deflection is below 90 deg)."
+  },
+  "3.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Rotating liquid surface z=w^2 r^2/2g: outer columns higher by (d w)^2/2g."
+  },
+  "3.11": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "low",
+   "why": "v=w/k=300 m/s for both (C true). At origin y=A[sin(200 pi t)+sin(400 pi t)]=0 at t=0, 1/300, 1/200, so instantaneous intensity minima at 1/300 and 1/200 (B true), not a max at t=0 (A false). Peak intensity ~3.1x (or 4x by beat envelope), not 2x (D false). Interpretation of 'intensity' is ambiguous."
+  },
+  "3.12": {
+   "key": [
+    "A",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Equal and opposite momenta so equal de Broglie wavelengths; K_alpha=5*196/200=4.9 MeV, recoil ~0.1 MeV; lambda_alpha ~6.5 fm, not 1 A."
+  },
+  "3.13": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Taking Phi_i as flux through each region's closed boundary: Phi_i=q_i/eps0, sum=Phi_S=0. |Phi_I|!=|Phi_II| means one is nonzero (B) and Phi_I+Phi_II!=0 so Phi_III+Phi_IV!=0 (C), hence D; A false (net charge zero only)."
+  },
+  "3.14": {
+   "key": [
+    "A"
+   ],
+   "confidence": "low",
+   "why": "W=R[dT+alpha(T2^2-T1^2)]=1.7 R dT gives T1+T2=700, T2=400 K; dU=Cv dT=(5/2)R*100=250R (A). Heat=dU+W=250R+170R=420R, matching neither C nor D. The options look built on 350R (=Cp dT): setters may have intended B and D (350+170=520); physically A alone."
+  },
+  "4.1": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Assigning priorities NH2>COOH>CH3>H to both 3D drawings gives the same configuration: identical (homomers)."
+  },
+  "4.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Low-temperature free-radical chlorination is more selective, favouring the tertiary radical: 1-chloro-1-methylcyclopentane (intended answer; statistically secondary sites compete)."
+  },
+  "4.3": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "CH3CH=CHC(O)CH2CH3: ketone gets lower locant: hex-4-en-3-one."
+  },
+  "4.4": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "NO2+ is linear (180 deg); NO2 ~134, NO3- 120, NO2- ~115."
+  },
+  "4.5": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Cryolite dissolves alumina, lowering the melting point and raising conductivity; only B is correct among options."
+  },
+  "4.6": {
+   "key": [
+    "B"
+   ],
+   "confidence": "low",
+   "why": "Printed 'Na2+' (sic) presumably means Na+, which is colourless (no d electrons). If the setters meant the d5 ion, Mn2+ (very pale pink, 'almost colourless') would be the answer."
+  },
+  "4.7": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Ideal gas isothermal: dE=0; expansion dS=R ln(V2/V1)>0."
+  },
+  "4.8": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "After mixing D: [Ca]=1e-2, [F]=3e-3, Q=9e-8>4e-11; A,B,C give Q~1e-12 to 1.5e-13 < Ksp."
+  },
+  "4.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Adding I2 shifts equilibrium right: I2 jumps then partly falls (stays above original), HI rises, H2 falls."
+  },
+  "4.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "pH: A 6, B 8, C 10, D 9: C most basic."
+  },
+  "4.11": {
+   "key": [
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "A false: (ii) is protection, (iv) the deprotection, (iii) is nitration; B true: free amine cannot be nitrated cleanly (oxidation/anilinium meta-direction); C false: unactivated aryl chloride does not undergo amination easily; D false: 2,5-DNT is only a minor product (3,4-DNT dominates)."
+  },
+  "4.12": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "medium",
+   "why": "Bronsted acidity CH4<NH3<H2O (BH3 not a proton donor), so increases left to right; second-period atoms hold max 8 valence electrons; pKa decreases left to right not right to left; Lewis acidity is highest for BH3."
+  },
+  "4.13": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Q is the highest TS so P->R is rate-determining; S is a transition state (R is the intermediate); dH = Z (P to T levels); T above P so endothermic."
+  },
+  "4.14": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Ag is cathode: cations move to Ag half-cell, Ag deposits (mass increases); 2 mol e- dissolves 2/3 mol Cr = 34.7 g; Ag2S precipitation lowers [Ag+] and E_cell."
+  },
+  "5.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "One DNA molecule per cell = 1/6.023e23 = 1.66e-24 mol."
+  },
+  "5.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "After 4 generations 16 duplexes: 2 hybrid, 14 light, 0 heavy = 0:1:7."
+  },
+  "5.3": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Darwinian fitness = reproductive success, number of offspring."
+  },
+  "5.4": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Adaptive radiation: one lineage diversifies rapidly into many niches/habitats."
+  },
+  "5.5": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Endotherm raises metabolic/respiration rate as air temperature falls below thermoneutral zone."
+  },
+  "5.6": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Lower O2 reduces photorespiration (RuBisCO oxygenase) in C3 plants only; C4 already concentrates CO2."
+  },
+  "5.7": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "A!=T and G!=C so not double-stranded: single-stranded DNA virus."
+  },
+  "5.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Triose phosphate isomerase interconverts DHAP and G3P."
+  },
+  "5.9": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Textbook 38 ATP: net 2 in cytosol (glycolysis substrate level) vs 36 credited to mitochondria (incl. glycolytic NADH) = 1:18."
+  },
+  "5.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Mitochondria are eukaryote-only organelles; prokaryotes lack them."
+  },
+  "5.11": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "A true: activity rises then falls from heat denaturation; B true: both are inactivated by heat (B above ~90 C); C false: reason is denaturation not over-energised reactants; D true: optima ~37 C vs ~75 C."
+  },
+  "5.12": {
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Pathway precursor -(gene2)-> ornithine -(gene1)-> citrulline -(gene3)-> arginine; D false (gene 2 makes ornithine)."
+  },
+  "5.13": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "low",
+   "why": "Myoglobin curve lies left of both Hb at all pO2 (holds O2 as reservoir, A); Hb unloads O2 at low pO2 where myoglobin retains it (B); llama Hb (1) is left of human (2), higher affinity (D); C 'never' fully saturated is overstated."
+  },
+  "5.14": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Lactose is cleaved by induced beta-galactosidase so inducer is depleted; IPTG is not, so induction persists. A and D are not the explanation (binding is reversible for both)."
+  }
+ }
+}

@@ -1,0 +1,2746 @@
+{
+ "id": "2007",
+ "title": "NEST 2007",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains 5 parts, with mark distribution as follows.<table><tbody><tr><td>Part 1</td><td>General</td><td>20 marks</td><td>Compulsory</td></tr><tr><td>Part 2</td><td>Mathematics</td><td>60 marks</td><td rowspan=\"4\">Choose <em>any three</em> parts</td></tr><tr><td>Part 3</td><td>Physics</td><td>60 marks</td></tr><tr><td>Part 4</td><td>Chemistry</td><td>60 marks</td></tr><tr><td>Part 5</td><td>Biology</td><td>60 marks</td></tr></tbody></table>Total = 20 + 3 x 60 = 200 marks</li><li>Part 1 (General) is compulsory. From parts 2 to 5, please <em>answer any three parts</em> of your choice, that is, please <em>omit any one part</em> from the 4 subjects: mathematics, physics, chemistry and biology.</li><li>Pocket calculators, log tables, cell phones, etc. are not permitted in the examination hall.</li><li>Rough work should be done on the rough sheets provided separately.</li><li>Read carefully the instructions given under each part of this Question Booklet.</li></ol>",
+ "constants_html": "",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 200,
+  "source": "Booklet page 2, Notes and Instructions 1-2: 'Part 1 General 20 marks Compulsory; Part 2 Mathematics, Part 3 Physics, Part 4 Chemistry, Part 5 Biology 60 marks each: Choose any three parts. Total = 20 + 3 x 60 = 200 marks.' and 'Part 1 (General) is compulsory. From parts 2 to 5, please answer any three parts of your choice, that is, please omit any one part from the 4 subjects.' The paper asks the candidate to omit one subject; scoring General plus the best three subjects is the CBT implementation of that rule."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 10,
+   "marks": 20,
+   "instructions_html": "<p><b>Part 1 &mdash; General</b> (Total marks for Part 1: 20)</p><p>Note: <i>This part contains 10 questions (1.1 to 1.10). For each question, <em>only one</em> of the 4 options is the correct answer. A correct answer will earn 2 marks, a wrong answer or an unattempted question will earn zero mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 16,
+   "marks": 60,
+   "instructions_html": "<p><b>Part 2 &mdash; Mathematics</b> (Total Marks for Part 2: 60)</p><p><i>This part contains 16 questions.</i></p><p><i>For Questions 2.1 to 2.10, <em>only one</em> of the 4 options is the correct answer. A correct answer will earn 3 marks, a wrong answer will earn (&minus;1) mark, and an unattempted question will earn zero mark.</i></p><p><i>For Questions 2.11 to 2.16, <em>more than one</em> of the 4 options are correct. Your answer is regarded correct only if you choose all the correct options and no incorrect options. A correct answer will earn 5 marks, and a wrong answer or an unattempted question will earn zero mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 16,
+   "marks": 60,
+   "instructions_html": "<p><b>Part 3 &mdash; Physics</b> (Total Marks for Part 3: 60)</p><p><i>This part contains 16 questions.</i></p><p><i>For Questions 3.1 to 3.10, <em>only one</em> of the 4 options is the correct answer. A correct answer will earn 3 marks, a wrong answer will earn (&minus;1) mark, and an unattempted question will earn zero mark.</i></p><p><i>For Questions 3.11 to 3.16, <em>more than one</em> of the 4 options are correct. Your answer is regarded correct only if you choose all the correct options and no incorrect options. A correct answer will earn 5 marks, and a wrong answer or an unattempted question will earn zero mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 16,
+   "marks": 60,
+   "instructions_html": "<p><b>Part 4 &mdash; Chemistry</b> (Total Marks for Part 4: 60)</p><p><i>This part contains 16 questions.</i></p><p><i>For Questions 4.1 to 4.10, only one of the 4 options is the correct answer. A correct answer will earn 3 marks, a wrong answer will earn (&minus;1) mark, and an unattempted question will earn zero mark.</i></p><p><i>For Questions 4.11 to 4.16, <em>more than one</em> of the 4 options are correct. Your answer is regarded correct only if you choose all the correct options and no incorrect options. A correct answer will earn 5 marks, and a wrong answer or an unattempted question will earn zero mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 16,
+   "marks": 60,
+   "instructions_html": "<p><b>Part 5 &mdash; Biology</b> (Total Marks for Part 5: 60)</p><p><i>This part contains 16 questions.</i></p><p><i>For Questions 5.1 to 5.10, <em>only one</em> of the 4 options is the correct answer. A correct answer will earn 3 marks, a wrong answer will earn (&minus;1) mark, and an unattempted question will earn zero mark.</i></p><p><i>For Questions 5.11 to 5.16, <em>more than one</em> of the 4 options are correct. Your answer is regarded correct only if you choose all the correct options and no incorrect options. A correct answer will earn 5 marks, and a wrong answer or an unattempted question will earn zero mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><b>Passage for Questions 1.1 to 1.3</b></p><p><i>Read the passage below and answer the questions that follow:</i></p><p>There are four processes that the theory of evolution by natural selection explains satisfactorily:</p><p><em>Conservation</em> refers to the fact that some species show no change over a long period in evolutionary history.</p><p><em>Modification</em> is the process in which species undergo changes which are then passed on genetically to successive generations.</p><p><em>Branching</em> is the appearance of two distinct and diverging life forms from a common ancestor.</p><p><em>Extinction</em> is the cessation of offspring in a dwindling population.</p><p>As a simple model, suppose we consider a characteristic like &lsquo;body size&rsquo; and assume that the population of a species is initially distributed about the mean value of the &lsquo;body size&rsquo; according to the bell-shaped curve as shown below. In the graph, the <i>x</i>-coordinate represents the &lsquo;body size&rsquo; and the <i>y</i> co-ordinate represents the population (per unit body size interval).</p><p style=\"text-align:center\"><img src=\"img/P1_bell.png\" alt=\"Bell-shaped curve of population y against body size x, peaked at the mean mu (dashed vertical line)\"></p>",
+  "P2": "<p><b>Passage for Questions 1.4 to 1.6</b></p><p><i>Read the passage below and answer the questions that follow:</i></p><p>In one method of cooling gases a constant high pressure is maintained on one side of a porous plug and a constant low pressure is maintained on its other side. As the gas goes from one side to the other there is change in temperature. In this process (called throttling), a quantity called <i>enthalpy</i> remains unchanged. Figure below shows temperature-pressure (T-P) curves obtained for nitrogen gas, that are relevant to throttling. Each curve corresponds to a certain constant value of enthalpy, which differs from one curve to another. The slope of the curve at any point is called the Joule-Thomson coefficient and is denoted by \\(\\mu\\). The solid dark curve in the figure (called inversion curve) is the locus of the maxima of the constant enthalpy T-P curves.</p><p style=\"text-align:center\"><img src=\"img/P2_jt.png\" alt=\"Graph of Temperature (K, 0 to 700) against Pressure (atm, 0 to 700) for nitrogen: family of nearly horizontal constant-enthalpy T-P curves and a thick C-shaped inversion curve from about 620 K at zero pressure, bulging out to about 400 atm near 300 K, back to about 100 K at zero pressure\"></p>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P1",
+   "stem": "<p>Suppose the temperature of the environment rises gradually over a long period and this puts those with mean size (\\(\\mu\\)) at a disadvantage compared to both the lower and higher body sizes, of course only up to a limit on either side of \\(\\mu\\). A likely consequence of this is that</p>",
+   "opts": [
+    [
+     "A",
+     "There will be gradual genetic mutation caused by the temperature rise which will eventually result in the extinction of the population."
+    ],
+    [
+     "B",
+     "The original species will split into two branches, one with a bell-shaped distribution about a lower size and the other with a bell-shaped distribution about a higher size."
+    ],
+    [
+     "C",
+     "The original bell-shaped distribution will become a flat distribution with population of all sizes (up to a limit on either side) being equally likely."
+    ],
+    [
+     "D",
+     "Because of interbreeding between higher and lower size members of the population, the original bell-shaped distribution will be preserved &ndash; an example of conservation."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Disruptive selection against the mean favours both extremes, giving two diverging peaks (branching)."
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P1",
+   "stem": "<p>Suppose the initial population of the species is randomly split into two groups and the two groups are separated geographically and isolated. Over many generations, it is found that the mean body size (\\(\\mu\\)) and the shape of the distribution has not changed in spite of climatic changes. A likely reason for this is</p>",
+   "opts": [
+    [
+     "A",
+     "The changed environments for the two groups were similar."
+    ],
+    [
+     "B",
+     "Body size does not affect the reproductive success of individuals in the changed environment."
+    ],
+    [
+     "C",
+     "The mean body size (\\(\\mu\\)) is better adapted to the changed environments than both lower and higher sizes."
+    ],
+    [
+     "D",
+     "The changed environments reduce the width of the bell shaped distribution without altering its mean."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "No change in mean or shape despite changed climate implies no selection on body size; stabilising selection (C) would narrow the distribution."
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P1",
+   "stem": "<p>According to the theory of evolution by natural selection</p>",
+   "opts": [
+    [
+     "A",
+     "Modification of species arises due to a natural instinct of survival of organisms."
+    ],
+    [
+     "B",
+     "Organisms change because of a natural desire to achieve a perfect fit with the environment."
+    ],
+    [
+     "C",
+     "Organisms modify themselves because the strong members naturally eliminate the weak in the competition for food."
+    ],
+    [
+     "D",
+     "Modification of species arises because the environmental changes put some members at a reproductive advantage over other members."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Natural selection: environmental change gives some variants a reproductive advantage; A-C are Lamarckian/teleological."
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P2",
+   "stem": "<p>Choose the correct statement:</p>",
+   "opts": [
+    [
+     "A",
+     "The inversion curve has \\(\\mu = 0\\) at every point on it."
+    ],
+    [
+     "B",
+     "\\(\\mu\\) is maximum at every point of the inversion curve."
+    ],
+    [
+     "C",
+     "On the inversion curve, \\(\\mu\\) increases to a maximum and then decreases to zero."
+    ],
+    [
+     "D",
+     "\\(\\mu\\) is a non-zero constant at every point of the inversion curve."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Inversion curve is the locus of maxima of isenthalps, where slope mu = 0."
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P2",
+   "stem": "<p>Choose the correct statement:</p>",
+   "opts": [
+    [
+     "A",
+     "Throttling of nitrozen gas always results in cooling whatever the initial temperature and pressure."
+    ],
+    [
+     "B",
+     "Throttling produces cooling of nitrogen only if the initial temperature is lower than 100 K, i.e. the lowest point of the inversion curve."
+    ],
+    [
+     "C",
+     "The magnitude of temperature drop from throttling is constant, independent of initial temperature and pressure."
+    ],
+    [
+     "D",
+     "For any given initial temperature between about 100 K to 620 K, the initial pressure that results in the greatest temperature drop is a point on the inversion curve."
+    ]
+   ],
+   "flags": [
+    "Option A: 'nitrozen' is the paper's own misprint for 'nitrogen'; kept verbatim."
+   ],
+   "worked": true,
+   "worked_why": "Cooling is largest when starting at the maximum of the isenthalp, i.e. on the inversion curve; heating occurs outside it so A, B, C false."
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "passage": "P2",
+   "stem": "<p>Choose the correct statement:</p>",
+   "opts": [
+    [
+     "A",
+     "All (T,P) points inside the inversion curve have the same value of enthalpy."
+    ],
+    [
+     "B",
+     "For (T,P) points outside the inversion curve, the enthalpy is always greater than that for the (T,P) points inside the inversion curve."
+    ],
+    [
+     "C",
+     "Enthalpy is constant if <em>either</em> temperature <em>or</em> pressure of a gas is fixed."
+    ],
+    [
+     "D",
+     "A given value of enthalpy corresponds to many different values of (T,P)."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Each isenthalp is a curve of many (T,P) points with the same enthalpy."
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The &lsquo;parallel postulate&rsquo; of Euclidean geometry states that through a point not on a line in a plane, there exists a single line parallel to the given line in the plane. Choose the correct statement concerning this postulate:</p>",
+   "opts": [
+    [
+     "A",
+     "The &lsquo;parallel postulate&rsquo; can be derived from the other postulates of Euclidean geometry and hence is not an independent postulate."
+    ],
+    [
+     "B",
+     "There were several failed attempts in the history of mathematics to prove the &lsquo;parallel postulate&rsquo; from other Euclidean geometry postulates, but finally Bernhard Riemann succeeded in proving it."
+    ],
+    [
+     "C",
+     "The &lsquo;parallel postulate&rsquo; is independent of the other Euclidean geometry postulates, giving the possibility of non-Euclidean geometries that do not satisfy this postulate."
+    ],
+    [
+     "D",
+     "The &lsquo;parallel postulate&rsquo; is independent of the other Euclidean geometry postulates, but is satisfied by all Euclidean and non-Euclidean geometries."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Parallel postulate is independent; its negation gives non-Euclidean geometries."
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Copernicus and later Kepler both favoured the heliocentric (sun at the centre and planets orbiting around it) view of the solar system. One important difference between the views of Copernicus and Kepler is:</p>",
+   "opts": [
+    [
+     "A",
+     "The planetary orbits are circular according to Copernicus and elliptical according to Kepler."
+    ],
+    [
+     "B",
+     "The orbits are circular according to both, but Copernicus believed they are all coplanar while Kepler thought they are in different planes."
+    ],
+    [
+     "C",
+     "The orbits are elliptical according to both, but Keplerian orbits are supposed to precess slowly, i.e. the orbits are not fixed."
+    ],
+    [
+     "D",
+     "The orbits are circular according to both, but Copernicus thought circular motion is due to symmetry while Kepler regarded it as a consequence of the inverse-square law of force."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Copernicus kept circular orbits (with epicycles); Kepler showed ellipses."
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The scientific evidence for the existence of atoms/molecules got gradually built up in the following chronological order (from earlier to later times):</p>",
+   "opts": [
+    [
+     "A",
+     "Faraday&rsquo;s Laws of electrolysis, Boyle&rsquo;s Law for gases, Dalton&rsquo;s Laws of chemical combination."
+    ],
+    [
+     "B",
+     "Dalton&rsquo;s Laws of chemical combination, Kinetic theory of gases, Einstein&rsquo;s explanation of Brownian motion."
+    ],
+    [
+     "C",
+     "Atomic hypothesis of Democritus, Thomson&rsquo;s discovery of electron, Dalton&rsquo;s Laws of chemical combination."
+    ],
+    [
+     "D",
+     "Newton&rsquo;s corpuscular picture of light, Dalton&rsquo;s Laws of chemical combination, Kinetic theory of gases."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Dalton (~1808), kinetic theory (mid-1800s), Einstein Brownian motion (1905)."
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>For a long time, proteins were believed to be the genetic material of a cell. The following experiments/discovery, however, established that only DNA could be the genetic material:</p><table><tbody><tr><td>a</td><td>Fred Griffith&rsquo;s discovery of transformation using virulent and non-virulent strains of <i>Streptococcus pneumoniac.</i></td></tr><tr><td>b</td><td>Oswald Avery, Colin Macleod and Merclyn McCarty&rsquo;s experiment on bacterial transformation using purified DNA.</td></tr><tr><td>c</td><td>Alfred D Hershey and Martha Chase&rsquo;s experiment using T<sub>2</sub> bacteriophage.</td></tr><tr><td>d</td><td>James Watson and Francis Crick&rsquo;s discovery of DNA double helical structure.</td></tr></tbody></table><p>The correct chronological order of these experiments/discovery (from earlier to later times) is:</p>",
+   "opts": [
+    [
+     "A",
+     "a, b, c, d"
+    ],
+    [
+     "B",
+     "b, a, c, d"
+    ],
+    [
+     "C",
+     "a, c, d, b"
+    ],
+    [
+     "D",
+     "b, d, a, c"
+    ]
+   ],
+   "flags": [
+    "Spellings 'Streptococcus pneumoniac' and 'Merclyn McCarty' are as printed in the paper (misprints of pneumoniae / Maclyn); kept verbatim."
+   ],
+   "worked": true,
+   "worked_why": "Griffith 1928, Avery-MacLeod-McCarty 1944, Hershey-Chase 1952, Watson-Crick 1953."
+  },
+  {
+   "num": "2.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The perimeter and area of a rectangle are respectively equal to the perimeter and area of a rhombus one of whose angles is \\(30^\\circ\\). The ratio of the longer to shorter side of the rectangle is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{3}+1\\)"
+    ],
+    [
+     "B",
+     "\\(3-\\sqrt{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{5}-1\\)"
+    ],
+    [
+     "D",
+     "\\(3+2\\sqrt{2}\\)"
+    ]
+   ],
+   "flags": [
+    "Scan: the 'r' of 'respectively' is smudged in the original; reading is certain from context."
+   ],
+   "worked": true,
+   "worked_why": "Rhombus side s: area s^2/2; a+b=2s, ab=s^2/2 gives r+1/r=6, r=3+2sqrt2."
+  },
+  {
+   "num": "2.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The number of diagonals of a convex polygon of 8 sides (octagon) is</p>",
+   "opts": [
+    [
+     "A",
+     "18"
+    ],
+    [
+     "B",
+     "20"
+    ],
+    [
+     "C",
+     "24"
+    ],
+    [
+     "D",
+     "16"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "8*5/2 = 20."
+  },
+  {
+   "num": "2.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The co-efficient of \\(t^2\\) in the expansion of</p><p>\\((1-2tw+t^2)^{-1/2}\\) &nbsp;&nbsp;&nbsp; \\((t \\ll 1)\\)<br>is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(w\\)"
+    ],
+    [
+     "B",
+     "\\(w^2\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2}(3w^2-1)\\)"
+    ],
+    [
+     "D",
+     "\\(1\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Legendre generating function; t^2 coefficient P2(w)=(3w^2-1)/2."
+  },
+  {
+   "num": "2.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The sum of all 3- digit numbers whose digits are all odd is:</p>",
+   "opts": [
+    [
+     "A",
+     "4,94,550"
+    ],
+    [
+     "B",
+     "4,04,595"
+    ],
+    [
+     "C",
+     "69,375"
+    ],
+    [
+     "D",
+     "62,581"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Each place: each of 5 odd digits appears 25 times, sum 625; 625*111 = 69375."
+  },
+  {
+   "num": "2.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Let \\(y^2 = 4ax\\) be a parabola whose latus rectum is \\(BC\\). The line from \\(B\\) passing through the mid-point of the line joining the focus \\(F\\) and the origin \\(O\\) cuts the parabola again in \\(A\\). Then \\((\\tan\\angle ABC + \\tan\\angle ACB)\\) equals</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{3}\\)"
+    ],
+    [
+     "B",
+     "\\(\\tfrac{1}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{3}/2\\)"
+    ],
+    [
+     "D",
+     "\\(1\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "a=1: B(1,2), C(1,-2), line through (1/2,0) meets parabola at A(1/4,-1); tanB=1/4, tanC=3/4, sum 1."
+  },
+  {
+   "num": "2.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>If \\(x\\) is a positive real number, then the least possible value of \\(\\left(x+\\dfrac{1}{9x}\\right)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{9}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{2}{3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{13}{18}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "AM-GM: x+1/(9x) >= 2/3 at x=1/3."
+  },
+  {
+   "num": "2.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Mr and Mrs. X have two children. If one of them is known to be a girl, the probability that the other child is a girl is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{3}{4}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{3}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Standard reading 'at least one is a girl': GG among {GG,GB,BG} = 1/3."
+  },
+  {
+   "num": "2.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The value of \\(S = \\cos\\dfrac{2\\pi}{7} + \\cos\\dfrac{4\\pi}{7} + \\cos\\dfrac{6\\pi}{7}\\) is</p><p>[Hint: Multiply S by a suitable sine function.]</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-\\dfrac{1}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(-\\dfrac{3}{7}\\)"
+    ],
+    [
+     "C",
+     "\\(-\\dfrac{4}{7}\\)"
+    ],
+    [
+     "D",
+     "\\(0\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Sum of cos(2k pi/7), k=1..3 = -1/2."
+  },
+  {
+   "num": "2.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The number of positive real solutions of the equation</p>\\[x^2-x-1 = 2^x - \\log_2(x^2+2^x)\\]<p>is</p>",
+   "opts": [
+    [
+     "A",
+     "2"
+    ],
+    [
+     "B",
+     "1"
+    ],
+    [
+     "C",
+     "0"
+    ],
+    [
+     "D",
+     "infinite"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Numerically roots x=2 and x=4 only (f(2)=f(4)=0; f negative for large x and on (0,2))."
+  },
+  {
+   "num": "2.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The limit of \\(\\dfrac{\\sin^{-1}x-\\sin x}{x^3}\\) as \\(x\\to 0\\) is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(1\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "arcsin x - sin x = x^3/6 + x^3/6 + ... = x^3/3."
+  },
+  {
+   "num": "2.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The set of complex numbers \\(z\\ (\\neq 0)\\) such that \\(z+\\dfrac{1}{z}\\) is either real or purely imaginary, when represented in the <i>xy</i>-plane (Argand diagram) include all the points of</p>",
+   "opts": [
+    [
+     "A",
+     "the union of the \\(x\\)&ndash;axis and the \\(y\\)&ndash;axis excluding the origin."
+    ],
+    [
+     "B",
+     "the curve \\(y = x+\\dfrac{1}{x}\\), &nbsp;\\(x\\neq 0\\)."
+    ],
+    [
+     "C",
+     "the unit circle \\(|z| = 1\\)"
+    ],
+    [
+     "D",
+     "the rectangular hyperbola \\(xy = 1\\)"
+    ]
+   ],
+   "flags": [
+    "Section instructions say 'more than one of the 4 options are correct' and all-or-nothing marking (+5 only if all correct and no incorrect options chosen; otherwise 0). No partial marks."
+   ],
+   "worked": true,
+   "worked_why": "z+1/z real iff z real or |z|=1; purely imaginary iff Re z = 0. Set = axes and unit circle; not B or D."
+  },
+  {
+   "num": "2.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>If \\(\\overline{\\mathrm{OA}}\\), \\(\\overline{\\mathrm{OB}}\\), \\(\\overline{\\mathrm{OC}}\\) are three distinct vectors lying in the same plane in space, then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\overline{\\mathrm{OA}}\\cdot(\\overline{\\mathrm{OB}}\\times\\overline{\\mathrm{OC}}) = 0\\)"
+    ],
+    [
+     "B",
+     "\\(\\overline{\\mathrm{OA}}\\times(\\overline{\\mathrm{OB}}\\times\\overline{\\mathrm{OC}})\\) is a vector normal to the plane."
+    ],
+    [
+     "C",
+     "There exist three real numbers \\(\\alpha,\\ \\beta,\\ \\gamma\\) (not all zero) such that<br>\\(\\alpha\\,\\overline{\\mathrm{OA}}+\\beta\\,\\overline{\\mathrm{OB}}+\\gamma\\,\\overline{\\mathrm{OC}} = 0\\)"
+    ],
+    [
+     "D",
+     "The determinant \\[\\begin{vmatrix} \\overline{\\mathrm{OA}}\\cdot\\overline{\\mathrm{OA}} & \\overline{\\mathrm{OA}}\\cdot\\overline{\\mathrm{OB}} & \\overline{\\mathrm{OA}}\\cdot\\overline{\\mathrm{OC}} \\\\ \\overline{\\mathrm{OB}}\\cdot\\overline{\\mathrm{OA}} & \\overline{\\mathrm{OB}}\\cdot\\overline{\\mathrm{OB}} & \\overline{\\mathrm{OB}}\\cdot\\overline{\\mathrm{OC}} \\\\ \\overline{\\mathrm{OC}}\\cdot\\overline{\\mathrm{OA}} & \\overline{\\mathrm{OC}}\\cdot\\overline{\\mathrm{OB}} & \\overline{\\mathrm{OC}}\\cdot\\overline{\\mathrm{OC}} \\end{vmatrix} = 0\\]"
+    ]
+   ],
+   "flags": [
+    "The paper prints the cross product as a letter 'x' and the dot product in (A) as a bullet; rendered as \\times and \\cdot."
+   ],
+   "worked": true,
+   "worked_why": "Coplanar: triple product 0 (A), linearly dependent (C), Gram determinant = (triple product)^2 = 0 (D); B gives a vector in the plane, not normal."
+  },
+  {
+   "num": "2.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Consider the polynomial function</p>\\[f(x) = x^3-9x^2+23x-15 \\qquad x\\in(-\\infty,\\infty)\\]",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)\\) assumes every real value at least once."
+    ],
+    [
+     "B",
+     "\\(|f(x)|\\) is differentiable everywhere."
+    ],
+    [
+     "C",
+     "\\(f(x)\\) has a local minimum in the interval \\(3\\le x\\le 5\\)"
+    ],
+    [
+     "D",
+     "for \\(x<0\\), the curve \\(y=f(x)\\) lies entirely in the third quadrant of the \\(xy\\)-plane."
+    ]
+   ],
+   "flags": [
+    "The paper writes the membership sign as a Greek epsilon ('x ε (−∞, ∞)'); rendered as \\in."
+   ],
+   "worked": true,
+   "worked_why": "f=(x-1)(x-3)(x-5): cubic is onto (A); |f| has corners at roots (B false); local min at 3+2/sqrt3 ~4.15 (C); for x<0 f<0 so third quadrant (D)."
+  },
+  {
+   "num": "2.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Consider the integral</p>\\[\\mathrm{I}_n = \\int_0^1 x^n\\,dx\\]",
+   "opts": [
+    [
+     "A",
+     "For \\(n\\ge -1\\), the integral exists."
+    ],
+    [
+     "B",
+     "For \\(n<0\\) the integrand (i.e. \\(x^n\\)) is unbounded but finite over the open interval \\((0,1)\\)."
+    ],
+    [
+     "C",
+     "For any positive integer \\(m\\), the product \\[\\mathrm{I}_1\\ldots\\mathrm{I}_2\\ldots\\mathrm{I}_m = \\frac{1}{(m+1)!}\\]"
+    ],
+    [
+     "D",
+     "For any positive integer \\(m\\) \\[\\mathrm{I}_1<\\mathrm{I}_2<\\mathrm{I}_3\\ldots\\ldots<\\mathrm{I}_m\\]"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "n=-1 diverges (A false); x^n finite at each point of (0,1) but unbounded for n<0 (B); I_k=1/(k+1) so product 1/(m+1)! (C); I_k decreasing (D false)."
+  },
+  {
+   "num": "2.15",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Consider the differential equation</p>\\[a\\frac{dx}{dt}+bx = c\\]<p>where \\(a,\\ b,\\ c\\) are positive constants.</p>",
+   "opts": [
+    [
+     "A",
+     "If \\(x=f(t)\\) is a solution of the equation, \\(\\alpha f(t)\\) is also a solution of the equation, if \\(\\alpha\\) is a constant."
+    ],
+    [
+     "B",
+     "Given that at \\(t=0,\\ x=x_0,\\ (x_0\\neq 0)\\) \\[x\\to\\frac{c}{b}\\quad as\\quad t\\to\\infty\\]"
+    ],
+    [
+     "C",
+     "Given that at \\(t=0,\\ x=0,\\) \\[\\frac{dx}{dt}=0\\quad at\\quad t=0\\]"
+    ],
+    [
+     "D",
+     "For the equation \\(g\\dfrac{dx}{dt}+hx = 0,\\ \\dfrac{g}{h}>0\\) (g, h are constants)<br>\\(x\\to 0\\) as \\(t\\to\\infty\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Not homogeneous (A false); x->c/b (B); dx/dt(0)=c/a != 0 (C false); x=x0 e^{-ht/g} -> 0 (D)."
+  },
+  {
+   "num": "2.16",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The system of equations</p>\\[\\begin{aligned} 2x+3y-z &= 4\\\\ x+y+3z &= 5\\\\ ax+by+cz &= a+b+c \\end{aligned}\\]<p>has a unique solution (1, 1, 1).</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\begin{vmatrix} 2 & 3 & -1\\\\ 1 & 1 & 3\\\\ a & b & c\\end{vmatrix}\\neq 0\\)"
+    ],
+    [
+     "B",
+     "The equations represent three concurrent lines in space."
+    ],
+    [
+     "C",
+     "The equations represent three non-parallel planes in space, and the lines of intersection of the planes taken pair wise are concurrent."
+    ],
+    [
+     "D",
+     "Eliminating \\(x\\) in the first two of the equations, gives \\(y-7z = -6\\), which represents a line in the \\(yz\\)&ndash;plane in space."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Unique solution => det != 0 (A); planes not lines (B false); three planes meet at (1,1,1) so pairwise lines concurrent (C); y-7z=-6 is correct but represents a plane in space, not a line (D false)."
+  },
+  {
+   "num": "3.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The scattering of an electromagnetic wave by a charged particle of charge \\(e\\) and mass \\(m\\) is described in terms of the &lsquo;Thomson Cross Section&rsquo; \\(\\sigma_{\\mathrm{T}}\\), which has the dimension of area. On the basis of dimensional analysis, the possible formula for \\(\\sigma_{\\mathrm{T}}\\) is</p><p>[The symbols have the usual meanings.]</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sigma_{\\mathrm{T}} = \\dfrac{8\\pi}{3}\\left(\\dfrac{\\mathrm{e}^2}{4\\pi\\varepsilon_0\\,\\mathrm{m}\\mathrm{c}^2}\\right)^2\\)"
+    ],
+    [
+     "B",
+     "\\(\\sigma_{\\mathrm{T}} = \\dfrac{8\\pi}{3}\\left(\\dfrac{\\mathrm{e}^2}{4\\pi\\varepsilon_0\\,\\mathrm{m}\\mathrm{c}^3}\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(\\sigma_{\\mathrm{T}} = \\dfrac{8\\pi}{3}\\left(\\dfrac{\\mu_0\\,\\mathrm{e}^2}{4\\pi\\varepsilon_0\\,\\mathrm{m}}\\right)\\)"
+    ],
+    [
+     "D",
+     "\\(\\sigma_{\\mathrm{T}} = \\dfrac{8\\pi}{3}\\left(\\dfrac{\\mathrm{e}^2\\,\\hbar}{4\\pi\\varepsilon_0\\,\\mathrm{m}\\mathrm{c}}\\right)\\)"
+    ]
+   ],
+   "flags": [
+    "The note '[The symbols have the usual meanings.]' is printed after the options in the paper; placed at the end of the stem here."
+   ],
+   "worked": true,
+   "worked_why": "Classical electron radius e^2/(4 pi eps0 m c^2) has dimension length; squared gives area."
+  },
+  {
+   "num": "3.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A cubical container is placed on a frictionless horizontal surface. A molecule of a gas in the container hits a vertical wall of the container normally and rebounds with the same speed. In this elastic collision the container picks up</p><p>[Here &lsquo;finite&rsquo; means &lsquo;comparable to the corresponding molecular quantity&rsquo;.]</p>",
+   "opts": [
+    [
+     "A",
+     "finite momentum, but negligible kinetic energy and velocity."
+    ],
+    [
+     "B",
+     "finite kinetic energy, but negligible momentum and velocity."
+    ],
+    [
+     "C",
+     "negligible momentum, kinetic energy and velocity."
+    ],
+    [
+     "D",
+     "finite momentum and finite kinetic energy but negligible velocity."
+    ]
+   ],
+   "flags": [
+    "The bracketed note defining 'finite' is printed after the options in the paper; placed at the end of the stem here."
+   ],
+   "worked": true,
+   "worked_why": "Container (M>>m) gets momentum 2mv but KE (2mv)^2/2M and velocity negligible."
+  },
+  {
+   "num": "3.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A flexible conducting wire of rectangular shape (P) of sides \\(a\\) and \\(b\\) lies in the \\(xy\\)&ndash;plane. There is a uniform magnetic field along the +ve \\(z\\)-axis. The wire is deformed continuously in the same plane from shape (P) to another rectangular shape (Q) of sides \\(b\\) and \\(a\\). Let \\(\\phi\\) denote the magnetic flux through the loop. Then, independent of how the loop is deformed,</p><p style=\"text-align:center\"><img src=\"img/3_3_fig.png\" alt=\"Left: rectangle (P) in the xy-plane with horizontal side a and vertical side b. Right: rectangle (Q) with horizontal side b and vertical side a.\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\phi\\) is constant throughout the process."
+    ],
+    [
+     "B",
+     "Since \\(\\phi_{\\mathrm{P}} = \\phi_{\\mathrm{Q}}\\), there is no induced emf in the wire at any time."
+    ],
+    [
+     "C",
+     "The net charge flowing through the wire in the entire process is zero."
+    ],
+    [
+     "D",
+     "There is no heat generated in the entire process."
+    ]
+   ],
+   "flags": [
+    "The figure is printed after the options in the paper; placed in the stem here."
+   ],
+   "worked": true,
+   "worked_why": "Flux returns to initial value, so net charge = delta phi / R = 0; flux changes in between so emf and heat nonzero."
+  },
+  {
+   "num": "3.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>In a double slit experiment, two identical point sources S<sub>1</sub> and S<sub>2</sub> are placed on the line perpendicular to the two slits P and Q as shown. (The figure is not to scale. The screen is placed far away compared to the distance between the slits.)</p><p style=\"text-align:center\"><img src=\"img/3_4_fig.png\" alt=\"Point sources S2 and S1 on a horizontal line that passes midway between slits P and Q in a vertical barrier, and on to a distant screen on the right\"></p><p>When only S<sub>1</sub> is switched on, there is an interference pattern with a peak intensity I<sub>1</sub>. When only S<sub>2</sub> is switched on, there is an interference pattern with peak intensity I<sub>2</sub> (I<sub>2</sub> &lt; I<sub>1</sub>). When both S<sub>1</sub> and S<sub>2</sub> are switched on,</p>",
+   "opts": [
+    [
+     "A",
+     "there will be a uniform intensity on the screen."
+    ],
+    [
+     "B",
+     "the intensity on the screen will vary from \\(\\mathrm{I_1-I_2}\\) to \\(\\mathrm{I_1+I_2}\\)."
+    ],
+    [
+     "C",
+     "the intensity on the screen will vary from 0 to \\(\\left(\\sqrt{\\mathrm{I_1}}+\\sqrt{\\mathrm{I_2}}\\right)^2\\)"
+    ],
+    [
+     "D",
+     "the intensity on the screen will vary from 0 to \\(\\mathrm{I_1+I_2}\\)."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Independent (incoherent) sources on the axis give fringe patterns in register; intensities add: I1cos^2+I2cos^2 from 0 to I1+I2."
+  },
+  {
+   "num": "3.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>An infinite V &ndash; shaped wire carrying a steady current \\(I\\) is shown in the figure. The magnitude of the magnetic field at a point \\(P\\ (AP = r)\\) due to the wire is :</p><p style=\"text-align:center\"><img src=\"img/3_5_fig.png\" alt=\"V-shaped wire with vertex A; each arm makes angle theta with a dashed horizontal axis; current I flows in along the lower arm towards A and out along the upper arm; point P on the axis at distance r to the left of A\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{\\mu_o I}{2\\pi r}\\tan\\theta\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{\\mu_o I}{2\\pi r}\\tan\\dfrac{\\theta}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{\\mu_o I}{2\\pi r}\\cot\\dfrac{\\theta}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\mu_o I}{2\\pi r}\\sin\\theta\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Each semi-infinite arm: perpendicular distance r sin(theta), B = mu0 I (1-cos theta)/(4 pi r sin theta) = mu0 I tan(theta/2)/(4 pi r); two equal contributions."
+  },
+  {
+   "num": "3.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A black hole is an object from which even light cannot escape. A star of mass M, collapsing due to gravity, becomes a black hole when its radius is R. At this stage, the density \\(\\rho\\) of the black hole depends on M as:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\rho\\) is proportional to \\(M\\)."
+    ],
+    [
+     "B",
+     "\\(\\rho\\) is independent of \\(M\\)."
+    ],
+    [
+     "C",
+     "\\(\\rho\\) is proportional to \\(M^{-1}\\)."
+    ],
+    [
+     "D",
+     "\\(\\rho\\) is proportional to \\(M^{-2}\\)."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "R = 2GM/c^2 proportional to M, so rho ~ M/R^3 ~ M^-2."
+  },
+  {
+   "num": "3.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Figure below shows the graph of potential energy \\(V(x)\\) of a particle as a function of \\(x\\). The positions &lsquo;\\(b\\)&rsquo; and &lsquo;\\(d\\)&rsquo; are local minima, &lsquo;\\(c\\)&rsquo; is a local maximum, &lsquo;\\(e-f\\)&rsquo; is a flat region of constant potential. The particle is released from rest at \\(x = a\\). Subsequently the particle will</p><p style=\"text-align:center\"><img src=\"img/3_7_fig.png\" alt=\"Graph of V(x) against x with marked positions a to g: V falls from a to a minimum at b, rises to a local maximum at c, falls to a deeper minimum at d, rises to a flat plateau from e to f, then rises steeply past g; a dashed horizontal line at the level of V(a) meets the curve again at g\"></p>",
+   "opts": [
+    [
+     "A",
+     "oscillate back and forth between \\(x = a\\) and \\(x = g\\)."
+    ],
+    [
+     "B",
+     "oscillate back and forth between \\(x = a\\) and \\(x = e\\)."
+    ],
+    [
+     "C",
+     "move to \\(x = g\\) where it remains at rest."
+    ],
+    [
+     "D",
+     "move to \\(x = d\\) where it remains at rest."
+    ]
+   ],
+   "flags": [
+    "The figure is printed after the options in the paper; placed in the stem here."
+   ],
+   "worked": true,
+   "worked_why": "Total energy V(a) exceeds all intermediate V up to g where V=V(a); turning points a and g."
+  },
+  {
+   "num": "3.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Electrons cannot remain confined in a nucleus. This is because</p>",
+   "opts": [
+    [
+     "A",
+     "The size of an electron is about \\(10^{-10}\\) m, which is much bigger than the typical size of a nucleus (\\(10^{-14}\\) m to \\(10^{-15}\\) m)."
+    ],
+    [
+     "B",
+     "Electrons confined in a nucleus will, according to the Uncertainty Principle, have so much kinetic energy that even electron-proton attraction will not be able to hold them bound."
+    ],
+    [
+     "C",
+     "Electron&ndash;electron repulsion will dominate electron&ndash;proton attraction inside the nucleus."
+    ],
+    [
+     "D",
+     "Pauli&rsquo;s exclusion principle forbids electrons to be bound together in the same nucleus."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Uncertainty principle: confining electron to 1e-14 m gives ~MeV-scale KE exceeding binding."
+  },
+  {
+   "num": "3.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>2 moles of hydrogen gas at standard temperature (T<sub>0</sub>) and pressure (P<sub>0</sub>) are contained in a cylinder with a movable piston. The walls of the cylinder and also the piston are insulated. If the gas is compressed to one third of its original volume, the pressure of the gas will be</p>",
+   "opts": [
+    [
+     "A",
+     "\\([2]^{5/3}\\,\\mathrm{P_0}\\)"
+    ],
+    [
+     "B",
+     "\\([2]^{7/5}\\,\\mathrm{P_0}\\)"
+    ],
+    [
+     "C",
+     "\\([3]^{7/5}\\,\\mathrm{P_0}\\)"
+    ],
+    [
+     "D",
+     "\\([3]^{-5/3}\\,\\mathrm{P_0}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Adiabatic, diatomic gamma=7/5: P = 3^{7/5} P0."
+  },
+  {
+   "num": "3.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>An illuminated object is fixed at one end of an optical bench of length \\(L\\) and a screen is fixed at the other end of the bench. A convex lens is to be used to obtain the image of the object on the screen. The maximum value of the focal length of the lens that can be used (without changing the object and screen positions) for the purpose is:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{\\mathrm{L}}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{L}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{\\mathrm{L}}{3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\mathrm{L}}{4}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Real image on screen requires L >= 4f, f_max = L/4."
+  },
+  {
+   "num": "3.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>There is a spherically symmetric radial electric field in space as shown below. For \\(r>r_2\\), \\(E(r)\\) varies as \\(\\dfrac{1}{r^2}\\). The graph implies</p><p style=\"text-align:center\"><img src=\"img/3_11_fig.png\" alt=\"Graph of E(r) against r: E is large and negative near r = 0, rises through zero at r1, peaks at r2, then decays as about 1/r squared towards zero for large r\"></p>",
+   "opts": [
+    [
+     "A",
+     "Both positive and negative charges exist in space."
+    ],
+    [
+     "B",
+     "Total charge inside a sphere of radius \\(r = r_1\\) is zero."
+    ],
+    [
+     "C",
+     "The total charge (in all space) is positive."
+    ],
+    [
+     "D",
+     "There is no charge distribution beyond \\(r = r_2\\)."
+    ]
+   ],
+   "flags": [
+    "Scan order: the options of 3.11 are on printed page 17, which is PDF page 18 (PDF pages 17 and 18 are swapped in the scan).",
+    "Section instructions say 'more than one of the 4 options are correct' and all-or-nothing marking (+5 only if all correct and no incorrect options chosen; otherwise 0). No partial marks."
+   ],
+   "worked": true,
+   "worked_why": "E<0 near centre (negative charge) then rises (positive charge): A; E(r1)=0 so enclosed charge 0: B; E>0 beyond r2: net positive: C; E ~ 1/r^2 beyond r2 means no charge there: D."
+  },
+  {
+   "num": "3.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Figure shows an open L-shaped glass tube of uniform cross section. One arm is immersed in a tub of water and the other (horizontal) arm remains in air. When the tube is rotated about the vertical arm with a constant angular velocity \\(\\omega\\), water rises in the vertical arm up a height \\(h\\). \\(P_0\\) is the atmosphere pressure.</p><p style=\"text-align:center\"><img src=\"img/3_12_fig.png\" alt=\"L-shaped tube: vertical arm dipping into a tub of water (surface at pressure P0), rotating with angular velocity omega about the vertical arm; water risen to height h up to point D in the vertical arm; C at the bend, B the mid-point and A the open end of the horizontal arm\"></p><p>\\(B\\) is the mid-point of the arm \\(AC\\) of length \\(L\\). \\(\\rho_w\\) is density of water and \\(g\\) is acceleration due to gravity. Assuming air to be an ideal gas, pressures at the points \\(A,\\ B,\\ C\\) and \\(D\\) in the rotating tube satisfy the relations:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P_C = P_0 - h\\rho_w g\\quad;\\qquad P_B = \\dfrac{P_A+P_C}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(P_C < P_B < P_0\\quad;\\qquad P_D\\) is nearly equal to \\(P_C\\)"
+    ],
+    [
+     "C",
+     "Along the arm \\(CA\\), pressure increases logarithmically with distance from \\(C\\), i.e. \\(P(x) = P_C+\\log\\dfrac{x}{\\alpha}\\), where \\(x\\) is the distance from \\(C\\) and \\(\\alpha\\) is a constant at the given temperature."
+    ],
+    [
+     "D",
+     "\\(P_C = P_0\\,e^{-\\beta\\omega^2L^2}\\), where \\(\\beta\\) is a constant at the given temperature."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Air in rotating arm: P(x)=P_C exp(beta w^2 x^2) with P_A=P0, so P_C=P0 exp(-beta w^2 L^2) (D) and P_C<P_B<P0, P_D~P_C (B); not linear (A false) or logarithmic (C false)."
+  },
+  {
+   "num": "3.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Water in a container is cooled slowly at constant pressure \\(P\\) which is much greater than standard atmosphere pressure. At a certain temperature \\(T\\) it freezes to ice.</p>",
+   "opts": [
+    [
+     "A",
+     "T (in Kelvin) &gt;&gt; 273 K."
+    ],
+    [
+     "B",
+     "Entropy of the system (water) decreases on freezing."
+    ],
+    [
+     "C",
+     "If the phase transition is considered reversible the decrease in entropy of the system is exactly compensated by the increase in entropy of the environment."
+    ],
+    [
+     "D",
+     "If water was supercooled and it then suddenly freezes to ice, the total entropy of the universe increases."
+    ]
+   ],
+   "flags": [
+    "Scan order: the options of 3.13 are on printed page 18, which is PDF page 17 (PDF pages 17 and 18 are swapped in the scan)."
+   ],
+   "worked": true,
+   "worked_why": "High pressure lowers ice melting point (A false); freezing lowers system entropy (B); reversible: total change zero (C); supercooled freezing irreversible, entropy of universe increases (D)."
+  },
+  {
+   "num": "3.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The displacement (\\(y\\)) of a wave disturbance in a medium as a function of \\(x\\)&ndash;coordinate and time \\(t\\) is given by</p>\\[y = \\frac{2}{3+(x-4t)^2}\\]<p>where \\(x\\) and \\(y\\) are in meters, and \\(t\\) is in seconds.</p>",
+   "opts": [
+    [
+     "A",
+     "The numerical constants 2, 3, 4 appearing on the right side are not dimensionless."
+    ],
+    [
+     "B",
+     "The wave is moving in the positive \\(x\\) direction with a speed of \\(4\\,\\mathrm{ms^{-1}}\\), with its shape unchanged during propagation."
+    ],
+    [
+     "C",
+     "The wave has a definite wavelength of 4m, frequency \\(1\\mathrm{ms^{-1}}\\) and speed \\(4\\mathrm{ms^{-1}}\\)."
+    ],
+    [
+     "D",
+     "At any instant the peak value of displacement is \\(\\dfrac{2}{3}\\) m."
+    ]
+   ],
+   "flags": [
+    "Option C: the unit of frequency is printed as 'ms^-1' in the paper; kept verbatim."
+   ],
+   "worked": true,
+   "worked_why": "Constants carry units (2 m^3, 3 m^2, 4 m/s): A; f(x-4t) moves +x at 4 m/s unchanged: B; a single pulse has no wavelength/frequency (C false); peak 2/3 m: D."
+  },
+  {
+   "num": "3.15",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Given below are statements on the rough magnitudes of some important physical quantities in different situations. Choose the <em>approximately</em> true statements as the correct options:</p>",
+   "opts": [
+    [
+     "A",
+     "The wavelength of visible light is approximately \\(10^7\\) to \\(10^8\\) times the typical atomic sizes."
+    ],
+    [
+     "B",
+     "The binding energy per nucleon in a nucleus of intermediate mass number is approximately equal to the electron proton binding energy in the ground state of hydrogen atom."
+    ],
+    [
+     "C",
+     "A 10m x 10m room with the ceiling at a height of 4m has at standard temperature and pressure approximately \\(10^{28}\\) molecules of air."
+    ],
+    [
+     "D",
+     "If sound takes 1 s to cover a certain distance in air, light will take approximately \\(10^{-6}\\) s."
+    ]
+   ],
+   "flags": [
+    "Option A exponents (7 and 8) are faint in the scan; confirmed by zooming at native 200 dpi. The word 'approximately' is underlined in the paper (rendered as emphasis)."
+   ],
+   "worked": true,
+   "worked_why": "Visible light/atom ~5000 (A false); 8 MeV vs 13.6 eV (B false); 400 m^3 * 2.7e25 = 1.1e28 (C); 340/3e8 ~ 1e-6 s (D)."
+  },
+  {
+   "num": "3.16",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A capacitor of capacitance \\(C\\) discharges through an inductor of inductance \\(L\\) in a circuit of low resistance \\(R\\).</p>",
+   "opts": [
+    [
+     "A",
+     "The potential difference (\\(V\\)) across the capacitor will show damped oscillations as in the figure below:<br><img src=\"img/3_16_optA.png\" alt=\"Graph of V against time: oscillation about zero with steadily decreasing amplitude\">"
+    ],
+    [
+     "B",
+     "The current (\\(I\\)) in the circuit will show an exponential decay as in the figure below:<br><img src=\"img/3_16_optB.png\" alt=\"Graph of I against time: monotonic exponential decay from a maximum towards zero\">"
+    ],
+    [
+     "C",
+     "The potential difference across the r&eacute;sistance \\(R\\) will be rectified as<br><img src=\"img/3_16_optC.png\" alt=\"Graph of V against time: half-wave rectified pattern, positive humps separated by flat zero intervals\">"
+    ],
+    [
+     "D",
+     "If \\(C = 0\\) and \\(L = 0\\) and the resistance is connected to an a.c source of frequency \\(f\\), power varies at twice the frequency (about a constant value) of either \\(V\\) or \\(I\\)."
+    ]
+   ],
+   "flags": [
+    "Option C: 'résistance' is printed with an accent in the paper; kept verbatim."
+   ],
+   "worked": true,
+   "worked_why": "Underdamped LCR: V shows damped oscillation (A); current also oscillates (B false); no rectification (C false); P = V0I0 sin^2 wt varies at 2f about a mean (D)."
+  },
+  {
+   "num": "4.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Sodium chloride crystallizes in a face centered cubic lattice. The number of \\(\\ce{Cl-}\\) ions surrounding any single \\(\\ce{Na+}\\) ion as nearest neighbour is</p>",
+   "opts": [
+    [
+     "A",
+     "4"
+    ],
+    [
+     "B",
+     "12"
+    ],
+    [
+     "C",
+     "8"
+    ],
+    [
+     "D",
+     "6"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Rock salt: octahedral coordination, 6 Cl- around each Na+."
+  },
+  {
+   "num": "4.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Among the following compounds, the one that will exhibit aromaticity is:</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/4_2_optA.png\" alt=\"Seven-membered ring with three C=C double bonds and an N-H in the ring (1H-azepine)\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/4_2_optB.png\" alt=\"Seven-membered carbon ring with three C=C double bonds and one CH2 (cycloheptatriene)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/4_2_optC.png\" alt=\"Seven-membered ring with three C=C double bonds and a B-H in the ring (borepin)\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/4_2_optD.png\" alt=\"Seven-membered carbon ring with three C=C double bonds and a CH bearing a lone pair and negative charge (cycloheptatrienyl anion)\">"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Borepin: empty p orbital on B, 6 pi electrons planar ring - aromatic; azepine and cycloheptatrienyl anion are 8 pi (antiaromatic), cycloheptatriene non-aromatic."
+  },
+  {
+   "num": "4.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The pair of species which will have identical bond order consists of</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{CN-}\\) and \\(\\ce{O2-}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{O2-}\\) and \\(\\ce{NO+}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{CN-}\\) and \\(\\ce{NO+}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{CN+}\\) and \\(\\ce{O2-}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "CN- and NO+ are isoelectronic with N2, bond order 3; O2- is 1.5."
+  },
+  {
+   "num": "4.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The solubility product of a salt having the same molecular formula as that of \\(\\ce{Ca3(PO4)2}\\) is \\(1.08\\times 10^{-28}\\) at 25&deg;C. The total number of ions present in 1 litre of saturated solution of \\(\\ce{Ca3(PO4)2}\\) is approximately</p>",
+   "opts": [
+    [
+     "A",
+     "\\(3\\times10^{18}\\)"
+    ],
+    [
+     "B",
+     "\\(6\\times10^{17}\\)"
+    ],
+    [
+     "C",
+     "\\(6.2\\times10^{9}\\)"
+    ],
+    [
+     "D",
+     "\\(7.65\\times10^{18}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Ksp = 108 s^5 = 1.08e-28 gives s = 1e-6 M; ions = 5s*NA = 3.0e18."
+  },
+  {
+   "num": "4.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>For a chemical reaction,</p>",
+   "opts": [
+    [
+     "A",
+     "If \\(\\Delta\\mathrm{H}\\) is negative but \\(\\Delta\\mathrm{S}\\) is positive, the reaction will never take place."
+    ],
+    [
+     "B",
+     "If both \\(\\Delta\\mathrm{H}\\) and \\(\\Delta\\mathrm{S}\\) are positive, the reaction will always be spontaneous."
+    ],
+    [
+     "C",
+     "If \\(\\Delta\\mathrm{G}^\\circ\\) for a reaction is positive, the reaction can still take place under suitable conditions."
+    ],
+    [
+     "D",
+     "If \\(\\Delta\\mathrm{G}^\\circ\\) for the forward reaction is negative, only the forward reaction will take place and such reactions can never be reversible."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Positive standard dG still allows reaction under non-standard conditions (Q small) or coupled."
+  },
+  {
+   "num": "4.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The standard electrode potential \\(\\mathrm{E}^\\circ\\,(\\ce{Fe^{2+}/Fe}) = -0.41\\) V and \\(\\mathrm{E}^\\circ\\,(\\ce{Fe^{3+}/Fe^{2+}}) = 0.77\\)V. The value for \\(\\mathrm{E}^\\circ\\,(\\ce{Fe^{3+}/Fe})\\) in Volts will be equal to</p>",
+   "opts": [
+    [
+     "A",
+     "0.36"
+    ],
+    [
+     "B",
+     "&minus; 0.017"
+    ],
+    [
+     "C",
+     "0.188"
+    ],
+    [
+     "D",
+     "1.18"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "E = (2(-0.41)+1(0.77))/3 = -0.017 V."
+  },
+  {
+   "num": "4.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>An aqueous solution of glucose containing 18 g of glucose in X g of water freezes at &minus; 0.2 &deg;C. The amount of NaCl to be dissolved in X g of water to have a solution with the same freezing point is</p>",
+   "opts": [
+    [
+     "A",
+     "5.85 g"
+    ],
+    [
+     "B",
+     "18.0 g"
+    ],
+    [
+     "C",
+     "11.70 g"
+    ],
+    [
+     "D",
+     "2.93 g"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Glucose 0.1 mol; NaCl i=2 needs 0.05 mol = 2.93 g."
+  },
+  {
+   "num": "4.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The compound <b>X</b> undergoes ozonolysis to yield 5-oxo-2-methylhexanal. The structure of <b>X</b> is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/4_8_optA.png\" alt=\"Cyclopentene with methyl groups on both carbons of the C=C double bond (1,2-dimethylcyclopentene)\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/4_8_optB.png\" alt=\"Cyclopentene with a methyl on one alkene carbon and a methyl on the sp3 ring carbon adjacent to the other alkene carbon (1,3-dimethylcyclopentene)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/4_8_optC.png\" alt=\"Cyclopentene with a methyl on one alkene carbon and a methyl on the ring carbon opposite the double bond (1,4-dimethylcyclopentene)\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/4_8_optD.png\" alt=\"Cyclopentene with a methyl on one alkene carbon and a methyl on the adjacent sp3 ring carbon (1,5-dimethylcyclopentene)\">"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "OHC-CH(CH3)-CH2CH2-CO-CH3: ring closure of C1=C5 gives 1,3-dimethylcyclopentene (methyl on sp3 carbon next to the CH alkene carbon)."
+  },
+  {
+   "num": "4.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The conductivity of an aqueous solution of acetic acid changes with addition of sodium hydroxide. The graph that best represents this conductivity behavior is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/4_9_optA.png\" alt=\"Conductance against mL of NaOH: falls steeply, then stays constant\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/4_9_optB.png\" alt=\"Conductance against mL of NaOH: falls linearly to a minimum, then rises linearly (V shape)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/4_9_optC.png\" alt=\"Conductance against mL of NaOH: dips slightly at first, then rises gradually, then rises more steeply after a break point\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/4_9_optD.png\" alt=\"Conductance against mL of NaOH: rises linearly to a maximum, then falls linearly\">"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Weak acid vs strong base: slight initial dip, gradual rise as NaOAc forms, steep rise past equivalence with excess NaOH."
+  },
+  {
+   "num": "4.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>0.10 mL of liquid water is introduced into a 1.0 L flask at 27&deg;C and the flask is then closed. The vapour pressure of water at that temperature is \\(3.567\\times10^{3}\\) Pa the gas constant \\(\\mathrm{R} = 8.314\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}\\). The number of moles of water in the vapour phase when equilibrium is established is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1.43\\times10^{-3}\\)"
+    ],
+    [
+     "B",
+     "\\(5.56\\times10^{-3}\\)"
+    ],
+    [
+     "C",
+     "\\(2.54\\times10^{-2}\\)"
+    ],
+    [
+     "D",
+     "\\(4.45\\times10^{-4}\\)"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "n = PV/RT = 3567*1e-3/(8.314*300) = 1.43e-3 mol (< 5.56e-3 mol available)."
+  },
+  {
+   "num": "4.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The initial state of an ideal gas is represented by the point X. On reversible isothermal expansion, the state X changes to Y. On reversible adiabatic expansion the state X changes to Z. The graphs which correctly represent the processes are:</p><p>P : pressure &nbsp;&nbsp; V : volume &nbsp;&nbsp; T: temperature &nbsp;&nbsp; U: internal energy &nbsp;&nbsp; S: entropy.</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/4_11_optA.png\" alt=\"P against V: from X, a shallower line down to Y and a steeper line down to Z\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/4_11_optB.png\" alt=\"T against S: from X, a horizontal line to Y at higher S, and a vertical line down to Z at the same S\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/4_11_optC.png\" alt=\"T against V: from X, a horizontal line to Y at larger V, and a line sloping down to Z at larger V\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/4_11_optD.png\" alt=\"U against T: X and Y at the same point (higher T and U), joined by a straight rising line from Z at lower T and U\">"
+    ]
+   ],
+   "flags": [
+    "The legend line 'P : pressure ... S: entropy.' is printed below the four graphs in the paper; placed in the stem here.",
+    "Section instructions say 'more than one of the 4 options are correct' and all-or-nothing marking (+5 only if all correct and no incorrect options chosen; otherwise 0). No partial marks."
+   ],
+   "worked": true,
+   "worked_why": "Adiabat steeper than isotherm in PV (A); isotherm horizontal, reversible adiabat vertical in T-S (B); T constant vs falling in T-V (C); U depends only on T, X=Y, Z lower (D)."
+  },
+  {
+   "num": "4.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The Diels-Alder reaction, a concerted [4+2]-cycloaddition between a diene and an olefin to yield a cyclohexene, was discovered in 1928. In the reaction of benzoquinone with an excess of cyclopentadiene, an adduct (<b>M</b>) was obtained</p><p style=\"text-align:center\"><img src=\"img/4_12_rxn.png\" alt=\"p-Benzoquinone plus cyclopentadiene gives the bis-adduct M: a central cyclohexane-1,4-dione ring fused on each side to a norbornene unit\"></p><p>Theoretically six stereoisomers are possible for compound <b>M</b>. The structures of these stereoisomers are given below.</p><p style=\"text-align:center\"><img src=\"img/4_12_isomers.png\" alt=\"Six stereoisomers of M numbered 1 to 6, differing in the wedge/hash orientation of the four ring-fusion H atoms and of the two CH2 bridges\"></p><p>However, in the original reaction (formation of <b>M</b> from cyclopentadiene and benzoquinone) Diels and Alder found that only one of the above six conceivable stereoisomers is obtained. After prolonged heating (15h, 120&deg;C) of the originally isolated stereoisomer <b>M</b>, they obtained two new stereoisomers <b>P</b> (20%) and <b>R</b> (70%). Choose the correct statements:</p>",
+   "opts": [
+    [
+     "A",
+     "Only the stereoisomer represented by structure 2 is obtained as H atoms and the CH<sub>2</sub>-bridge present on one bicyclic ring are trans to H atoms and the CH<sub>2</sub>-bridge present on another bicyclic ring."
+    ],
+    [
+     "B",
+     "Only stereoisomer represented by structure 5 will be obtained as H atoms and the CH<sub>2</sub>-bridge present on any bicyclic ring are trans to each other."
+    ],
+    [
+     "C",
+     "Higher rate of formation of <b>R</b> does not necessarily imply that the free energy change for <b>M</b> \\(\\to\\) <b>R</b> is more negative than that for <b>M</b> \\(\\to\\) <b>P</b>."
+    ],
+    [
+     "D",
+     "Low yield of <b>P</b> arises only when the process <b>M</b> \\(\\to\\) <b>P</b> involves large activation energy."
+    ]
+   ],
+   "flags": [
+    "The six stereoisomer drawings are small and low-contrast in the scan (wedge/hash bonds at ring-fusion H atoms); cropped at native 200 dpi without downscaling. Reviewer should check the wedges against the paper if possible.",
+    "The '+' between benzoquinone and cyclopentadiene in the reaction scheme is very faint in the scan."
+   ],
+   "worked": true,
+   "worked_why": "Endo rule each step (H cis to CH2 bridge) and second addition anti to first: endo-anti-endo = structure 2 (A); B describes exo adducts. Rate does not imply thermodynamics (C true); low yield need not be kinetic only (D false)."
+  },
+  {
+   "num": "4.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Water at its freezing point T<sub>1</sub>, at pressure P<sub>1</sub> completely fills a strong steel container. The temperature is then reduced to T<sub>2</sub> at constant volume, with the pressure rising to P<sub>2</sub>. Let the molar volume of water be V<sub>1</sub> at (T<sub>1</sub>, P<sub>1</sub>) and V<sub>2</sub> at (T<sub>2</sub>, P<sub>2</sub>), while the molar volume of ice at (T<sub>2</sub>, P<sub>2</sub>) be V<sub>s</sub>. Choose the correct statements for this situation:</p>",
+   "opts": [
+    [
+     "A",
+     "There will not be any freezing of water since the constant volume condition does not allow expansion in volume due to conversion of water to ice."
+    ],
+    [
+     "B",
+     "Part of water will freeze and the fraction \\(f\\) of water that will freeze is given by \\(f = (\\mathrm{V_1}-\\mathrm{V_2})/(\\mathrm{V_s}-\\mathrm{V_2})\\)."
+    ],
+    [
+     "C",
+     "Part of water will freeze since the contraction in volume of water due to lowering of temperature can make room for the expansion due to conversion of water to ice."
+    ],
+    [
+     "D",
+     "Part of water will freeze and the fraction of water that freezes is given by \\(f = \\mathrm{C_v}(\\mathrm{T_1}-\\mathrm{T_2})/\\Delta\\mathrm{H}\\), where \\(\\Delta\\mathrm{H}\\) is the latent heat of fusion and \\(\\mathrm{C_v}\\) is the heat capacity of water."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Mass/volume balance f V_s + (1-f)V_2 = V_1 gives B; part freezes using the volume reduction of liquid (C intended true, though really due to compression); A and D false."
+  },
+  {
+   "num": "4.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Consider a first order consecutive reaction, without a reverse reaction:</p>\\[\\mathrm{P}\\ \\underset{k_1}{\\longrightarrow}\\ \\mathrm{M}\\ \\underset{k_2}{\\longrightarrow}\\ \\mathrm{F}\\]<p>where \\(k_1\\) is the rate constant for the first step and \\(k_2\\) is the rate constant for the second step.</p>",
+   "opts": [
+    [
+     "A",
+     "The concentration of P decreases exponentially with time like \\(e^{-k_1 t}\\)"
+    ],
+    [
+     "B",
+     "For \\(k_2\\) much greater than \\(k_1\\) (say \\(\\dfrac{k_2}{k_1} = 5\\)) the intermediate M is used up rapidly and its concentration remains small."
+    ],
+    [
+     "C",
+     "For \\(k_1\\) much greater than \\(k_2\\) (say \\(\\dfrac{k_1}{k_2} = 5\\)), the intermediate M rises to a large value in the intermediate stages of the reaction."
+    ],
+    [
+     "D",
+     "If reverse reactions are included in both the steps; with \\(k_1'\\) and \\(k_2'\\) denoting respective backward rate constants \\[\\mathrm{P}\\ \\underset{k_1'}{\\overset{k_1}{\\rightleftharpoons}}\\ \\mathrm{M} \\qquad\\qquad \\mathrm{M}\\ \\underset{k_2'}{\\overset{k_2}{\\rightleftharpoons}}\\ \\mathrm{F}\\] the equilibrium constant \\(K\\) for the overall reaction is given by \\[K = \\frac{k_1\\,k_2}{k_1'\\,k_2'}\\]"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "[P]=P0 e^{-k1 t}; k2/k1=5 gives M_max ~0.13 P0 (small); k1/k2=5 gives M_max ~0.67 P0 (large); K = K1K2 = k1k2/(k1'k2')."
+  },
+  {
+   "num": "4.15",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Copper (II) content of a sample is generally estimated by using iodometric method. In this method, excess of KI, either solid or solution, is added to the sample solution containing Cu(II) ions. The liberated \\(\\ce{I2}\\) is then titrated with \\(\\ce{Na2S2O3}\\) solution using starch as an indicator.</p><p>Data given below are for standard reduction potentials at 25 &deg;C:</p><table><tbody><tr><td>\\(\\ce{Cu^{2+} + e^- = Cu+}\\)</td><td>\\(\\mathrm{E}^\\circ = +\\,0.15\\ \\mathrm{V}\\)</td><td>(1)</td></tr><tr><td>\\(\\ce{I2 + 2e^- = 2I-}\\)</td><td>\\(\\mathrm{E}^\\circ = +\\,0.54\\ \\mathrm{V}\\)</td><td>(2)</td></tr><tr><td>\\(\\ce{2Cu^{2+} + 4I- = 2CuI + I2}\\)</td><td>\\(\\mathrm{E}^\\circ = +\\,0.86\\ \\mathrm{V}\\)</td><td>(3)</td></tr></tbody></table><p>Choose the correct statements for the above reactions:</p>",
+   "opts": [
+    [
+     "A",
+     "The standard free energy change for the reaction between \\(\\ce{I-}\\) and \\(\\ce{Cu^{2+}}\\) as calculated from E&deg; values of half cell reactions (1) and (2) is positive."
+    ],
+    [
+     "B",
+     "The presence of excess \\(\\ce{I-}\\) leads to formation of sparingly soluble CuI precipitate. Formation of CuI makes the free energy change for the reaction negative. Thus the reaction becomes spontaneous only with excess of \\(\\ce{I-}\\)."
+    ],
+    [
+     "C",
+     "The acidic medium is necessary for the reaction between \\(\\ce{Cu^{2+}}\\) and \\(\\ce{I-}\\), as in basic medium copper will get precipitated as \\(\\ce{Cu(OH)2}\\) and will not react with \\(\\ce{I-}\\)."
+    ],
+    [
+     "D",
+     "In basic medium, the liberated \\(\\ce{I2}\\) will be partly converted to \\(\\ce{I-}\\) and \\(\\ce{OI-}\\). Hence the reaction can be studied quantitatively."
+    ]
+   ],
+   "flags": [
+    "The data table and options of 4.15 are on PDF page 25; the stem starts on page 24."
+   ],
+   "worked": true,
+   "worked_why": "E(1)-E(2) = -0.39 V so dG>0 (A); CuI precipitation drives reaction, E=+0.86 (B); basic medium precipitates Cu(OH)2 (C); I2 disproportionation in base spoils quantitation (D false)."
+  },
+  {
+   "num": "4.16",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>An alloy containing Sn (II) and Pb(II) is generally analysed by complexometric titration technique. In such titrations, the reagent used for titration forms stable complexes with the metal ions. The reagent used for estimation of Sn and Pb is disodium salt of ethylene diamine tetraacetic acid (abbreviation: \\(\\ce{Na2EDTA}\\) or \\(\\ce{Na2H2Y}\\)). Regardless of the charge on the metal ion, this titrant forms stable 1:1 complex with the metal ion.</p><p>The reactions of (\\(\\ce{Na2H2Y}\\)) with Sn(II) and Pb(II) are given below</p><p>\\(\\ce{Sn^{2+} + H2Y^{2-} = SnY^{2-} + 2H+}\\)</p><p>\\(\\ce{Pb^{2+} + H2Y^{2-} = PbY^{2-} + 2H+}\\)</p><p>The equilibrium constants for the above reactions (formation constants) are indicated by the symbol \\(\\mathrm{K_{MY}}\\). In the following figure, four curves are given showing variation in \\(\\log\\mathrm{K_{MY}}\\) as function of pH. Curves (3) and (4) represent formation of EDTA complexes of Pb(II) and Sn(II) in presence of \\(\\ce{F-}\\) ions.</p><p style=\"text-align:center\"><img src=\"img/4_16_fig.png\" alt=\"Log K_MY (from -6 to 22) against pH (1 to 10) for four curves: (1) Sn + Na2EDTA rises highest to about 22; (2) Pb + Na2EDTA rises to about 18; (3) Pb + Na2EDTA + F- lies just below curve 2, levelling near 17; (4) Sn + Na2EDTA + F- stays low, rising from about -2 near pH 4 to about 2 near pH 9 to 10\"></p><p>Choose the correct statements:</p>",
+   "opts": [
+    [
+     "A",
+     "Total amount of Sn(II) and Pb(II) can be estimated above pH 7."
+    ],
+    [
+     "B",
+     "Addition of fluoride ions helps in quantitative estimation of Pb(II) in presence Sn (II) at suitable pH between 4 to 7."
+    ],
+    [
+     "C",
+     "Sn(II) can be estimated by direct titration in presence of Pb(II) by adding \\(\\ce{F-}\\) ions and adjusting the pH of solution equal to 12."
+    ],
+    [
+     "D",
+     "Both Sn(II) and Pb(II) can be estimated independently in presence of \\(\\ce{F-}\\) at pH = 6."
+    ]
+   ],
+   "flags": [
+    "The graph's pH axis tick labels are printed at the tick marks only from 1 to 10 although ticks continue; reproduced as printed in the image."
+   ],
+   "worked": true,
+   "worked_why": "Above pH 7 both log K large: total titration (A); F- masks Sn (curve 4 low) while Pb still high at pH 4-7 (B); C and D false since Sn is masked by F-."
+  },
+  {
+   "num": "5.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Anhidrotic dysplasia is a condition in which development of sweat glands is prevented. It is caused by a mutation present on X-chromosome. A heterozygous female for this allele will</p>",
+   "opts": [
+    [
+     "A",
+     "show absence of sweat glands on the body."
+    ],
+    [
+     "B",
+     "have a normal phenotype."
+    ],
+    [
+     "C",
+     "show mosaic pattern of presence and absence of sweat glands."
+    ],
+    [
+     "D",
+     "show suppressed activity of sweat glands."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Random X-inactivation gives mosaic patches with and without sweat glands."
+  },
+  {
+   "num": "5.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The generalized life cycle of a moss is shown. The ploidy levels at stages A, B and C respectively are</p><p style=\"text-align:center\"><img src=\"img/5_2_fig.png\" alt=\"Moss life cycle: Zygote to A (sporophyte) to B (spores), spores to Female gametophyte and Male gametophyte; C labels the arrow from the Female gametophyte to the Zygote; the Male gametophyte also leads to the Zygote\"></p>",
+   "opts": [
+    [
+     "A",
+     "2n, 2n and n"
+    ],
+    [
+     "B",
+     "n, n and n"
+    ],
+    [
+     "C",
+     "2n, n and n"
+    ],
+    [
+     "D",
+     "2n, n, 3n."
+    ]
+   ],
+   "flags": [
+    "The figure overlaps the end of the stem text in the paper; the overlapping words were blanked from the crop and kept as text."
+   ],
+   "worked": true,
+   "worked_why": "Sporophyte 2n, spores n, female gametophyte n."
+  },
+  {
+   "num": "5.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Allele &lsquo;A&rsquo; is dominant over allele &lsquo;a&rsquo; and results in black pigmentation of skin. In a mating of Aa x Aa, if 6 offspring are produced, the probability of all having black pigmentation is</p>",
+   "opts": [
+    [
+     "A",
+     "0.18"
+    ],
+    [
+     "B",
+     "0.75"
+    ],
+    [
+     "C",
+     "0.24"
+    ],
+    [
+     "D",
+     "0.14"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "(3/4)^6 = 0.178."
+  },
+  {
+   "num": "5.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Utilization of fuel during migration and spawning of salmon fish is shown in the graph. Migration is a steady continuous upstream swimming while spawning is energetically expensive swimming behavior. Identify the types of biomolecules (P, Q and R) expended in the two activities:</p><p style=\"text-align:center\"><img src=\"img/5_4_fig.png\" alt=\"Percent energy expended against distance travelled (0 to 1100 km; migration up to 900 km, spawning 900 to 1100 km): curve P starts at 100 and falls steadily to near zero by about 800 km; curve Q rises from near zero to a broad plateau during migration and falls steeply during spawning; curve R stays near zero (with small blips near 300 and 680 km) and rises steeply to 100 during spawning\"></p>",
+   "opts": [
+    [
+     "A",
+     "P: protein &nbsp;&nbsp; Q: fat &nbsp;&nbsp; R: carbohydrate"
+    ],
+    [
+     "B",
+     "P: fat &nbsp;&nbsp; Q: protein &nbsp;&nbsp; R: carbohydrate"
+    ],
+    [
+     "C",
+     "P: carbohydrate &nbsp;&nbsp; Q: protein &nbsp;&nbsp; R: fat"
+    ],
+    [
+     "D",
+     "P protein &nbsp;&nbsp; Q carbohydrate &nbsp;&nbsp; R:fat"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Steady migration burns stored fat first then body protein as fat is depleted; burst spawning uses carbohydrate (glycogen)."
+  },
+  {
+   "num": "5.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Mr. and Mrs. X have two children, a son and a daughter. The correct statement is:</p>",
+   "opts": [
+    [
+     "A",
+     "The son and daughter received equal amount of chromosomal DNA from the father as well as the mother."
+    ],
+    [
+     "B",
+     "The daughter received more chromosomal DNA from the mother as compared to the father."
+    ],
+    [
+     "C",
+     "The son received more chromosomal DNA from the father compared to mother."
+    ],
+    [
+     "D",
+     "The son received more chromosomal DNA from the mother compared to father."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Son gets large X from mother but small Y from father."
+  },
+  {
+   "num": "5.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>The pair in which the members would compete most with each other for food is</p>",
+   "opts": [
+    [
+     "A",
+     "Lion and Elephant"
+    ],
+    [
+     "B",
+     "Spider and Butterfly"
+    ],
+    [
+     "C",
+     "Honey bee and Beetle"
+    ],
+    [
+     "D",
+     "Horse and Zebra."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Horse and zebra are both grazers with overlapping diet."
+  },
+  {
+   "num": "5.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [],
+   "key_source": "none",
+   "status": "held",
+   "status_note": "No official key exists, and no defensible worked-out key: Capture-recapture gives Catla = 100 x 50 / 5 = 1000, so the catch took 5% of the fish and Rohu = 30 / 0.05 = 600. 600 is not an option, and none of 500, 300, 1500 or 30 follows from a sound method, so this question is not scored.",
+   "stem": "<p>In a pond, population of two kinds of fish namely &lsquo;Rohu&rsquo; and &lsquo;Catla&rsquo; were estimated. 100 tagged Catla were released into the tank. In the fishing operation, 50 Catla and 30 Rohu were captured of which 5 of the Catla were found to be tagged. The population of the Rohu in the pond is</p>",
+   "opts": [
+    [
+     "A",
+     "500"
+    ],
+    [
+     "B",
+     "300"
+    ],
+    [
+     "C",
+     "1500"
+    ],
+    [
+     "D",
+     "30"
+    ]
+   ],
+   "flags": [],
+   "worked": false
+  },
+  {
+   "num": "5.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A microscope has a 4x eye piece and 44x objective. The magnification one can obtain is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(44/4 = 11\\)"
+    ],
+    [
+     "B",
+     "\\(44\\times 4 = 176\\)"
+    ],
+    [
+     "C",
+     "\\(44+4 = 48\\)"
+    ],
+    [
+     "D",
+     "\\((44)+(4)^2 = 60\\)"
+    ]
+   ],
+   "flags": [
+    "Option B: the paper prints the multiplication sign as a letter 'x'; rendered as \\times."
+   ],
+   "worked": true,
+   "worked_why": "Compound microscope magnification = product = 176."
+  },
+  {
+   "num": "5.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A mouse, a rabbit, a goat and a buffalo were given food proportionate to their body weight. Assuming that the food given to the goat was in the right amount, the correct statement is:</p>",
+   "opts": [
+    [
+     "A",
+     "The rabbit and mouse are under-fed."
+    ],
+    [
+     "B",
+     "The rabbit and buffalo are over-fed."
+    ],
+    [
+     "C",
+     "The mouse and rabbit are over-fed."
+    ],
+    [
+     "D",
+     "The buffalo is under-fed."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Metabolic rate per kg is higher in small animals: mouse and rabbit underfed, buffalo overfed."
+  },
+  {
+   "num": "5.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Red blood cells were separated from blood. An excess quantity of a radioactive membrane impermeable compound capable of covalently linking up with free NH<sub>2</sub> group of a molecule was used to label the intact cells. On lysis of the labeled RBCs, radioactivity was found on 25% of the total proteins present in RBCs. This is because</p>",
+   "opts": [
+    [
+     "A",
+     "RBCs have only 25% protein."
+    ],
+    [
+     "B",
+     "25% of the RBC proteins have free NH<sub>2</sub> groups."
+    ],
+    [
+     "C",
+     "25% proteins of the RBC are present on the surface."
+    ],
+    [
+     "D",
+     "the molecule did not react with 75% of the proteins present on the RBC surface."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Membrane-impermeable reagent labels only surface-exposed proteins."
+  },
+  {
+   "num": "5.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>A double stranded DNA was denatured in a mixture that included mRNA from a gene in the segment. The mixture was then cooled to promote RNA and DNA hybridization. The following figure reveals the results. Choose the correct interpretations:</p><p style=\"text-align:center\"><img src=\"img/5_11_fig.png\" alt=\"Hybrid of two strands: molecule I (upper, arrowed from above) and molecule II (lower, arrowed from below) run alongside; the upper strand forms single-stranded loops that bulge out where it is not paired, with region P marked between two small loops and region Q marked as a tall loop; the lower strand continues and turns away at the right end\"></p>",
+   "opts": [
+    [
+     "A",
+     "Molecule I is DNA and II is RNA."
+    ],
+    [
+     "B",
+     "Source of DNA is bacterial cell."
+    ],
+    [
+     "C",
+     "Segment P is intron and Q is exon."
+    ],
+    [
+     "D",
+     "Region P is exon and Q is intron."
+    ]
+   ],
+   "flags": [
+    "Section instructions say 'more than one of the 4 options are correct' and all-or-nothing marking (+5 only if all correct and no incorrect options chosen; otherwise 0). No partial marks."
+   ],
+   "worked": true,
+   "worked_why": "Strand I forms loops (introns of DNA unpaired with mRNA), so I is DNA, II mRNA; introns mean eukaryotic (B false); P paired = exon, Q loop = intron."
+  },
+  {
+   "num": "5.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Part of the glycolytic pathway in a cell is a shown in the diagram.</p><p style=\"text-align:center\"><img src=\"img/5_12_fig.png\" alt=\"Cycle between Fructose-6-phosphate (top) and Fructose 1,6-bis phosphate (bottom): arrow B on the right goes down, catalysed by phophofructokinase, with ATP converted to ADP; arrow A on the left goes up, catalysed by Fructose 1,6-bis phosphatase; a dashed arrow leads from Fructose 1,6-bis phosphate down to Glycolysis\"></p><p>Consider the following two situations:</p><p>(1) The cell has large supply of ATP.<br>(2) The cell has large supply of citrate.</p><p>Choose the correct interpretations:</p>",
+   "opts": [
+    [
+     "A",
+     "Reaction A will be favoured in situation 1."
+    ],
+    [
+     "B",
+     "Reaction A will be favoured in situation 2."
+    ],
+    [
+     "C",
+     "Reaction B will be favoured in situation 1."
+    ],
+    [
+     "D",
+     "Reaction B will be favoured in situation 2."
+    ]
+   ],
+   "flags": [
+    "'is a shown' in the stem and 'phophofructokinase' in the figure are as printed in the paper."
+   ],
+   "worked": true,
+   "worked_why": "High ATP and citrate both inhibit PFK (B) and favour FBPase (A)."
+  },
+  {
+   "num": "5.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Study the following metabolic pathways occurring in a cell.</p><p style=\"text-align:center\"><img src=\"img/5_13_fig.png\" alt=\"Pathway A to B to C to D to E, with a branch C to F to G to H. Inhibition symbols: E feeds back to inhibit the step C to D; H feeds back (arrow towards C) and is linked to the inhibition of the step C to F; H also feeds back via a long arrow to inhibit the step A to B. Legend: a T-shaped bar indicates inhibition\"></p><p>If the cell receives excess of E, the consequences will be:</p>",
+   "opts": [
+    [
+     "A",
+     "Flow of A in the pathway will decrease."
+    ],
+    [
+     "B",
+     "Concentration of D in the cell will increase."
+    ],
+    [
+     "C",
+     "Concentration of H in the cell will increase."
+    ],
+    [
+     "D",
+     "Flow of B and G in the pathway will remain unaffected."
+    ]
+   ],
+   "flags": [
+    "The feedback arrows in the figure are drawn ambiguously (which arrowhead from H ends at which inhibition bar); the figure is reproduced as printed rather than interpreted."
+   ],
+   "worked": true,
+   "worked_why": "E blocks C->D, so C goes to F-G-H; H rises and inhibits A->B, reducing flow of A; D falls; G flow changes."
+  },
+  {
+   "num": "5.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>Biological nitrogen fixation is given in the following equation:</p>\\[\\ce{N2 + 8H+ + 16ATP -> 2NH3 + H2 + 16Pi}\\]<p>Choose the correct statements:</p>",
+   "opts": [
+    [
+     "A",
+     "The equation is incomplete because ADP molecules need to be included as products."
+    ],
+    [
+     "B",
+     "The equation is incorrect because nitrogen fixation needs O<sub>2</sub> and water is formed as a by-product."
+    ],
+    [
+     "C",
+     "The equation is incorrect because nitrogen fixation will yield ATP and not consume it."
+    ],
+    [
+     "D",
+     "The equation is incomplete because electrons need to be included as reactants."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Full equation N2 + 8H+ + 8e- + 16ATP -> 2NH3 + H2 + 16ADP + 16Pi."
+  },
+  {
+   "num": "5.15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>For a mesophyte growing in a moist soil, water potential of its root sap is &minus;3atm, then water potential of moist soil and leaf may respectively be</p>",
+   "opts": [
+    [
+     "A",
+     "&minus;1 atm and &minus;5 atm"
+    ],
+    [
+     "B",
+     "+3 atm and &minus;2 atm"
+    ],
+    [
+     "C",
+     "&minus; 2 atm and +5 atm"
+    ],
+    [
+     "D",
+     "&minus; 0.5 atm and &minus;15 atm"
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Need soil > -3 atm > leaf: (-1,-5) and (-0.5,-15) work; positive soil or leaf, or leaf above root, do not."
+  },
+  {
+   "num": "5.16",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "worked out (not official): two independent solves agreed",
+   "status": "live",
+   "status_note": "",
+   "stem": "<p>In drosophila, the following pattern of sex determination is observed in which O represents autosomes:</p><p style=\"text-align:center\">OO XX: normal female<br>OO XY: normal male<br>OO XO: sterile male<br>OO XXY: normal female</p><p>Choose the correct statements:</p>",
+   "opts": [
+    [
+     "A",
+     "The ratio of X chromosomes to autosomes determines the sex."
+    ],
+    [
+     "B",
+     "The presence of Y chromosome plays sex determining role."
+    ],
+    [
+     "C",
+     "The presence of X chromosomes decides the sex."
+    ],
+    [
+     "D",
+     "The Y chromosome is needed for fertility in males."
+    ]
+   ],
+   "flags": [],
+   "worked": true,
+   "worked_why": "Drosophila sex by X:A ratio (XXY female, XO male); Y not sex-determining but needed for male fertility (XO sterile); C is not the intended statement."
+  }
+ ],
+ "key_note": "NEST published no answer key for this paper. Keys here were worked out: each question was solved twice independently, and disagreements or doubtful cases were settled by a third check. Questions with no defensible answer are shown but not scored."
+}

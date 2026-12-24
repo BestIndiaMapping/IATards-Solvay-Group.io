@@ -1,0 +1,129 @@
+{
+ "paper": "2007",
+ "part": "C",
+ "solutions": {
+  "4.1": {
+   "html": "<p>In rock salt the \\(\\ce{Cl-}\\) ions form a face-centred cubic array and the \\(\\ce{Na+}\\) ions fill <b>all the octahedral holes</b> (equivalently, two interpenetrating fcc lattices displaced by half a cell edge).</p>\n<p>Take the \\(\\ce{Na+}\\) at the body centre of the unit cell. Its nearest \\(\\ce{Cl-}\\) neighbours are at the six face centres, each a distance \\(a/2\\) away: one above, one below, and four around it. These six ions sit at the corners of an octahedron, so the coordination number is 6 (and by symmetry each \\(\\ce{Cl-}\\) also has 6 \\(\\ce{Na+}\\) neighbours: a 6:6 structure).</p>\n<p>12 is the number of nearest <i>like</i> neighbours (Na<sup>+</sup> to Na<sup>+</sup>) in an fcc lattice, 8 is the coordination number in CsCl, and 4 belongs to tetrahedral sites (zinc blende).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p>Hückel's rule: a cyclic, planar, fully conjugated ring (a p orbital on every ring atom) with \\(4n+2\\) π electrons is aromatic; with \\(4n\\) π electrons it is antiaromatic (and such rings pucker to avoid it).</p>\n<ul>\n<li>(A) 1<i>H</i>-azepine: three C=C give 6 π electrons, and the N lone pair, if conjugated, adds 2, giving 8 = \\(4n\\). It is antiaromatic in a planar form, so the ring stays non-planar and non-aromatic.</li>\n<li>(B) Cycloheptatriene: the CH<sub>2</sub> carbon is sp<sup>3</sup>, which breaks the cyclic conjugation, so it is non-aromatic.</li>\n<li>(C) Borepin: boron has an <b>empty</b> p orbital, so it completes the cyclic conjugation without adding electrons. 6 π electrons (\\(n=1\\)) in a planar ring: aromatic, isoelectronic with the tropylium cation \\(\\ce{C7H7+}\\).</li>\n<li>(D) Cycloheptatrienyl anion: 6 + 2 (lone pair) = 8 π electrons, which makes it antiaromatic, not aromatic.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p>Use molecular orbital theory. Count the electrons and fill the MOs. For 14 electrons or fewer (N<sub>2</sub>-type ordering), the bond order is \\(\\tfrac12(N_b-N_a)\\).</p>\n<table>\n<tr><th>Species</th><th>Electrons</th><th>Bond order</th></tr>\n<tr><td>\\(\\ce{CN-}\\)</td><td>6 + 7 + 1 = 14</td><td>3 (isoelectronic with N<sub>2</sub>)</td></tr>\n<tr><td>\\(\\ce{NO+}\\)</td><td>7 + 8 &minus; 1 = 14</td><td>3 (isoelectronic with N<sub>2</sub>)</td></tr>\n<tr><td>\\(\\ce{O2-}\\)</td><td>16 + 1 = 17</td><td>\\(\\tfrac12(10-7)=1.5\\)</td></tr>\n<tr><td>\\(\\ce{CN+}\\)</td><td>6 + 7 &minus; 1 = 12</td><td>2 (isoelectronic with C<sub>2</sub>)</td></tr>\n</table>\n<p>Only \\(\\ce{CN-}\\) and \\(\\ce{NO+}\\) match, both with bond order 3. Every other pair includes \\(\\ce{O2-}\\) (1.5) paired with a species of bond order 3 or 2.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p>Dissolution of a salt of formula type \\(\\ce{M3X2}\\) with molar solubility \\(s\\):</p>\n\\[\\ce{Ca3(PO4)2 (s)} \\rightleftharpoons \\ce{3Ca^{2+} + 2PO4^{3-}}\\qquad [\\ce{Ca^{2+}}]=3s,\\ [\\ce{PO4^{3-}}]=2s\\]\n\\[K_{sp}=(3s)^3(2s)^2=108\\,s^5=1.08\\times10^{-28}\\]\n\\[s^5=1.0\\times10^{-30}\\ \\Rightarrow\\ s=1.0\\times10^{-6}\\ \\mathrm{mol\\,L^{-1}}\\]\n<p>Each formula unit that dissolves gives 5 ions, so 1 L of saturated solution contains \\(5s = 5.0\\times10^{-6}\\) mol of ions:</p>\n\\[N = 5.0\\times10^{-6}\\times6.022\\times10^{23}\\approx3.0\\times10^{18}\\ \\text{ions}\\]\n<p>(B) is about one-fifth of this, the count of formula units (or a wrong \\(s\\)). (D) comes from mishandling the factor 108.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p>Use \\(\\Delta G=\\Delta H-T\\Delta S\\) and \\(\\Delta G=\\Delta G^\\circ+RT\\ln Q\\).</p>\n<ul>\n<li>(A) False. With \\(\\Delta H\\lt0\\) and \\(\\Delta S\\gt0\\), \\(\\Delta G\\) is negative at every temperature, so the reaction is spontaneous at all temperatures.</li>\n<li>(B) False. With both positive, \\(\\Delta G\\lt0\\) only when \\(T\\gt\\Delta H/\\Delta S\\), so it is spontaneous only at high temperature, not always.</li>\n<li>(C) True. \\(\\Delta G^\\circ\\) refers only to standard conditions (all species at unit activity). The actual driving force is \\(\\Delta G=\\Delta G^\\circ+RT\\ln Q\\). If products are kept at low concentration (removed as formed, or Q kept small), \\(\\Delta G\\) can be negative even when \\(\\Delta G^\\circ\\gt0\\). A positive \\(\\Delta G^\\circ\\) also just means \\(K\\lt1\\), not \\(K=0\\), so some product always forms. Coupling to another reaction or changing temperature can also drive it.</li>\n<li>(D) False. A negative \\(\\Delta G^\\circ\\) means \\(K\\gt1\\). The reaction still reaches an equilibrium in which the reverse reaction occurs at the same rate as the forward one.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p>Electrode potentials are <b>not</b> additive, but free energies are. Use \\(\\Delta G^\\circ=-nFE^\\circ\\) for each half-reaction:</p>\n\\[\\ce{Fe^{2+} + 2e-} \\rightarrow \\ce{Fe}\\qquad \\Delta G_1^\\circ=-2F(-0.41)\\]\n\\[\\ce{Fe^{3+} + e-} \\rightarrow \\ce{Fe^{2+}}\\qquad \\Delta G_2^\\circ=-1F(0.77)\\]\n<p>Adding these gives \\(\\ce{Fe^{3+} + 3e-} \\rightarrow \\ce{Fe}\\), so \\(\\Delta G_3^\\circ=\\Delta G_1^\\circ+\\Delta G_2^\\circ\\):</p>\n\\[-3FE_3^\\circ=-2F(-0.41)-F(0.77)\\]\n\\[E_3^\\circ=\\frac{2(-0.41)+1(0.77)}{3}=\\frac{-0.82+0.77}{3}=-0.0167\\ \\mathrm{V}\\approx-0.017\\ \\mathrm{V}\\]\n<p>Simply adding the potentials gives 0.36 V (A), and subtracting them gives 1.18 V (D). Both are wrong because the electron numbers differ, and E° is an intensive quantity.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p>Freezing-point depression is colligative: \\(\\Delta T_f=i\\,K_f\\,m\\). It depends only on the number of solute particles per kg of solvent.</p>\n<p>Glucose (M = 180 g/mol, non-electrolyte, \\(i=1\\)): 18 g = 0.10 mol in X g of water.</p>\n<p>For the same \\(\\Delta T_f\\) (0.2 °C) in the same mass of water, NaCl must supply the same number of moles of particles, 0.10 mol. NaCl dissociates fully into \\(\\ce{Na+ + Cl-}\\), so \\(i=2\\):</p>\n\\[n_{\\ce{NaCl}}=\\frac{0.10}{2}=0.050\\ \\mathrm{mol},\\qquad m=0.050\\times58.5=2.93\\ \\mathrm{g}\\]\n<p>(A) 5.85 g ignores dissociation (0.1 mol NaCl would give twice the depression). (C) and (B) are larger still.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p>Work backwards. Ozonolysis cuts each C=C into two C=O groups, so join the two carbonyl carbons of the product back together with a double bond.</p>\n<p>5-Oxo-2-methylhexanal: \\(\\ce{\\underset{C1}{OHC}-\\underset{C2}{CH(CH3)}-\\underset{C3}{CH2}-\\underset{C4}{CH2}-\\underset{C5}{CO}-\\underset{C6}{CH3}}\\).</p>\n<p>Both carbonyls are in the same molecule, so X was a ring. Joining C1 and C5 by a double bond gives a five-membered ring C1–C2–C3–C4–C5:</p>\n<ul>\n<li>C5 is an alkene carbon carrying CH<sub>3</sub> (from the methyl ketone);</li>\n<li>C1 is the other alkene carbon, =CH– (from the aldehyde);</li>\n<li>C2, the sp<sup>3</sup> carbon next to C1 (not next to C5), carries the second CH<sub>3</sub>.</li>\n</ul>\n<p>Numbering the cyclopentene, this is <b>1,3-dimethylcyclopentene</b>, structure (B).</p>\n<p>Check the others: (A) 1,2-dimethylcyclopentene gives heptane-2,6-dione (a diketone, no aldehyde). (D) 1,5-dimethylcyclopentene puts the second methyl next to the ketone, giving 4-methyl-5-oxohexanal. (C) 1,4-dimethylcyclopentene gives 3-methyl-5-oxohexanal.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p>Conductance depends on how many ions are present and how mobile they are (\\(\\ce{H+}\\) and \\(\\ce{OH-}\\) are by far the most mobile).</p>\n<ol>\n<li><b>Start:</b> acetic acid is a weak acid and is only slightly ionised, so conductance is low.</li>\n<li><b>Very first additions:</b> the few \\(\\ce{H+}\\) present are neutralised, and the \\(\\ce{CH3COO-}\\) formed suppresses the acid's ionisation (common-ion effect). Conductance can dip slightly.</li>\n<li><b>Up to equivalence:</b> \\(\\ce{CH3COOH + Na+ + OH-} \\rightarrow \\ce{CH3COO- + Na+ + H2O}\\) turns un-ionised acid into the fully ionised salt \\(\\ce{CH3COONa}\\), so conductance rises gradually.</li>\n<li><b>After equivalence:</b> excess \\(\\ce{Na+}\\) and highly mobile \\(\\ce{OH-}\\) accumulate, so conductance rises steeply. The break in slope marks the end point.</li>\n</ol>\n<p>That is curve (C). The V-shape (B) is typical of a <i>strong</i> acid (high start because of \\(\\ce{H+}\\), falling as \\(\\ce{H+}\\) is replaced by \\(\\ce{Na+}\\)). (A) and (D) fit neither case.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p>First check whether all the water can evaporate. Liquid available: 0.10 mL ≈ 0.10 g, so</p>\n\\[n_{\\text{total}}=\\frac{0.10}{18}=5.56\\times10^{-3}\\ \\mathrm{mol}\\]\n<p>At equilibrium with liquid still present, the partial pressure of water vapour equals the vapour pressure, \\(3.567\\times10^{3}\\) Pa. The vapour fills essentially the whole 1.0 L (\\(1.0\\times10^{-3}\\ \\mathrm{m^3}\\)) at 300 K:</p>\n\\[n_{\\text{vap}}=\\frac{PV}{RT}=\\frac{3.567\\times10^{3}\\times1.0\\times10^{-3}}{8.314\\times300}=1.43\\times10^{-3}\\ \\mathrm{mol}\\]\n<p>This is less than \\(5.56\\times10^{-3}\\) mol, so liquid does remain and the assumption holds. About a quarter of the water evaporates.</p>\n<p>(B) is the total water, which would be right only if all of it evaporated.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p>Ideal gas. X → Y is a reversible isothermal expansion (T constant). X → Z is a reversible adiabatic expansion (q = 0, so the gas cools).</p>\n<ul>\n<li>(A) True. Isotherm: \\(PV=\\) const, slope \\(-P/V\\). Adiabat: \\(PV^\\gamma=\\) const, slope \\(-\\gamma P/V\\). Since \\(\\gamma\\gt1\\), the adiabat from X falls more steeply, and Z ends at lower P than Y. That matches the graph.</li>\n<li>(B) True. Isothermal: T constant, and \\(\\Delta S=nR\\ln(V_Y/V_X)\\gt0\\), so a horizontal line to larger S. Reversible adiabatic: \\(dS=dq_{\\text{rev}}/T=0\\), so the process is isentropic, a vertical line down to lower T.</li>\n<li>(C) True. In the T–V plot, X→Y is horizontal (constant T, larger V). For X→Z, \\(TV^{\\gamma-1}=\\) const, so T falls as V increases.</li>\n<li>(D) True. For an ideal gas U depends only on T (\\(U=nC_vT+\\) const). X and Y have the same T and hence the same U (same point). Z has lower T and lower U, on the same straight line of slope \\(nC_v\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>Which isomer forms first (kinetic control).</b> Each cyclopentadiene adds across one C=C of the quinone, and by the <b>Alder endo rule</b> the carbonyl groups end up endo, under the newly formed C=C. Secondary orbital overlap stabilises the endo transition state. In the norbornene unit, endo substituents point away from the CH<sub>2</sub> bridge, so the ring-fusion H atoms point towards it: <i>H atoms and CH<sub>2</sub> bridge on the same side</i>. The second cyclopentadiene then approaches the face of the mono-adduct away from the first bicyclic unit (less hindered), giving the <b>anti</b> arrangement. The product is endo-anti-endo. In structure 2, each bicyclic unit has its H atoms and CH<sub>2</sub> bridge on the same face, and the two units are on opposite faces.</p>\n<ul>\n<li>(A) True. Structure 2 is the endo-anti-endo adduct described above: H atoms and CH<sub>2</sub> bridge of one unit are trans to those of the other unit.</li>\n<li>(B) False. H trans to the CH<sub>2</sub> bridge within a unit means an <i>exo</i> adduct (structure 5 is exo-anti-exo). That is not the kinetic product.</li>\n<li>(C) True. Rate is set by the activation free energy, while the extent of reaction is set by \\(\\Delta G\\). A faster route need not lead to the more stable product. The relative yields of P and R after long heating reflect their relative stabilities, not how fast each forms.</li>\n<li>(D) False. Low yield need not be kinetic only. After 15 h at 120 °C (with retro-Diels–Alder possible) the mixture approaches equilibrium, so a low yield of P can simply mean P is less stable (less negative \\(\\Delta G\\)). The word \"only\" makes the statement wrong.</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p>Water expands on freezing (\\(V_s\\gt\\) liquid molar volume). The container is rigid, so the total volume of the water (liquid plus ice) stays equal to the original \\(V_1\\) per mole.</p>\n<p>Cooling below the normal freezing point at fixed volume raises the pressure. At the higher pressure \\(P_2\\) the liquid is compressed, \\(V_2\\lt V_1\\), and this frees some room. Part of the water can freeze to fill exactly that room, with ice and liquid coexisting at \\((T_2,P_2)\\) on the melting curve (higher pressure lowers the melting point of ice).</p>\n<p>Volume balance per mole, with fraction \\(f\\) frozen:</p>\n\\[fV_s+(1-f)V_2=V_1\\ \\Rightarrow\\ f=\\frac{V_1-V_2}{V_s-V_2}\\]\n<ul>\n<li>(A) False. Freezing is not forbidden. It is limited to the fraction that fits into the room the compressed liquid leaves.</li>\n<li>(B) True. This is exactly the volume balance above.</li>\n<li>(C) True, as intended. The liquid's smaller volume at the lower-temperature end state makes room for the expansion on freezing. Strictly, that contraction is due mainly to the higher pressure (water near 0 °C barely changes volume with temperature alone), but the reasoning that liquid contraction accommodates the ice is correct.</li>\n<li>(D) False. Heat is removed by the surroundings, so there is no closed energy balance that fixes \\(f\\) as \\(C_v(T_1-T_2)/\\Delta H\\). In a rigid container \\(f\\) is fixed by the volume constraint and phase equilibrium, as in (B).</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p>Rate laws: \\(\\dfrac{d[P]}{dt}=-k_1[P]\\), \\(\\dfrac{d[M]}{dt}=k_1[P]-k_2[M]\\). Solving with \\([M]_0=0\\):</p>\n\\[[P]=P_0e^{-k_1t},\\qquad [M]=\\frac{k_1P_0}{k_2-k_1}\\left(e^{-k_1t}-e^{-k_2t}\\right)\\]\n<p>[M] peaks at \\(t_{\\max}=\\dfrac{\\ln(k_2/k_1)}{k_2-k_1}\\), where \\([M]_{\\max}=P_0\\left(\\dfrac{k_1}{k_2}\\right)^{k_2/(k_2-k_1)}\\).</p>\n<ul>\n<li>(A) True. The first step is a simple first-order decay: \\([P]=P_0e^{-k_1t}\\).</li>\n<li>(B) True. For \\(k_2/k_1=5\\): \\([M]_{\\max}=P_0(0.2)^{5/4}=0.13\\,P_0\\). M is consumed almost as fast as it forms and stays small (near steady state).</li>\n<li>(C) True. For \\(k_1/k_2=5\\): \\([M]_{\\max}=P_0(5)^{-1/4}=0.67\\,P_0\\). M builds up to about two-thirds of the starting amount in the middle of the reaction.</li>\n<li>(D) True. At equilibrium each step balances: \\(K_1=\\dfrac{[M]}{[P]}=\\dfrac{k_1}{k_1'}\\) and \\(K_2=\\dfrac{[F]}{[M]}=\\dfrac{k_2}{k_2'}\\). For P ⇌ F overall, \\(K=\\dfrac{[F]}{[P]}=K_1K_2=\\dfrac{k_1k_2}{k_1'k_2'}\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p>Use \\(\\Delta G^\\circ=-nFE^\\circ_{\\text{cell}}\\), with \\(E^\\circ_{\\text{cell}}=E^\\circ_{\\text{cathode}}-E^\\circ_{\\text{anode}}\\).</p>\n<ul>\n<li>(A) True. For \\(\\ce{2Cu^{2+} + 2I-} \\rightarrow \\ce{2Cu+ + I2}\\) using only (1) and (2): \\(E^\\circ=0.15-0.54=-0.39\\) V. Then \\(\\Delta G^\\circ=-2(96485)(-0.39)\\approx+75\\) kJ per mole of I<sub>2</sub>, which is positive (not spontaneous) when \\(\\ce{Cu+}\\) stays in solution.</li>\n<li>(B) True. \\(\\ce{Cu+}\\) is removed as very insoluble CuI, which lowers \\([\\ce{Cu+}]\\) enormously and raises the effective Cu<sup>2+</sup>/Cu<sup>+</sup> potential. For the overall reaction (3), \\(E^\\circ=+0.86\\) V, so \\(\\Delta G^\\circ\\lt0\\). Excess \\(\\ce{I-}\\) is needed both as reductant and as precipitant, and it pushes the reaction to completion.</li>\n<li>(C) True. In basic solution \\(\\ce{Cu^{2+}}\\) precipitates as \\(\\ce{Cu(OH)2}\\) and is unavailable to oxidise \\(\\ce{I-}\\). The titration is therefore done in weakly acidic (acetic acid) medium.</li>\n<li>(D) False. In base, \\(\\ce{I2}\\) disproportionates: \\(\\ce{I2 + 2OH-} \\rightarrow \\ce{I- + OI- + H2O}\\) (and further to \\(\\ce{IO3-}\\)). The liberated iodine is lost from the titration, so the determination becomes <i>non</i>-quantitative. The \"hence\" conclusion is the opposite of the truth.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.16": {
+   "html": "<p>A metal can be titrated sharply with EDTA only if its conditional formation constant is large, roughly \\(\\log K_{MY}\\gtrsim8\\). Read the curves at the relevant pH.</p>\n<table>\n<tr><th>pH</th><th>(1) Sn</th><th>(2) Pb</th><th>(3) Pb + F<sup>&minus;</sup></th><th>(4) Sn + F<sup>&minus;</sup></th></tr>\n<tr><td>≈ 5</td><td>≈ 15</td><td>≈ 10</td><td>≈ 9</td><td>≈ &minus;1</td></tr>\n<tr><td>≈ 8–10</td><td>≈ 20–22</td><td>≈ 16–18</td><td>≈ 15–17</td><td>≈ 1–2</td></tr>\n</table>\n<ul>\n<li>(A) True. Above pH 7 both Sn (log K about 18–22) and Pb (about 14–18) form very stable complexes. Both are titrated together, and the EDTA consumed gives the total Sn + Pb.</li>\n<li>(B) True. Fluoride masks Sn(II): curve (4) stays near or below log K ≈ 0 between pH 4 and 7, so Sn(II) does not react with EDTA. Pb(II) is hardly affected by F<sup>&minus;</sup> (curve 3 at about 7–14). Pb can therefore be titrated selectively in the presence of Sn at pH 4–7. Subtracting from the total in (A) then gives Sn.</li>\n<li>(C) False. With F<sup>&minus;</sup> present, Sn is the metal that is masked, so it cannot be titrated directly. pH 12 is also off the chart and would precipitate the hydroxides.</li>\n<li>(D) False. At pH 6 with F<sup>&minus;</sup>, only Pb is titratable. Sn's log K (curve 4) is about &minus;1, so Sn cannot be estimated there.</li>\n</ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  }
+ }
+}

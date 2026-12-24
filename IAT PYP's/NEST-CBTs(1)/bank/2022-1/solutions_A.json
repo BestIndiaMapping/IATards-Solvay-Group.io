@@ -1,0 +1,257 @@
+{
+ "paper": "2022-1",
+ "part": "A",
+ "solutions": {
+  "1": {
+   "html": "<p><b>Idea:</b> follow the blood. In the schematic, blood leaves the heart for the lung and comes <i>back to the heart</i>; it then leaves the heart again for the tissues and returns to the heart. Blood therefore passes through the heart twice in one complete circuit: this is <b>double circulation</b> (a separate pulmonary and systemic circuit) with lungs as the gas-exchange organ.</p>\n<p>Among the options only the rabbit (a mammal, four-chambered heart) has a closed double circulation with lungs.</p>\n<ul><li>Fish: single circulation (heart → gills → body → heart); no return to the heart after the gills, and gills, not lungs.</li>\n<li>Prawn: open circulatory system with haemocoel and gills.</li>\n<li>Earthworm: closed but single circulation; gas exchange through the moist skin, no lungs.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2": {
+   "html": "<p><b>Idea:</b> each pigment absorbs where its chromophore absorbs.</p>\n<ul><li>(i) Nucleic acids: the purine and pyrimidine bases absorb strongly in the UV with a maximum at <b>260 nm</b> (the basis of the A<sub>260</sub> measurement of DNA/RNA).</li>\n<li>(ii) Chlorophyll: absorbs blue and red light and reflects green; its red absorption peak lies around 640–665 nm, so <b>642 nm</b>.</li>\n<li>(iii) Anthocyanin: looks red because it absorbs the complementary blue-green region, about <b>480 nm</b> (480–530 nm).</li></ul>\n<p>So (i) 260 nm, (ii) 642 nm, (iii) 480 nm. Option (D) swaps chlorophyll and anthocyanin, and a red pigment cannot have its maximum at 642 nm (it would then look blue-green); the others put 480 nm or 642 nm on nucleic acids, which are colourless.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3": {
+   "html": "<p><b>Idea:</b> polyploidy means extra whole sets of chromosomes. It arises when chromosomes are replicated (S phase) but the sister chromatids are not shared between two daughter cells, so the cell ends up with double the chromosome number.</p>\n<p>Drugs such as colchicine do exactly this: they bind tubulin and prevent spindle formation, so the chromatids cannot be pulled to opposite poles in <b>anaphase</b>. The cell skips segregation and cytokinesis and re-enters interphase with a doubled genome.</p>\n<p>Blocking G<sub>0</sub> or S phase would stop the cell before or during replication, so no extra chromosome sets would be made. Telophase comes after the chromatids have already been separated, so interfering there does not double the chromosome number of a nucleus.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4": {
+   "html": "<p><b>Idea:</b> match the features to the type of photosynthesis.</p>\n<ul><li>Sulphur compounds (H<sub>2</sub>S, S) as the electron donor and anaerobic life mean <b>anoxygenic</b> photosynthesis: no water splitting and no O<sub>2</sub> released.</li>\n<li>Generating NADPH by a non-cyclic flow from the sulphur donor through a single (PS I-type) reaction centre is the hallmark of the <b>green sulphur bacteria</b>, which also fix CO<sub>2</sub> (photoautotrophs).</li></ul>\n<p>Cyanobacteria, algae and dinoflagellates all carry out oxygenic photosynthesis with water as the electron donor (PS II + PS I), and they respire aerobically. None of them uses sulphur as the electron donor.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5": {
+   "html": "<p><b>Idea:</b> RNA polymerase starts at the promoter, moves towards the terminator, reads the template strand 3′→5′ and makes RNA 5′→3′.</p>\n<p>Here the promoter is on the right and the terminator on the left, so the polymerase travels right to left along the strand shown. Moving leftward along a strand written 5′→3′ left to right means reading it from its 3′ end towards its 5′ end, so <b>the strand shown is the template</b>.</p>\n<p>The mRNA is therefore complementary and antiparallel to it (the reverse complement, with U for T):</p>\n\\[\\text{template } 5'\\text{-ATGCGATACAATAGCAT-}3' \\;\\Rightarrow\\; \\text{mRNA } 5'\\text{-AUGCUAUUGUAUCGCAU-}3'\\]\n<p>(A) is the shown strand copied with U for T, which would be true only if it were the coding strand. (D) has the right bases but in the wrong direction: it is the complement of the shown strand read 3′→5′ and mislabelled 5′→3′ (it is (B) written backwards). (C) is (A) written backwards.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "6": {
+   "html": "<p><b>Idea:</b> net primary productivity is set by light, water and temperature through the year.</p>\n<p>Typical NPP values (g/m<sup>2</sup>/year): tropical rain forest about 2000–2200 (warm, wet all year), temperate/cold deciduous forest about 1000–1200, grassland about 600, desert about 90–250, tundra about 140.</p>\n<p>So M (about 250) is the desert, N (about 2000) is the tropical rain forest and O (about 1000) is the cold deciduous forest.</p>\n<p>(A) puts the rain forest at 1000 and the deciduous forest at 2000, the wrong way round. (B) gives a desert the highest bar, and (C) gives the tundra 1000, both far from real values.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "7": {
+   "html": "<p><b>Idea:</b> in a cladogram, a character marked on a branch is shared by every animal above that point and absent from those that branched off earlier.</p>\n<ul><li>1: lamprey and all later groups, not lancelet: vertebral column/cranium.</li>\n<li>2: bass fish onwards, not lamprey (a jawless fish): <b>hinged jaws</b>.</li>\n<li>3: frog onwards, not fish: four limbs (tetrapods).</li>\n<li>4: turtle and leopard, not frog: amnion (amniotic egg).</li>\n<li>5: only the leopard: <b>hair</b> (mammal).</li></ul>\n<p>So 2 = hinged jaw and 5 = hair, option (D).</p>\n<p>(A) swaps 3 and 4: frogs have four limbs but no amnion. (B) is wrong because character 4 is shared by the turtle, which has no hair. (C) fails because the earlier groups never had limbs, so they cannot be lost at 1.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "8": {
+   "html": "<p><b>Idea:</b> a catalyst speeds up the approach to equilibrium but does not shift the equilibrium position. \\(K\\) depends only on \\(\\Delta G^\\circ\\), which the enzyme does not change.</p>\n<p>In the uncatalysed reaction, P stopped increasing after the first hour, so 19,800 mmol P from 20,000 mmol R is already the equilibrium amount:</p>\n\\[K = \\frac{[\\mathbf P]}{[\\mathbf R]} = \\frac{19{,}800}{200} = 99\\]\n<p>With the enzyme, equilibrium is reached sooner, but the composition at equilibrium is the same, so after one hour there is still 19,800 mmol of P.</p>\n<p>The enzyme is not a reactant: its 1 mmol is not converted into product (so not 19,801 mmol), and it cannot drive the reaction to completion (not 20,000 or 19,998 mmol).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "9": {
+   "html": "<p><b>Reading the graph:</b> short-tailed males took about 15 days to find a mate, control males (tail cut and glued back at the same length) about 8–9 days, and long-tailed males about 3–4 days.</p>\n<p>The control group shows the normal situation, since only the handling differs from untreated birds. A normal male therefore takes about eight days to find a mate, statement (B).</p>\n<ul><li>(A) is the opposite of the data: short tails took the longest, so females preferred long tails.</li>\n<li>(C) is false: 15 days against about 8.5 days is a large difference.</li>\n<li>(D) cannot be tested: no group had its tail removed altogether. The experiment varied only tail length.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "10": {
+   "html": "<p><b>Matching each hormone to its classic effect:</b></p>\n<ul><li>Abscisic acid: the stress hormone; it promotes leaf abscission (leaf fall) and bud/seed <b>dormancy</b> → s.</li>\n<li>Gibberellic acid: causes stem <b>internode elongation</b> (bolting, reversal of genetic dwarfism) → r.</li>\n<li>Auxin: made in the shoot apex, it suppresses the lateral buds, causing <b>apical dominance</b> → p.</li>\n<li>Cytokinins: promote cell division and also <b>cell expansion</b> (for example of cotyledons and leaf discs) → q. Cytokinins oppose apical dominance, so p cannot go with them.</li></ul>\n<p>The match i-s, ii-r, iii-p, iv-q is option (A). The other options give ABA internode elongation or apical dominance, which it does not regulate.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "11": {
+   "html": "<p><b>Checking each statement:</b></p>\n<ul><li>(i) False as a reason. CO<sub>2</sub> is used in the Calvin cycle in the stroma, not in the light reactions, and passive permeability to small molecules is not what makes the thylakoid the site of the light reactions.</li>\n<li>(ii) False. Photosystem II works only in non-cyclic photophosphorylation (it splits water). Cyclic photophosphorylation uses photosystem I alone.</li>\n<li>(iii) True. The cytochrome b<sub>6</sub>f complex in the membrane pumps protons into the lumen as electrons pass through it. ATP synthase uses this gradient to make ATP.</li>\n<li>(iv) True. Pigment–protein antenna complexes and reaction centres in the membrane absorb light and pass the energy on.</li></ul>\n<p>So the correct statements are iii and iv.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "12": {
+   "html": "<p><b>Idea:</b> in Hardy–Weinberg equilibrium the genotype frequencies are \\(p^2 : 2pq : q^2\\), where \\(p\\) and \\(q\\) are the frequencies of H and h.</p>\n<p>Black beetles are \\(hh\\):</p>\n\\[q^2 = 0.09 \\;\\Rightarrow\\; q = 0.3,\\qquad p = 1 - q = 0.7\\]\n\\[\\text{HH} = p^2 = 0.49 = 49\\%,\\qquad \\text{Hh} = 2pq = 0.42 = 42\\%\\]\n<p>Check: 49% + 42% = 91% grey. The tempting 70% is \\(p\\) itself (an allele frequency), 30% is \\(q\\), and 45.5% is just half of the grey class.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "13": {
+   "html": "<p><b>Judging each interpretation:</b></p>\n<ul><li>(A) True. One genus has diversified into many forms suited to different niches (gliding canopy dwellers, burrowers, stream perchers, leaf-litter mimics). Diversification from a common ancestor into many ecological roles is <b>adaptive radiation</b>.</li>\n<li>(B) True. The purple frog and the marbled balloon frog look alike and live in similar habitats, yet DNA shows they are not close relatives (the purple frog's closest relative lives in Seychelles). Similarity that arises independently under similar selection pressures is <b>convergent evolution</b>.</li>\n<li>(C) True. In <i>S. seychellensis</i> the two extreme phenotypes (black on the east coast, light brown on the west) are favoured, each matching its own leaf litter, while the intermediate dark-brown frogs are rare. Selection against intermediates is <b>disruptive selection</b>.</li>\n<li>(D) False. Stabilizing selection favours the intermediate phenotype and removes the extremes, the opposite of what is described.</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "14": {
+   "html": "<p><b>Idea:</b> a kernel is coloured only if it has at least one C <i>and</i> at least one R. For unlinked genes, multiply the probabilities for each gene:</p>\n\\[P(\\text{coloured}) = P(C\\text{-}) \\times P(R\\text{-})\\]\n<ul><li>(A) True. \\(Cc \\times cc\\): \\(P(C\\text{-}) = \\tfrac12\\). \\(Rr \\times RR\\): \\(P(R\\text{-}) = 1\\). Coloured = \\(\\tfrac12\\), colourless = \\(\\tfrac12\\).</li>\n<li>(B) True. \\(Cc \\times Cc\\): \\(P(C\\text{-}) = \\tfrac34\\). \\(Rr \\times RR\\): 1. Coloured = \\(\\tfrac34\\), colourless = \\(\\tfrac14\\).</li>\n<li>(C) True. \\(Cc \\times cc\\): \\(\\tfrac12\\). \\(Rr \\times rr\\): \\(\\tfrac12\\). Coloured = \\(\\tfrac14\\), colourless = \\(\\tfrac34\\).</li>\n<li>(D) False. \\(Cc \\times CC\\): \\(P(C\\text{-}) = 1\\). \\(Rr \\times Rr\\): \\(\\tfrac34\\). Coloured = \\(\\tfrac34\\), not \\(\\tfrac12\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "15": {
+   "html": "<p><b>Idea:</b> inhalation is active. Muscles enlarge the thorax, the lung volume rises, and by Boyle's law the pressure inside the lungs falls below atmospheric, so air flows in.</p>\n<ul><li>(A) False. The diaphragm <i>contracts</i> and flattens during inhalation. It relaxes (domes up) during exhalation.</li>\n<li>(B) False. The external intercostal muscles <i>contract</i>, lifting the ribs and sternum up and out.</li>\n<li>(C) True. Both contractions enlarge the thoracic cavity (in vertical and front-to-back dimensions).</li>\n<li>(D) True. The larger volume lowers the intra-pulmonary pressure below atmospheric pressure, which drives air in.</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "16": {
+   "html": "<p><b>Idea:</b> insertional inactivation. The MCS lies inside the ampicillin-resistance gene, so a cloned p53 insert destroys ampicillin resistance. The tetracycline and chloramphenicol genes stay intact in every cell that carries the vector.</p>\n<p>The wanted colonies are therefore <b>Tet<sup>R</sup> Cm<sup>R</sup> Amp<sup>S</sup></b>:</p>\n<ol><li>Select for the vector on chloramphenicol and/or tetracycline: only transformed cells grow.</li>\n<li>Replica-plate onto ampicillin last: colonies that grow there carry vector without an insert. The colonies that grew on the earlier plates but <i>fail</i> on ampicillin are the recombinants, picked from the master plate.</li></ol>\n<ul><li>(A) and (C) are wrong: starting on ampicillin kills exactly the recombinants (their Amp gene is interrupted), so they are lost at the first step.</li>\n<li>(B) and (D) are right: Cm → Tet → Amp and Tet → Cm → Amp both select for the vector first and screen for loss of ampicillin resistance last. The order of the two vector markers does not matter.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "17": {
+   "html": "<p><b>Rules for X-linked dominant inheritance:</b></p>\n<ol><li>An affected father passes his X to <i>all</i> daughters (all affected) and to <i>no</i> son (all sons unaffected, unless the mother is affected).</li>\n<li>An affected heterozygous mother passes the trait to about half of her sons and half of her daughters.</li>\n<li>Every affected child has at least one affected parent.</li></ol>\n<ul><li>(A) True. Affected I-1 × normal I-2 gives affected daughters II-2 and II-5 and an unaffected son II-3 (rule 1). Heterozygous II-2 × normal II-1 gives both affected and normal children of both sexes (rule 2). Unaffected II-3 × normal II-4 gives only normal children. Everything fits.</li>\n<li>(B) False. II-1 and II-2 are both unaffected, yet their son III-3 is affected (breaks rule 3).</li>\n<li>(C) False. Affected father I-1 has an affected son II-3; a father cannot pass his X to a son (breaks rule 1).</li>\n<li>(D) False. Affected II-3 × normal II-4 have four affected sons and an unaffected daughter III-3, the exact reverse of rule 1.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "18": {
+   "html": "<p><b>Idea:</b> count milliequivalents of H<sup>+</sup> and OH<sup>−</sup>, neutralise, and divide the excess by the total volume.</p>\n<p>H<sub>2</sub>SO<sub>4</sub> is diprotic, so 0.1 M = 0.2 N.</p>\n\\[\\begin{aligned}\n\\text{H}^+ \\text{ from HCl} &= 5 \\times 0.1 = 0.5\\ \\text{meq}\\\\\n\\text{H}^+ \\text{ from H}_2\\text{SO}_4 &= 10 \\times 0.2 = 2.0\\ \\text{meq}\\\\\n\\text{OH}^- \\text{ from NaOH} &= 5 \\times 0.1 = 0.5\\ \\text{meq}\\\\\n\\text{excess H}^+ &= 0.5 + 2.0 - 0.5 = 2.0\\ \\text{meq}\n\\end{aligned}\\]\n<p>Total volume = 5 + 10 + 5 = 20 mL:</p>\n\\[[\\text{H}^+] = \\frac{2.0\\ \\text{meq}}{20\\ \\text{mL}} = 0.10\\ \\text{M},\\qquad \\text{pH} = -\\log 0.10 = 1.0\\]\n<p>Treating H<sub>2</sub>SO<sub>4</sub> as monoprotic gives 1.0 meq excess, 0.05 M and pH 1.3, which is not offered. Forgetting the dilution gives other wrong values.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "19": {
+   "html": "<p>Animals store glucose as <b>glycogen</b>, a highly branched polymer of α-D-glucose (α-1,4 chains with α-1,6 branches every 8–12 residues), kept mainly in the liver and skeletal muscle. Its many branch ends let enzymes release glucose quickly.</p>\n<p>Starch is the storage polysaccharide of <i>plants</i>. Cellulose (β-1,4 glucose) is the structural polymer of plant cell walls, and chitin (β-1,4 N-acetylglucosamine) is structural, in arthropod exoskeletons and fungal walls.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "20": {
+   "html": "<p><b>Frenkel defect:</b> an ion, usually the smaller cation (for example Ag<sup>+</sup> in AgCl, Zn<sup>2+</sup> in ZnS), leaves its lattice site and moves into an interstitial site. This creates a vacancy–interstitial pair, statement (B).</p>\n<ul><li>(A) False. No ion leaves the crystal, so mass and volume, and hence density, are unchanged.</li>\n<li>(C) False. Missing equal numbers of cations and anions describes the <i>Schottky</i> defect, which does lower the density.</li>\n<li>(D) False. It needs a large difference in ion size (and a fairly open lattice). Ionic solids such as NaCl and KCl, with similar-sized ions, show Schottky defects instead.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "21": {
+   "html": "<p><b>Idea:</b> the orbital angular momentum depends only on \\(l\\):</p>\n\\[L = \\sqrt{l(l+1)}\\,\\frac{h}{2\\pi}\\]\n<ul><li>Li: 1s<sup>2</sup> 2s<sup>1</sup>. The highest-energy electron is 2s, \\(l = 0\\), so \\(L = 0\\).</li>\n<li>B: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>. The highest-energy electron is 2p, \\(l = 1\\), so \\(L = \\sqrt{1\\times 2} = \\sqrt2\\).</li></ul>\n<p>\"One\" for B confuses \\(L\\) with \\(l\\) (or with its z-component \\(m_l\\hbar\\)), and \\(\\sqrt6\\) would need a d electron (\\(l = 2\\)).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "22": {
+   "html": "<p><b>Idea:</b> find the oxidation state and the d count, decide high or low spin, then use \\(\\mu = \\sqrt{n(n+2)}\\) BM.</p>\n<p>In [FeCl<sub>6</sub>]<sup>3−</sup>: \\(x + 6(-1) = -3\\), so Fe is +3. Fe is [Ar]3d<sup>6</sup>4s<sup>2</sup>, so Fe<sup>3+</sup> is 3d<sup>5</sup>.</p>\n<p>Cl<sup>−</sup> is a weak-field ligand, so the complex is high spin (\\(t_{2g}^3 e_g^2\\)) with 5 unpaired electrons:</p>\n\\[\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\ \\text{BM}\\]\n<p>1.73 BM (1 unpaired electron) would be low-spin d<sup>5</sup>, as in [Fe(CN)<sub>6</sub>]<sup>3−</sup>. 2.84 BM corresponds to 2 unpaired electrons.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "23": {
+   "html": "<p><b>Idea: Hinsberg test.</b> Benzenesulphonyl chloride reacts with amines that have an N–H:</p>\n<ul><li>Primary amine RNH<sub>2</sub> gives C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>NHR. The N–H next to the strongly electron-withdrawing SO<sub>2</sub> group is acidic, so the product dissolves in alkali.</li>\n<li>Secondary amine R<sub>2</sub>NH gives C<sub>6</sub>H<sub>5</sub>SO<sub>2</sub>NR<sub>2</sub>, which has no N–H and so is <b>insoluble in alkali</b>.</li>\n<li>Tertiary amine: no N–H, so no sulphonamide forms.</li></ul>\n\\[\\ce{C6H5SO2Cl + (C2H5)2NH} \\longrightarrow \\ce{C6H5SO2N(C2H5)2 + HCl}\\]\n<p>So X is the secondary amine diethylamine, (B). Options (A) n-butylamine and (C) tert-butylamine are primary and give alkali-soluble products. (D) is tertiary and does not form Y at all.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "24": {
+   "html": "<p><b>Idea:</b> the Cl is on a <b>bridgehead</b> carbon of a rigid bicyclo[2.2.1] (norbornane) skeleton. Both substitution routes are blocked there.</p>\n<ul><li>S<sub>N</sub>1 needs a carbocation, which must be planar (sp<sup>2</sup>) for stability. A bridgehead carbon in this small cage cannot flatten: the ring constraint holds it pyramidal, so the cation cannot form (the same strain behind Bredt's rule).</li>\n<li>S<sub>N</sub>2 needs back-side attack opposite the C–Cl bond, but that side points into the cage, and inversion of a bridgehead is impossible.</li></ul>\n<p>The key reason in the options is that the cyclic structure prevents formation of the carbocation, (D).</p>\n<p>(A) fails because the methyls on the one-carbon bridge do not shield this carbon: the cage itself blocks attack. (B) fails because the C–Cl bond is an ordinary tertiary C–Cl bond, no stronger than in tert-butyl chloride, which hydrolyses readily. (C) fails because the +I effect of alkyl groups <i>stabilises</i> carbocations.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "25": {
+   "html": "<p><b>Idea:</b> in the Kjeldahl method, nitrogen is converted to (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> by digestion with conc. H<sub>2</sub>SO<sub>4</sub> and then released as NH<sub>3</sub>. Nitrogen in a <b>ring</b> (as in pyridine or quinoline), or in nitro and azo groups, is not converted to ammonia, so it is not counted.</p>\n<p>X (7-chloro-4-aminoquinoline-6-carboxamide) is C<sub>10</sub>H<sub>8</sub>ClN<sub>3</sub>O:</p>\n\\[M = 10(12.01) + 8(1.008) + 35.45 + 3(14.01) + 16.00 \\approx 221.6\\ \\text{g mol}^{-1}\\]\n\\[n(\\mathbf X) = \\frac{2.21}{221} = 0.010\\ \\text{mol}\\]\n<p>Of its three N atoms, only the –NH<sub>2</sub> nitrogen and the amide –CONH<sub>2</sub> nitrogen are released as NH<sub>3</sub>. The quinoline ring nitrogen is not.</p>\n\\[n(\\ce{NH3}) = 2 \\times 0.010 = 0.020\\ \\text{mol},\\qquad m = 0.020 \\times 17 = 0.34\\ \\text{g}\\]\n<p>Counting all three nitrogens gives the tempting 0.51 g. Counting one gives 0.17 g.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "26": {
+   "html": "<p><b>Idea:</b> \\(\\Delta G = \\Delta G^\\circ + RT\\ln Q\\). At equilibrium \\(\\Delta G = 0\\) and \\(\\Delta G^\\circ = -RT\\ln K\\).</p>\n<ul><li>(A), (B) False. At 0 °C and 1 atm, ice and water are in equilibrium, so slow (reversible) melting has \\(\\Delta G = 0\\), neither negative nor positive.</li>\n<li>(C) False. Spontaneity depends on \\(\\Delta G\\), not \\(\\Delta G^\\circ\\). If \\([\\mathbf Q]/[\\mathbf P]\\) is small enough (for example starting from pure P, \\(Q = 0\\)), \\(RT\\ln Q\\) is very negative and \\(\\Delta G \\lt 0\\).</li>\n<li>(D) True. The reaction can proceed spontaneously from pure P. But \\(\\Delta G^\\circ \\gt 0\\) means \\(K = e^{-\\Delta G^\\circ/RT} \\lt 1\\), so at equilibrium \\([\\mathbf Q]_{eq}/[\\mathbf P]_{eq} = K \\lt 1\\), that is \\([\\mathbf Q]_{eq} \\lt [\\mathbf P]_{eq}\\).</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "27": {
+   "html": "<p>For \\(2\\mathbf X \\rightleftharpoons \\mathbf Y + 2\\mathbf Z\\) (exothermic):</p>\n\\[K_c = \\frac{[\\mathbf Y][\\mathbf Z]^2}{[\\mathbf X]^2}\\]\n<ul><li>(A) False. Units: \\((\\text{mol L}^{-1})^{1+2-2} = \\text{mol L}^{-1}\\), not mol<sup>−1</sup> L<sup>−1</sup>.</li>\n<li>(B) False. \\(K_c\\) depends only on temperature. Dilution changes \\(Q\\) (here \\(\\Delta n = +1\\), so dilution shifts the reaction forward), but the new equilibrium has the same \\(K_c\\).</li>\n<li>(C) True. The forward reaction releases heat. By Le Chatelier's principle (equivalently, \\(K\\) falls with \\(T\\) when \\(\\Delta H \\lt 0\\), van 't Hoff), raising the temperature shifts the equilibrium backward, so [Z] decreases.</li>\n<li>(D) False. Adding X shifts the position of equilibrium forward, but \\(K_c\\) is unchanged at constant temperature.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "28": {
+   "html": "<ul><li>(A) False. Entropy is a state function. Between the same initial and final states, \\(\\Delta S\\) of the gas is the same whether the path is reversible or irreversible. Only the entropy of the surroundings, and so of the universe, differs.</li>\n<li>(B) False. \\(\\Delta S = 0\\) holds only for a <i>reversible</i> adiabatic process. In an irreversible adiabatic expansion (for example free expansion) \\(\\Delta S \\gt 0\\).</li>\n<li>(C) False. In an isothermal expansion of an ideal gas \\(\\Delta U = 0\\), so \\(q = -w \\gt 0\\): the gas absorbs heat from the surroundings to do work. Equal temperatures do not mean zero heat flow over the process.</li>\n<li>(D) True. For an isothermal ideal-gas process:\n\\[\\Delta S = nR\\ln\\frac{V_2}{V_1} = (1)(8.314)\\ln 2 = 5.76\\ \\text{J K}^{-1}\\]\nwhich contains no \\(T\\), so it is independent of temperature.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "29": {
+   "html": "<p><b>Idea:</b> for an \\(n\\)th-order reaction, the time to reach any fixed fraction of the initial concentration varies as \\([A]_0^{\\,1-n}\\). It is independent of \\([A]_0\\) only for <b>first order</b> (\\(n = 1\\)). For first order the rate is proportional to \\([A]\\), so the rate falling to 90% means \\([A]\\) falling to 90%:</p>\n\\[\\tau = \\frac{1}{k}\\ln\\frac{1}{0.9} = \\frac{0.1054}{k}\\]\n<ul><li>(A) False. \\(e^{-kt}\\) is the fraction <i>remaining</i>. The fraction reacted is \\(1 - e^{-kt}\\).</li>\n<li>(B) False. \\(t_{1/2} = 0.693/k\\), so \\(t_{1/2}/\\tau = 0.693/0.1054 \\approx 6.6\\), not 5.</li>\n<li>(C) True. 75% complete means 25% left, i.e. \\(\\tfrac12 \\times \\tfrac12\\): two half-lives.\n\\[t_{75\\%} = \\frac{\\ln 4}{k} = 2\\,\\frac{\\ln 2}{k} = 2t_{1/2}\\]</li>\n<li>(D) False. In \\(k = A e^{-E_a/RT}\\), \\(A\\) has the units of \\(k\\), which for first order are time<sup>−1</sup>, not time.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "30": {
+   "html": "<p><b>Set up each complex:</b></p>\n<table><tr><th>Complex</th><th>Mn</th><th>Ligand field</th><th>Geometry, VBT hybridization</th><th>Unpaired e<sup>−</sup></th></tr>\n<tr><td>[MnCl<sub>6</sub>]<sup>4−</sup></td><td>+2, d<sup>5</sup></td><td>weak, high spin</td><td>octahedral, sp<sup>3</sup>d<sup>2</sup> (outer orbital)</td><td>5</td></tr>\n<tr><td>[Mn(CN)<sub>6</sub>]<sup>3−</sup></td><td>+3, d<sup>4</sup></td><td>strong, low spin</td><td>octahedral, d<sup>2</sup>sp<sup>3</sup> (inner orbital)</td><td>2</td></tr>\n<tr><td>[MnCl<sub>4</sub>]<sup>2−</sup></td><td>+2, d<sup>5</sup></td><td>weak, high spin</td><td>tetrahedral, sp<sup>3</sup></td><td>5</td></tr></table>\n<ul><li>(A) False. The two octahedral complexes have a centre of symmetry, but the tetrahedral [MnCl<sub>4</sub>]<sup>2−</sup> does not.</li>\n<li>(B) False. The hybridizations are swapped: [MnCl<sub>6</sub>]<sup>4−</sup> is sp<sup>3</sup>d<sup>2</sup> and [Mn(CN)<sub>6</sub>]<sup>3−</sup> is d<sup>2</sup>sp<sup>3</sup>.</li>\n<li>(C) True. All three have partly filled d subshells (d<sup>5</sup>, d<sup>4</sup>, d<sup>5</sup>), so d–d transitions can occur. For high-spin d<sup>5</sup> they are spin-forbidden and very weak (hence the pale pink of Mn<sup>2+</sup>), but they do occur.</li>\n<li>(D) True. Both Mn<sup>2+</sup> complexes are high-spin d<sup>5</sup> with 5 unpaired electrons: \\(\\mu = \\sqrt{5\\times 7} = \\sqrt{35} \\approx 5.92\\) BM each.</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "31": {
+   "html": "<p><b>Identify the compounds:</b></p>\n<ul><li>T = 1-ethylcyclohexene. U = 2-ethylcyclohexan-1-ol: OH on the <i>less</i> substituted alkene carbon, an anti-Markovnikov hydration (hydroboration–oxidation).</li>\n<li>V (C<sub>8</sub>H<sub>14</sub>O) = 2-ethylcyclohexanone, from CrO<sub>3</sub> oxidation of the secondary alcohol.</li>\n<li>W (C<sub>9</sub>H<sub>18</sub>O) = 2-ethyl-1-methylcyclohexan-1-ol, a <b>tertiary</b> alcohol, from CH<sub>3</sub>MgBr addition to the ketone and hydrolysis.</li>\n<li>Dehydration of W gives three isomeric alkenes: 1-ethyl-2-methylcyclohexene (tetrasubstituted), 6-ethyl-1-methylcyclohexene (trisubstituted) and 1-ethyl-2-methylidenecyclohexane (exocyclic, disubstituted).</li></ul>\n<p><b>The options:</b></p>\n<ul><li>(A) False. Acid-catalysed hydration follows Markovnikov's rule through the more stable tertiary carbocation and gives 1-ethylcyclohexanol, not U.</li>\n<li>(B) True. Tertiary alcohols react almost at once with conc. HCl (Lucas reagent): the tertiary chloride separates and the solution turns turbid immediately.</li>\n<li>(C) False. Elimination follows Saytzeff's rule: the tetrasubstituted alkene is the major product and the exocyclic alkene the minor one, not equal amounts.</li>\n<li>(D) False. All three alkenes hydrogenate to 1-ethyl-2-methylcyclohexane, but as a mixture of <i>cis</i> and <i>trans</i> diastereomers (each racemic), so not a single compound.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "32": {
+   "html": "<p><b>Idea:</b> in water, amine basicity is a balance of three factors: the +I effect of alkyl groups (raises basicity), solvation of the conjugate acid R<sub>n</sub>NH<sub>4−n</sub><sup>+</sup> by hydrogen bonding (more N–H gives more stabilisation), and steric hindrance.</p>\n<ul><li>(A) True. Methylamines in water: (CH<sub>3</sub>)<sub>2</sub>NH (pK<sub>b</sub> 3.27) > CH<sub>3</sub>NH<sub>2</sub> (3.38) > (CH<sub>3</sub>)<sub>3</sub>N (4.22).</li>\n<li>(B) False. CH<sub>3</sub>NH<sub>3</sub><sup>+</sup> has three N–H bonds to hydrogen-bond with water, against two for (CH<sub>3</sub>)<sub>2</sub>NH<sub>2</sub><sup>+</sup>, so the primary ammonium ion is solvated <i>more</i>.</li>\n<li>(C) True. With bulkier ethyl groups the order changes: (C<sub>2</sub>H<sub>5</sub>)<sub>2</sub>NH (pK<sub>b</sub> 3.00) > (C<sub>2</sub>H<sub>5</sub>)<sub>3</sub>N (3.25) > C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub> (3.29).</li>\n<li>(D) True. In aniline the nitrogen lone pair is delocalised into the ring and less available (pK<sub>b</sub> 9.38). Cyclohexylamine is a simple alkylamine with a localised lone pair (pK<sub>b</sub> about 3.3), so it is far more basic.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "33": {
+   "html": "<ul><li>(A) True. In LCAO–MO theory, molecular orbitals are formed by combining atomic orbitals on <i>different</i> atoms, so the MOs spread over the molecule.</li>\n<li>(B) True. Hybridization mixes AOs of the <i>same</i> atom (for example one 2s and three 2p for sp<sup>3</sup>) to give the same number of new hybrid orbitals on that atom.</li>\n<li>(C) False. The p<sub>x</sub> and p<sub>y</sub> orbitals are orthogonal (perpendicular). Taking the bond axis along x, y or z, the positive overlap of one lobe is exactly cancelled by the negative overlap of the other, so the net overlap is zero and no bond forms.</li>\n<li>(D) True. Of the three p orbitals on each atom, one pair (along the bond axis, say p<sub>z</sub>) overlaps end-on to give a σ bond. Only the two perpendicular pairs (p<sub>x</sub>–p<sub>x</sub>, p<sub>y</sub>–p<sub>y</sub>) can overlap sideways, so at most 2 π bonds form, as in N≡N.</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "34": {
+   "html": "<p><b>Idea:</b> for an ideal gas, \\(P = \\dfrac{\\rho RT}{M}\\), so \\(T \\propto P/\\rho\\), and \\(V \\propto 1/\\rho\\) for a fixed amount of gas.</p>\n<p><b>Read the cycle</b> (X→Y is drawn as the straight line \\(P \\propto \\rho\\) pointing to the origin, which is how the key reads it):</p>\n<ul><li>X→Y: \\(P/\\rho\\) constant, so <b>isothermal</b> compression (ρ up, V down, P up, T constant).</li>\n<li>Y→Z: ρ constant, so <b>isochoric</b>. P falls, so T falls in proportion (\\(T \\propto P\\)).</li>\n<li>Z→X: P constant, so <b>isobaric</b> expansion. ρ falls, \\(T \\propto 1/\\rho\\) rises, and \\(V \\propto T\\).</li></ul>\n<p><b>Judging each plot:</b></p>\n<ul><li>(A) True. T–ρ: X→Y horizontal (T constant, ρ increasing); Y→Z vertical down; Z→X a hyperbola \\(T = \\text{const}/\\rho\\), curving from low T at high ρ up steeply to X at low ρ, as drawn.</li>\n<li>(B) False. Same as A except Z→X is a straight line, but at constant P, \\(T \\propto 1/\\rho\\) is not linear.</li>\n<li>(C) True. V–T: X→Y vertical (T constant, V decreasing); Y→Z horizontal to lower T (V constant); Z→X a straight line \\(V \\propto T\\) directed at the origin (Charles's law).</li>\n<li>(D) True. T–P: X→Y horizontal (T constant, P increasing); Y→Z a straight line \\(T \\propto P\\) towards the origin; Z→X vertical (P constant, T rising back to \\(T_X\\)).</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

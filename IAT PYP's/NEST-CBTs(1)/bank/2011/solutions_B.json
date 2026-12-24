@@ -1,0 +1,212 @@
+{
+ "paper": "2011",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> a function from a finite set onto itself is automatically one-one, so the sample space is the set of all bijections (permutations) of \\(X\\).</p>\n<p>Total number of onto functions: \\(25!\\).</p>\n<p>Primes in \\(X\\): \\(2,3,5,7,11,13,17,19,23\\), that is 9 primes and 16 non-primes. A bijection that sends primes to primes must permute the 9 primes among themselves; then the 16 non-primes must be permuted among themselves (nothing else is left for them). So the favourable count is \\(9!\\cdot 16!\\).</p>\n\\[P=\\frac{9!\\,16!}{25!}=\\frac{1}{\\binom{25}{9}}.\\]\n<p>(A) and (B) count only one of the two blocks; (D) multiplies by an extra \\(9!\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Idea:</b> an elevation of \\(45^\\circ\\) means the horizontal distance from the foot of the pole equals the height \\(h\\).</p>\n<p>Let O be the foot of the pole. At the start the ant is at A with \\(OA=h\\). It walks 1 m straight towards O to B, so \\(OB=h-1\\). It turns left (a right angle) and walks 2 m to C, so triangle OBC is right-angled at B. Again the elevation is \\(45^\\circ\\), so \\(OC=h\\):</p>\n\\[h^2=(h-1)^2+2^2\\;\\Rightarrow\\;0=-2h+1+4\\;\\Rightarrow\\;h=\\frac{5}{2}=2.5\\ \\mathrm{m}.\\]\n<p>Check: \\(OB=1.5\\), \\(BC=2\\), \\(OC=\\sqrt{2.25+4}=2.5\\). ✓</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Idea:</b> \\(\\log_{1/2}\\) is a <i>decreasing</i> function, so \\(f\\) increases exactly where the inside \\(g(x)=x^2-2x-8\\) decreases (within the domain).</p>\n<p>Domain: \\(g(x)=(x-4)(x+2)\\gt 0\\Rightarrow x\\lt -2\\) or \\(x\\gt 4\\).</p>\n<p>\\(g'(x)=2x-2\\lt 0\\) for \\(x\\lt 1\\), so \\(g\\) decreases on \\((-\\infty,1)\\). Intersecting with the domain gives \\((-\\infty,-2)\\), where \\(f\\) is increasing.</p>\n<p>(A) \\((4,\\infty)\\) is where \\(g\\) increases, so \\(f\\) decreases there. (C) and (D) include points outside the domain.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> a number between 200 and 300 has hundreds digit \\(a=2\\). So we need triangles with sides \\(2,b,c\\), digits \\(b,c\\in\\{1,\\dots,9\\}\\), counted up to congruence (unordered \\(\\{b,c\\}\\)).</p>\n<p>Triangle inequality: \\(b+c\\gt 2\\) and \\(|b-c|\\lt 2\\), i.e. \\(|b-c|\\in\\{0,1\\}\\).</p>\n<ul>\n<li>\\(b=c\\): need \\(2b\\gt 2\\), so \\(b=2,3,\\dots,9\\): 8 triangles.</li>\n<li>\\(|b-c|=1\\): pairs \\(\\{k,k+1\\}\\) with \\(2k+1\\gt 2\\), so \\(k=1,\\dots,8\\): 8 triangles.</li>\n</ul>\n<p>Removing the side 2 from a multiset \\(\\{2,b,c\\}\\) recovers \\(\\{b,c\\}\\), so all these are different: \\(8+8=16\\) non-congruent triangles.</p>\n<p>(A) 24 is what you get by counting ordered pairs \\((b,c)\\) (\\(8+2\\times 8\\)), which double-counts congruent triangles.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> the relation becomes linear in the reciprocals \\(b_n=1/a_n\\).</p>\n<p>Expand: \\(18+3a_n-6a_{n+1}-a_na_{n+1}=18\\Rightarrow 3a_n-6a_{n+1}=a_na_{n+1}\\). Divide by \\(a_na_{n+1}\\):</p>\n\\[\\frac{3}{a_{n+1}}-\\frac{6}{a_n}=1\\;\\Rightarrow\\; b_{n+1}=2b_n+\\tfrac13 .\\]\n<p>So \\(b_{n+1}+\\tfrac13=2\\left(b_n+\\tfrac13\\right)\\). With \\(b_0=\\tfrac13\\): \\(b_n+\\tfrac13=2^n\\cdot\\tfrac23\\), hence \\(b_n=\\dfrac{2^{n+1}-1}{3}\\).</p>\n\\[\\sum_{j=0}^{n}\\frac1{a_j}=\\frac13\\sum_{j=0}^{n}\\left(2^{j+1}-1\\right)=\\frac{2^{n+2}-2-(n+1)}{3}=\\frac{2^{n+2}-n-3}{3}.\\]\n\\[\\lim_{n\\to\\infty}\\frac{1}{2^{n+2}}\\cdot\\frac{2^{n+2}-n-3}{3}=\\frac13 ,\\]\n<p>since \\((n+3)/2^{n+2}\\to 0\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Idea:</b> expand both sides with the triple products \\(\\vec u\\times(\\vec v\\times\\vec w)=(\\vec u\\cdot\\vec w)\\vec v-(\\vec u\\cdot\\vec v)\\vec w\\) and \\((\\vec u\\times\\vec v)\\times\\vec w=(\\vec u\\cdot\\vec w)\\vec v-(\\vec v\\cdot\\vec w)\\vec u\\). Write \\([\\vec a\\vec b\\vec c]=\\vec a\\cdot(\\vec b\\times\\vec c)\\ne 0\\).</p>\n\\[\\vec a\\star(\\vec b\\star\\vec c)=(\\vec b\\cdot\\vec c)^2[\\vec a\\vec b\\vec c]\\big((\\vec a\\cdot\\vec c)\\vec b-(\\vec a\\cdot\\vec b)\\vec c\\big)\\]\n\\[(\\vec a\\star\\vec b)\\star\\vec c=(\\vec a\\cdot\\vec b)^2[\\vec a\\vec b\\vec c]\\big((\\vec a\\cdot\\vec c)\\vec b-(\\vec b\\cdot\\vec c)\\vec a\\big)\\]\n<p>The intended solution compares the coefficients of \\(\\vec b\\): \\((\\vec a\\cdot\\vec c)(\\vec b\\cdot\\vec c)^2=(\\vec a\\cdot\\vec c)(\\vec a\\cdot\\vec b)^2\\), and (taking \\(\\vec a\\cdot\\vec c\\ne0\\)) gets \\(|\\vec a\\cdot\\vec b|=|\\vec b\\cdot\\vec c|\\), option (D).</p>\n<p>But \\(\\vec a,\\vec b,\\vec c\\) are independent, so the coefficients of \\(\\vec a\\) and \\(\\vec c\\) must match too:</p>\n\\[(\\vec a\\cdot\\vec b)^2(\\vec b\\cdot\\vec c)=0,\\qquad (\\vec b\\cdot\\vec c)^2(\\vec a\\cdot\\vec b)=0 .\\]\n<p>So \\(\\vec a\\cdot\\vec b=0\\) or \\(\\vec b\\cdot\\vec c=0\\), and then the \\(\\vec b\\)-coefficient forces a second dot product to vanish. The condition holds exactly when at least two of \\(\\vec a\\cdot\\vec b,\\ \\vec b\\cdot\\vec c,\\ \\vec a\\cdot\\vec c\\) are zero. If \\(\\vec a\\cdot\\vec c\\ne0\\) this gives \\(\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec c=0\\), so (D) holds, and so does (A).</p>\n<p><b>Note on the official key:</b> no option follows in every case. For example \\(\\vec a=\\hat i,\\ \\vec b=\\hat i+\\hat j,\\ \\vec c=\\hat k\\) satisfies the condition (both sides are \\(\\vec 0\\)) with \\(\\vec a\\cdot\\vec b=1\\), \\(\\vec b\\cdot\\vec c=0\\), so (A), (C) and (D) all fail. Also, whenever (D) holds here, (A) holds too. (D) is the result of the coefficient-of-\\(\\vec b\\) shortcut. The official key (D) is used for scoring.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Idea:</b> find each range directly.</p>\n<ul>\n<li>(A) For \\(x\\ge0\\), \\(\\dfrac{x}{1+x}\\) increases from 0 towards 1 without reaching it: \\([0,1)\\). For \\(x\\lt0\\), \\(\\dfrac{x}{1-x}\\) takes all values in \\((-1,0)\\). Together: \\((-1,1)\\). ✓</li>\n<li>(B) \\(\\cos x-\\sin x=\\sqrt2\\cos(x+\\pi/4)\\) has range \\([-\\sqrt2,\\sqrt2]\\).</li>\n<li>(C) A quartic with positive leading coefficient is unbounded above; its minimum is at \\(x=-3\\) (from \\(4x^3+12x^2=0\\)): \\(81-108+1=-26\\). Range \\([-26,\\infty)\\).</li>\n<li>(D) \\(\\dfrac{|x|}{1+x}\\to+\\infty\\) as \\(x\\to-1^+\\) and \\(\\to-\\infty\\) as \\(x\\to-1^-\\): unbounded.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Idea:</b> bound the integrand, then integrate the bounds.</p>\n<p>For \\(0\\lt x\\lt 1\\): \\(0\\lt x^2\\lt 1\\), so \\(1\\lt e^{x^2}\\lt e\\). The inequalities are strict except at the endpoints, and the functions are continuous, so</p>\n\\[\\int_0^1 1\\,dx\\lt\\int_0^1 e^{x^2}dx\\lt\\int_0^1 e\\,dx\\;\\Rightarrow\\;1\\lt I\\lt e .\\]\n<p>(Numerically \\(I\\approx1.463\\).) The other intervals lie wholly above \\(e\\) or below 1.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Idea:</b> take determinants of both sides, using \\(\\det(P^t)=\\det P\\) and \\(\\det(-M)=(-1)^3\\det M\\) for \\(3\\times3\\) matrices.</p>\n\\[\\det(PAP^t)=(\\det P)^2\\det A,\\qquad \\det(-A^t)=-\\det A .\\]\n\\[\\Rightarrow\\ \\det A\\,\\big((\\det P)^2+1\\big)=0\\ \\Rightarrow\\ \\det A=0,\\]\n<p>because \\((\\det P)^2+1\\gt0\\). So the equation tells us that \\(A\\) is singular and says nothing about \\(\\det P\\). For instance \\(A=0\\) satisfies \\(PAP^t=-A^t\\) for every \\(P\\), so \\(\\det P\\) can be any real number.</p>\n<p>(A), (B), (C) wrongly assume the relation pins down \\(\\det P\\); the factor that would do so, \\(\\det A\\), is forced to be 0.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Idea:</b> every option is smooth away from \\(x=a\\); check the derivative at \\(x=a\\). Put \\(h=x-a\\).</p>\n<ul>\n<li>(A) equals \\(-1\\) for \\(x\\lt a\\) and \\(1\\) for \\(x\\ge a\\): a jump, not even continuous at \\(a\\).</li>\n<li>(B) \\(f=h|h|\\): \\(\\displaystyle\\lim_{h\\to0}\\frac{h|h|-0}{h}=\\lim_{h\\to0}|h|=0\\). Elsewhere \\(f'(x)=2|x-a|\\). Differentiable everywhere. ✓</li>\n<li>(C) \\(h+|h|\\) is \\(0\\) for \\(h\\lt0\\) and \\(2h\\) for \\(h\\ge0\\): left derivative 0, right derivative 2, a corner.</li>\n<li>(D) \\(|h|^{1/3}/h\\to\\pm\\infty\\): vertical cusp, no derivative.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p><b>Idea:</b> \\(\\dfrac{d^i x^n}{dx^i}\\Big|_{x=1}=\\dfrac{n!}{(n-i)!}\\) for \\(1\\le i\\le n\\), similarly for \\(y^m\\). So</p>\n\\[a_{i,j}=\\frac{n!/(n-i)!}{m!/(m-j)!}.\\]\n<p>The numerator grows with \\(i\\); the denominator grows with \\(j\\). So each row is largest at \\(j=1\\) and each column is smallest at \\(i=1\\).</p>\n<ul>\n<li>(A) \\(p_i=a_{i,1}\\), so \\(p=\\min_i a_{i,1}=a_{1,1}=n/m\\). \\(q_j=a_{1,j}\\), so \\(q=\\max_j a_{1,j}=a_{1,1}=n/m\\). Thus \\(p=q\\): <b>false</b>.</li>\n<li>(B) \\(a_{k,k}=\\prod_{r=0}^{k-1}\\frac{n-r}{m-r}\\), so \\(\\dfrac{a_{k+1,k+1}}{a_{k,k}}=\\dfrac{n-k}{m-k}\\gt1\\) when \\(n\\gt m\\) (and \\(k\\le m-1\\)). The diagonal strictly increases: <b>true</b>.</li>\n<li>(C) \\(a_{n-r,m-r}=\\dfrac{n!/r!}{m!/r!}=\\dfrac{n!}{m!}\\) for every \\(r=0,\\dots,\\ell-1\\): all equal, <b>true</b>.</li>\n<li>(D) For \\(m=n\\), \\(a_{i,j}=\\dfrac{(n-j)!}{(n-i)!}\\) and \\(a_{j,i}=1/a_{i,j}\\). For \\(n=3\\): \\(a_{1,2}=\\tfrac12\\), \\(a_{2,1}=2\\). Not symmetric in general (only the trivial case \\(n=2\\) works): <b>false</b>.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>Idea:</b> work with parity in \\(p^2+bp+c=0\\), i.e. \\(c=-p(p+b)\\).</p>\n<ul>\n<li>(A) If \\(p\\) were even, \\(c=-p(p+b)\\) would be even. So \\(c\\) odd forces \\(p\\) odd: <b>true</b>.</li>\n<li>(B) Counterexample: \\(x^2-3x+2=0\\) has root \\(p=1\\) (odd) but \\(c=2\\) is even: <b>false</b>.</li>\n<li>(C) \\(p\\) odd: \\(bp+c=-p^2\\) is odd. Since \\(p\\) is odd, \\(bp\\) has the same parity as \\(b\\), so \\(b+c\\) is odd: <b>true</b>.</li>\n<li>(D) Suppose \\(b\\) odd; with \\(b+c\\) even, \\(c\\) is odd too. If \\(p\\) is even, \\(p^2+bp+c\\equiv0+0+1\\); if \\(p\\) is odd, \\(\\equiv1+1+1\\equiv1\\pmod 2\\). Either way it is not 0, contradiction. So \\(b\\) is even: <b>true</b>.</li>\n</ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Set-up:</b> \\(a=2\\), \\(b=\\sqrt3\\), \\(c=\\sqrt{a^2-b^2}=1\\). Going anticlockwise: \\(A(2,0)\\), \\(B(0,\\sqrt3)\\), \\(C(-2,0)\\), \\(D(0,-\\sqrt3)\\). Foci: \\(K(1,0)\\) (between A and O), \\(L(-1,0)\\) (between O and C).</p>\n<ul>\n<li>(A) The midpoint of \\(OC\\) is \\((-1,0)=L\\), so \\(DL\\) is the median from D in triangle DOC: <b>true</b>.</li>\n<li>(B) \\(DK=DL=\\sqrt{1+3}=2\\) and \\(KL=2\\): equilateral, <b>true</b>.</li>\n<li>(C) \\(\\vec{DK}=(1,\\sqrt3)\\), \\(\\vec{DC}=(-2,\\sqrt3)\\); \\(\\vec{DK}\\cdot\\vec{DC}=-2+3=1\\ne0\\). So \\(\\angle KDC\\approx79.1^\\circ\\), not \\(90^\\circ\\): <b>false</b>.</li>\n<li>(D) \\(\\angle KDL=60^\\circ\\) (equilateral triangle), while \\(\\cos\\angle LDC=\\dfrac{(-1)(-2)+3}{2\\sqrt7}=\\dfrac{5}{2\\sqrt7}\\), so \\(\\angle LDC\\approx19.1^\\circ\\). Unequal halves: <b>false</b>.</li>\n</ul>\n<p>(Placing A at \\((-2,0)\\) instead is a mirror image and gives the same results.)</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Idea:</b> \\(\\omega^3=1\\), \\(\\omega\\ne1\\), so \\(1+\\omega+\\omega^2=0\\). Also \\(x^4+x^2+1=(x^2+x+1)(x^2-x+1)\\).</p>\n<ul>\n<li>(A) \\(\\omega^2+\\omega+1=0\\): <b>true</b>.</li>\n<li>(B) At \\(x=\\omega^2\\): \\(\\omega^8+\\omega^2+1=\\omega^2+\\omega^2+1=2\\omega^2+1\\ne0\\) (it equals \\(\\pm i\\sqrt3\\)): <b>false</b>.</li>\n<li>(C), (D) The zeros of \\(x^2+x+1\\) are \\(\\omega,\\omega^2\\); those of \\(x^2-x+1\\) are \\(-\\omega,-\\omega^2\\). These four are 3rd and 6th roots of unity, and \\(3\\mid12\\), \\(6\\mid12\\), so all four satisfy \\(x^{12}=1\\). So the common zeros are exactly \\(\\pm\\omega,\\pm\\omega^2\\): (D) <b>true</b>, and (C), which leaves out \\(\\pm\\omega\\), is <b>false</b>.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea:</b> for the final image at infinity, the objective's image must lie at the focal point of the eyepiece, so its image distance is \\(v=L-f=0.12-f\\).</p>\n<p>Lens formula for the objective (\\(u=-0.025\\ \\mathrm m\\)):</p>\n\\[\\frac1v-\\frac1u=\\frac1f\\;\\Rightarrow\\;\\frac{1}{0.12-f}+40=\\frac1f .\\]\n\\[\\Rightarrow\\;40f^2-6.8f+0.12=0\\;\\Rightarrow\\;f=\\frac{6.8\\pm5.2}{80}=0.02\\ \\mathrm m\\ \\text{or}\\ 0.15\\ \\mathrm m .\\]\n<p>\\(0.15\\ \\mathrm m\\) is longer than the whole tube (and would put the object inside the focal length), so \\(f=0.02\\ \\mathrm m\\).</p>\n<p>Check: \\(1/v=50-40=10\\Rightarrow v=0.10\\ \\mathrm m\\), and \\(0.10+0.02=0.12\\ \\mathrm m\\). ✓</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Idea:</b> a point on the rim has two acceleration components:</p>\n\\[a_t=\\alpha r\\ (\\text{constant}),\\qquad a_c=\\omega^2 r=(\\omega_0+\\alpha t)^2r\\ (\\text{growing}).\\]\n<p>The magnitude \\(\\sqrt{a_t^2+a_c^2}\\) increases with time, and since the radial part grows while the tangential part stays fixed, the angle with the radius, \\(\\tan^{-1}(a_t/a_c)\\), shrinks: the acceleration becomes increasingly radial.</p>\n<p>(A), (B) wrongly keep the magnitude constant; (C) gets the direction backwards.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Idea:</b> Ampère's law on a circle of radius \\(4a\\): \\(B\\cdot2\\pi r=\\mu_0 I_{\\text{enc}}\\).</p>\n<p>The circle encloses the whole inner current \\(i\\), plus the part of the outer (opposite) current lying between \\(3a\\) and \\(4a\\). With uniform current density in the outer conductor:</p>\n\\[I_{\\text{outer, enc}}=i\\cdot\\frac{(4a)^2-(3a)^2}{(5a)^2-(3a)^2}=\\frac{7}{16}i,\\qquad I_{\\text{enc}}=i-\\frac{7}{16}i=\\frac{9}{16}i .\\]\n\\[B=\\frac{\\mu_0 I_{\\text{enc}}}{2\\pi(4a)}=\\frac{\\mu_0\\cdot\\frac{9}{16}i}{8\\pi a}=\\frac{9\\mu_0 i}{128\\pi a}.\\]\n<p>(B) uses the enclosed outer fraction \\(7/16\\) instead of the net current; (C) adds the two currents instead of subtracting.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Idea:</b> a pipe closed at one end supports only odd harmonics:</p>\n\\[f_n=(2n-1)\\frac{v}{4L}=(2n-1)\\frac{332}{4\\times1}=(2n-1)\\times83\\ \\mathrm{Hz}.\\]\n<p>The given 249 Hz \\(=3\\times83\\) Hz confirms this. For \\(1000\\le f\\le2000\\) Hz we need \\(12.05\\le 2n-1\\le24.1\\), i.e. \\(2n-1=13,15,17,19,21,23\\):</p>\n<p>1079, 1245, 1411, 1577, 1743, 1909 Hz: six frequencies.</p>\n<p>Counting all harmonics (as for an open pipe) would give about twice as many; miscounting the end points gives 5 or 7.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> from Q the current runs along the hour hand (fixed resistance \\(r\\)) to the contact point, then to P through the two arcs of the rim in parallel.</p>\n<p>Let the whole rim have resistance \\(R_0\\), and let the hand be a fraction \\(x=\\theta/2\\pi\\) of the way round from 12. The two arcs are \\(xR_0\\) and \\((1-x)R_0\\) in parallel:</p>\n\\[R=r+\\frac{xR_0\\,(1-x)R_0}{R_0}=r+R_0\\,x(1-x).\\]\n<ul>\n<li>\\(R\\) is a downward parabola in \\(x\\) (rounded arch, not straight lines), maximum \\(r+R_0/4\\) at \\(x=\\tfrac12\\) (6 o'clock).</li>\n<li>Minimum \\(R=r\\ne0\\) at \\(x=0\\) (12 o'clock). There \\(dR/dx=R_0(1-2x)\\ne0\\), so as \\(x\\) wraps from 1 back to 0 the slope flips sign: a sharp cusp.</li>\n<li>The hour hand goes round twice in 24 h: maxima at 6 h and 18 h, cusped minima at 0, 12, 24 h.</li>\n</ul>\n<p>That is graph (B). (A) has straight segments, (C) has four arches (that would need the hand to go round four times) and (D) has maxima and minima swapped.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> first pick the physics, then do the dimensions. A dewdrop's shape is restored by surface tension; its self-gravity (\\(G\\)) is negligibly small. So \\(Q=S\\), with \\([S]=\\mathrm{N\\,m^{-1}}=[M\\,T^{-2}]\\).</p>\n\\[[T^{-1}]=[M]^x[L]^y[M\\,T^{-2}]^z .\\]\n<ul>\n<li>T: \\(-1=-2z\\Rightarrow z=\\tfrac12\\)</li>\n<li>L: \\(y=0\\)</li>\n<li>M: \\(x+z=0\\Rightarrow x=-\\tfrac12\\)</li>\n</ul>\n<p>So \\(f=k\\sqrt{S/M}\\), option (A).</p>\n<p>(B) is the result for \\(Q=G\\) (\\(f\\propto\\sqrt{GM/R^3}\\)): dimensionally fine, but the wrong physics for a dewdrop. (C) and (D) are not dimensionally consistent with either \\(S\\) or \\(G\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Idea:</b> the furnace radiates like a blackbody at \\(T_f\\). The power absorbed by a cube of surface area \\(A\\) is \\(P\\propto\\sigma A\\,T_f^4\\). (The cube's own emission at about room temperature is under 1% of this and is ignored; both cubes are aluminium, so the absorptivity cancels.) The heat raises the temperature by</p>\n\\[\\Delta T=\\frac{Pt}{mc}\\propto\\frac{A\\,T_f^4\\,t}{V}\\propto\\frac{T_f^4\\,t}{L},\\]\n<p>since \\(A/V=6/L\\) for a cube.</p>\n\\[\\frac{\\Delta T_2}{\\Delta T_1}=\\left(\\frac{2000}{1000}\\right)^4\\times\\frac{1\\ \\mathrm{min}}{2\\ \\mathrm{min}}\\times\\frac{0.1}{0.2}=16\\times\\tfrac12\\times\\tfrac12=4,\\]\n\\[\\Delta T_2=4\\times5\\ \\mathrm K=20\\ \\mathrm K .\\]\n<p><b>Note on the official key:</b> the physics above gives 20 K, option (D). The official key is (B) 5 K, which would need the factor 16 from \\(T_f^4\\) to be cancelled. Stefan's law gives no reason for that. Getting 5 K needs a \\(T_f^2\\) dependence, and a linear dependence gives 2.5 K. The official key (B) is used for scoring.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Idea:</b> look at the water as a free body. Vertically it feels its weight (down), the push of the base (up) and the vertical push of the slanted wall. The vertical neck wall exerts only horizontal forces.</p>\n<p>Weight: \\(m=2.0\\ \\mathrm{kg}\\Rightarrow W=20\\ \\mathrm N\\).</p>\n<p>Force of the base on the water (pressure at depth \\(0.25\\ \\mathrm m\\) times base area):</p>\n\\[F_{\\text{base}}=\\rho g h\\cdot\\pi r^2=1000\\times10\\times0.25\\times\\pi(0.10)^2=25\\pi\\approx78.5\\ \\mathrm N .\\]\n<p>The base pushes up with more than the weight (this is the hydrostatic paradox), so the slanted wall must push the water <i>down</i>:</p>\n\\[F_{\\text{wall}}=F_{\\text{base}}-W=78.5-20.0=58.5\\ \\mathrm N .\\]\n<p>By Newton's third law the water pushes the slanted surface upward with 58.5 N.</p>\n<p>(D) is the force on the base and (B) is the weight. (A) would hold only for vertical walls.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea:</b> Einstein's equation \\(eV_0=h\\nu-\\phi=\\dfrac{hc}{\\lambda}-\\phi\\), with cutoff \\(\\lambda_0=hc/\\phi\\).</p>\n<ul>\n<li>(A) The saturation current is set by the light intensity, not by \\(\\phi\\). Also, the smallest \\(\\phi\\) (M<sub>1</sub>) gives the largest stopping potential, so its curve should reach furthest to negative \\(V\\). The plot shows the reverse order: wrong.</li>\n<li>(B) \\(V_0=(h/e)\\nu-\\phi/e\\): every metal has the same slope \\(h/e\\), so the lines must be parallel. The plot shows different slopes: wrong.</li>\n<li>(C) \\(\\lambda_0=hc/\\phi\\) falls as \\(\\phi\\) rises (a hyperbola), not a rising straight line: wrong.</li>\n<li>(D) For each metal \\(V_0\\) falls with \\(\\lambda\\) and reaches 0 at \\(\\lambda_0=hc/\\phi\\). Larger \\(\\phi\\) means smaller \\(\\lambda_0\\), so from left to right the curves are M<sub>3</sub>, M<sub>2</sub>, M<sub>1</sub>, and at any \\(\\lambda\\) M<sub>1</sub> has the largest \\(V_0\\). This matches the plot: possible.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Idea:</b> Kepler's third law gives ComSAT's period. ComSAT appears over P again when it gains one full turn on P, which rotates with the Earth, like GeoSAT.</p>\n\\[T_C=T_G(0.81)^{3/2}=0.729\\,T_G .\\]\n<p>Assume both orbit in the sense of the Earth's rotation. Relative to P:</p>\n\\[\\frac{1}{T_{\\text{rel}}}=\\frac1{T_C}-\\frac1{T_G}\\;\\Rightarrow\\;T_{\\text{rel}}=\\frac{0.729}{1-0.729}T_G\\approx2.69\\,T_G .\\]\n<p>With \\(T_G\\approx1\\) day, ComSAT is over P after about 2.69, 5.38, 8.07, 10.76, … days. Only the third pass lands near the same evening hour: \\(3\\times2.69\\approx8.07\\) days after Jan 1, 7 P.M., on January 9. Checking the options: Jan 3 is only 2 days later (the pass is Jan 4 near noon); Jan 15 (14 days) and Jan 21 (20 days) are not near a multiple of 2.69 days.</p>\n<p><b>Remark:</b> taken strictly, the time on Jan 9 is a little after 8 P.M.: about 8:40 P.M. using \\(T_G=24\\) h, or about 8:10 P.M. using the sidereal day (23 h 56 min) for the geostationary period. The setter clearly intends (B), the only option with a pass on that evening.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Idea:</b> parallel currents attract and antiparallel currents repel, with force per unit length \\(\\dfrac{\\mu_0 i_1 i_2}{2\\pi d}\\). For the upper wire to float, the magnetic force must balance its weight, so it is repulsive (currents opposite).</p>\n<ul>\n<li>(A) Repulsion pushes the lower wire downward (Newton's third law): <b>true</b>.</li>\n<li>(B) The force per unit length between long parallel wires is \\(\\mu_0 i_1i_2/2\\pi d\\): <b>true</b>.</li>\n<li>(C) Let \\(\\lambda\\) be the mass per unit length. Equilibrium: \\(\\dfrac{\\mu_0i_1i_2}{2\\pi d}=\\lambda g\\). At height \\(d+x\\), the net upward force per length is \\(\\lambda g\\dfrac{d}{d+x}-\\lambda g\\approx-\\dfrac{\\lambda g}{d}x\\). This is a linear restoring force with \\(\\omega^2=g/d\\), so \\(T=2\\pi\\sqrt{d/g}\\) for small displacements: <b>true</b>.</li>\n<li>(D) Reversing \\(i_1\\) makes the force attractive; then gravity and the magnetic force both act downward, so there is no equilibrium: <b>true</b>.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Idea:</b> Bohr model for a one-electron ion of charge \\(Ze\\) and orbiting mass \\(m\\):</p>\n\\[E_n=-\\frac{Z^2}{n^2}\\frac{m}{m_e}E_B,\\qquad r_n=\\frac{n^2}{Z}\\frac{m_e}{m}r_B,\\qquad L_n=\\frac{nh}{2\\pi}.\\]\n<p>Here \\(Z=3\\) and \\(m=200m_e\\) (ignoring the small reduced-mass correction).</p>\n<ul>\n<li>(A) \\(E_{\\text{bind}}=9\\times200\\,E_B=1800E_B\\): <b>true</b>.</li>\n<li>(B) \\(r_1=\\dfrac{r_B}{3\\times200}=\\dfrac{r_B}{600}\\), not \\(r_B/1800\\): <b>false</b>.</li>\n<li>(C) The Bohr condition gives \\(L=h/2\\pi\\) in the ground state, whatever the mass: <b>false</b>.</li>\n<li>(D) All transition energies are 1800 times hydrogen's, so the Balmer lines move from about 400–656 nm to about 0.2–0.36 nm, in the X-ray region, not the infrared: <b>false</b>.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Idea:</b> force \\(F=-dV/dx=-2bx\\): a linear restoring force about \\(x=0\\), so the motion is SHM with \\(\\omega=\\sqrt{2b/m}\\).</p>\n<ul>\n<li>(A) At an extreme position the displacement and hence \\(|F|\\) are greatest, so the acceleration is maximum, not zero: <b>false</b>.</li>\n<li>(B) Energy is conserved. At \\(x=0\\), \\(E=\\tfrac12mv_0^2+V(0)=a+\\tfrac12mv_0^2\\), and it stays the same at the extremes: <b>true</b>.</li>\n<li>(C) \\(T=2\\pi\\sqrt{m/2b}\\), which depends only on \\(b\\) and \\(m\\): <b>true</b>.</li>\n<li>(D) Equilibrium is where \\(dV/dx=2bx=0\\), i.e. \\(x=0\\). The constant \\(a\\) only shifts the energy zero: <b>false</b>.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Idea:</b> write the straight line, then use \\(T=PV/nR\\). The line through \\((V_0,P_0)\\) and \\((2V_0,P_0/2)\\) is</p>\n\\[P=\\frac{P_0}{2V_0}(3V_0-V)\\;\\Rightarrow\\;T=\\frac{P_0}{2nRV_0}\\left(3V_0V-V^2\\right).\\]\n<ul>\n<li>(A) \\(T\\) is quadratic in \\(V\\), so the path is a parabola on the \\(V\\)–\\(T\\) diagram: <b>true</b>.</li>\n<li>(B) The work is the area under the line, a trapezium: \\(W=\\tfrac12\\left(P_0+\\tfrac{P_0}{2}\\right)V_0=\\tfrac34P_0V_0\\), not \\(P_0V_0/4\\): <b>false</b>.</li>\n<li>(C) The end temperatures are equal (\\(PV=P_0V_0\\) at both ends), but in between \\(T\\) rises to a maximum at \\(V=1.5V_0\\), where \\(PV=\\tfrac98P_0V_0\\). So \\(U\\) is not constant: <b>false</b>.</li>\n<li>(D) \\(\\Delta U=0\\) for both processes (same end states), so \\(Q=W\\). Linear path: \\(Q=0.75P_0V_0\\). Isothermal path: \\(Q=P_0V_0\\ln2\\approx0.693P_0V_0\\). The linear path needs more heat: <b>true</b>.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

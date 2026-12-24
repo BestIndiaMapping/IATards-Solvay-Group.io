@@ -1,0 +1,2481 @@
+{
+ "id": "2017",
+ "title": "NEST 2017",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 180,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains five sections.</li><li>Section 1 is the General section and is compulsory. This section carries 30 marks.</li><li>Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Each of these sections carries 50 marks. You should attempt <b>at least three</b> of these four subject sections.</li><li>Read the instructions given at the beginning of each section carefully.</li><li><b>Calculator, cell phone, log table, etc. are NOT permitted in the examination hall.</b></li></ol>",
+ "constants_html": "<table><tbody><tr><td>Acceleration due to gravity on Earth</td><td>\\(g\\)</td><td>\\(10.0\\,\\mathrm{m\\,s^{-2}}\\)</td></tr><tr><td>Universal gas constant</td><td>\\(R\\)</td><td>\\(8.31\\,\\mathrm{J\\,mol^{-1}\\,K^{-1}}\\)</td></tr><tr><td>Atmospheric pressure</td><td>1 atmos</td><td>\\(10^{5}\\,\\mathrm{Pa}\\)</td></tr><tr><td>Permeability of free space</td><td>\\(\\mu_0\\)</td><td>\\(1.26\\times10^{-6}\\,\\mathrm{H\\,m^{-1}}\\)</td></tr><tr><td>Speed of light in vacuum</td><td>\\(c\\)</td><td>\\(3.00\\times10^{8}\\,\\mathrm{m\\,s^{-1}}\\)</td></tr><tr><td>For monatomic gasses</td><td>\\(\\gamma_{\\mathrm{m}}\\)</td><td>\\(5/3\\)</td></tr><tr><td>For diatomic gasses</td><td>\\(\\gamma_{\\mathrm{d}}\\)</td><td>\\(7/5\\)</td></tr></tbody></table>",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 180,
+  "source": "Cover page, General instructions 2–3: \"Section 1 is the General section and is compulsory. This section carries 30 marks.\" \"Sections 2 to 5 are for the subjects Biology, Chemistry, Mathematics and Physics, respectively. Each of these sections carries 50 marks. You should attempt at least three of these four subject sections.\" Together with \"Total Marks: 180\" (= 30 + 3 × 50), this implies General plus the best three subject sections. The paper does not state explicitly how a fourth attempted section is treated; best-three is inferred from the 180 total."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 10,
+   "marks": 30,
+   "instructions_html": "<p><i>This section contains 10 questions.</i></p><p><i>For each question, <b>only one</b> of the four options is a correct answer. For each question, a correct answer will earn 3 marks. For this <b>GENERAL</b> section, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 2.1 to 2.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 2.11 to 2.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 3.1 to 3.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 3.11 to 3.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 4.1 to 4.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><b>Notation:</b> Let \\(\\mathbb{R}\\) denote the set of all real numbers.</p><p><i>For questions 4.11 to 4.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 15 questions.</i></p><p><i>For questions 5.1 to 5.10, <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</i></p><p><i>For questions 5.11 to 5.15, <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 4 marks, a wrong answer or an unattempted question will earn 0 marks.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><i>Analyse the following data table carefully and answer questions 1.6 and 1.7.</i></p><p>Given below is data on the height, coordinates, number of ascents and failed attempts until 2004 for the top 10 tallest mountain peaks in the world. The ascents or failed attempts include only announced expeditions.</p><table><thead><tr><th>Rank</th><th>Peaks</th><th>Height<br>(metres)</th><th>Coordinates</th><th>Successful<br>Ascents</th><th>Failed<br>Attempts</th></tr></thead><tbody><tr><td>1</td><td>Everest</td><td>8848</td><td>27°59′17″ N<br>86°55′31″ E</td><td>145</td><td>121</td></tr><tr><td>2</td><td>K2</td><td>8611</td><td>35°52′53″ N<br>76°30′48″ E</td><td>45</td><td>44</td></tr><tr><td>3</td><td>Kangchenjunga</td><td>8586</td><td>27°42′12″ N<br>88°8′51″ E</td><td>38</td><td>24</td></tr><tr><td>4</td><td>Lhotse</td><td>8516</td><td>27°57′42″ N<br>86°55′59″ E</td><td>26</td><td>26</td></tr><tr><td>5</td><td>Makalu</td><td>8485</td><td>27°53′23″ N<br>87°5′20″ E</td><td>45</td><td>52</td></tr><tr><td>6</td><td>Cho Oyu</td><td>8188</td><td>28°5′39″ N<br>86°39′39″ E</td><td>79</td><td>28</td></tr><tr><td>7</td><td>Dhaulagiri I</td><td>8167</td><td>28°41′48″ N<br>83°29′35″ E</td><td>51</td><td>39</td></tr><tr><td>8</td><td>Manaslu</td><td>8163</td><td>28°33′0″ N<br>84°33′35″ E</td><td>49</td><td>45</td></tr><tr><td>9</td><td>Nanga Parbat</td><td>8126</td><td>35°14′14″ N<br>74°35′21″ E</td><td>52</td><td>67</td></tr><tr><td>10</td><td>Annapurna I</td><td>8091</td><td>28°35′44″ N<br>83°49′13″ E</td><td>36</td><td>47</td></tr></tbody></table><p>(Source: Wikipedia)</p>",
+  "P2": "<p><i>Read the following passage carefully and answer questions 1.8 to 1.10.</i></p><p>Individuals or species compete for natural resources in a struggle for existence. In such an environment, an individual showing ruthless selfishness as programmed by genes has a higher chance of survival. Blackheaded gulls swallow the young of other Blackheaded gull parents when they are not around, thus saving time and energy for hunting and therefore benefiting from a nutritious meal, without significant effort. On the other hand, individuals in some species also show altruistic behaviour helping other individuals in the group by putting their own lives at risk. Many small birds give ‘alarm calls’ when hawks are around, which increase their chances of being spotted and hunted by the hawks. Given such a scenario, individuals demonstrating selfish characteristics will eventually populate the colony and most probably destroy the species. However, mutual cooperation between individuals is good for species survival in the long run. Birds can pull out ticks (ectoparasites) from their own feathers; however, they cannot reach the tops of their own heads and need a companion to help them. If a companion bird is helping with this service at the expense of time and energy it expects a similar treatment for itself (cooperation). After removal of ticks from its head, if a bird refuses to reciprocate the service to its companion then it gets all the benefits without paying the cost (cheating / betrayal).</p><p>This natural phenomenon is nicely represented in a simple game of ‘Iterated Prisoners Dilemma’ (iterated because there are repeated encounters) below. When two individuals “M” and “N” only have two cards each to play, they may either ‘Cooperate’ or ‘Betray’ without knowing the other’s move. The four possible outcomes are shown in the table below. When individuals “M” and “N” both play the ‘Cooperate’ card, they reap mutual benefit (rewards of 300 points). If both of them play the ‘Betray’ card, they pay a penalty of 10 points for such mutual betrayal. If individual “M” plays the ‘Cooperate’ card and individual “N” subsequently betrays, then “M” pays a penalty of 100 points while “N” benefits at the expense of “M” and is rewarded with 500 points (temptation to betray) and vice versa.</p><table><thead><tr><th></th><th>“N” Cooperate</th><th>“N” Betray</th></tr></thead><tbody><tr><td>“M”<br>Cooperate</td><td>Both “M” and “N” gain 300 points each.</td><td>“M” loses 100 points for cooperating; “N” gains 500 points for betraying.</td></tr><tr><td>“M”<br>Betray</td><td>“M” gains 500 points for betraying; “N” loses 100 points for cooperating</td><td>Both “M” and “N” lose 10 points for mutual betrayal.</td></tr></tbody></table>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>My friend saw a movie recently and said, “it was great!” She gave the following reasons to support her claim. The reason that is <b>NOT</b> based on facts is:</p>",
+   "opts": [
+    [
+     "A",
+     "It ran house-full for four weeks in a row."
+    ],
+    [
+     "B",
+     "Critics have rated it as the best movie of the year."
+    ],
+    [
+     "C",
+     "The government has exempted it from tax."
+    ],
+    [
+     "D",
+     "No one will ever make a better movie."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An astronomer, a biologist, a chemist, a dentist, an engineer, a farmer, a geologist and a historian sit at a round table. The astronomer is second to the right of the engineer who is the neighbour of the chemist and the geologist. The dentist is neither a neighbour of the astronomer nor of the farmer. The geologist is the neighbour of the farmer. The biologist is not sitting between the dentist and the historian. The historian is not between the farmer and the dentist. Choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "The farmer is sitting opposite to the chemist."
+    ],
+    [
+     "B",
+     "The dentist is sitting opposite to the engineer."
+    ],
+    [
+     "C",
+     "The biologist is sitting opposite to the geologist."
+    ],
+    [
+     "D",
+     "The historian is sitting opposite to the astronomer."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A businessman instituted an annual award in a city school, with a part of the award given to the school itself to improve its facilities. It was stated that if a student from a wealthy family were to top the annual examination, the school would receive twice the amount awarded to the student. On the other hand, if a student from a poor family were to top the annual examination, the student would be awarded twice the amount that the school would receive. In one year, two students, one rich and one poor, jointly topped the annual examination. What fraction of the award money did the school receive in this case?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{1}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\frac{1}{3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{2}{7}\\)"
+    ],
+    [
+     "D",
+     "\\(\\frac{2}{9}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The British scientist credited with experimentally demonstrating Albert Einstein’s theory of general relativity was</p>",
+   "opts": [
+    [
+     "A",
+     "Arthur Stanley Eddington."
+    ],
+    [
+     "B",
+     "Alan Mathison Turing."
+    ],
+    [
+     "C",
+     "Bertrand Arthur William Russell."
+    ],
+    [
+     "D",
+     "Joseph John Thomson."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A set of four switches W, X, Y and Z are connected to four lights 1, 2, 3 and 4. Each switch operates in the following way: (i) X toggles (changes from on to off or from off to on) the state of lights 1 and 2 (ii) Y toggles the state of lights 1 and 3 (iii) Z toggles the state of lights 1 and 4 (iv) W toggles the state of lights 2 and 4. All lights were switched off initially. The switches are now flipped in the order YXZW. Choose the correct status of all 4 lights after the operation in the order 1-2-3-4.</p>",
+   "opts": [
+    [
+     "A",
+     "On-Off-On-Off"
+    ],
+    [
+     "B",
+     "Off-On-On-On"
+    ],
+    [
+     "C",
+     "Off-On-Off-On"
+    ],
+    [
+     "D",
+     "Off-Off-Off-Off"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Kangchenjunga is located to the</p>",
+   "opts": [
+    [
+     "A",
+     "South-west of Manaslu."
+    ],
+    [
+     "B",
+     "North-west of Lhotse."
+    ],
+    [
+     "C",
+     "North-east of Cho Oyu."
+    ],
+    [
+     "D",
+     "South-east of Everest."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Based on the data above, choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "The difficulty in scaling a peak depends on the height."
+    ],
+    [
+     "B",
+     "The difficulty in scaling a peak increases with the number of attempts."
+    ],
+    [
+     "C",
+     "Cho Oyu is the easiest peak to scale."
+    ],
+    [
+     "D",
+     "Makalu is the hardest peak to scale."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>Based on this passage, choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "Altruism increases the chance of individual survival."
+    ],
+    [
+     "B",
+     "Altruism increases the chance of species survival."
+    ],
+    [
+     "C",
+     "Selfishness is good for species survival."
+    ],
+    [
+     "D",
+     "Selfishness is bad for individual survival."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>How many points will be awarded to a bird that refuses to reciprocate in the tick removal service in the first round of the ‘Iterated Prisoners Dilemma’ game?</p>",
+   "opts": [
+    [
+     "A",
+     "300 points"
+    ],
+    [
+     "B",
+     "100 points"
+    ],
+    [
+     "C",
+     "500 points"
+    ],
+    [
+     "D",
+     "10 points"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In an example of the removal of ticks in a bird population, the outcome that is <b>NOT</b> favourable to the survival of the species is</p>",
+   "opts": [
+    [
+     "A",
+     "all individuals in the bird population always cooperate."
+    ],
+    [
+     "B",
+     "all individuals in the bird population always betray."
+    ],
+    [
+     "C",
+     "only a few individuals in the bird population always cooperate."
+    ],
+    [
+     "D",
+     "only a few individuals in the bird population always betray."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A person is infected with a deadly microorganism. Choose the option that would provide the fastest immune response against the microbe in the affected person.</p>",
+   "opts": [
+    [
+     "A",
+     "Active immunization"
+    ],
+    [
+     "B",
+     "Passive immunization"
+    ],
+    [
+     "C",
+     "Immunization with recombinant DNA"
+    ],
+    [
+     "D",
+     "Antibiotic administration"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider two unlinked genes P and Q. A plant with genotype <b>PPQQ</b> was crossed with another plant with genotype <b>ppqq</b> to obtain F<sub>1</sub> progeny. If the F<sub>1</sub> progeny is test-crossed, the percentage of resultant plants with the genotype <b>ppqq</b> will be:</p>",
+   "opts": [
+    [
+     "A",
+     "50%"
+    ],
+    [
+     "B",
+     "25%"
+    ],
+    [
+     "C",
+     "100%"
+    ],
+    [
+     "D",
+     "10%"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The mean biomass per unit area and the net primary productivity for four ecosystems P, Q, R and S are tabulated below.</p><table><thead><tr><th>Ecosystem</th><th>Mean biomass per unit area \\(\\left(\\mathrm{kg\\,m^{-2}}\\right)\\)</th><th>Net primary productivity \\(\\left(\\mathrm{g\\,m^{-2}\\,yr^{-1}}\\right)\\)</th></tr></thead><tbody><tr><td>P</td><td>1.6</td><td>500</td></tr><tr><td>Q</td><td>2.0</td><td>2000</td></tr><tr><td>R</td><td>44</td><td>2000</td></tr><tr><td>S</td><td>0.67</td><td>71</td></tr></tbody></table><p>The four ecosystems most likely could be:</p>",
+   "opts": [
+    [
+     "A",
+     "P: Tropical rainforest&emsp;Q: Temperate grassland<br>R: Desert&emsp;S: Algal bed"
+    ],
+    [
+     "B",
+     "P: Desert&emsp;Q: Tropical rainforest<br>R: Temperate grassland&emsp;S: Algal bed"
+    ],
+    [
+     "C",
+     "P: Algal bed&emsp;Q: Temperate grassland<br>R: Tropical rainforest&emsp;S: Desert"
+    ],
+    [
+     "D",
+     "P: Temperate grassland&emsp;Q: Algal bed<br>R: Tropical rainforest&emsp;S: Desert"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Each male gamete of a coconut plant has 16 chromosomes. The number of chromosomes in a cell of the white pulp of coconut is:</p>",
+   "opts": [
+    [
+     "A",
+     "16"
+    ],
+    [
+     "B",
+     "32"
+    ],
+    [
+     "C",
+     "48"
+    ],
+    [
+     "D",
+     "64"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The relative percentages of nitrogenous bases of the genetic material isolated from various species (P, Q, R, S and T) are listed in the following table.</p><table><thead><tr><th>Species</th><th>Adenine</th><th>Guanine</th><th>Thymine</th><th>Cytosine</th><th>Uracil</th></tr></thead><tbody><tr><td>P</td><td>21</td><td>29</td><td>21</td><td>29</td><td>0</td></tr><tr><td>Q</td><td>29</td><td>21</td><td>29</td><td>21</td><td>0</td></tr><tr><td>R</td><td>21</td><td>21</td><td>29</td><td>29</td><td>0</td></tr><tr><td>S</td><td>21</td><td>29</td><td>0</td><td>29</td><td>21</td></tr><tr><td>T</td><td>21</td><td>29</td><td>0</td><td>21</td><td>29</td></tr></tbody></table><p>Choose the correct statement from the following.</p>",
+   "opts": [
+    [
+     "A",
+     "Species P, Q and R contain single-stranded DNA; S and T cannot contain double-stranded RNA."
+    ],
+    [
+     "B",
+     "Species P, Q and R contain double-stranded RNA; species S and T contain single-stranded RNA."
+    ],
+    [
+     "C",
+     "Species P, Q and R cannot contain single-stranded DNA; species S contains single-stranded RNA; species T contains double-stranded RNA."
+    ],
+    [
+     "D",
+     "Species P and Q contain double-stranded DNA; species R contains single-stranded DNA; species S contains double-stranded RNA; species T contains single-stranded RNA."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In order to estimate the gross primary productivity (GPP) of a pond containing phytoplankton and zooplankton, a student collected water samples from the pond in two bottles labelled X and Y. The dissolved oxygen (DO) of the samples immediately after collection was \\(8\\,\\mathrm{mg\\,ml^{-1}}\\). The DO content when measured after 24 hours of incubation was as follows:</p><p>Bottle X: \\(2\\,\\mathrm{mg\\,ml^{-1}}\\) after incubation in dark<br>Bottle Y: \\(18\\,\\mathrm{mg\\,ml^{-1}}\\) after incubation in light</p><p>GPP of the pond is:</p>",
+   "opts": [
+    [
+     "A",
+     "6"
+    ],
+    [
+     "B",
+     "10"
+    ],
+    [
+     "C",
+     "16"
+    ],
+    [
+     "D",
+     "20"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following statements regarding the Michaelis-Menten’s constant (\\(\\mathrm{K_m}\\)).</p><p>I : \\(\\mathrm{K_m}\\) is indicative of the affinity of an enzyme for its substrate.<br>II : A high \\(\\mathrm{K_m}\\) indicates high affinity for substrate binding.<br>III : \\(\\mathrm{K_m}\\) is a measure of the substrate concentration required for effective catalysis to occur.</p><p>The correct statements are:</p>",
+   "opts": [
+    [
+     "A",
+     "only I and II"
+    ],
+    [
+     "B",
+     "only II and III"
+    ],
+    [
+     "C",
+     "only I and III"
+    ],
+    [
+     "D",
+     "I, II and III"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A piece of liver tissue is homogenized in a laboratory and the homogenate is subjected to sequential centrifugation at increasing speeds (expressed in \\(\\times g\\)). Centrifugation is used to separate sub-cellular components based on size and density. The steps carried out in the experiment are shown below.</p><p style=\"text-align:center\"><img src=\"img/2_8_flowchart.png\" alt=\"Flow chart: homogenized liver tissue spun at 500 x g gives Sediment 1 and Supernatant 1; Supernatant 1 at 10,000 x g gives Sediment 2 and Supernatant 2; Supernatant 2 at 25,000 x g gives Sediment 3 and Supernatant 3\"></p><p>Sediments 1, 2 and 3 would most likely contain:</p>",
+   "opts": [
+    [
+     "A",
+     "1: Nuclei&emsp;2: Ribosomes&emsp;3: Mitochondria"
+    ],
+    [
+     "B",
+     "1: Nuclei&emsp;2: Mitochondria&emsp;3: Lysosomes"
+    ],
+    [
+     "C",
+     "1: Lysosomes&emsp;2: Mitochondria&emsp;3: Nuclei"
+    ],
+    [
+     "D",
+     "1: Ribosomes&emsp;2: Nuclei&emsp;3: Mitochondria"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The presence or absence of certain sub-cellular components in the cells of three organisms (P, Q and R) is given below.</p><table><thead><tr><th>Sub-cellular component</th><th>P</th><th>Q</th><th>R</th></tr></thead><tbody><tr><td>Ribosomes</td><td>present</td><td>present</td><td>present</td></tr><tr><td>Microtubules</td><td>present</td><td>absent</td><td>present</td></tr><tr><td>Mitochondria</td><td>present</td><td>absent</td><td>present</td></tr><tr><td>Lysosomes</td><td>present</td><td>absent</td><td>present</td></tr><tr><td>Vacuoles</td><td>many small-sized</td><td>absent</td><td>single large-sized</td></tr></tbody></table><p>P, Q and R could most likely be:</p>",
+   "opts": [
+    [
+     "A",
+     "P: frog&emsp;Q: <i>E. coli</i>&emsp;R: garlic"
+    ],
+    [
+     "B",
+     "P: rat&emsp;Q: yeast&emsp;R: onion"
+    ],
+    [
+     "C",
+     "P: <i>E. coli</i>&emsp;Q: <i>Paramecium</i>&emsp;R: mushroom"
+    ],
+    [
+     "D",
+     "P: <i>Spirogyra</i>&emsp;Q: <i>Bacillus</i>&emsp;R: yeast"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The concentration of dissolved CO<sub>2</sub> in blood varies in different blood vessels. Choose the most appropriate option with decreasing order of dissolved CO<sub>2</sub> concentration in the blood vessels.</p>",
+   "opts": [
+    [
+     "A",
+     "Pulmonary artery &gt; Skin capillaries &gt; Aorta &gt; Alveolar capillaries"
+    ],
+    [
+     "B",
+     "Alveolar capillaries &gt; Aorta &gt; Skin capillaries &gt; Pulmonary artery"
+    ],
+    [
+     "C",
+     "Pulmonary artery &gt; Aorta &gt; Alveolar capillaries &gt; Skin capillaries"
+    ],
+    [
+     "D",
+     "Skin capillaries &gt; Pulmonary artery &gt; Aorta &gt; Alveolar capillaries"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two pedigrees (P and Q) are given below. Individual-1 in F<sub>0</sub> generation of pedigree Q is not a carrier of the trait. Circles in the pedigree represent females and squares represent males. Filled shapes indicate affected individuals while unfilled shapes indicate unaffected individuals.</p><p style=\"text-align:center\"><img src=\"img/2_11_pedigrees.png\" alt=\"Pedigree P and Pedigree Q over generations F0, F1 and F2\"></p><p>Assuming Mendelian inheritance and complete penetrance of the traits, choose the correct statement(s) from the following:</p>",
+   "opts": [
+    [
+     "A",
+     "Both pedigrees P and Q represent autosomal recessive traits."
+    ],
+    [
+     "B",
+     "Both pedigrees P and Q represent autosomal dominant traits."
+    ],
+    [
+     "C",
+     "Pedigree P represents an autosomal recessive trait and Q represents an autosomal dominant trait."
+    ],
+    [
+     "D",
+     "Pedigree P represents an X-linked recessive trait and Q represents an autosomal recessive trait."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A matrix for the presence or absence of certain features in vertebrates P, Q, R, S and T is given below. Presence of a character is denoted by ‘1’ while absence is denoted by ‘0’.</p><table><thead><tr><th>Vertebrate</th><th>Four limbs</th><th>4-chambered heart</th><th>Amniotic egg</th><th>Hair/fur</th></tr></thead><tbody><tr><td>P</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Q</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>R</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>S</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>T</td><td>1</td><td>1</td><td>1</td><td>0</td></tr></tbody></table><p>The statement(s) that hold true is /are:</p>",
+   "opts": [
+    [
+     "A",
+     "Q could either be a rat or a gorilla."
+    ],
+    [
+     "B",
+     "P most likely represents a bird."
+    ],
+    [
+     "C",
+     "T could be a lizard."
+    ],
+    [
+     "D",
+     "S could be a snake."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A student wants to construct a plasmid ‘BacLight’, that when transformed into a bacterium will produce light IF AND ONLY IF the sugar lactose is present in the medium. For this, she uses the following DNA sequences: promoter of repressor (P<sub>i</sub>), promoter of <i>lacZ</i> (P<sub>z</sub>), operator (O) and repressor gene <i>lacI</i> from the lactose operon; and a structural gene X, which encodes a protein that produces light. The different DNA elements (II - V) and a vector (I) were digested with restriction enzymes and ligated to produce the plasmid. The DNAs used along with restriction enzyme sites at their ends are given below. Slash (/) in the sequence represents the point at which the restriction enzyme cuts the DNA.</p><p>I : 5′ —(G/GATCC) –Vector –(T/CTAGA) —3′<br>II : 5′ —(T/CTAGA) –P<sub>i</sub> –<i>lacI</i> –(G/GATCC) —3′<br>III : 5′ —(T/CTAGA) –P<sub>z</sub> –(G/CTAGC) —3′<br>IV : 5′ —(G/CTAGC) –O –(A/CTAGT) —3′<br>V : 5′ —(A/CTAGT) –Gene X –(T/CTAGA) —3′</p><p>Choose the correct sequence of DNAs that can possibly be ligated to produce the plasmid ‘BacLight’.</p>",
+   "opts": [
+    [
+     "A",
+     "Vector –P<sub>i</sub> –<i>lacI</i> –P<sub>z</sub> –O –Gene X –Vector"
+    ],
+    [
+     "B",
+     "Vector –P<sub>z</sub> –O –Gene X –P<sub>i</sub>- <i>lacI</i> –Vector"
+    ],
+    [
+     "C",
+     "Vector –P<sub>z</sub> –Gene X –O –P<sub>i</sub>- <i>lacI</i> –Vector"
+    ],
+    [
+     "D",
+     "Vector –P<sub>z</sub> –O –P<sub>i</sub> –<i>lacI</i> –Gene X –Vector"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Ecologist David Tilman grew laboratory populations of two species of diatoms namely <i>Asterionella formosa</i> (Af) and <i>Synedra ulna</i> (Su) in liquid media supplemented with silica. The researcher monitored not only the population growth but also the level of silica in the medium. The results of the experiments are shown in the graphs (P, Q and R) below. P and Q respectively are graphs obtained when Af and Su are grown separately. Graph Q is obtained when Af and Su are grown together.</p><p style=\"text-align:center\"><img src=\"img/2_14_graphs.png\" alt=\"Graphs P, Q and R: population density (log scale) and silica concentration (µmol/L) versus time (days)\"></p><p>The correct conclusion(s) that can be drawn from the results is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "When grown together, presence of Af in the medium has a positive effect on the growth of Su."
+    ],
+    [
+     "B",
+     "When grown together, Su reduces silica concentration to a level that does not allow Af to multiply."
+    ],
+    [
+     "C",
+     "Af reduces resource availability at a faster rate than Su."
+    ],
+    [
+     "D",
+     "There is competition for the resource between Af and Su."
+    ]
+   ],
+   "flags": [
+    "Stem transcribed verbatim: the paper says \"Graph Q is obtained when Af and Su are grown together\", which appears to be a misprint for Graph R (the figure shows Af and Su together only in Graph R). Not corrected."
+   ]
+  },
+  {
+   "num": "2.15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of double-stranded DNA molecules of an autosome varies at different stages of the meiotic cycle. Choose the correct option(s).</p>",
+   "opts": [
+    [
+     "A",
+     "<table><thead><tr><td>Meiotic cycle stage</td><td>Number of double-stranded DNA</td></tr></thead><tbody><tr><td>Interphase</td><td>2</td></tr><tr><td>Metaphase−I</td><td>2</td></tr><tr><td>Metaphase−II</td><td>2</td></tr><tr><td>Telophase−II</td><td>1</td></tr></tbody></table>"
+    ],
+    [
+     "B",
+     "<table><thead><tr><td>Meiotic cycle stage</td><td>Number of double-stranded DNA</td></tr></thead><tbody><tr><td>Interphase</td><td>2</td></tr><tr><td>Metaphase−I</td><td>2</td></tr><tr><td>Metaphase−II</td><td>1</td></tr><tr><td>Telophase−II</td><td>1</td></tr></tbody></table>"
+    ],
+    [
+     "C",
+     "<table><thead><tr><td>Meiotic cycle stage</td><td>Number of double-stranded DNA</td></tr></thead><tbody><tr><td>Prophase−II</td><td>2</td></tr><tr><td>Metaphase−I</td><td>2</td></tr><tr><td>Metaphase−II</td><td>2</td></tr><tr><td>Telophase−II</td><td>1</td></tr></tbody></table>"
+    ],
+    [
+     "D",
+     "<table><thead><tr><td>Meiotic cycle stage</td><td>Number of double-stranded DNA</td></tr></thead><tbody><tr><td>Interphase</td><td>2</td></tr><tr><td>Metaphase−I</td><td>4</td></tr><tr><td>Metaphase−II</td><td>4</td></tr><tr><td>Telophase−II</td><td>2</td></tr></tbody></table>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the two first order reactions X \\(\\rightarrow\\) Y and Y \\(\\rightarrow\\) X for which the rate constants \\(k_1\\) and \\(k_2\\) are \\(4.0\\times10^{3}\\,\\mathrm{s^{-1}}\\) and \\(2.0\\times10^{3}\\,\\mathrm{s^{-1}}\\) respectively. One mole of X and three moles of Y are allowed to react and the concentrations of X and Y are measured as a function of time and plotted.</p><p style=\"text-align:center\"><img src=\"img/3_1_figs.png\" alt=\"Four plots (Fig. 1 to Fig. 4) of concentration of X and Y versus time\"></p><p>The correct figure showing the variation of the concentrations [X] and [Y] with time and the correct equilibrium concentrations [X]<sub><i>eq</i></sub> and [Y]<sub><i>eq</i></sub> of X and Y are (Figures are not drawn to scale.)</p>",
+   "opts": [
+    [
+     "A",
+     "Fig. 1 and \\([\\mathrm{X}]_{eq}=\\frac{4}{3}\\), \\([\\mathrm{Y}]_{eq}=\\frac{8}{3}\\)"
+    ],
+    [
+     "B",
+     "Fig. 2 and \\([\\mathrm{X}]_{eq}=\\frac{4}{3}\\), \\([\\mathrm{Y}]_{eq}=\\frac{8}{3}\\)"
+    ],
+    [
+     "C",
+     "Fig. 3 and \\([\\mathrm{X}]_{eq}=\\frac{8}{3}\\), \\([\\mathrm{Y}]_{eq}=\\frac{4}{3}\\)"
+    ],
+    [
+     "D",
+     "Fig. 4 and \\([\\mathrm{X}]_{eq}=\\frac{3}{4}\\), \\([\\mathrm{Y}]_{eq}=\\frac{3}{2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The three thermodynamic states P, Q and R of a system are connected by the paths shown in the figure given on the right. The entropy change in the processes P \\(\\rightarrow\\) Q , Q \\(\\rightarrow\\) R and P \\(\\rightarrow\\) R along the paths indicated are \\(\\Delta S_{PQ}\\), \\(\\Delta S_{QR}\\) and \\(\\Delta S_{PR}\\) respectively. If the process P \\(\\rightarrow\\) Q is adiabatic and irreversible, while P \\(\\rightarrow\\) R is adiabatic and reversible, the correct statement is</p><p style=\"text-align:center\"><img src=\"img/3_2_fig.png\" alt=\"Paths: P to Q then Q to R along one curve, and P directly to R along a lower curve\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\Delta S_{QR}>0\\)"
+    ],
+    [
+     "B",
+     "\\(\\Delta S_{PR}>0\\)"
+    ],
+    [
+     "C",
+     "\\(\\Delta S_{QR}\\lt 0\\)"
+    ],
+    [
+     "D",
+     "\\(\\Delta S_{PQ}\\lt 0\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mixture of two miscible volatile ideal liquids P and Q (obeying Raoult’s law) is kept in a vessel (molar ratio of P and Q in the mixture is \\(m\\)). At a suitable temperature \\(T\\), the vapour above the liquid is condensed in another vessel. The liquid obtained on condensation is allowed to evaporate and establish equilibrium with its vapour. The vapour is then condensed in another vessel. The process of such evaporation and condensation is repeated for n times. If the ratio of the vapour pressure of pure P to that of pure Q is \\(p\\), the molar ratio of P and Q in the condensed liquid obtained after \\(n^{\\mathrm{th}}\\) cycle (for finite \\(n>1\\)) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(p^{n}m\\)"
+    ],
+    [
+     "B",
+     "\\(pm^{n}\\)"
+    ],
+    [
+     "C",
+     "\\(p^{n/2}m^{n/2}\\)"
+    ],
+    [
+     "D",
+     "\\(p^{n}m^{n}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An alkaline earth metal (M) dissolves in liquid ammonia forming a deep blue-black solution. The reaction involved is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{M + 2\\,NH_3 \\rightarrow M(NH_2)_2 + H_2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{M} + x\\,\\mathrm{NH_3} \\rightarrow [\\mathrm{M(NH_3)}_x]\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{M + 2\\,NH_4OH \\rightarrow M(OH)_2 + 2\\,NH_3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{M} + (x+2y)\\,\\mathrm{NH_3} \\rightarrow [\\mathrm{M(NH_3)}_x]^{2+} + 2[\\mathrm{e(NH_3)}_y]^{-}\\). (e represents electron)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The energy of an electron in the 1<i>s</i> orbital of \\(\\mathrm{H^-}\\), He, \\(\\mathrm{Li^+}\\) and \\(\\mathrm{Be^{2+}}\\) follows the order</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{H^- > He > Li^+ > Be^{2+}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{Li^+ > Be^{2+} > He > H^-}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Be^{2+} > Li^+ > He > H^-}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{H^- > Li^+ > He > Be^{2+}}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Silica is a network solid with Si-O-Si bonds. In many aluminosilicates, a few Si atoms in the silica structure are replaced by Al atoms. Zeolites, clays, asbestos etc. are examples of aluminosilicates having different structures. The statement which is <b>NOT</b> correct is:</p>",
+   "opts": [
+    [
+     "A",
+     "The basic structural unit in silicates is tetrahedral \\((\\mathrm{SiO_4})^{4-}\\)."
+    ],
+    [
+     "B",
+     "Replacement of a Si atom in silica by an Al atom results in negative charge on the Al atom."
+    ],
+    [
+     "C",
+     "Silica dissolves in aqueous NaOH to form sodium silicate in which \\(\\mathrm{Na^+}\\) is bonded to oxyanions."
+    ],
+    [
+     "D",
+     "Silicones are examples of silicates."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Nickel metal is purified by vapour phase refining process. This process is based on the fact that</p>",
+   "opts": [
+    [
+     "A",
+     "nickel metal sublimes at high temperature."
+    ],
+    [
+     "B",
+     "nickel reacts with carbon monoxide to form nickel carbonyl which decomposes at high temperature to form nickel."
+    ],
+    [
+     "C",
+     "nickel reacts with chlorine to form nickel chloride which is volatile and decomposes easily to nickel."
+    ],
+    [
+     "D",
+     "nickel can be vapourized under vacuum leaving behind impurities."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Resonance structures of aniline are shown below</p><p style=\"text-align:center\"><img src=\"img/3_8_resonance.png\" alt=\"Five resonance structures of aniline, I to V, with curved arrows and formal charges\"></p><p>Considering the above structures, it can be concluded that</p>",
+   "opts": [
+    [
+     "A",
+     "60 % of the molecules of aniline exist as structures II, III and IV."
+    ],
+    [
+     "B",
+     "In aniline, the N-atom carries one unit positive charge."
+    ],
+    [
+     "C",
+     "Aniline has dipole moment with the N-atom as the positive end."
+    ],
+    [
+     "D",
+     "The meta position of aniline is electron deficient in comparison to benzene."
+    ]
+   ],
+   "flags": [
+    "Figure cropped from the paper; the structure labels I–V are poorly rendered in the original (look like \"I\", \"I[\", \"I[I\", \"IV\", \"V\")."
+   ]
+  },
+  {
+   "num": "3.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Compounds X and Y were isolated from two odoriferous plants. Their structures are shown below.</p><p style=\"text-align:center\"><img src=\"img/3_9_XY.png\" alt=\"Structures of X and Y: substituted cyclohexenones with a methyl group and a wedged isopropenyl group, mirror images of each other\"></p><p>The correct statement with respect to X and Y is:</p>",
+   "opts": [
+    [
+     "A",
+     "X and Y have different melting and boiling points."
+    ],
+    [
+     "B",
+     "If the double bond and the carbonyl group in the ring of both X and Y are reduced completely, a pair of enantiomers is formed."
+    ],
+    [
+     "C",
+     "A mixture of equal amounts of X and Y shows optical activity."
+    ],
+    [
+     "D",
+     "If the carbonyl group in X is reduced to \\(\\mathrm{CH_2}\\) group, the product is optically active."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The reaction of an acid chloride with an aromatic compound in the presence of a Lewis acid to give an acylated aromatic compound is called Friedel-Crafts acylation reaction. It proceeds through a carbocation. The stability of the carbocation is important in determining the product. A carbocation may decompose or rearrange favourably to form another stable carbocation. The major product (X) of the following reaction is</p><p style=\"text-align:center\"><img src=\"img/3_10_scheme.png\" alt=\"Benzene plus pivaloyl chloride (2,2-dimethylpropanoyl chloride) with AlCl3 gives X\"></p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_10_optA.png\" alt=\"tert-butylbenzene\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_10_optB.png\" alt=\"phenyl tert-butyl ketone (pivalophenone)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_10_optC.png\" alt=\"4-tert-butylbenzoyl chloride\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_10_optD.png\" alt=\"2-tert-butylphenyl tert-butyl ketone\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The structure of a disaccharide M (molecular mass 342) is given below. Hydrolysis of the disaccharide gives two monosaccharides X and Y. Acetylation using acetic anhydride is one of the methods used in structure determination of carbohydrates. On the basis of the structure of M given below, select the correct option(s).</p><p style=\"text-align:center\"><img src=\"img/3_11_M.png\" alt=\"Haworth-type structure of disaccharide M: a pyranose ring linked through O to a furanose ring\"></p>",
+   "opts": [
+    [
+     "A",
+     "M is a non-reducing sugar."
+    ],
+    [
+     "B",
+     "On hydrolysis, M gives one aldohexose and one aldopentose."
+    ],
+    [
+     "C",
+     "If the specific rotation (\\(\\alpha\\)) of X, Y and M are \\(+52^\\circ\\), \\(-74^\\circ\\) and \\(+29^\\circ\\) respectively, the mixture of X and Y, obtained upon hydrolysis of M is laevorotatory."
+    ],
+    [
+     "D",
+     "0.171 g of M requires 0.153 g of acetic anhydride for complete acetylation."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A weak acid \\(\\mathrm{H_3A}\\) has the three consecutive dissociation constants \\(K_1\\), \\(K_2\\) and \\(K_3\\) in water as \\(1.0\\times10^{-4}\\), \\(1.0\\times10^{-8}\\) and \\(1.0\\times10^{-16}\\) respectively at room temperature. A metal M forms salt MA which is sparingly soluble (solubility product \\(\\sim 10^{-30}\\) ) in water. It also forms a water soluble chloride \\(\\mathrm{MCl_3}\\) which dissociates into \\(\\mathrm{M^{3+}}\\) and \\(\\mathrm{Cl^-}\\) ions completely in aqueous solution. For an aqueous solution of the acid \\(\\mathrm{H_3A}\\) of concentration \\(C\\) (\\(\\sim 1\\) M) at room temperature, the correct statement(s) is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "The acid acts as a dibasic acid."
+    ],
+    [
+     "B",
+     "The \\(\\mathrm{H^+}\\) ion concentration in the solution is close to \\((K_1C)^{1/2}\\) ."
+    ],
+    [
+     "C",
+     "The \\(\\mathrm{H^+}\\) ion concentration in the solution is \\((3K_1\\,K_2\\,K_3C)^{1/4}\\) ."
+    ],
+    [
+     "D",
+     "On addition of excess of the soluble salt \\(\\mathrm{MCl_3}\\) to the acid solution, the \\(\\mathrm{H^+}\\) ion concentration in the solution will be 3C."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The six structures (I-VI) of molecules where X, Y, Z are atoms of different elements with different electronegativities, are shown below. The molecules are regular tetrahedral species. Assume the bond lengths in all the structures to be the same.</p><p style=\"text-align:center\"><img src=\"img/3_13_structures.png\" alt=\"Six tetrahedral molecules I to VI with central atom Z: I has X up and three Y; II has Y up, X left, X back, Y front; III has Y up and three X; IV has four Y; V has X up, Y left, Y back, X front; VI has four X\"></p><p>Identify the pair(s) of structures of molecules in which both the members have the same magnitude of dipole moment.</p>",
+   "opts": [
+    [
+     "A",
+     "I and III."
+    ],
+    [
+     "B",
+     "II and V."
+    ],
+    [
+     "C",
+     "IV and VI."
+    ],
+    [
+     "D",
+     "I and V."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the equilibrium \\(\\mathrm{NH_4Cl\\,(s) \\rightleftharpoons NH_3\\,(g) + HCl\\,(g)}\\). An inert gas is added to the system at constant volume and temperature. The correct statement(s) is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "The partial pressures of \\(\\mathrm{NH_3}\\) and HCl in the system will increase."
+    ],
+    [
+     "B",
+     "The partial pressures of \\(\\mathrm{NH_3}\\) and HCl in the system will remain the same."
+    ],
+    [
+     "C",
+     "The partial pressures of \\(\\mathrm{NH_3}\\) and HCl in the system will decrease."
+    ],
+    [
+     "D",
+     "The entropy of the system will increase."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.15",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mixture contains 4-methylaniline, 2-naphthol, 3-chlorobenzoic acid and 1,3-dinitrobenzene. The following scheme of separation is used to separate its constituents.</p><p style=\"text-align:center\"><img src=\"img/3_15_scheme.png\" alt=\"Separation scheme: Step-1 aq. HCl; filtrate plus aq. NaOH gives W; residue Step-2 aq. NaHCO3; filtrate plus aq. HCl gives X; residue Step-3 aq. NaOH; filtrate plus aq. HCl gives Y; residue is Z\"></p><p>The correct statement(s) regarding the separation method is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "The reagents in Step 2 and Step 3 can be interchanged (i.e. aq. NaOH in Step 2 and aq. \\(\\mathrm{NaHCO_3}\\) in Step 3)."
+    ],
+    [
+     "B",
+     "Y is 3-chlorobenzoic acid."
+    ],
+    [
+     "C",
+     "W and Z are 4-methylaniline and 1,3-dinitrobenzene respectively."
+    ],
+    [
+     "D",
+     "If the original mixture also contains 4-aminobenzoic acid, it will be present in the filtrate of Step 1."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\mathbb{C}\\) be the set of all complex numbers. Let \\(P=\\{z\\in\\mathbb{C}:|z|=1\\}\\) and \\(Q=\\{z\\in\\mathbb{C}:z^2=1\\}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P=Q\\)."
+    ],
+    [
+     "B",
+     "\\(P\\) is a proper subset of \\(Q\\)."
+    ],
+    [
+     "C",
+     "\\(P\\cap Q\\) is the empty set."
+    ],
+    [
+     "D",
+     "\\(Q\\) is a proper subset of \\(P\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(a\\), \\(b\\), \\(c\\) are positive real numbers in geometric progression, then the graph of \\(y=ax^2+bx+c\\) is a curve that</p>",
+   "opts": [
+    [
+     "A",
+     "intersects the \\(x\\)-axis at two points."
+    ],
+    [
+     "B",
+     "is entirely below the \\(x\\) -axis."
+    ],
+    [
+     "C",
+     "is entirely above the \\(x\\)-axis."
+    ],
+    [
+     "D",
+     "is tangent to the \\(x\\)-axis."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If for some positive integer \\(n>1\\), we have \\(1+x+x^2+\\cdots+x^{n-1}=0\\), then \\(\\displaystyle\\sum_{k=0}^{n}\\left(x^k+\\frac{1}{x^k}\\right)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-2\\)"
+    ],
+    [
+     "B",
+     "\\(-1\\)"
+    ],
+    [
+     "C",
+     "\\(1\\)"
+    ],
+    [
+     "D",
+     "\\(2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let the function \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be defined as</p>\\[f(x)=[\\sin x]\\]<p>where for any real number \\(t\\), \\([t]\\) denotes the greatest integer not exceeding \\(t\\). Then \\(f\\) is continuous at</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{\\pi}{2}\\)"
+    ],
+    [
+     "B",
+     "\\(\\pi\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{3\\pi}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(2\\pi\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An examination consists of 10 multiple choice questions, where each question has 4 options, only one of which is correct. In every question, a candidate earns 3 marks for choosing the correct option, and \\(-1\\) for choosing a wrong option. Assume a candidate answers <b>all</b> questions by choosing exactly one option for each. Then the number of distinct combinations of answers which can earn the candidate a score from the set \\(\\{15,16,17,18,19,20\\}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "27"
+    ],
+    [
+     "B",
+     "120"
+    ],
+    [
+     "C",
+     "3240"
+    ],
+    [
+     "D",
+     "6480"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(a,b,c\\) are the roots of \\(x^3+px+q=0\\), then the determinant</p>\\[\\begin{vmatrix}1+a & 1 & 1\\\\ 1 & 1+b & 1\\\\ 1 & 1 & 1+c\\end{vmatrix}\\]<p>is equal to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(p+q\\)"
+    ],
+    [
+     "B",
+     "\\(p-q\\)"
+    ],
+    [
+     "C",
+     "\\(pq\\)"
+    ],
+    [
+     "D",
+     "\\(2p+q\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(X=\\{x\\in\\mathbb{R}\\,|\\,x\\neq-3\\}\\). Let \\(f:X\\to\\mathbb{R}\\) be a function defined as</p>\\[f(x)=\\begin{cases}\\dfrac{x^3-27}{x^2-9} & \\text{if } x\\neq 3\\\\ \\rule{0pt}{5ex}\\dfrac{9}{2} & \\text{if } x=3\\end{cases}\\]<p>Then \\(f\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "continuous at all real numbers."
+    ],
+    [
+     "B",
+     "continuous at all points in the domain."
+    ],
+    [
+     "C",
+     "discontinuous at only \\(x=-3\\)."
+    ],
+    [
+     "D",
+     "discontinuous at only \\(x=3\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be an odd function and suppose \\(f(e^x)=e^{f(x)}\\) for all \\(x\\in\\mathbb{R}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(1/e)\\lt f(1)\\lt f(e)\\)"
+    ],
+    [
+     "B",
+     "\\(f(1/e)>f(1)>f(e)\\)"
+    ],
+    [
+     "C",
+     "\\(f(1)\\lt f(1/e)\\lt f(e)\\)"
+    ],
+    [
+     "D",
+     "\\(f(1)>f(1/e)>f(e)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of the integral \\(\\displaystyle\\int_{\\pi}^{2\\pi}\\frac{(x^2+2)\\cos x}{x^3}\\,dx\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-\\left(\\frac{5}{4\\pi^2}\\right)\\)"
+    ],
+    [
+     "B",
+     "\\(-\\left(\\frac{1}{4\\pi^2}\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{1}{4\\pi^2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\frac{5}{4\\pi^2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A cylindrical tank of height 3 units and diameter 2 units, resting on its base, is partially filled with water up to a height \\(h\\) units. Thereafter it is turned horizontal and placed on a level ground with its lateral surface in contact with the ground. In this position, the maximum depth of water is \\(\\dfrac{1}{2}\\) units. Then \\(h\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1-\\frac{3\\sqrt{3}}{4\\pi}\\)"
+    ],
+    [
+     "B",
+     "\\(1-\\frac{3}{4\\pi}\\)"
+    ],
+    [
+     "C",
+     "\\(1-\\frac{3\\sqrt{3}}{2\\pi}\\)"
+    ],
+    [
+     "D",
+     "\\(1-\\frac{3}{2\\pi}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f:X\\longrightarrow Y\\) and \\(g:Y\\longrightarrow X\\) be two functions such that \\((g\\circ f)(x)=x\\) for all \\(x\\in X\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f\\) is always onto."
+    ],
+    [
+     "B",
+     "\\(f\\) is always one-one."
+    ],
+    [
+     "C",
+     "\\(g\\) is always onto."
+    ],
+    [
+     "D",
+     "\\(g\\) is always one-one."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P\\) and \\(Q\\) be two \\(2\\times2\\) matrices. Then the identity \\((P+Q)(P-Q)=P^2-Q^2\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "true if \\(\\det(P)=\\det(Q)\\)."
+    ],
+    [
+     "B",
+     "true if \\(P\\) or \\(Q\\) is the identity matrix."
+    ],
+    [
+     "C",
+     "true if \\(P\\) or \\(Q\\) is the zero matrix."
+    ],
+    [
+     "D",
+     "true if \\(PQ=QP\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29; key AC is a revised key (highlighted in the 11.06.2017 revision)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\Omega\\) be an ellipse and let \\(F_1\\) and \\(F_2\\) be its two foci. Let \\(P\\) be a point on the circumference of the ellipse that is neither on the major axis nor on the minor axis. Let \\(PF_1\\) intersect \\(\\Omega\\) again at \\(Q(\\neq P)\\) and let \\(PF_2\\) intersect \\(\\Omega\\) again at \\(R(\\neq P)\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "the perimeters of the triangles \\(PF_1R\\) and \\(PF_2Q\\) are equal."
+    ],
+    [
+     "B",
+     "the area of the triangles \\(PF_1R\\) and \\(PF_2Q\\) are equal if and only if \\(F_1F_2\\) is parallel to \\(QR\\)."
+    ],
+    [
+     "C",
+     "the perimeters of the triangles \\(PF_1R\\) and \\(PF_2Q\\) are bisected by \\(F_1F_2\\)."
+    ],
+    [
+     "D",
+     "the two lines \\(F_1F_2\\) and \\(QR\\) are always parallel."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\hat{i},\\hat{j},\\hat{k}\\) be three mutually orthogonal unit vectors and let \\(x,y,z\\) be three distinct real numbers. If the vectors \\(\\overrightarrow{u}=x\\hat{i}+y\\hat{j}+z\\hat{k}\\), \\(\\overrightarrow{v}=y\\hat{i}+z\\hat{j}+x\\hat{k}\\) and \\(\\overrightarrow{w}=z\\hat{i}+x\\hat{j}+y\\hat{k}\\) are coplanar then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\overrightarrow{u}+\\overrightarrow{v}+\\overrightarrow{w}=\\overrightarrow{0}\\), where \\(\\overrightarrow{0}\\) is the null vector."
+    ],
+    [
+     "B",
+     "\\(\\hat{i}+\\hat{j}+\\hat{k}\\) is normal to the plane containing \\(\\overrightarrow{u}\\), \\(\\overrightarrow{v}\\) and \\(\\overrightarrow{w}\\)."
+    ],
+    [
+     "C",
+     "the angle between any two of the vectors \\(\\overrightarrow{u}\\), \\(\\overrightarrow{v}\\) and \\(\\overrightarrow{w}\\) is \\(120^\\circ\\)."
+    ],
+    [
+     "D",
+     "\\(\\overrightarrow{u}\\times\\overrightarrow{v}=\\overrightarrow{v}\\times\\overrightarrow{w}=\\overrightarrow{w}\\times\\overrightarrow{u}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.15",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(n\\geq1\\) be a positive integer. Suppose, between two distinct positive real numbers \\(k\\) and \\(l\\), \\(n\\) arithmetic means \\(a_1,a_2,\\cdots,a_n\\) and \\(n\\) harmonic means \\(h_1,h_2,\\cdots,h_n\\) are inserted. For \\(i=1,2,\\cdots,n\\) and \\(j=1,2,\\cdots,n\\), let \\(p(i,j)=a_ih_j\\) then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(p(i,j)=kl\\) for some \\(i\\) and \\(j\\)."
+    ],
+    [
+     "B",
+     "if \\(n\\) is even, there are an even number of ordered pairs \\((i,j)\\), such that \\(p(i,j)=kl\\)."
+    ],
+    [
+     "C",
+     "if \\(n\\) is odd, there are an even number of ordered pairs \\((i,j)\\), such that \\(p(i,j)=kl\\)."
+    ],
+    [
+     "D",
+     "whenever \\(n\\) is odd there is an \\(i\\) such that \\(p(i,i)=kl\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In order to measure physical quantities in the sub-atomic world, the quantum theory often employs energy \\([E]\\), angular momentum \\([J]\\) and velocity \\([c]\\) as fundamental dimensions instead of the usual mass, length and time. Then, the dimension of pressure in this theory is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{[E]^4}{[J]^3[c]^3}\\)"
+    ],
+    [
+     "B",
+     "\\(\\frac{[E]^2}{[J][c]}\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{[E]}{[J]^2[c]^2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\frac{[E]^3}{[J]^2[c]^2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three rivers \\(R_1\\), \\(R_2\\) and \\(R_3\\) merge together to form a river, \\(R_4\\). The cross sectional areas of the three rivers \\(R_1\\), \\(R_2\\) and \\(R_3\\) are in the ratio \\(1:2:3\\) and speed of water flowing in these are in the ratio \\(1:\\frac{1}{2}:\\frac{1}{3}\\). Assuming streamline flow, if \\(R_4\\) has cross sectional area equal to that of \\(R_1\\), the ratio of speed of water in \\(R_4\\) to that in \\(R_1\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(4:1\\)"
+    ],
+    [
+     "B",
+     "\\(3:1\\)"
+    ],
+    [
+     "C",
+     "\\(2:1\\)"
+    ],
+    [
+     "D",
+     "\\(1:1\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The wavelengths of the \\(K_\\alpha\\) X-ray radiations from two sources \\(P\\) and \\(Q\\) are \\(1.50\\,\\mathring{\\mathrm{A}}\\) and \\(0.75\\,\\mathring{\\mathrm{A}}\\) (\\(1\\,\\mathring{\\mathrm{A}}=10^{-10}\\,\\mathrm{m}\\)). Then most likely,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P={}_{41}\\mathrm{Nb};\\ Q={}_{29}\\mathrm{Cu}\\)"
+    ],
+    [
+     "B",
+     "\\(P={}_{29}\\mathrm{Cu};\\ Q={}_{47}\\mathrm{Ag}\\)"
+    ],
+    [
+     "C",
+     "\\(P={}_{29}\\mathrm{Cu};\\ Q={}_{41}\\mathrm{Nb}\\)"
+    ],
+    [
+     "D",
+     "\\(P={}_{41}\\mathrm{Nb};\\ Q={}_{27}\\mathrm{Co}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A solid cylinder of mass \\(m\\), length \\(l\\) and radius \\(R\\), is placed on two horizontal parallel rails of separation \\(l\\). The cylinder carries a constant current \\(i\\). A uniform magnetic field \\(\\vec{B}\\), directed vertically upwards, is switched on. After travelling a distance \\(a\\), its speed is (assume rolling without slipping)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{\\frac{2ilaB}{3m}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\sqrt{\\frac{4ilaB}{3m}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\sqrt{\\frac{2ilaB}{m}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\sqrt{\\frac{4ilaB}{m}}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A thin rod of mass \\(0.3\\,\\mathrm{kg}\\) and length \\(0.2\\,\\mathrm{m}\\) is suspended horizontally by a metal wire which passes through its centre of mass and is perpendicular to its length. The rod is set to torsional oscillation with a period of \\(2\\,\\mathrm{s}\\). The thin rod is replaced by an equilateral triangular lamina which is suspended horizontally from its centre of mass. If its period of oscillations is found to be \\(10\\,\\mathrm{s}\\), the moment of inertia of the triangular lamina about the axis of suspension is approximately</p>",
+   "opts": [
+    [
+     "A",
+     "\\(5.0\\times10^{-3}\\,\\mathrm{kg\\,m^2}\\)"
+    ],
+    [
+     "B",
+     "\\(0.5\\times10^{-3}\\,\\mathrm{kg\\,m^2}\\)"
+    ],
+    [
+     "C",
+     "\\(0.5\\times10^{-4}\\,\\mathrm{kg\\,m^2}\\)"
+    ],
+    [
+     "D",
+     "\\(2.5\\times10^{-2}\\,\\mathrm{kg\\,m^2}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A circuit with Si and Ge diodes is shown in the accompanying figure. The barrier potential for Silicon is \\(V_{\\mathrm{Si}}\\)=0.7 V and that of Germanium is \\(V_{\\mathrm{Ge}}\\)=0.3 V. If the input voltage is 20 V, then the voltage \\(V_A\\) measured across the resistance \\(R_L=1\\,\\mathrm{k\\Omega}\\) is</p><p style=\"text-align:center\"><img src=\"img/5_6_circuit.png\" alt=\"Circuit: V0 = 20 V feeds three diodes in parallel (Ge pointing down, Ge pointing up, Si pointing down) to node VA, then resistor RL to ground\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(19.7\\,\\mathrm{V}\\)"
+    ],
+    [
+     "B",
+     "\\(19.3\\,\\mathrm{V}\\)"
+    ],
+    [
+     "C",
+     "\\(19.0\\,\\mathrm{V}\\)"
+    ],
+    [
+     "D",
+     "\\(18.7\\,\\mathrm{V}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mixture of polarised and unpolarised light is incident on a polariser. As the polariser is rotated through 360°, it is found that the minimum and the maximum of the transmitted intensity is in the ratio \\(1:q\\). The ratio of intensities of polarised to unpolarised light in the incident beam is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{1}{2}(q-1):1\\)"
+    ],
+    [
+     "B",
+     "\\(1:\\frac{1}{2}(q-1)\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{1}{2}q:1\\)"
+    ],
+    [
+     "D",
+     "\\(1:\\frac{1}{2}q\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A cubical box of side \\(0.20\\,\\mathrm{m}\\) is constructed from \\(0.012\\,\\mathrm{m}\\) thick concrete panels of thermal conductivity \\(K=0.8\\,\\mathrm{W\\,m^{-1}\\,K^{-1}}\\). A \\(100\\,\\mathrm{W}\\) heater is sealed inside the box and switched on. The temperature of air outside the box is \\(20\\,^{\\circ}\\mathrm{C}\\). After a long period of time, the air temperature inside the box will be close to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(20\\,^{\\circ}\\mathrm{C}\\)"
+    ],
+    [
+     "B",
+     "\\(22\\,^{\\circ}\\mathrm{C}\\)"
+    ],
+    [
+     "C",
+     "\\(24\\,^{\\circ}\\mathrm{C}\\)"
+    ],
+    [
+     "D",
+     "\\(26\\,^{\\circ}\\mathrm{C}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An experiment requires a gas with \\(\\gamma=1.50\\). This can be achieved by mixing together monatomic and rigid diatomic ideal gases. The ratio of moles of the monatomic to diatomic gas in the mixture is</p>",
+   "opts": [
+    [
+     "A",
+     "1:3"
+    ],
+    [
+     "B",
+     "2:3"
+    ],
+    [
+     "C",
+     "1:1"
+    ],
+    [
+     "D",
+     "3:4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The intensity of the central maximum in Young’s double-slit experiment is \\(4I\\). The intensity at the first minimum is zero and the distance between two consecutive maxima is \\(w\\). The distance from the central maximum to the position where the intensity falls to \\(I\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\frac{2}{3}w\\)"
+    ],
+    [
+     "B",
+     "\\(\\frac{1}{4}w\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{1}{2}w\\)"
+    ],
+    [
+     "D",
+     "\\(\\frac{1}{3}w\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A ring of radius \\(R\\) is uniformly charged with linear charge density \\(\\lambda\\). A unit test charge of opposite sign is released from rest at a height \\(h>2R\\) from the centre of the ring. The test charge moves along the axis. Ignore the effect of gravity. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the test charge will execute simple harmonic motion about the centre of the ring."
+    ],
+    [
+     "B",
+     "the magnitude of the force on the test charge when it moves towards the centre of the ring, increases and then decreases."
+    ],
+    [
+     "C",
+     "the magnitude of the force on the test charge kept on the axis and near the centre of the ring decreases with increasing radius of the ring."
+    ],
+    [
+     "D",
+     "the speed of the test charge at the centre of the ring is proportional to \\(\\lambda\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29; key AD is a revised key (highlighted in the 11.06.2017 revision)",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A horizontal bar has mass \\(5\\,\\mathrm{kg}\\), length \\(0.30\\,\\mathrm{m}\\) and has a mass \\(M\\) at one end as shown in the accompanying schematic sketch. A cable is attached at point \\(A\\), \\(0.05\\,\\mathrm{m}\\) from the pivot point (fulcrum) \\(P\\) and its other end makes a negligible angle with the a rod joined to the pivot \\(P\\). The top end of the rod is fixed to the roof. The maximum tension the cable can withstand is \\(1050\\,\\mathrm{N}\\). Then</p><p style=\"text-align:center\"><img src=\"img/5_12_sketch.png\" alt=\"Horizontal bar of length 0.30 m pivoted at P on a vertical rod fixed to the roof; mass M at the far end; cable from the top of the rod to point A on the bar\"></p>",
+   "opts": [
+    [
+     "A",
+     "the maximum value of \\(M\\) is \\(15\\,\\mathrm{kg}\\)."
+    ],
+    [
+     "B",
+     "this design has the maximum mechanical advantage."
+    ],
+    [
+     "C",
+     "the maximum value of the horizontal component of the force at the pivot is \\(1050\\,\\mathrm{N}\\)."
+    ],
+    [
+     "D",
+     "the maximum value of the normal component of the force at the pivot is \\(850\\,\\mathrm{N}\\)."
+    ]
+   ],
+   "flags": [
+    "Stem transcribed verbatim including the paper's wording \"with the a rod\"."
+   ]
+  },
+  {
+   "num": "5.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A \\(3.0\\,\\mathrm{m}\\) long metal pipe, closed at the top end, is held vertically above a large water tank. It is then very slowly pushed vertically down into the water and held there such that the top end of the pipe is at level with the water surface. Take the density of water to be \\(1000\\,\\mathrm{kg\\,m^{-3}}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "the length of the trapped air column is \\(2.8\\,\\mathrm{m}\\)."
+    ],
+    [
+     "B",
+     "the pressure of the trapped air is 1.24 times the atmospheric pressure."
+    ],
+    [
+     "C",
+     "the entropy of the air in the pipe decreases in this process."
+    ],
+    [
+     "D",
+     "the pipe executes simple harmonic oscillation when the top end of the pipe is released."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following decay schemes:</p><p>\\({}^{198}_{79}\\mathrm{Au}\\rightarrow X+\\beta_1^-\\rightarrow\\ {}^{198}_{80}\\mathrm{Hg}+\\gamma_1\\quad;\\quad {}^{198}_{79}\\mathrm{Au}\\rightarrow Y+\\beta_2^-\\rightarrow\\ {}^{198}_{80}\\mathrm{Hg}+\\gamma_2\\)</p><p>\\({}^{198}_{79}\\mathrm{Au}\\rightarrow X+\\beta_1^-\\rightarrow Y+\\gamma_3\\rightarrow\\ {}^{198}_{80}\\mathrm{Hg}+\\gamma_2\\)</p><p>The energies corresponding to X and Y with respect to \\({}^{198}_{80}\\mathrm{Hg}\\) are \\(1.088\\,\\mathrm{MeV}\\) and \\(0.412\\,\\mathrm{MeV}\\) respectively [Note the energy of \\({}^{198}_{80}\\mathrm{Hg}\\) is taken to be \\(0.0\\,\\mathrm{MeV}\\)]. The atomic masses of \\({}^{198}_{79}\\mathrm{Au}\\) and \\({}^{198}_{80}\\mathrm{Hg}\\) are \\(197.968\\,\\mathrm{u}\\) and \\(197.966\\,\\mathrm{u}\\), respectively, where \\(1\\,\\mathrm{u}\\) should be taken as \\(931\\,\\mathrm{MeV/c^2}\\). Then,</p>",
+   "opts": [
+    [
+     "A",
+     "the energies corresponding to \\(\\gamma_1\\) and \\(\\gamma_2\\) are \\(1.088\\,\\mathrm{MeV}\\) and \\(0.412\\,\\mathrm{MeV}\\) respectively."
+    ],
+    [
+     "B",
+     "the energies corresponding to \\(\\gamma_1\\) and \\(\\gamma_3\\) are \\(1.088\\,\\mathrm{MeV}\\) and \\(0.412\\,\\mathrm{MeV}\\) respectively."
+    ],
+    [
+     "C",
+     "the maximum kinetic energies of \\(\\beta_1^-\\) and \\(\\beta_2^-\\) are about \\(0.77\\,\\mathrm{MeV}\\) and \\(1.45\\,\\mathrm{MeV}\\) respectively."
+    ],
+    [
+     "D",
+     "the energy corresponding to \\({}^{198}_{79}\\mathrm{Au}\\) is \\(1.50\\,\\mathrm{MeV}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.15",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "official key \"NEST 2017 Keys\" (revised 11.06.2017), Question Set - A table, PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The switch S, shown in the circuit below (i.e. figure (a)), closes when \\(V_c>2V/3\\) and opens when \\(V_c\\lt V/3\\). The variation of \\(V_c\\) with time is shown in the graph below (i.e. figure (b)).</p><p style=\"text-align:center\"><img src=\"img/5_15_circuit.png\" alt=\"(a) Circuit: battery V in series with R1, R2 and capacitor C; switch S connects the R1-R2 junction to the bottom of C; voltmeter reads Vc across C. (b) Vc versus t oscillating between V/3 and 2V/3 with period T\"></p><p>Then,</p>",
+   "opts": [
+    [
+     "A",
+     "the time required for \\(C\\) to discharge is \\((2R_1+R_2)C\\ln 2\\)."
+    ],
+    [
+     "B",
+     "the period \\(T\\) of the waveform is \\((R_1+2R_2)C\\ln 2\\)."
+    ],
+    [
+     "C",
+     "the rise and decay times of \\(V_c\\) are equal."
+    ],
+    [
+     "D",
+     "the time required for \\(V_c\\) to rise to maximum value is \\((R_1+R_2)C\\ln 2\\)."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

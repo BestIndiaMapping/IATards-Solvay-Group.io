@@ -1,0 +1,248 @@
+{
+ "paper": "2007",
+ "part": "B",
+ "solutions": {
+  "2.1": {
+   "html": "<p><b>Rhombus:</b> let its side be \\(s\\). Its perimeter is \\(4s\\) and its area is \\(s^2\\sin 30^\\circ = \\tfrac{1}{2}s^2\\).</p>\n<p><b>Rectangle:</b> sides \\(a\\gt b\\). Equal perimeters and areas give</p>\n\\[2(a+b)=4s\\ \\Rightarrow\\ a+b=2s,\\qquad ab=\\tfrac{1}{2}s^2 .\\]\n<p>Let \\(r=a/b\\). Then</p>\n\\[r+\\frac{1}{r}=\\frac{a^2+b^2}{ab}=\\frac{(a+b)^2-2ab}{ab}=\\frac{4s^2-s^2}{s^2/2}=6 .\\]\n<p>So \\(r^2-6r+1=0\\), giving \\(r=3\\pm2\\sqrt{2}\\). The longer-to-shorter ratio exceeds 1, so \\(r=3+2\\sqrt{2}\\approx5.83\\). (The other root \\(3-2\\sqrt2\\) is just its reciprocal.)</p>\n<p>The other options do not satisfy \\(r+1/r=6\\): e.g. \\(\\sqrt3+1\\approx2.73\\) gives \\(r+1/r\\approx3.1\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>A polygon with \\(n\\) vertices has \\(\\binom{n}{2}\\) segments joining pairs of vertices; \\(n\\) of these are sides, the rest are diagonals:</p>\n\\[\\binom{n}{2}-n=\\frac{n(n-3)}{2}.\\]\n<p>Equivalently, each vertex joins to \\(n-3\\) non-adjacent vertices, and each diagonal is counted twice. For \\(n=8\\):</p>\n\\[\\frac{8\\times5}{2}=20 .\\]\n<p>(C) 24 and (D) 16 come from miscounting the non-adjacent vertices (e.g. \\(8\\times3\\) or \\(8\\times2\\)); 18 has no counting basis.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p><b>Method:</b> binomial series \\((1+u)^{-1/2}=1-\\tfrac12u+\\tfrac38u^2-\\dots\\) with \\(u=-2tw+t^2\\), keeping terms up to \\(t^2\\).</p>\n\\[(1-2tw+t^2)^{-1/2}=1-\\tfrac12(t^2-2tw)+\\tfrac38(t^2-2tw)^2+\\dots\\]\n<p>Collect \\(t^2\\): from the first-order term \\(-\\tfrac12 t^2\\); from the second-order term \\(\\tfrac38(4t^2w^2)=\\tfrac32w^2t^2\\) (the other pieces of \\(u^2\\) are \\(t^3\\) and \\(t^4\\)). Hence</p>\n\\[\\text{coefficient of } t^2=\\tfrac32w^2-\\tfrac12=\\tfrac12(3w^2-1).\\]\n<p>This is the generating function of the Legendre polynomials, \\(\\sum P_n(w)t^n\\), and the result is \\(P_2(w)\\). Option (A), \\(w\\), is the coefficient of \\(t\\) (that is \\(P_1\\)), a common mix-up.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p><b>Counting by place value.</b> The odd digits are 1, 3, 5, 7, 9 (sum 25). There are \\(5^3=125\\) such numbers.</p>\n<p>Fix a place (hundreds, tens or units). Each odd digit appears there in \\(5\\times5=25\\) numbers, so the digits in that place add up to \\(25\\times25=625\\).</p>\n\\[\\text{Sum}=625\\times100+625\\times10+625\\times1=625\\times111=69\\,375 .\\]\n<p>Check: the average number is \\(555\\) (average digit 5 in each place), and \\(125\\times555=69\\,375\\). Options (A) and (B) are far too big for 125 numbers each below 1000.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>The answer does not depend on \\(a\\), so take \\(a=1\\): parabola \\(y^2=4x\\), focus \\(F(1,0)\\), latus rectum endpoints \\(B(1,2)\\), \\(C(1,-2)\\).</p>\n<p>Mid-point of \\(OF\\) is \\(M(\\tfrac12,0)\\). Line \\(BM\\): slope \\(\\dfrac{2-0}{1-\\frac12}=4\\), so \\(y=4x-2\\).</p>\n<p>Meet with the parabola: \\(x=\\dfrac{y+2}{4}\\Rightarrow y^2=y+2\\Rightarrow y=2\\) (point \\(B\\)) or \\(y=-1\\). So \\(A=(\\tfrac14,-1)\\).</p>\n<p><b>Angles.</b> \\(BC\\) is vertical.</p>\n<ul><li>At \\(B\\): \\(\\vec{BA}=(-\\tfrac34,-3)\\), measured from the vertical \\(BC\\): \\(\\tan\\angle ABC=\\dfrac{3/4}{3}=\\dfrac14\\).</li>\n<li>At \\(C\\): \\(\\vec{CA}=(-\\tfrac34,1)\\), measured from the vertical \\(CB\\): \\(\\tan\\angle ACB=\\dfrac{3/4}{1}=\\dfrac34\\).</li></ul>\n\\[\\tan\\angle ABC+\\tan\\angle ACB=\\tfrac14+\\tfrac34=1 .\\]\n<p>(Labelling \\(B\\) as the lower end gives the mirror image and the same sum.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p><b>AM&ndash;GM inequality:</b> for positive \\(p,q\\), \\(p+q\\ge2\\sqrt{pq}\\), with equality when \\(p=q\\).</p>\n\\[x+\\frac{1}{9x}\\ \\ge\\ 2\\sqrt{x\\cdot\\frac{1}{9x}}=2\\cdot\\frac13=\\frac23 ,\\]\n<p>with equality when \\(x=\\dfrac{1}{9x}\\), i.e. \\(x=\\tfrac13\\). Check: \\(\\tfrac13+\\tfrac{1}{3}=\\tfrac23\\).</p>\n<p>(A) and (C) are smaller than the bound, so never reached; (D) \\(13/18\\) is a value taken (at \\(x=\\tfrac12\\)) but not the least.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p><b>Conditional probability.</b> With boys and girls equally likely and independent, the four equally likely families (elder, younger) are BB, BG, GB, GG.</p>\n<p>&ldquo;One of them is known to be a girl&rdquo; means at least one is a girl, which leaves BG, GB, GG. Only GG has the other child also a girl:</p>\n\\[P=\\frac{P(GG)}{P(\\text{at least one girl})}=\\frac{1/4}{3/4}=\\frac13 .\\]\n<p>(B) \\(\\tfrac12\\) would be right only if a <i>specific</i> child (say the elder) were known to be a girl; the question does not identify which one.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Following the hint:</b> multiply by \\(2\\sin\\frac{\\pi}{7}\\) and use \\(2\\sin A\\cos B=\\sin(B+A)-\\sin(B-A)\\):</p>\n\\[\\begin{aligned}2\\sin\\tfrac{\\pi}{7}\\,S&=\\left(\\sin\\tfrac{3\\pi}{7}-\\sin\\tfrac{\\pi}{7}\\right)+\\left(\\sin\\tfrac{5\\pi}{7}-\\sin\\tfrac{3\\pi}{7}\\right)+\\left(\\sin\\pi-\\sin\\tfrac{5\\pi}{7}\\right)\\\\&=-\\sin\\tfrac{\\pi}{7}\\end{aligned}\\]\n<p>The sum telescopes and \\(\\sin\\pi=0\\). Since \\(\\sin\\frac{\\pi}{7}\\neq0\\),</p>\n\\[S=-\\tfrac12 .\\]\n<p>Check numerically: \\(0.6235-0.2225-0.9010=-0.5000\\). Another view: the real parts of all seven 7th roots of unity add to 0, i.e. \\(1+2S=0\\). Option (D) forgets the root \\(1\\) in that sum.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>Idea:</b> rearrange so both sides are the same increasing function of different arguments.</p>\n<p>Move terms: \\(x^2+\\log_2(x^2+2^x)=2^x+x+1\\). Add \\(2^x\\) to both sides and note \\(x+1=\\log_2 2^{x+1}\\):</p>\n\\[(x^2+2^x)+\\log_2(x^2+2^x)=2^{x+1}+\\log_2 2^{x+1}.\\]\n<p>So \\(g(u)=g(v)\\) with \\(g(t)=t+\\log_2 t\\), \\(u=x^2+2^x\\), \\(v=2^{x+1}\\). Since \\(g\\) is strictly increasing for \\(t\\gt0\\), \\(u=v\\):</p>\n\\[x^2+2^x=2\\cdot2^x\\ \\Rightarrow\\ x^2=2^x .\\]\n<p>For \\(x\\gt0\\) this has exactly the solutions \\(x=2\\) (\\(4=4\\)) and \\(x=4\\) (\\(16=16\\)): \\(h(x)=2\\ln x-x\\ln2\\) is concave, so it has at most two zeros. (A third root, \\(x\\approx-0.77\\), is negative.)</p>\n<p>Two positive solutions.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p><b>Method:</b> Maclaurin series near \\(x=0\\):</p>\n\\[\\sin^{-1}x=x+\\frac{x^3}{6}+O(x^5),\\qquad \\sin x=x-\\frac{x^3}{6}+O(x^5).\\]\n\\[\\frac{\\sin^{-1}x-\\sin x}{x^3}=\\frac{\\frac{x^3}{6}+\\frac{x^3}{6}+O(x^5)}{x^3}\\to\\frac13 .\\]\n<p>The tempting slip is to take \\(\\frac16\\) from only one series, or to cancel the \\(x\\) terms and conclude the limit is 0 (A); the cubic terms add rather than cancel because they have opposite signs in the two series.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p>Write \\(z=x+iy\\neq0\\). Then \\(\\dfrac1z=\\dfrac{x-iy}{x^2+y^2}\\), so</p>\n\\[z+\\frac1z=x\\left(1+\\frac{1}{|z|^2}\\right)+i\\,y\\left(1-\\frac{1}{|z|^2}\\right).\\]\n<ul><li><b>Real</b> \\(\\iff y\\left(1-\\frac{1}{|z|^2}\\right)=0\\iff y=0\\) or \\(|z|=1\\).</li>\n<li><b>Purely imaginary</b> \\(\\iff x\\left(1+\\frac{1}{|z|^2}\\right)=0\\iff x=0\\) (the bracket is always positive).</li></ul>\n<p>So the set is the \\(x\\)-axis, the \\(y\\)-axis (origin removed) and the unit circle.</p>\n<ul><li>(A) True: every non-zero point of either axis is in the set.</li>\n<li>(B) False: e.g. \\(z=1+2i\\) is on \\(y=x+1/x\\), but \\(z+\\frac1z=\\frac65+\\frac85i\\) is neither real nor imaginary.</li>\n<li>(C) True: \\(|z|=1\\Rightarrow \\frac1z=\\bar z\\), so \\(z+\\frac1z=2x\\) is real.</li>\n<li>(D) False: \\(z=1+i\\) lies on \\(xy=1\\) but \\(z+\\frac1z=\\frac32+\\frac12i\\).</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p>The three vectors start at \\(O\\) and lie in one plane through \\(O\\). Let \\(\\hat n\\) be the normal to that plane.</p>\n<ul><li>(A) True. \\(\\overline{OB}\\times\\overline{OC}\\) is along \\(\\hat n\\) (or zero), and \\(\\overline{OA}\\) lies in the plane, so the scalar triple product \\([\\overline{OA}\\ \\overline{OB}\\ \\overline{OC}]=0\\).</li>\n<li>(B) False. \\(\\overline{OB}\\times\\overline{OC}=k\\hat n\\), and \\(\\overline{OA}\\times\\hat n\\) is perpendicular to \\(\\hat n\\), so the vector lies <i>in</i> the plane (it equals \\((\\overline{OA}\\cdot\\overline{OC})\\overline{OB}-(\\overline{OA}\\cdot\\overline{OB})\\overline{OC}\\)), not along the normal.</li>\n<li>(C) True. Three vectors in a 2-dimensional subspace are linearly dependent, so some non-trivial combination \\(\\alpha\\overline{OA}+\\beta\\overline{OB}+\\gamma\\overline{OC}=0\\).</li>\n<li>(D) True. If \\(M\\) is the matrix with rows \\(\\overline{OA},\\overline{OB},\\overline{OC}\\), the given (Gram) determinant is \\(\\det(MM^{T})=(\\det M)^2=[\\overline{OA}\\ \\overline{OB}\\ \\overline{OC}]^2=0\\).</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p><b>Factorise:</b> \\(f(1)=1-9+23-15=0\\), and dividing out gives</p>\n\\[f(x)=(x-1)(x-3)(x-5),\\qquad f'(x)=3x^2-18x+23=0\\Rightarrow x=3\\pm\\frac{2}{\\sqrt3}\\approx1.845,\\ 4.155 .\\]\n<ul><li>(A) True. \\(f\\) is continuous, \\(f\\to-\\infty\\) as \\(x\\to-\\infty\\) and \\(f\\to+\\infty\\) as \\(x\\to+\\infty\\), so by the intermediate value theorem it takes every real value.</li>\n<li>(B) False. At a simple root where \\(f'\\neq0\\), \\(|f|\\) has a corner. E.g. at \\(x=1\\), \\(f'(1)=8\\), so \\(|f|\\) has left slope \\(-8\\) and right slope \\(+8\\).</li>\n<li>(C) True. \\(f''(x)=6x-18\\); at \\(x=3+\\frac{2}{\\sqrt3}\\approx4.155\\), \\(f''=4\\sqrt3\\gt0\\): a local minimum, and \\(3\\le4.155\\le5\\). (Value \\(f\\approx-3.08\\).)</li>\n<li>(D) True. For \\(x\\lt0\\) all three factors are negative, so \\(f(x)\\lt0\\): points have \\(x\\lt0,\\ y\\lt0\\), the third quadrant.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p>For \\(n\\neq-1\\), \\(\\displaystyle\\int_\\epsilon^1x^n\\,dx=\\frac{1-\\epsilon^{n+1}}{n+1}\\). As \\(\\epsilon\\to0^+\\) this has a finite limit only when \\(n+1\\gt0\\); then \\(I_n=\\dfrac{1}{n+1}\\).</p>\n<ul><li>(A) False. At \\(n=-1\\), \\(\\int_\\epsilon^1\\frac{dx}{x}=-\\ln\\epsilon\\to\\infty\\): the integral diverges. It exists only for \\(n\\gt-1\\).</li>\n<li>(B) True. For \\(n\\lt0\\), \\(x^n\\) is a finite number at every point of \\((0,1)\\), but \\(x^n\\to\\infty\\) as \\(x\\to0^+\\), so it is unbounded on the interval.</li>\n<li>(C) True. \\(I_k=\\frac{1}{k+1}\\), so \\(I_1I_2\\cdots I_m=\\frac12\\cdot\\frac13\\cdots\\frac{1}{m+1}=\\frac{1}{(m+1)!}\\). (The dots in the printed product stand for the product of all \\(I_k\\) from 1 to \\(m\\).)</li>\n<li>(D) False. \\(I_1=\\frac12\\gt I_2=\\frac13\\gt\\dots\\): the sequence decreases, since \\(x^{n+1}\\lt x^n\\) on \\((0,1)\\).</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.15": {
+   "html": "<p><b>Solve:</b> the equation is linear with constant coefficients. The general solution is the particular solution \\(c/b\\) plus the homogeneous one:</p>\n\\[x(t)=\\frac cb+\\left(x_0-\\frac cb\\right)e^{-bt/a}.\\]\n<ul><li>(A) False. Substituting \\(\\alpha f\\): \\(a\\alpha f'+b\\alpha f=\\alpha c\\neq c\\) unless \\(\\alpha=1\\). Scaling works only for a homogeneous equation (right side 0).</li>\n<li>(B) True. \\(b/a\\gt0\\), so \\(e^{-bt/a}\\to0\\) and \\(x\\to c/b\\), whatever \\(x_0\\).</li>\n<li>(C) False. At \\(t=0\\), \\(x=0\\): \\(a\\,\\frac{dx}{dt}=c-0\\), so \\(\\frac{dx}{dt}=\\frac ca\\neq0\\).</li>\n<li>(D) True. \\(g\\frac{dx}{dt}+hx=0\\Rightarrow x=x_0e^{-(h/g)t}\\), and \\(h/g\\gt0\\) makes it decay to 0.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.16": {
+   "html": "<p>Each linear equation in \\(x,y,z\\) is a <i>plane</i> in space. A unique common solution means the three planes meet in exactly one point.</p>\n<ul><li>(A) True. A square linear system has a unique solution exactly when its coefficient determinant is non-zero (Cramer's rule).</li>\n<li>(B) False. The equations are planes, not lines.</li>\n<li>(C) True. No two planes are parallel (parallel planes would give no solution or infinitely many). Each pair meets in a line, and all three lines contain \\((1,1,1)\\), so they are concurrent.</li>\n<li>(D) False. The algebra is right: \\((2x+3y-z)-2(x+y+3z)=4-10\\) gives \\(y-7z=-6\\). But in space this equation, with \\(x\\) free, is a <i>plane</i> (parallel to the \\(x\\)-axis, containing the line of intersection of the first two planes). It is a line only when you restrict to the \\(yz\\)-plane \\(x=0\\), so the statement as written (&ldquo;a line &hellip; in space&rdquo;) is not correct.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.1": {
+   "html": "<p><b>Dimensional analysis.</b> \\(\\dfrac{e^2}{4\\pi\\varepsilon_0 r}\\) is an energy, so \\(\\dfrac{e^2}{4\\pi\\varepsilon_0}\\) has dimensions of energy \\(\\times\\) length, and \\(mc^2\\) is an energy. Hence</p>\n\\[r_e=\\frac{e^2}{4\\pi\\varepsilon_0mc^2}\\ \\text{ is a length (the classical electron radius, } 2.8\\times10^{-15}\\ \\text{m for an electron)},\\]\n<p>and \\(\\sigma_T=\\frac{8\\pi}{3}r_e^2\\) is an area (\\(6.65\\times10^{-29}\\ \\text{m}^2\\)).</p>\n<ul><li>(B) \\(\\dfrac{e^2}{4\\pi\\varepsilon_0mc^3}=r_e/c\\) is a time.</li>\n<li>(C) using \\(\\mu_0=1/(\\varepsilon_0c^2)\\), it is \\(r_e/\\varepsilon_0\\): not an area.</li>\n<li>(D) \\(\\dfrac{e^2}{4\\pi\\varepsilon_0}\\cdot\\dfrac{\\hbar}{mc}\\) is (energy\\(\\times\\)length)\\(\\times\\)length: not an area.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Conservation of momentum and energy</b> with molecule mass \\(m\\) and container mass \\(M\\gg m\\).</p>\n<p>The molecule reverses its velocity \\(v\\to-v\\), so the container receives momentum</p>\n\\[\\Delta p=2mv \\quad(\\text{comparable to the molecule's own momentum: finite}).\\]\n<p>Its velocity and kinetic energy are</p>\n\\[V=\\frac{2mv}{M},\\qquad K=\\frac{(2mv)^2}{2M}=\\frac{4m}{M}\\left(\\tfrac12mv^2\\right).\\]\n<p>Since \\(m/M\\) is tiny (e.g. \\(10^{-26}\\) kg against 1 kg), both \\(V\\) and \\(K\\) are negligible compared with the molecule's speed and kinetic energy. This is also why the molecule can rebound &ldquo;with the same speed&rdquo;: almost no energy is transferred.</p>\n<p>(B) and (D) wrongly give the container finite energy; (C) ignores the finite momentum transfer that produces gas pressure.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Faraday's law with resistance \\(R\\):</b> \\(\\mathcal{E}=-\\dfrac{d\\phi}{dt}\\), \\(I=\\mathcal{E}/R\\), so the charge that flows is</p>\n\\[Q=\\int I\\,dt=-\\frac1R\\int\\frac{d\\phi}{dt}\\,dt=-\\frac{\\phi_Q-\\phi_P}{R}.\\]\n<p>Both rectangles have area \\(ab\\), so \\(\\phi_P=\\phi_Q=Bab\\) and \\(Q=0\\), whatever path the deformation takes.</p>\n<ul><li>(A) Not guaranteed: in between, the loop can take shapes of different area (e.g. a square of side \\((a+b)/2\\) has larger area), so \\(\\phi\\) generally changes.</li>\n<li>(B) False: equal end values do not mean \\(d\\phi/dt=0\\) at every instant; emf appears whenever the area changes.</li>\n<li>(D) False in general: \\(I^2R\\) heat is generated whenever current flows, and it is positive whether the current flows one way or the other.</li></ul>\n<p>Only (C) holds &ldquo;independent of how the loop is deformed&rdquo;.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Key facts:</b> two separate sources are incoherent, so their <i>intensities</i> add, not their amplitudes. And both sources lie on the perpendicular bisector of PQ, so each is equidistant from P and Q.</p>\n<p>For either source, the waves leave P and Q in phase, so its fringe pattern has its central maximum on the axis and fringes at the same positions, with phase difference \\(\\delta=\\frac{2\\pi d\\sin\\theta}{\\lambda}\\) for both:</p>\n\\[I_{S_1}=I_1\\cos^2\\frac\\delta2,\\qquad I_{S_2}=I_2\\cos^2\\frac\\delta2 .\\]\n<p>The patterns are in register, so</p>\n\\[I=(I_1+I_2)\\cos^2\\frac\\delta2 ,\\]\n<p>which ranges from 0 (dark fringes) to \\(I_1+I_2\\).</p>\n<ul><li>(A) No: the fringes do not wash out because they coincide.</li>\n<li>(B) The minimum is 0, not \\(I_1-I_2\\).</li>\n<li>(C) \\((\\sqrt{I_1}+\\sqrt{I_2})^2\\) would need the two sources to be coherent (amplitudes adding), which independent sources are not.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Field of a straight wire segment</b> at perpendicular distance \\(d\\): \\(B=\\dfrac{\\mu_0I}{4\\pi d}(\\sin\\phi_2-\\sin\\phi_1)\\), with \\(\\phi\\) the angles of the ends measured from the foot of the perpendicular.</p>\n<p><b>One arm.</b> P is on the axis at distance \\(r\\) behind the vertex. The perpendicular distance from P to the line of an arm is \\(d=r\\sin\\theta\\), and the foot of the perpendicular lies on the extension of the arm beyond A, a distance \\(r\\cos\\theta\\) from A. So the end at A is at \\(\\phi_1=90^\\circ-\\theta\\) and the far end at \\(\\phi_2=90^\\circ\\):</p>\n\\[B_1=\\frac{\\mu_0I}{4\\pi r\\sin\\theta}\\,(1-\\cos\\theta)=\\frac{\\mu_0I}{4\\pi r}\\cdot\\frac{2\\sin^2(\\theta/2)}{2\\sin(\\theta/2)\\cos(\\theta/2)}=\\frac{\\mu_0I}{4\\pi r}\\tan\\frac\\theta2 .\\]\n<p><b>Direction.</b> Current flows in along the lower arm and out along the upper arm. By \\(d\\vec l\\times\\hat r\\), both arms give a field perpendicular to the page in the same sense, so they add:</p>\n\\[B=2B_1=\\frac{\\mu_0I}{2\\pi r}\\tan\\frac\\theta2 .\\]\n<p>Check: \\(\\theta=90^\\circ\\) makes the V a straight infinite wire through A, perpendicular to AP, and the formula gives \\(\\frac{\\mu_0 I}{2\\pi r}\\tan45^\\circ=\\frac{\\mu_0 I}{2\\pi r}\\), as it should. \\(\\theta\\to0\\) gives two coincident opposite currents, \\(B\\to0\\), which rules out (C).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Condition for a black hole:</b> the escape speed from the surface reaches \\(c\\). Classically \\(\\frac12mc^2=\\frac{GMm}{R}\\), giving</p>\n\\[R=\\frac{2GM}{c^2}\\quad(\\text{the Schwarzschild radius; general relativity gives the same result}).\\]\n<p>So \\(R\\propto M\\), and the density is</p>\n\\[\\rho=\\frac{M}{\\frac43\\pi R^3}=\\frac{3c^6}{32\\pi G^3M^2}\\ \\propto\\ M^{-2}.\\]\n<p>Massive black holes are therefore far less dense than small ones. Option (B) would hold for ordinary matter of fixed density, where \\(R\\propto M^{1/3}\\), not here.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Energy conservation:</b> released from rest at \\(a\\), the total energy is \\(E=V(a)\\), and the particle can be only where \\(V(x)\\le E\\), with kinetic energy \\(E-V(x)\\).</p>\n<p>From the graph (dashed line at \\(V(a)\\)), \\(V(x)\\lt V(a)\\) everywhere between \\(a\\) and \\(g\\): the hill at \\(c\\) and the plateau \\(e\\)&ndash;\\(f\\) are both below the line. So the particle moves right, crosses \\(c\\), and keeps moving across the plateau (at constant speed there) until \\(x=g\\), where \\(V=E\\) and its speed is zero.</p>\n<p>At \\(g\\) the slope of \\(V\\) is positive, so the force \\(F=-dV/dx\\) points left: the particle does not stay, it returns and retraces the path to \\(a\\). It oscillates between the turning points \\(a\\) and \\(g\\).</p>\n<ul><li>(B) \\(e\\) is not a turning point since \\(V(e)\\lt E\\).</li>\n<li>(C) The particle is momentarily at rest at \\(g\\) but not in equilibrium there.</li>\n<li>(D) With no friction it does not settle at the minimum \\(d\\).</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>Uncertainty principle estimate.</b> Confining an electron to a nucleus, \\(\\Delta x\\sim10^{-14}\\) m, gives</p>\n\\[\\Delta p\\sim\\frac{\\hbar}{\\Delta x}=\\frac{1.05\\times10^{-34}}{10^{-14}}\\approx1\\times10^{-20}\\ \\text{kg m s}^{-1}.\\]\n<p>This is far above \\(m_ec=2.7\\times10^{-22}\\), so the electron is ultra-relativistic and</p>\n\\[E\\approx pc\\approx(1\\times10^{-20})(3\\times10^8)\\ \\text{J}\\approx3\\times10^{-12}\\ \\text{J}\\approx20\\ \\text{MeV}.\\]\n<p>The Coulomb attraction of one proton at that distance is only \\(\\frac{e^2}{4\\pi\\varepsilon_0 r}\\approx0.14\\) MeV, and electrons emitted in beta decay carry at most a few MeV. So the attraction cannot hold such an energetic electron.</p>\n<ul><li>(A) The electron has no measurable size; \\(10^{-10}\\) m is the size of an atom.</li>\n<li>(C) A nucleus with confined electrons would not be dominated by electron&ndash;electron repulsion; that is not the reason.</li>\n<li>(D) Pauli's principle forbids identical quantum states, not several electrons in one region.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Adiabatic process.</b> Insulated walls and piston mean no heat exchange, so for an ideal gas \\(PV^\\gamma=\\text{constant}\\).</p>\n<p>Hydrogen is diatomic: \\(C_V=\\frac52R\\), \\(C_P=\\frac72R\\), \\(\\gamma=\\frac75\\). With \\(V\\to V_0/3\\):</p>\n\\[P=P_0\\left(\\frac{V_0}{V}\\right)^{\\gamma}=3^{7/5}P_0\\approx4.66\\,P_0 .\\]\n<p>The number of moles (2) does not matter. (A) uses the monatomic \\(\\gamma=\\frac53\\) and the wrong ratio; (B) uses the wrong ratio (2 instead of 3); (D) gives a pressure that falls on compression, which is impossible.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Lens formula</b> (real-is-positive form): \\(\\dfrac1u+\\dfrac1v=\\dfrac1f\\), with object distance \\(u\\) and image distance \\(v\\) adding to the bench length, \\(u+v=L\\).</p>\n<p>Substitute \\(v=L-u\\):</p>\n\\[\\frac{1}{u}+\\frac{1}{L-u}=\\frac1f\\ \\Rightarrow\\ u^2-Lu+Lf=0 .\\]\n<p>A real lens position exists only if the discriminant is non-negative:</p>\n\\[L^2-4Lf\\ge0\\ \\Rightarrow\\ f\\le\\frac L4 .\\]\n<p>At \\(f=L/4\\) the lens sits at the middle, \\(u=v=L/2=2f\\). Equivalently, the minimum object&ndash;real-image distance for a convex lens is \\(4f\\). Larger focal lengths, (A)&ndash;(C), cannot form an image on the screen.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Gauss's law</b> for a spherically symmetric field: the charge inside radius \\(r\\) is</p>\n\\[Q(r)=4\\pi\\varepsilon_0r^2E(r).\\]\n<p>So the sign of \\(E(r)\\) is the sign of the enclosed charge.</p>\n<ul><li>(A) True. For \\(r\\lt r_1\\), \\(E\\lt0\\), so the enclosed charge is negative: negative charge near the centre. For \\(r\\gt r_1\\), \\(E\\gt0\\), so the enclosed charge becomes positive: there must be positive charge too (between \\(r_1\\) and \\(r_2\\)).</li>\n<li>(B) True. \\(E(r_1)=0\\Rightarrow Q(r_1)=0\\).</li>\n<li>(C) True. For large \\(r\\), \\(E\\gt0\\), so the total charge \\(Q(\\infty)=\\lim 4\\pi\\varepsilon_0r^2E\\gt0\\).</li>\n<li>(D) True. For \\(r\\gt r_2\\), \\(E\\propto1/r^2\\), so \\(r^2E\\) and hence \\(Q(r)\\) is constant: no charge is added beyond \\(r_2\\).</li></ul>\n<p>(The graph's finite non-zero value at \\(r=0\\) is a sketching idealisation; it does not affect these conclusions.)</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>Air in the rotating horizontal arm.</b> A slice of air at distance \\(x\\) from C moves in a circle, so the pressure gradient supplies the centripetal force:</p>\n\\[\\frac{dP}{dx}=\\rho_{\\text{air}}\\,\\omega^2x,\\qquad \\rho_{\\text{air}}=\\frac{PM}{RT}\\ (\\text{ideal gas}).\\]\n<p>Separating variables, \\(\\dfrac{dP}{P}=\\dfrac{M\\omega^2}{RT}x\\,dx\\), so</p>\n\\[P(x)=P_C\\,e^{\\beta\\omega^2x^2},\\qquad \\beta=\\frac{M}{2RT}.\\]\n<p>The open end A is at atmospheric pressure, \\(P_A=P_0\\), so \\(P_C=P_0e^{-\\beta\\omega^2L^2}\\).</p>\n<ul><li>(A) False. Its first relation is about right (see B), but \\(P\\) is not linear in \\(x\\), so \\(P_B\\neq\\frac{P_A+P_C}{2}\\). Also \\(P_B=P_C e^{\\beta\\omega^2L^2/4}\\) is below the mean of \\(P_A\\) and \\(P_C\\), since the exponential is convex.</li>\n<li>(B) True. \\(P\\) increases outward, so \\(P_C\\lt P_B\\lt P_A=P_0\\). The air column from D to C is short and light, so \\(P_D\\approx P_C\\). (This also gives \\(P_C\\approx P_D=P_0-h\\rho_wg\\), which is why water rises.)</li>\n<li>(C) False. The growth is a Gaussian exponential in \\(x\\), not logarithmic.</li>\n<li>(D) True, as derived, with \\(\\beta=M/2RT\\) fixed at the given temperature.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<ul><li>(A) False. Ice is less dense than water, so by the Clausius&ndash;Clapeyron relation \\(\\frac{dT}{dP}=\\frac{T\\,\\Delta v}{L}\\) with \\(\\Delta v=v_{\\text{water}}-v_{\\text{ice}}\\lt0\\), raising the pressure <i>lowers</i> the freezing point. So \\(T\\lt273\\) K, not \\(\\gg273\\) K.</li>\n<li>(B) True. The liquid gives out latent heat and becomes an ordered solid: \\(\\Delta S_{\\text{sys}}=-\\dfrac{L}{T}\\lt0\\).</li>\n<li>(C) True. In a reversible transition the latent heat \\(L\\) goes to surroundings at the same temperature \\(T\\), so \\(\\Delta S_{\\text{env}}=+\\dfrac{L}{T}\\) and the total change is zero.</li>\n<li>(D) True. Sudden freezing of supercooled water is an irreversible process; by the second law the total entropy of system plus surroundings increases.</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Form of a travelling wave:</b> any \\(y=f(x-vt)\\) is a disturbance of fixed shape moving in the \\(+x\\) direction at speed \\(v\\). Here \\(f(u)=\\dfrac{2}{3+u^2}\\) with \\(u=x-4t\\).</p>\n<ul><li>(A) True. \\(y\\), \\(x\\) are in metres and \\(t\\) in seconds. For \\(x-4t\\) to make sense, 4 must be in m/s. For \\(3+(x-4t)^2\\), 3 must be in m\\(^2\\). For \\(y\\) to be in metres, 2 must be in m\\(^3\\).</li>\n<li>(B) True. \\(y\\) depends on \\(x\\) and \\(t\\) only through \\(x-4t\\): a pulse moving at 4 m s\\(^{-1}\\) along \\(+x\\), shape unchanged.</li>\n<li>(C) False. This is a single, non-periodic pulse (a Lorentzian shape). It has no wavelength or frequency; only the speed is defined.</li>\n<li>(D) True. \\(y\\) is largest when \\((x-4t)^2=0\\), giving \\(y_{\\max}=\\frac23\\) m at every instant (at \\(x=4t\\)).</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p>Estimate each quantity to the nearest order of magnitude.</p>\n<ul><li>(A) False. Visible light: \\(\\lambda\\approx4\\)&ndash;\\(7\\times10^{-7}\\) m. Atoms: about \\(10^{-10}\\) m. Ratio \\(\\approx5\\times10^{3}\\), i.e. \\(10^3\\) to \\(10^4\\), not \\(10^7\\)&ndash;\\(10^8\\).</li>\n<li>(B) False. Binding energy per nucleon for medium nuclei is about 8 MeV; the hydrogen ground-state binding energy is 13.6 eV, about \\(10^6\\) times smaller.</li>\n<li>(C) True. Volume \\(=10\\times10\\times4=400\\ \\text{m}^3\\). At STP, \\(n=\\frac{P}{kT}=\\frac{1.013\\times10^5}{1.38\\times10^{-23}\\times273}\\approx2.7\\times10^{25}\\ \\text{m}^{-3}\\). So \\(N\\approx400\\times2.7\\times10^{25}\\approx1.1\\times10^{28}\\).</li>\n<li>(D) True. The distance is about 340 m (speed of sound \\(\\times\\) 1 s). Light takes \\(\\frac{340}{3\\times10^8}\\approx1.1\\times10^{-6}\\) s.</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.16": {
+   "html": "<p><b>Series LCR discharge.</b> \\(L\\ddot q+R\\dot q+\\frac qC=0\\). For low resistance (\\(R\\lt2\\sqrt{L/C}\\)) the circuit is underdamped:</p>\n\\[q(t)=q_0e^{-Rt/2L}\\cos(\\omega' t+\\varphi),\\qquad \\omega'=\\sqrt{\\frac{1}{LC}-\\frac{R^2}{4L^2}} .\\]\n<ul><li>(A) True. \\(V=q/C\\) oscillates about zero with an exponentially shrinking envelope, as drawn.</li>\n<li>(B) False. \\(I=\\dot q\\) is also a damped oscillation that reverses direction. It is not a one-way exponential decay, which would need a circuit with no inductor (pure RC) or heavy damping.</li>\n<li>(C) False. \\(V_R=IR\\) follows the current, so it is a damped oscillation that takes both signs. Nothing in a plain LCR circuit rectifies; that needs a diode.</li>\n<li>(D) True. Read as a pure resistor on a.c. (no capacitor or inductor): \\(V=V_0\\sin\\omega t\\), \\(I=I_0\\sin\\omega t\\), so \\(P=V_0I_0\\sin^2\\omega t=\\frac{V_0I_0}{2}(1-\\cos2\\omega t)\\). The power oscillates at \\(2f\\) about the constant mean \\(\\frac{V_0I_0}{2}\\). (Strictly &ldquo;\\(C=0\\)&rdquo; would mean an open circuit; the intended meaning is &ldquo;no capacitor&rdquo;.)</li></ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

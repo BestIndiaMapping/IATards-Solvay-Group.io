@@ -1,0 +1,110 @@
+{
+ "paper": "2014",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> arsenic is a Group 15 element whose common chlorination product is the trichloride; its halide is then alkylated by a Grignard reagent or reduced by a hydride donor.</p>\n<ul>\n<li><b>X:</b> Arsenic burns in chlorine to give arsenic trichloride, \\(\\ce{2As + 3Cl2 }\\rightarrow\\ce{ 2AsCl3}\\). AsCl<sub>5</sub> is unstable (it decomposes above about −50 °C), because the 4s<sup>2</sup> pair of arsenic is reluctant to take part in bonding (the post-transition-metal effect after the 3d series). So X = AsCl<sub>3</sub>.</li>\n<li><b>Y:</b> A Grignard reagent swaps every As–Cl for As–C: \\(\\ce{AsCl3 + 3CH3MgBr }\\rightarrow\\ce{ As(CH3)3 + 3MgBrCl}\\). The methyl group is transferred; bromine never ends up on arsenic, so \"AsCl<sub>3</sub>Br<sub>2</sub>\" makes no sense.</li>\n<li><b>Z:</b> LiAlH<sub>4</sub> supplies hydride and replaces each Cl by H: \\(\\ce{4AsCl3 + 3LiAlH4 }\\rightarrow\\ce{ 4AsH3 + 3LiCl + 3AlCl3}\\), giving arsine.</li>\n</ul>\n<p>(A) and (C) fail at the first step (AsCl<sub>5</sub>) and at the Grignard step. (B) has the right X and Y, but LiAlH<sub>4</sub> is a hydride donor that gives the hydride AsH<sub>3</sub>, not the bare element.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Curie law:</b> for an ideal paramagnet the molar susceptibility is inversely proportional to the absolute temperature,</p>\n\\[\\chi = \\frac{C}{T}\\quad\\Rightarrow\\quad \\chi^{-1} = \\frac{1}{C}\\,T,\\]\n<p>where \\(C\\) is the Curie constant. So \\(\\chi^{-1}\\) is directly proportional to \\(T\\): a straight line of slope \\(1/C\\) passing through the origin.</p>\n<p>A line with an intercept, either a positive \\(\\chi^{-1}\\) intercept (A) or one that starts at a positive \\(T\\) (C), describes the Curie–Weiss law, \\(\\chi = C/(T-\\theta)\\), with \\(\\theta\\) negative (antiferromagnetic interactions) or positive (ferromagnetic interactions) respectively. A horizontal line (D) means \\(\\chi\\) does not depend on temperature, which is Pauli or diamagnetic behaviour, not Curie paramagnetism.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Idea:</b> in a face-centred cubic cell the atoms touch along the face diagonal, not along the cube edge.</p>\n<p>The face diagonal passes through one corner atom, the face-centre atom and the opposite corner atom, so it spans 4 radii:</p>\n\\[\\sqrt{2}\\,a = 4r \\quad\\Rightarrow\\quad r = \\frac{a}{2\\sqrt{2}} = \\frac{0.420\\ \\text{nm}}{2.828} = 0.1485\\ \\text{nm} \\approx 0.148\\ \\text{nm}.\\]\n<p>The other options come from the wrong contact geometry: \\(a/2 = 0.210\\) nm assumes the atoms touch along the edge (simple cubic), and 0.420 nm takes the lattice parameter itself as the radius. (The 0.181 nm option corresponds to \\(\\sqrt{3}a/4\\), the body-centred cubic relation.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Idea (Fajans' rules):</b> a cation polarizes an anion more strongly when it carries a higher charge, is smaller (higher charge density) and has a pseudo-noble-gas (18-electron, \\(n\\)s<sup>2</sup>\\(n\\)p<sup>6</sup>\\(n\\)d<sup>10</sup>) outer shell, because d electrons shield the nuclear charge poorly.</p>\n<p>All four ions are 2+, so size and electron configuration decide. Approximate ionic radii: Be<sup>2+</sup> 31 pm, Mg<sup>2+</sup> 72 pm, Zn<sup>2+</sup> 74 pm, Ca<sup>2+</sup> 100 pm.</p>\n<ul>\n<li>Be<sup>2+</sup> is by far the smallest, so it is the most polarizing (hence the covalent character of BeCl<sub>2</sub>).</li>\n<li>Zn<sup>2+</sup> is about the same size as Mg<sup>2+</sup> and much smaller than Ca<sup>2+</sup>; its 3d<sup>10</sup> shell makes it far more polarizing than Ca<sup>2+</sup> (ZnCl<sub>2</sub> is much more covalent than CaCl<sub>2</sub>).</li>\n<li>Ca<sup>2+</sup>, the largest ion with a noble-gas core, is the least polarizing.</li>\n</ul>\n<p>This gives Be<sup>2+</sup> at the top and Ca<sup>2+</sup> at the bottom, with Mg<sup>2+</sup> and Zn<sup>2+</sup> in between. Only (B) has that pattern. (A) puts Ca<sup>2+</sup> above Zn<sup>2+</sup>, and (C) and (D) put Be<sup>2+</sup> near the bottom. (Mg<sup>2+</sup> and Zn<sup>2+</sup> are close; some texts rank Zn<sup>2+</sup> slightly higher because of its d<sup>10</sup> shell, but no option offers that order.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> the vapour pressure is the equilibrium constant of the vaporization reaction, and \\(\\Delta G^0 = -RT\\ln K_p\\).</p>\n<p>The reaction is \\(\\ce{Hg(l) }\\rightleftharpoons\\ce{ Hg(g)}\\). Liquid mercury is the element in its standard state, so \\(\\Delta G_f^0(\\text{l}) = 0\\) and</p>\n\\[\\Delta G^0_{\\text{vap}} = \\Delta G_f^0(\\ce{Hg},\\text{g}) - 0 = 31.85\\ \\text{kJ mol}^{-1}.\\]\n<p>The pure liquid has activity 1, so \\(K_p = p_{\\ce{Hg}}/p^\\circ\\), where \\(p_{\\ce{Hg}}\\) is the equilibrium vapour pressure. Then</p>\n\\[p_{\\ce{Hg}} = K_p = \\exp\\!\\left(\\frac{-\\Delta G^0}{RT}\\right) = \\exp\\!\\left(\\frac{-31.85}{RT}\\right)\\ \\text{atm},\\]\n<p>with \\(R\\) in kJ mol<sup>−1</sup> K<sup>−1</sup>. Numerically, \\(\\dfrac{31850}{8.314\\times 298.15} = 12.85\\), so \\(p = e^{-12.85} \\approx 2.6\\times10^{-6}\\) atm (about 0.002 mmHg), which agrees with the measured vapour pressure of mercury.</p>\n<p>(C) has the wrong sign: a positive \\(\\Delta G^0\\) must give \\(K \\lt 1\\). (A) and (D) treat \\(\\Delta G^0\\) as proportional to \\(K_p\\), whereas the relation is logarithmic.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Step 1: the structure.</b> Pent-2-enoate is a five-carbon chain with C1 the ester carbon and a C2=C3 double bond. The OH is on C3 and the methyl ester is on C1:</p>\n\\[\\ce{CH3CH2-C(OH)=CH-COOCH3}\\]\n<p>This is the structure in options (A) and (C). Options (B) and (D) show \\(\\ce{CH3CH=C(OH)CH2COOCH3}\\), which is methyl 3-hydroxypent-<i>3</i>-enoate, so they are ruled out.</p>\n<p><b>Step 2: major or minor?</b> The compound is an enol with OH on a C=C. It is the enol tautomer of the β-keto ester methyl 3-oxopentanoate:</p>\n\\[\\ce{CH3CH2COCH2COOCH3 }\\rightleftharpoons\\ce{ CH3CH2C(OH)=CHCOOCH3}\\]\n<p>The C=O bond (about 745 kJ mol<sup>−1</sup>) is much stronger than C=C (about 610 kJ mol<sup>−1</sup>), so the keto form is generally favoured. In β-dicarbonyls, conjugation and an intramolecular O–H···O=C hydrogen bond stabilize the enol. That matters a lot for 1,3-diketones such as acetylacetone (about 80% enol), but β-keto <i>esters</i> are much less enolized: ethyl acetoacetate is only about 8% enol when neat, and less in polar solvents. The ester's alkoxy oxygen donates into its own C=O, which reduces the gain from enol conjugation. So this enol is the minor form.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> radioactive decay is first order, so the activity falls exponentially: \\(A = A_0 e^{-kt}\\), with \\(t_{1/2} = \\ln 2/k\\).</p>\n\\[k = \\frac{1}{t}\\ln\\frac{A_0}{A} = -\\frac{1}{t}\\ln\\frac{A}{A_0},\\qquad \\frac{A}{A_0} = \\frac{24500}{32500} = 0.754 \\approx 0.75.\\]\n<p>So</p>\n\\[t_{1/2} = \\frac{\\ln 2}{k} = \\frac{-t\\,\\ln 2}{\\ln(A/A_0)} = \\left(\\frac{-75}{\\ln 0.75}\\right)\\times \\ln 2 .\\]\n<p>Numerically, \\(\\ln 0.75 = -0.288\\), so \\(t_{1/2} \\approx 75\\times0.693/0.288 \\approx 181\\) min (184 min with the exact ratio 0.754; the accepted half-life of <sup>41</sup>Ar is 110 min, but the question asks only for the expression). The minus sign is needed because \\(\\ln 0.75\\) is negative.</p>\n<p>(B) lacks the minus sign and gives a negative half-life. (A) takes the log of the time instead of the activity ratio. (C) uses 0.75 in place of the time of 75 min.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>VSEPR count:</b> oxygen has 6 valence electrons. In H<sub>3</sub>O<sup>+</sup> it forms 3 O–H bonds and has lost one electron (the + charge):</p>\n\\[\\text{electron pairs} = \\tfrac{1}{2}(6 + 3 - 1) = 4 \\;\\Rightarrow\\; 3 \\text{ bond pairs} + 1 \\text{ lone pair}.\\]\n<p>Four electron pairs are arranged tetrahedrally (sp<sup>3</sup>). The shape is named from the atom positions only, so with one corner taken by the lone pair the H atoms and O form a trigonal pyramid, like NH<sub>3</sub>, with which H<sub>3</sub>O<sup>+</sup> is isoelectronic. The H–O–H angle is about 107–113°.</p>\n<p>\"Tetrahedral\" (D) describes the electron-pair arrangement, not the molecular shape. Trigonal planar (B) would need three pairs and no lone pair. T-shaped (C) needs five pairs (3 bond pairs + 2 lone pairs).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Idea:</b> the arrows show a [3,3]-sigmatropic (Claisen) rearrangement of an allyl vinyl ether. In one cyclic, six-membered transition state three electron pairs shift: the C–O σ bond on the allyl side breaks, a new C–C σ bond forms between the two chain ends, and both π bonds move along by one position.</p>\n<p>Label the six atoms. Vinyl part: \\(\\ce{O-C^{a}(CH3)=C^{b}H-CH3}\\). Allyl part: \\(\\ce{O-C^{1}H2-C^{2}H=C^{3}H-CH3}\\).</p>\n<ul>\n<li>The O–C<sup>a</sup> single bond becomes C<sup>a</sup>=O, so a ketone forms on C<sup>a</sup>, which keeps its CH<sub>3</sub>: a methyl ketone.</li>\n<li>The C<sup>a</sup>=C<sup>b</sup> π electrons form a new σ bond C<sup>b</sup>–C<sup>3</sup>.</li>\n<li>The C<sup>2</sup>=C<sup>3</sup> π electrons move to C<sup>1</sup>=C<sup>2</sup>, and the O–C<sup>1</sup> bond breaks.</li>\n</ul>\n<p>Product: \\(\\ce{CH3-CO-CH(CH3)-CH(CH3)-CH=CH2}\\), that is 3,4-dimethylhex-5-en-2-one, a γ,δ-unsaturated ketone with a methyl on each of C3 and C4 and a terminal vinyl group. That is structure (A).</p>\n<p>(B) and (C) are conjugated enones with the wrong carbon skeleton. (D) puts the double bond inside the chain (C4=C5); in the Claisen product the new alkene is the terminal one formed from C<sup>1</sup>=C<sup>2</sup>.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> sulfonation is used first so that the later nitration can be done cleanly. Sulfonic acid groups are later replaced by nitro groups through ipso substitution.</p>\n<ol>\n<li><b>Conc. H<sub>2</sub>SO<sub>4</sub>:</b> OH is a strong ortho/para director. Warm concentrated acid gives phenol-2,4-disulfonic acid. The electron-withdrawing SO<sub>3</sub>H groups deactivate the very reactive ring and so protect it from oxidation by concentrated nitric acid (direct nitration of phenol with conc. HNO<sub>3</sub> gives a lot of oxidation tar).</li>\n<li><b>Conc. HNO<sub>3</sub>:</b> NO<sub>2</sub><sup>+</sup> attacks the free ortho position (C6). It also attacks the ring carbons that carry SO<sub>3</sub>H (ipso attack, activated by the ortho/para OH), and SO<sub>3</sub> leaves, because sulfonation is reversible. Both SO<sub>3</sub>H groups are replaced.</li>\n</ol>\n\\[\\ce{C6H5OH }\\xrightarrow{\\text{conc. }\\ce{H2SO4}}\\ce{ C6H3(OH)(SO3H)2 }\\xrightarrow{\\text{conc. }\\ce{HNO3}}\\ce{ C6H2(OH)(NO2)3}\\]\n<p>The product is 2,4,6-trinitrophenol (picric acid). This is the standard laboratory and industrial route to it.</p>\n<p>Options (A), (B) and (D) keep one or two SO<sub>3</sub>H groups. Under concentrated nitric acid these are displaced, so the mixed products are not the major product.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Set-up:</b> if each orbital holds 3 electrons, an s subshell holds 3 and a p subshell (3 orbitals) holds 9. Filling order is unchanged: 1s (3), 2s (3), 2p (9), and so on.</p>\n<p><b>(A) False.</b> A noble-gas configuration means a filled outer s + p shell: \\(3 + 9 = 12\\) electrons, not 9. (This is the analogue of the octet, \\(2 + 6 = 8\\).)</p>\n<p><b>(B) True.</b> A covalent bond is a shared, completely filled bonding orbital. Now a filled orbital holds 3 electrons, so a single bond would share 3 electrons instead of a pair.</p>\n<p><b>(C) False.</b> For \\(Z = 12\\): 1s<sup>3</sup> 2s<sup>3</sup> 2p<sup>6</sup>, so there are 9 valence electrons. The drawing has 9 dots, but places them as three filled orbitals (3 + 3 + 3) and one empty orbital. By the analogue of Hund's rule the 6 p electrons spread over all three p orbitals (2 + 2 + 2) before any orbital fills, so the dot structure should show one side with 3 dots (2s) and three sides with 2 dots each. The structure drawn is not the correct one.</p>\n<p><b>(D) True.</b> In X<sub>2</sub> the core σ1s and σ*1s each take 3 electrons and cancel. The 9 + 9 = 18 valence electrons fill the N<sub>2</sub>-type sequence σ2s, σ*2s, π2p (×2), σ2p, π*2p (×2), σ*2p at 3 per orbital:</p>\n\\[\\sigma2s^{3}\\,\\sigma^{*}2s^{3}\\,\\pi2p^{6}\\,\\sigma2p^{3}\\,\\pi^{*}2p^{3}\\]\n<p>Bonding electrons \\(= 3+6+3 = 12\\); antibonding \\(= 3+3 = 6\\). Each bond now holds 3 electrons, so</p>\n\\[\\text{bond order} = \\frac{N_b - N_a}{3} = \\frac{12-6}{3} = 2.\\]\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>(A) False.</b> With AlCl<sub>3</sub>, Br<sub>2</sub> is polarized to \\(\\ce{Br^{\\delta+}-Br-AlCl3^{\\delta-}}\\), and the electrophile delivered to benzene is \"Br<sup>+</sup>\". For chlorobenzene to form in substantial amount, AlCl<sub>3</sub> would have to give up Cl, for example by exchanging to AlBr<sub>3</sub>/BrCl. That means breaking Al–Cl (502 kJ mol<sup>−1</sup>) to form weaker Al–Br (430 kJ mol<sup>−1</sup>), which is uphill by about 72 kJ mol<sup>−1</sup> per bond. So Cl stays on aluminium and the product is bromobenzene.</p>\n<p><b>(B) True.</b> In glacial acetic acid, a poorly ionizing solvent, the rate is second order in Br<sub>2</sub>: rate \\(= k[\\text{ArH}][\\ce{Br2}]^2\\). The second Br<sub>2</sub> acts as the \"Lewis acid\". It pulls on the departing bromide and forms Br<sub>3</sub><sup>−</sup> in the rate-determining step, \\(\\ce{ArH + 2Br2 }\\rightarrow\\ce{ [ArHBr]+ Br3-}\\). The rate law contains no solvent-assistance term.</p>\n<p><b>(C) True.</b> In 50% aqueous acetic acid the medium is much more polar and protic. The solvent (water/acetic acid) assists Br–Br heterolysis by solvating and H-bonding the leaving Br<sup>−</sup>, so only one Br<sub>2</sub> is needed in the rate-determining step and the reaction becomes first order in Br<sub>2</sub>. The solvent, including acetic acid, takes part in the transition state.</p>\n<p><b>(D) True.</b> In naphthalene, α-positions (1, 4, 5, 8) are more reactive than β-positions, because the arenium ion from α-attack keeps one benzene ring intact in more resonance forms. In 1-methylnaphthalene the activating CH<sub>3</sub> directs ortho/para: C2 is ortho but a β-position, while C4 is para <i>and</i> an α-position in the same ring. So bromination gives mainly 4-bromo-1-methylnaphthalene.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p><b>Reduction:</b> magnetite is Fe<sub>3</sub>O<sub>4</sub> (FeO·Fe<sub>2</sub>O<sub>3</sub>).</p>\n\\[\\ce{Fe3O4 + 4CO }\\rightarrow\\ce{ 3Fe + 4CO2}\\]\n<p>\\(n(\\ce{CO2}) = \\dfrac{0.896\\ \\text{L}}{22.4\\ \\text{L mol}^{-1}} = 0.0400\\) mol, so \\(n(\\ce{Fe}) = \\tfrac{3}{4}\\times0.0400 = 0.0300\\) mol.</p>\n<p><b>(A) True (with the printed atomic weight).</b> \\(m = 0.0300 \\times 58.8 = 1.764 \\approx 1.76\\) g. The paper prints Fe = 58.8 instead of the real 55.8; with 55.8 the mass would be 1.67 g. The option was set using the printed value.</p>\n<p><b>(B) True.</b> The titration is</p>\n\\[\\ce{MnO4- + 5Fe^2+ + 8H+ }\\rightarrow\\ce{ Mn^2+ + 5Fe^3+ + 4H2O}\\]\n<p>Mn goes from +7 to +2 and gains 5 electrons. Five Fe<sup>2+</sup> each lose one, so 5 electrons are transferred per balanced reaction.</p>\n<p><b>(C) False.</b> Count unpaired electrons. Fe<sup>2+</sup> (d<sup>6</sup>, high-spin aqua ion) has 4, and Fe<sup>3+</sup> (d<sup>5</sup>) has 5. MnO<sub>4</sub><sup>−</sup> (d<sup>0</sup>) has 0, and Mn<sup>2+</sup> (d<sup>5</sup>) has 5. Per balanced equation: before, \\(5\\times4 + 0 = 20\\); after, \\(5\\times5 + 5 = 30\\). The paramagnetism increases.</p>\n<p><b>(D) False.</b> Permanganate is tetrahedral (Mn bonded to four O). The product Mn<sup>2+</sup> in water is the octahedral \\(\\ce{[Mn(H2O)6]^2+}\\). The change is tetrahedral → octahedral; no square-planar species is involved.</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Reading an Ellingham diagram:</b> \\(\\Delta G^0 = \\Delta H^0 - T\\Delta S^0\\), so each line has slope \\(-\\Delta S^0\\). The lower (more negative) a line lies, the more stable the oxide. A metal can reduce the oxide of any line lying above its own at that temperature. All lines are per mol O<sub>2</sub>.</p>\n<p><b>(A) True.</b> \\(\\ce{2C(s) + O2(g) }\\rightarrow\\ce{ 2CO(g)}\\) turns 1 mol of gas into 2 mol, so \\(\\Delta S^0\\) is large and positive and the line slopes steeply downward. (The metal-oxide lines slope upward because gaseous O<sub>2</sub> is used up, \\(\\Delta S^0 \\lt 0\\).) The \"with temperature\" in the statement is loose wording: it is the positive entropy change that, multiplied by \\(T\\), makes \\(\\Delta G^0\\) more negative as \\(T\\) rises.</p>\n<p><b>(B) False.</b> At 1200 °C ≈ 1473 K, reading the lines: Al ≈ \\(-1050 + 0.21\\times1473 \\approx -741\\) kcal; Mg (beyond the 1100 K kink) ≈ \\(-950 + 0.467\\times(1473-1100) \\approx -776\\) kcal. Per mol O<sub>2</sub>:</p>\n\\[\\ce{\\tfrac{4}{3}Al + 2MgO }\\rightarrow\\ce{ \\tfrac{2}{3}Al2O3 + 2Mg},\\quad \\Delta G^0 \\approx -741 - (-776) = +35\\ \\text{kcal} \\gt 0.\\]\n<p>The Mg line is still below the Al line, so it is not feasible. The two lines cross only near 1600 K (≈ 1330 °C).</p>\n<p><b>(C) True.</b> At 200 °C ≈ 473 K the order from bottom to top is Mg, then Al, then Fe. The lowest line belongs to the strongest reducing metal, so the order is Mg &gt; Al &gt; Fe.</p>\n<p><b>(D) True.</b> At 800 °C ≈ 1073 K: Mg ≈ −955, Al ≈ −825, C ≈ −465, Fe ≈ −380 kcal per mol O<sub>2</sub>. Since \\(K = e^{-\\Delta G^0/RT}\\), the most negative \\(\\Delta G^0\\) (magnesium) gives the largest equilibrium constant.</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

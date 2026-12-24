@@ -1,0 +1,2646 @@
+{
+ "id": "2012",
+ "title": "NEST 2012",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains five sections. Each section carries 50 marks.</li><li>First section is a general section and it is <b>compulsory</b>.</li><li>Section 2 to 5 are subject sections (biology, chemistry, maths and physics). <b>Choose any three</b>, that is, omit any one of the four subject sections.</li><li>Pocket calculators, cell phones, log tables etc. are <b>NOT</b> permitted in the examination hall.</li><li>Rough work may be done on separate blank sheets provided.</li><li>Read the instructions given at the beginning of each section carefully.</li></ol>",
+ "constants_html": "",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 200,
+  "source": "General instructions, PDF page 2: “1. This question booklet contains five sections. Each section carries 50 marks. 2. First section is a general section and it is compulsory. 3. Section 2 to 5 are subject sections (biology, chemistry, maths and physics). Choose any three, that is, omit any one of the four subject sections.” Total Marks: 200."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 19,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 19 questions.</p><p>For each question, <b>only one</b> of the four options is a correct answer. For questions, 1.1 to 1.12, a correct answer will earn 3 marks. For questions, 1.13 to 1.19, a correct answer will earn 2 marks. For this <b>GENERAL</b> section, a wrong answer or an unattempted question will earn 0 marks.</p><p>For rest of the questions in this section, each correct answer will earn 2 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 14 questions.</p><p>For questions 2.1 to 2.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</p><p>For questions 2.11 to 2.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 14 questions.</p><p>For questions 3.1 to 3.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</p><p>For questions 3.11 to 3.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 14 questions.</p><p>For questions 4.1 to 4.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</p><p>For questions 4.11 to 4.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p>This section contains 14 questions.</p><p>For questions 5.1 to 5.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 marks.</p><p>For questions 5.11 to 5.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 marks.</p>",
+   "scale": 1.1111111111111112,
+   "scale_note": "Official final key (Set-A): question 5.11 DROPPED; footnote “The marks for the physics section will be scaled by a factor of 50/45”. Physics marks from the 13 live questions (max 45) are multiplied by 50/45."
+  }
+ ],
+ "passages": {
+  "P1": "<p><i>Read the following passage carefully and answer questions 1.1 to 1.3.</i></p><p>In mathematics and computer science, graph theory is the study of graphs, mathematical structures used to model pairwise relations between objects from a certain collection. A <i>graph</i> in this context is a collection of <i>vertices</i> or nodes and a collection of <i>edges</i> that connect pairs of vertices. An edge may be undirected, meaning that there is no distinction between the two vertices associated with it, or directed, in which it is directed from one vertex to another. The graph, in addition to vertices, may contain only undirected edges or only directed edges or a combination of both. The graphs studied in graph theory should not be confused with the graphs of functions or other kinds of graphs.</p><p>Graphs can be used in modelling and treatment of many problems of practical interest in physical, biological and social systems. In computer science, graphs are used to represent networks of communication, data organization, computational devices, flow of computation, etc. In chemistry a graph makes a natural model for a molecule, where vertices represent atoms and edges represent bonds. This approach is especially used in computer processing of molecular structures. Likewise, graph theory is useful in conservation biology where a vertex can represent regions where certain species exist and the edges represent migration paths, or movement between the regions. This information is important when looking at breeding patterns or tracking the spread of diseases or how changes in the movement of one species can affect the other species.</p>",
+  "P2": "<p><i>Read the following passage carefully and answer questions 1.4 to 1.6.</i></p><p>Silicon is a tetravalent metalloid, comprising about 28% of the earth’s crust and is the eighth most common element in the universe by mass. However, it rarely occurs in the free form in nature. It is combined with oxygen and exists in various forms. Silicate minerals are the most common minerals on the earth, and include quartz, feldspar, mica, amphibole, etc. The silicates contain \\(\\ce{SiO4^{4-}}\\) units.</p><p>Purification of silicon is of paramount importance and is achieved by multi step processes. In one such process, metallurgical grade silicon is produced by treating silica with coke at very high temperature (Equation 1). The product consists of about 98% silicon and about 1-2% of impurities in the form of metals and metal oxides. Further purification is done by converting silicon to trichlorosilane (Equation 2). The trichlorosilane is purified by distillation. Finally, pure silicon is obtained by reducing the trichlorosilane by hydrogen (Equation 3).</p><p>\\[\\begin{array}{rcll} \\ce{SiO2 + 2C} & \\ce{->} & \\ce{Si + 2CO} & \\qquad (1)\\\\ \\ce{Si + 3HCl} & \\ce{->} & \\ce{SiCl3H + H2} & \\qquad (2)\\\\ \\ce{SiCl3H + H2} & \\ce{->} & \\ce{Si + 3HCl} & \\qquad (3) \\end{array}\\]</p>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Some situations from daily life are described below. Which one of them <b>cannot</b> be represented as a problem in graph theory?</p>",
+   "opts": [
+    [
+     "A",
+     "A salesman wants to represent annual sale of computers over last 10 years."
+    ],
+    [
+     "B",
+     "An electrician wants to connect 10 computers in the school to the Internet."
+    ],
+    [
+     "C",
+     "A Web-master wants to design a website with 10 web-pages linked to each other."
+    ],
+    [
+     "D",
+     "A postman has to deliver letters to 10 households taking the shortest path."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Three points \\(P\\), \\(Q\\) and \\(R\\) lie in the plane. Which of these is <b>not</b> a “graph”?</p>",
+   "opts": [
+    [
+     "A",
+     "The triangle formed by \\(P\\), \\(Q\\) and \\(R\\)."
+    ],
+    [
+     "B",
+     "A line segment between \\(Q\\) and \\(R\\)."
+    ],
+    [
+     "C",
+     "A vector from \\(P\\) to \\(Q\\)."
+    ],
+    [
+     "D",
+     "A circle centred at \\(P\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Among the following statements, the <b>false</b> statement is</p>",
+   "opts": [
+    [
+     "A",
+     "In a study of interacting particles, mutual forces can be taken as edges."
+    ],
+    [
+     "B",
+     "In a study of a bus network, zonal boundaries can be taken as edges."
+    ],
+    [
+     "C",
+     "In the nervous system, sensory receptors can be taken as vertices."
+    ],
+    [
+     "D",
+     "In a study of government aid programme, aid recipients can be taken as vertices."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In the first step (Equation 1), which of the following oxide impurity would also reduce to the corresponding metal?</p>",
+   "opts": [
+    [
+     "A",
+     "Iron oxide."
+    ],
+    [
+     "B",
+     "Aluminium oxide."
+    ],
+    [
+     "C",
+     "Calcium oxide."
+    ],
+    [
+     "D",
+     "Sodium oxide."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>The most likely geometry for a silicate unit is</p>",
+   "opts": [
+    [
+     "A",
+     "square planar."
+    ],
+    [
+     "B",
+     "square pyramidal."
+    ],
+    [
+     "C",
+     "tetrahedral."
+    ],
+    [
+     "D",
+     "octahedral."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In step 2 (Equation 2), silicon is converted to trichlorosilane as the trichlorosilane</p>",
+   "opts": [
+    [
+     "A",
+     "can be oxidised easily."
+    ],
+    [
+     "B",
+     "is further reduced by the hydrogen formed in the process."
+    ],
+    [
+     "C",
+     "can be separated by dissolving in water."
+    ],
+    [
+     "D",
+     "has a lower boiling point than that of the solid impurities."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the graph below, the scale on x-axis shows consumption of electric energy per person per year and y-axis shows human development index (HDI) indicating average living conditions for the citizens. The data corresponds to the year 2003-2004. Choose the statement which is not consistent with the information presented in the graph.</p><p style=\"text-align:center\"><img src=\"img/1_7_graph.png\" alt=\"Scatter plot of Human Development Index (HDI) against electricity consumption (kWh/person.year) for various countries\"></p>",
+   "opts": [
+    [
+     "A",
+     "USA’s position is significantly away from the overall trend curve."
+    ],
+    [
+     "B",
+     "India’s position on the graph indicates both low electric consumption as well as low HDI."
+    ],
+    [
+     "C",
+     "A cluster of countries that includes Germany roughly indicates optimal electric consumption for high HDI."
+    ],
+    [
+     "D",
+     "As per the overall trend, Saudi Arabia shows excess electric consumption in relation to its HDI."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the polynomial, \\((x-a)m^2+(a+x)m-2x\\). One of the factors of this polynomial is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(m+1\\)."
+    ],
+    [
+     "B",
+     "\\(m-1\\)."
+    ],
+    [
+     "C",
+     "\\(x-a\\)."
+    ],
+    [
+     "D",
+     "\\(x+a\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Mr. A and Mrs. A have two daughters. Mr. A’s paternal grandmother has a genetic disorder related to the X-chromosome, whereas Mrs A’s family lineage has no history for the same disorder. The probability that at least one of the daughters of the couple will show the same disorder is</p>",
+   "opts": [
+    [
+     "A",
+     "0.33."
+    ],
+    [
+     "B",
+     "0.125."
+    ],
+    [
+     "C",
+     "0.0625."
+    ],
+    [
+     "D",
+     "0."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Following is the \\(d_{xy}\\) orbital diagram. The X and Y axes are shown, while Z-axis is directed perpendicular to the plane of the paper. Under which of the following operations would the orbital remain identical?</p><p style=\"text-align:center\"><img src=\"img/1_10_orbital.png\" alt=\"d_xy orbital: four lobes between the x and y axes, + lobes in the first and third quadrants, − lobes in the second and fourth\"></p>",
+   "opts": [
+    [
+     "A",
+     "Rotation of \\(180^\\circ\\) about Y axis."
+    ],
+    [
+     "B",
+     "Rotation of \\(180^\\circ\\) about X axis."
+    ],
+    [
+     "C",
+     "Reflection in YZ plane."
+    ],
+    [
+     "D",
+     "Reflection in XY plane."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.11",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which one of the following numbers is a perfect square?</p>",
+   "opts": [
+    [
+     "A",
+     "436928."
+    ],
+    [
+     "B",
+     "452929."
+    ],
+    [
+     "C",
+     "469232."
+    ],
+    [
+     "D",
+     "478637."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.12",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Marks of 20 students in a class were written in descending order in a mark sheet. However, the marks of first 2 and last 2 students got erased due to a mistake. Which of the following will definitely remain unaffected?</p>",
+   "opts": [
+    [
+     "A",
+     "Mean."
+    ],
+    [
+     "B",
+     "Mode."
+    ],
+    [
+     "C",
+     "Median."
+    ],
+    [
+     "D",
+     "none of these."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.13",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following group of diseases is water-borne?</p>",
+   "opts": [
+    [
+     "A",
+     "Jaundice, dysentery, cholera."
+    ],
+    [
+     "B",
+     "Cholera, malaria, filaria."
+    ],
+    [
+     "C",
+     "Jaundice, cholera, tetanus."
+    ],
+    [
+     "D",
+     "Malaria, diarrhea, tetanus."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.14",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of moles of solute present in 1 kg of a solvent is called its</p>",
+   "opts": [
+    [
+     "A",
+     "molality."
+    ],
+    [
+     "B",
+     "molarity."
+    ],
+    [
+     "C",
+     "normality."
+    ],
+    [
+     "D",
+     "formality."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.15",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The year 2011 was celebrated as the International Year of Chemistry and it marked the centenary of Nobel prize in Chemistry for</p>",
+   "opts": [
+    [
+     "A",
+     "Otto Hahn’s discovery of fission of heavy elements."
+    ],
+    [
+     "B",
+     "Marie Curie’s discovery of Radium &amp; Polonium."
+    ],
+    [
+     "C",
+     "Dmitri Mendeleev’s discovery of the periodic table."
+    ],
+    [
+     "D",
+     "Svante August Arrhenius’s electrolytic theory of dissociation."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.16",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Recent studies using DNA sequencing reveal that <i>Homo sapiens</i> originated in</p>",
+   "opts": [
+    [
+     "A",
+     "Middle East."
+    ],
+    [
+     "B",
+     "East Asia."
+    ],
+    [
+     "C",
+     "Central Africa."
+    ],
+    [
+     "D",
+     "Indian subcontinent."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.17",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Recently, India has been declared free of Polio by the World Health Organisation. The causative organism for Polio is a</p>",
+   "opts": [
+    [
+     "A",
+     "bacterium."
+    ],
+    [
+     "B",
+     "virus."
+    ],
+    [
+     "C",
+     "protozoan."
+    ],
+    [
+     "D",
+     "parasitic worm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.18",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the context of computer networks, the acronym LAN stands for</p>",
+   "opts": [
+    [
+     "A",
+     "Large Area Network."
+    ],
+    [
+     "B",
+     "Linked Area Network."
+    ],
+    [
+     "C",
+     "Local Area Network."
+    ],
+    [
+     "D",
+     "Limited Area Network."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.19",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>India has a major Antarctic programme under which 30 scientific expeditions have been carried out. The research centre set up in Antarctica by India in 1989 and operating till today is named</p>",
+   "opts": [
+    [
+     "A",
+     "Dakshin Gangotri."
+    ],
+    [
+     "B",
+     "Rohini."
+    ],
+    [
+     "C",
+     "Maitri."
+    ],
+    [
+     "D",
+     "Megha."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The results obtained after following the experimental design of Meselson and Stahl to study DNA replication are shown in the adjacent figure. These results suggest that the mode of DNA replication is</p><p style=\"text-align:center\"><img src=\"img/2_1_fig.png\" alt=\"Four centrifuge tubes for generations 0 to 3: generation 0 has one band at the N15 position; generations 1 and 2 have a band at the N14 position and a band at the N15 position; generation 3 has a dark N14 band and a light N15 band\"></p>",
+   "opts": [
+    [
+     "A",
+     "conservative."
+    ],
+    [
+     "B",
+     "semi-conservative"
+    ],
+    [
+     "C",
+     "dispersive"
+    ],
+    [
+     "D",
+     "none of the these."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Desert animals need to conserve water. Kidneys regulate the concentration of salt and water in blood through the formation and excretion of urine. A kidney is composed of approximately one million units called nephrons. The kidneys of desert animals have modified nephrons which help them survive long periods without water. Which one of these options would be the expected modification?</p>",
+   "opts": [
+    [
+     "A",
+     "A very short collecting duct."
+    ],
+    [
+     "B",
+     "A very long loop of Henle."
+    ],
+    [
+     "C",
+     "A very short distal tubule."
+    ],
+    [
+     "D",
+     "A very large Bowman’s capsule."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an <i>in vitro</i> transcription experiment, the transcript and both the strands of DNA were separated and analyzed for their base composition. The result obtained is shown in the following table. Determine which DNA strand is serving as the template for mRNA synthesis.</p><table><thead><tr><th></th><th>G</th><th>A</th><th>T</th><th>C</th><th>U</th></tr></thead><tbody><tr><td>DNA Strand 1</td><td>23.8</td><td>30</td><td>26</td><td>20</td><td>0</td></tr><tr><td>DNA Strand 2</td><td>20</td><td>26.2</td><td>30</td><td>24.1</td><td>0</td></tr><tr><td>mRNA</td><td>24</td><td>29.6</td><td>0</td><td>20</td><td>25.8</td></tr></tbody></table>",
+   "opts": [
+    [
+     "A",
+     "Strand 1."
+    ],
+    [
+     "B",
+     "Strand 2."
+    ],
+    [
+     "C",
+     "Both strands 1 and 2."
+    ],
+    [
+     "D",
+     "Neither strand 1 nor 2."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Telomeres are nucleotide sequences at the ends of DNA molecules of eukaryotic cells. Since linear chromosomal DNA gets shortened naturally after each round of replication, telomeres protect the genes near the ends of DNA from being eroded. An enzyme, telomerase, catalyses the lengthening of telomeres. In which of the following cells do you expect the activity of telomerase to be the highest?</p>",
+   "opts": [
+    [
+     "A",
+     "Differentiated cells."
+    ],
+    [
+     "B",
+     "Stem cells."
+    ],
+    [
+     "C",
+     "Actively respiring cells."
+    ],
+    [
+     "D",
+     "Aging cells."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The graph below depicts serum antibody levels in a child after vaccination. Which antibody types do the curves A and B represent, respectively?</p><p style=\"text-align:center\"><img src=\"img/2_5_graph.png\" alt=\"Serum antibody titre versus weeks after first and second exposure to antigen: solid curve A rises modestly after first exposure and much higher after second exposure; dashed curve B shows small short peaks after each exposure\"></p>",
+   "opts": [
+    [
+     "A",
+     "IgA, IgM."
+    ],
+    [
+     "B",
+     "IgM, IgG."
+    ],
+    [
+     "C",
+     "IgA, IgE."
+    ],
+    [
+     "D",
+     "IgG, IgM."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Insectivorous plants have evolved an ability to capture and digest insects in addition to their ability to photosynthesize. Which of the following nutritional requirements is most likely being partially met by this “carnivorous” ability of plants?</p>",
+   "opts": [
+    [
+     "A",
+     "Carbon."
+    ],
+    [
+     "B",
+     "Oxygen."
+    ],
+    [
+     "C",
+     "Nitrogen."
+    ],
+    [
+     "D",
+     "Hydrogen."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The phenomenon of “linked genes” contradicts which of the following fundamental principles of genetics?</p>",
+   "opts": [
+    [
+     "A",
+     "Law of segregation."
+    ],
+    [
+     "B",
+     "Principle of dominance and recessivity."
+    ],
+    [
+     "C",
+     "Principle of independent assortment."
+    ],
+    [
+     "D",
+     "Incomplete dominance."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The endosymbiotic theory of evolution is based on a phenomenon in which one organism engulfs another but does not digest it. Both organisms continue to live together in an arrangement that is mutually beneficial. It is considered to be one of the key evolutionary events that led to the development of higher eukaryotic organisms including plants and animals. The organelles of a eukaryotic cell that are believed to have originated through (such) early endosymbiotic events are</p>",
+   "opts": [
+    [
+     "A",
+     "Golgi bodies and chloroplasts."
+    ],
+    [
+     "B",
+     "chloroplasts and endoplasmic reticulum."
+    ],
+    [
+     "C",
+     "mitochondria and chloroplasts."
+    ],
+    [
+     "D",
+     "mitochondria and lysosomes."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Below is a generalized representation of the process of anaerobic cellular respiration. Which molecules represent X, Y, Z, respectively?</p><p style=\"text-align:center\"><img src=\"img/2_9_scheme.png\" alt=\"Glucose arrow Pyruvate, with X produced from the glucose to pyruvate step; pyruvate branches to Y, and to Z with release of CO2\"></p>",
+   "opts": [
+    [
+     "A",
+     "ATP, ethanol, lactate."
+    ],
+    [
+     "B",
+     "Ethanol, lactate, ATP."
+    ],
+    [
+     "C",
+     "Ethanol, ATP lactate."
+    ],
+    [
+     "D",
+     "ATP, lactate, ethanol."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Flowering plants can reproduce either sexually (through fusion of haploid gametes that are produced following meiotic divisions in reproductive organs) or asexually (from diploid vegetative organs). The following statements represent a mix of correct and incorrect general features of both these modes of reproduction.</p><ol><li>In sexual reproduction, progeny are genetically different from each other.</li><li>In asexual mode of reproduction, progeny are genetically identical to each other but different from the parent.</li><li>Development of greater adaptive ability is possible in case of progeny derived by sexual reproduction.</li><li>A minor change in the habitat may adversely affect all offspring derived by asexual reproduction.</li><li>A bisexual plant grown in isolation is incapable of sexual reproduction.</li></ol><p>Which of the following combinations of the above statements correctly represents general features of both sexual and asexual reproduction of plants?</p>",
+   "opts": [
+    [
+     "A",
+     "1, 3 and 4."
+    ],
+    [
+     "B",
+     "1, 2 and 5."
+    ],
+    [
+     "C",
+     "1, 4 and 5."
+    ],
+    [
+     "D",
+     "1, 2 and 3."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An operon comprises of regulatory DNA sequences such as activator and repressor binding sites near the promoter and controls the transcription of structural genes as a single mRNA. Lac operon is a classical example of gene regulation related to the primary utilization of carbon source for energy in the gut bacterium, <i>Escherichia coli</i>. The transcription of structural genes is governed by availability of different concentration of glucose and/or lactose in the medium. Which of the following statements related to the Lac operon is/are true.</p>",
+   "opts": [
+    [
+     "A",
+     "Repressor binds to the RNA polymerase."
+    ],
+    [
+     "B",
+     "cAMP level will be low in the absence of glucose."
+    ],
+    [
+     "C",
+     "Lac operon works on the principle of negative regulation."
+    ],
+    [
+     "D",
+     "If glucose is absent and lactose is present, high levels of lac mRNA will be synthesized."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p><i>E. coli</i> is a bacterium that is routinely used in cloning experiments and can be grown on artificially synthesized media in the laboratory. One of the strains of this bacterium, XL-1 Blue, is naturally resistant to the antibiotic, tetracycline. A genetic transformation experiment was performed to introduce a plasmid that encodes an ampicillin resistance gene into this strain. Following transformation, an equal number of cells were grown independently on two types of growth media - (A) growth medium with tetracycline alone and (B) growth medium with tetracycline and ampicillin. The number of colonies that grew on medium A was much higher than that obtained on medium B. Which of the following statement(s) explain the above observation?</p>",
+   "opts": [
+    [
+     "A",
+     "The transformation efficiency of cells is lower than their viability."
+    ],
+    [
+     "B",
+     "Untransformed cells also grew on growth medium “A”."
+    ],
+    [
+     "C",
+     "Tetracycline was inhibitory to the growth of bacterial cells."
+    ],
+    [
+     "D",
+     "Ampicillin did not allow transformed cells to grow on growth medium “B”."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Birth records of 4 babies were mixed up in a hospital. The ABO blood groups of the four babies were known to be A, B, AB and O. To determine their respective parents, blood groups of all parents, except the father of baby III were tested. Choose the correct statements:</p><table><thead><tr><th colspan=\"2\"></th><th>Blood Type</th></tr></thead><tbody><tr><td rowspan=\"2\">Parents I</td><td>father</td><td>AB</td></tr><tr><td>mother</td><td>O</td></tr><tr><td rowspan=\"2\">Parents II</td><td>father</td><td>A</td></tr><tr><td>mother</td><td>O</td></tr><tr><td rowspan=\"2\">Parents III</td><td>father</td><td>Unknown</td></tr><tr><td>mother</td><td>A</td></tr><tr><td rowspan=\"2\">Parents IV</td><td>father</td><td>O</td></tr><tr><td>mother</td><td>O</td></tr></tbody></table>",
+   "opts": [
+    [
+     "A",
+     "The blood group of the Father III could be A and baby III is A."
+    ],
+    [
+     "B",
+     "The blood group of Father III could be B and baby III is AB."
+    ],
+    [
+     "C",
+     "The blood group of Father III could be either AB or B."
+    ],
+    [
+     "D",
+     "The blood group of Father II could be O and baby III A."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Presynaptic neurons generate nerve impulses (action potentials) which are transmitted to the postsynaptic neuron via synapses (junctions). Presynaptic neurons release neurotransmitters in the synapse which bind to the specific receptors on the postsynaptic neuron. A diagrammatic figure showing connectivity of neurons in a neural circuit is given below. The dendrites and cell body of a postsynaptic neuron (A) receive synaptic contacts from 5 different presynaptic neurons (1, 2, 3, 4, and 5). The presynaptic neurons 1 and 5 release an excitatory neurotransmitter, acetylcholine (Ach) to act on the postsynaptic neuron A, whereas presynaptic neurons 2, 3 and 4 release an inhibitory neurotransmitter, \\(\\gamma\\)-amino butyric acid (GABA) to act on ‘A’. The ability of the postsynaptic neuron to generate the action potential depends upon the relative contribution from the excitatory and inhibitory neurotransmitters. Choose the correct answer(s) from the options given below.</p><p style=\"text-align:center\"><img src=\"img/2_14_neurons.png\" alt=\"Postsynaptic neuron A with dendrites and cell body receiving synaptic contacts from five presynaptic neurons labelled 1 to 5\"></p>",
+   "opts": [
+    [
+     "A",
+     "Neuron A will generate an action potential if only neurons 1 and 5 release Ach on it."
+    ],
+    [
+     "B",
+     "Neuron A will generate an action potential if neuron 1 releases Ach and at the same time neurons 2, 3, and 4 release GABA on it."
+    ],
+    [
+     "C",
+     "Neuron A will not generate an action potential but instead gets inhibited if neuron 1 releases Ach and at the same time neurons 2, 3, and 4 release GABA on it."
+    ],
+    [
+     "D",
+     "All of the above."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct order of acidity of the following compounds is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{HOCl} \\lt \\ce{HClO2} \\lt \\ce{HClO4} \\approx \\ce{HIO4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{HOCl} \\lt \\ce{HClO2} \\lt \\ce{HIO4} \\lt \\ce{HClO4}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{HIO4} \\approx \\ce{HClO4} \\lt \\ce{HClO2} \\lt \\ce{HOCl}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{HOCl} \\lt \\ce{HClO2} \\lt \\ce{HClO4} \\lt \\ce{HIO4}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The probability distribution for the speed (\\(v\\)) of molecules for an ideal gas at temperature \\(T\\), is given by</p><p>\\[f(v)=4\\pi v^2\\left(\\frac{m}{2\\pi k_BT}\\right)^{3/2}\\exp\\left(-\\frac{mv^2}{2k_BT}\\right)\\]</p><p>where \\(m\\) is the mass of a molecule and \\(k_{\\mathrm{B}}\\) is the Boltzmann constant. Among the following, the correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "The most probable velocity is proportional to \\(T^{3/2}\\)."
+    ],
+    [
+     "B",
+     "For two different gases A and B, the average velocity of the molecules of A is same as that of B, at a given temperature."
+    ],
+    [
+     "C",
+     "For two different gases A and B, the average kinetic energy of the molecules of A is same as that of B, at a given temperature."
+    ],
+    [
+     "D",
+     "The most probable velocity is higher than the average velocity."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For the complete electrolysis of 1 mole of water using a voltage of 100V across two electrodes, the minimum amount of electrical energy (in Joule) to be spent is (F is the Faraday constant)</p>",
+   "opts": [
+    [
+     "A",
+     "200F"
+    ],
+    [
+     "B",
+     "100F"
+    ],
+    [
+     "C",
+     "F/50"
+    ],
+    [
+     "D",
+     "F/100"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The relative stabilities of \\(\\ce{N2}\\), \\(\\ce{N2+}\\), and \\(\\ce{N2-}\\) are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{N2} \\gt \\ce{N2+} \\approx \\ce{N2-}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{N2} \\approx \\ce{N2+} \\gt \\ce{N2-}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{N2} \\lt \\ce{N2+} \\approx \\ce{N2-}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{N2} \\approx \\ce{N2+} \\lt \\ce{N2-}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following pentachlorides does not exist?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{PCl5}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{SbCl5}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{AsCl5}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{BiCl5}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number and type of interstices present in a cubic closed-pack structure of \\(N\\) atoms are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(N\\), tetrahedral."
+    ],
+    [
+     "B",
+     "\\(2N\\), tetrahedral."
+    ],
+    [
+     "C",
+     "\\(2N\\), octahedral."
+    ],
+    [
+     "D",
+     "\\(4N\\), tetrahedral."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mixture of two isomeric pentoses on reaction with hydroxylamine gives 5 millimoles of a mixture of oximes. The same mixture of pentoses on treatment with bromine water produces a mixture with one of the pentoses unchanged (0.45g). The other product reacts with \\(\\ce{NaHCO3}\\). The mixture of the pentoses consists of</p>",
+   "opts": [
+    [
+     "A",
+     "0.45g aldose and 0.45g ketose."
+    ],
+    [
+     "B",
+     "0.3g aldose and 0.45g ketose."
+    ],
+    [
+     "C",
+     "0.45g ketose and 0.40g aldose."
+    ],
+    [
+     "D",
+     "0.45g aldose and 0.25g ketose."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The IUPAC name of the following compound is</p><p style=\"text-align:center\"><img src=\"img/3_8_struct.png\" alt=\"Skeletal structure: CH3–C≡C–CH(CH3)–CH=CH2\"></p>",
+   "opts": [
+    [
+     "A",
+     "4-vinyl-2-pentyne."
+    ],
+    [
+     "B",
+     "4-methylhex-2-yn-5-ene."
+    ],
+    [
+     "C",
+     "3-methylhex-4-yn-1-ene."
+    ],
+    [
+     "D",
+     "3-methylhex-1-en-4-yne."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the four compounds (a) - (d)</p><p style=\"text-align:center\"><img src=\"img/3_9_structs.png\" alt=\"Four bromodimethylbenzenes (a) to (d): (a) Br para to one methyl with the two methyls adjacent; (b) Br adjacent to a methyl, the three substituents consecutive; (c) 1-bromo-3,5-dimethyl; (d) two methyls para, Br ortho to one of them\"></p><p>Each of them is subjected to the treatment of the following sequence of reagents: (i) Mg, ether (ii) \\(\\ce{CO2}\\) (iii) \\(\\ce{H+}\\), \\(\\ce{H2O}\\) (iv) hot \\(\\ce{KMnO4}\\). The two compounds that give the same product are</p>",
+   "opts": [
+    [
+     "A",
+     "a and b."
+    ],
+    [
+     "B",
+     "b and c."
+    ],
+    [
+     "C",
+     "c and d."
+    ],
+    [
+     "D",
+     "a and d."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The structure of the most predominant species present in the aqueous solution of serine (a natural amino acid) at pH 1 is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_10_optA.png\" alt=\"HO–CH2–CH(NH3+)–COO−\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_10_optB.png\" alt=\"H2O+–CH2–CH(NH2)–COOH\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_10_optC.png\" alt=\"H2O+–CH2–CH(NH3+)–COO−\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_10_optD.png\" alt=\"HO–CH2–CH(NH3+)–COOH\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Naphthalene (X) is an aromatic compound and is the largest single component of coal tar.</p><p style=\"text-align:center\"><img src=\"img/3_11_XY.png\" alt=\"X: naphthalene with positions numbered 1 to 8; Y: phthalic acid (benzene-1,2-dicarboxylic acid)\"></p><p>To prove the structure of naphthalene, Graebe (1869) carried out oxidation studies on it. X on oxidation gives phthalic acid (Y). X can be shown as a resonance hybrid of three principal structures (assumed to be equally contributing). Given the bond lengths (Å): \\(\\mathrm{C_{sp^3}{-}C_{sp^3}} = 1.54\\); \\(\\mathrm{C_{sp^3}{-}C_{sp^2}} = 1.50\\); \\(\\mathrm{C_{sp^2}{-}C_{sp^2}} = 1.48\\); \\(\\mathrm{C_{sp^2}{=}C_{sp^2}} = 1.34\\), choose the correct statement(s) from the following.</p>",
+   "opts": [
+    [
+     "A",
+     "There are ten isomers of dichloronaphthalene."
+    ],
+    [
+     "B",
+     "2-Nitronaphthalene on oxidation gives nitrophthalic acid, while 2-aminonaphthalene gives phthalic acid."
+    ],
+    [
+     "C",
+     "The 1,2-bond in naphthalene has a bond length of 1.39 Å."
+    ],
+    [
+     "D",
+     "Complete reduction of naphthalene gives decalin (\\(\\ce{C10H18}\\)). There are two isomeric decalins."
+    ]
+   ],
+   "flags": [
+    "Key looks doubtful: with the three Kekulé structures equally contributing, the C1–C2 bond is double in two of them and single in one, so its length is (2×1.34 + 1.48)/3 ≈ 1.39 Å, which makes option C appear correct as well. Official Set-A key (ABD) kept unchanged."
+   ]
+  },
+  {
+   "num": "3.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A reaction \\(\\ce{A + B -> C}\\), follows first order kinetics with respect to each reactant, with an overall rate constant, \\(k = 2.0\\times10^{-3}\\,\\mathrm{M^{-1}\\,s^{-1}}\\). The initial concentrations of A and B are 0.10M and 6.93M, respectively. Given \\(ln2 = 0.693\\), choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The concentration of A remaining after 100 seconds is approximately \\(2.5\\times10^{-2}\\)M."
+    ],
+    [
+     "B",
+     "The concentration of B remaining after 100 seconds is approximately 1.73M."
+    ],
+    [
+     "C",
+     "The half-life for A is about 50 seconds."
+    ],
+    [
+     "D",
+     "The half-life for B is about 50 seconds."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Boron is a fairly rare element. However, it has many important applications. It is a nonmetal and has a very high melting point of 2180 °C. It is extracted from borax and it forms a large number of electron deficient compounds. Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "Boron can form \\(\\ce{BF6^{3-}}\\) ion."
+    ],
+    [
+     "B",
+     "\\(\\ce{B2O3}\\) is a basic oxide."
+    ],
+    [
+     "C",
+     "Amorphous boron may be obtained by the reduction of \\(\\ce{B2O3}\\) at high temperature using sodium or magnesium."
+    ],
+    [
+     "D",
+     "Crystalline boron may be obtained by thermal decomposition of diborane (\\(\\ce{B2H6}\\))."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The energy profiles for the two possible mechanisms of the following reaction,</p><p>\\[\\mathrm{R_2}{-}\\!\\!\\begin{array}{c}\\mathrm{R_1}\\\\ | \\\\ \\mathrm{C} \\\\ | \\\\ \\mathrm{R_3}\\end{array}\\!\\!{-}\\mathrm{Br} + \\mathrm{CN^-} \\longrightarrow \\mathrm{R_2}{-}\\!\\!\\begin{array}{c}\\mathrm{R_1}\\\\ | \\\\ \\mathrm{C} \\\\ | \\\\ \\mathrm{R_3}\\end{array}\\!\\!{-}\\mathrm{CN} + \\mathrm{Br^-}\\]</p><p>are given below</p><p style=\"text-align:center\"><img src=\"img/3_14_profiles.png\" alt=\"Figure X: potential energy versus reaction coordinate with two peaks and an intermediate minimum between them; ΔE marked from the intermediate up to the second peak. Figure Y: a single peak\"></p><p>Consider the following substrates (I to IV) for the above reaction<br>I: \\(\\mathrm{R_1 = R_2 = R_3 = H}\\)<br>II: \\(\\mathrm{R_1 = C_2H_5;\\ R_2 = R_3 = H}\\)<br>III: \\(\\mathrm{R_1 = C_2H_5;\\ R_2 = CH_3;\\ R_3 = H}\\)<br>IV: \\(\\mathrm{R_1 = C_2H_5;\\ R_2 = R_3 = CH_3}\\)</p><p>Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The reaction mechanism changes from the one shown in Figure Y to that in Figure X, as one changes the substrate from I to IV."
+    ],
+    [
+     "B",
+     "Considering the mechanism corresponding to Figure X for substrates I to IV, the correct order of \\(\\Delta E\\) is: \\(\\Delta E_{\\mathrm{I}} \\lt \\Delta E_{\\mathrm{II}} \\lt \\Delta E_{\\mathrm{III}} \\lt \\Delta E_{\\mathrm{IV}}\\)"
+    ],
+    [
+     "C",
+     "The reaction for substrate I follows 2<sup>nd</sup> order kinetics and that for IV follows 1<sup>st</sup> order kinetics."
+    ],
+    [
+     "D",
+     "If \\(\\mathrm{CN^-}\\) is taken in large excess, it is difficult to ascertain if the reaction follows mechanism corresponding to energy profile in Figure X or that in Figure Y."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\[\\begin{pmatrix}\\cot\\theta & -1\\\\ 1 & \\cot\\theta\\end{pmatrix}\\begin{pmatrix}\\cot\\theta & 1\\\\ -1 & \\cot\\theta\\end{pmatrix}^{-1}=\\begin{pmatrix}\\alpha & -\\beta\\\\ \\beta & \\alpha\\end{pmatrix}\\] then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha=1\\) and \\(\\beta=1\\)."
+    ],
+    [
+     "B",
+     "\\(\\alpha=1\\) and \\(\\beta=0\\)."
+    ],
+    [
+     "C",
+     "\\(\\alpha=\\cos2\\theta\\) and \\(\\beta=\\sin2\\theta\\)."
+    ],
+    [
+     "D",
+     "\\(\\alpha=\\cos\\theta\\) and \\(\\beta=\\sin\\theta\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The domain and range of the function \\(\\log(|\\log x|)\\) are respectively,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathbb{R}\\) and \\(\\mathbb{R}\\)."
+    ],
+    [
+     "B",
+     "\\((0,\\,\\infty)\\) and \\(\\mathbb{R}\\)."
+    ],
+    [
+     "C",
+     "\\((0,\\,1)\\cup(1,\\,\\infty)\\) and \\(\\mathbb{R}\\)."
+    ],
+    [
+     "D",
+     "\\(\\mathbb{R}\\) and \\((0,\\,\\infty)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(f\\) is a polynomial function which is odd, then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f+1\\) is an odd function."
+    ],
+    [
+     "B",
+     "the derivative \\(f'\\) is an even function."
+    ],
+    [
+     "C",
+     "the number of real roots is always more than 1."
+    ],
+    [
+     "D",
+     "there is no real root."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(f(x)=\\displaystyle\\int_0^x te^{-t}dt\\) then</p>",
+   "opts": [
+    [
+     "A",
+     "it has a minimum but not a maximum."
+    ],
+    [
+     "B",
+     "it has a maximum but not a minimum."
+    ],
+    [
+     "C",
+     "it has neither a maximum nor a minimum."
+    ],
+    [
+     "D",
+     "the function \\(f\\) is not defined."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(x\\in\\mathbb{R}\\) with \\(|x|\\lt 1\\), the value of \\(\\displaystyle\\sum_{n=0}^{\\infty}(1+n)x^n\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{x^2+x+1}{(1-x)^2}\\)."
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{1-x}\\)."
+    ],
+    [
+     "C",
+     "\\(\\dfrac{x^2-x+1}{(1-x)^2}\\)."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{(1-x)^2}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S\\) denote the set \\(\\{1,\\{1,2\\},\\{1,2,3\\}\\}\\). Then,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\{1,2\\}\\cup\\{1\\}\\subseteq S\\)."
+    ],
+    [
+     "B",
+     "\\(S\\setminus\\{1,2,3\\}=\\{1,\\{1,2\\}\\}\\)."
+    ],
+    [
+     "C",
+     "\\(\\{1,2,3\\}\\cup\\{1,2\\}\\in S\\)."
+    ],
+    [
+     "D",
+     "\\(\\{1,2,3\\}\\setminus\\{2,3\\}\\in S\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The examination co-ordinator of NEST-2011 said “it is not true that some candidates of NEST-2011 neither attempted Mathematics nor attempted Physics”. Then we deduce that</p>",
+   "opts": [
+    [
+     "A",
+     "all candidates attempted Mathematics or Physics."
+    ],
+    [
+     "B",
+     "all candidates attempted both Mathematics and Physics."
+    ],
+    [
+     "C",
+     "some candidates attempted both Mathematics and Physics."
+    ],
+    [
+     "D",
+     "some candidates attempted Mathematics or Physics."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of ways of choosing 2 boys and 2 girls in a class for a game of mixed doubles is 1620. Then, the number of ways of choosing 2 students in the class is</p>",
+   "opts": [
+    [
+     "A",
+     "153."
+    ],
+    [
+     "B",
+     "171."
+    ],
+    [
+     "C",
+     "182."
+    ],
+    [
+     "D",
+     "212."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the figure, \\(\\mathsf{PQRS}\\) is a square of side length 12 and \\(\\mathsf{XPQ}\\) is a traingle constructed on \\(\\mathsf{QR}\\) outwardly such that \\(\\mathsf{XQ} = \\mathsf{XR}\\). If area of the figure \\(\\mathsf{PQXRS}\\) is 192, then area of the figure (\\(\\mathsf{PRX}\\)) lies between</p><p style=\"text-align:center\"><img src=\"img/4_9_fig.png\" alt=\"Square PQRS (R top-left, Q top-right, S bottom-left, P bottom-right, side QP = 12) with isosceles triangle XRQ on top (XR = XQ); segments RP and XP drawn\"></p>",
+   "opts": [
+    [
+     "A",
+     "50 and 60."
+    ],
+    [
+     "B",
+     "60 and 70."
+    ],
+    [
+     "C",
+     "70 and 80."
+    ],
+    [
+     "D",
+     "80 and 90."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A fair coin is repeatedly tossed. Let \\(\\mathsf{X}\\) be the event that we get at least 2 heads in 4 tosses and \\(\\mathsf{Y}\\) be the event that we get at least 3 heads in 6 tosses. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathsf{X}\\) is a more likely event than \\(Y\\)."
+    ],
+    [
+     "B",
+     "\\(\\mathsf{Y}\\) is a more likely event than \\(X\\)."
+    ],
+    [
+     "C",
+     "both events are equally likely."
+    ],
+    [
+     "D",
+     "given data is insufficient to draw any such conclusion."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For any real number \\(t\\) belonging to the open interval \\((0,\\,\\frac{1}{2})\\) consider the quadratic equation</p><p>\\[p_t(x) = (t-t^2)x^2-(1-t)x+t^2 = 0\\]</p><p>in \\(x\\). Let \\(\\alpha_t, \\beta_t\\) denote the roots of \\(p_t\\)., Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\alpha_t\\) and \\(\\beta_t\\) are always imaginary."
+    ],
+    [
+     "B",
+     "For infinitely many values of \\(t\\), the corresponding root \\(\\alpha_t\\) is rational and for infinitely many values of \\(t\\), \\(\\alpha_t\\) is irrational."
+    ],
+    [
+     "C",
+     "\\(\\alpha_t\\) and \\(\\beta_t\\) are real and positive; one of \\(\\alpha_t\\) and \\(\\beta_t\\) is greater than 1 and other is less than 1."
+    ],
+    [
+     "D",
+     "If \\(t\\to(\\frac{1}{2})-\\), then \\(|\\alpha_t-\\beta_t|\\to0\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The composite function \\(g\\circ f\\) is a constant function if</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f(x)=(\\cos^{-1}x, \\sin^{-1}x)\\) and \\(g(x,y)=x+y\\)."
+    ],
+    [
+     "B",
+     "\\(f(x)=[x]\\) and \\(g(x)=x-[x]\\), where \\([x]\\) denotes the largest integer less than or equal to \\(x\\)."
+    ],
+    [
+     "C",
+     "\\(f(x)=\\dfrac{x}{|x|}\\) and \\(g(x)=\\cos(\\frac{\\pi}{2}x)\\)."
+    ],
+    [
+     "D",
+     "\\(f(x)=|\\sin x|\\) and \\(g(x)=x-[x]\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For any real number \\(x\\), let \\([x]\\) denote the largest integer less than or equal to \\(x\\) and \\(\\langle x\\rangle = x-[x]\\). If \\(x, y, z\\) are real numbers, then which of the following statements are correct ?</p>",
+   "opts": [
+    [
+     "A",
+     "\\([x+y+z] = [x+y]+[z+\\langle x+y\\rangle]\\)."
+    ],
+    [
+     "B",
+     "\\(\\langle x+y+z\\rangle = \\langle\\langle x+y\\rangle+z\\rangle\\)."
+    ],
+    [
+     "C",
+     "\\([xyz] = [xy][z\\langle xy\\rangle]\\)."
+    ],
+    [
+     "D",
+     "If \\(0\\lt z\\lt 1\\), then \\(\\langle xyz\\rangle \\lt \\langle xy\\rangle\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\mathsf{X}, \\mathsf{Y}\\) be points on the same side of a straight line \\(\\ell\\) in a plane. Suppose \\(\\mathsf{P}\\) is a point on \\(\\ell\\) such that \\(\\mathsf{XP} + \\mathsf{PY}\\) is the minimum. Then</p>",
+   "opts": [
+    [
+     "A",
+     "The line joining \\(\\mathsf{P}\\) and the midpoint of \\(\\mathsf{XY}\\) is perpendicular to \\(\\ell\\)."
+    ],
+    [
+     "B",
+     "\\(\\mathsf{XP}\\) and \\(\\mathsf{YP}\\) are equally inclined to \\(\\ell\\)."
+    ],
+    [
+     "C",
+     "The ellipse with \\(X\\) and \\(Y\\) as foci passing through \\(\\mathsf{P}\\) has \\(\\ell\\) as its tangent at \\(\\mathsf{P}\\)."
+    ],
+    [
+     "D",
+     "The circumcircle of triangle \\(\\mathsf{XYP}\\) has \\(\\ell\\) as its tangent at \\(\\mathsf{P}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A tape is wound tightly around a cylinder of radius 1 cm. After winding, the radius of the cylinder is found to be 2 cm. If the length of the tape is 10 m then the thickness of the tape should be about</p>",
+   "opts": [
+    [
+     "A",
+     "0.001 mm."
+    ],
+    [
+     "B",
+     "0.01 mm."
+    ],
+    [
+     "C",
+     "0.1 mm."
+    ],
+    [
+     "D",
+     "1.0 mm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A thin ring, a disk and an annular cylinder, of same mass M, are released from a point 3.6 m from the ground up an inclined plane of \\(30^o\\) inclination. The ring and the disk have the same radius R. For the annular cylinder, the outer radius is R and the inner radius is R/2. Times taken by the ring, disk and annular cylinder, respectively, to reach the ground are in the ratio,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{2}:\\sqrt{1.5}:\\sqrt{1.6}\\)."
+    ],
+    [
+     "B",
+     "\\(\\sqrt{1.4}:\\sqrt{1.5}:\\sqrt{2}\\)."
+    ],
+    [
+     "C",
+     "\\(\\sqrt{2}:\\sqrt{1.5}:\\sqrt{1.5}\\)."
+    ],
+    [
+     "D",
+     "\\(\\sqrt{1.4}:\\sqrt{1.5}:\\sqrt{1.6}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A hot-air balloon is rising vertically with a constant velocity of 10 m/sec. An object is dropped from the balloon when it is 60 m above the ground. The angle of elevation of the Sun is \\(45^o\\). When the falling object is 33.75 m from the ground, the rate at which the shadow of the object is traveling along the ground is (take g = 10 m/sec<sup>2</sup>)</p>",
+   "opts": [
+    [
+     "A",
+     "15 m/sec."
+    ],
+    [
+     "B",
+     "20 m/sec."
+    ],
+    [
+     "C",
+     "25 m/sec."
+    ],
+    [
+     "D",
+     "30 m/sec."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A massless rod of length \\(L\\) is hanging from a horizontal ceiling with help of two wires, of equal length and diameter, attached to the ends of the rod. The Young’s modulus of the first wire is \\(Y\\) and the second wire is \\(1.2Y\\). A mass \\(M\\) is attached to the rod at a distance \\(X\\) from the first wire. If the stretching of the two wires is equal then \\(X/L\\) is</p><p style=\"text-align:center\"><img src=\"img/5_4_fig.png\" alt=\"Rod of length L hanging from the ceiling by a wire of Young's modulus Y at the left end and 1.2Y at the right end; mass M hangs at distance X from the left wire\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{5}{11}\\)."
+    ],
+    [
+     "B",
+     "\\(\\dfrac{6}{11}\\)."
+    ],
+    [
+     "C",
+     "\\(\\dfrac{7}{11}\\)."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{9}{11}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Water in a dam is 15 m deep. A horizontal pipe of 4 cm diameter passes through the wall of the dam 6 m below the surface of the water. A plug secures the pipe opening. The frictional force between the plug and the pipe wall is about (Take density of water to be \\(10^3\\) Kg/m<sup>3</sup> and g is 10 m/s<sup>2</sup>.)</p>",
+   "opts": [
+    [
+     "A",
+     "65 N."
+    ],
+    [
+     "B",
+     "70 N."
+    ],
+    [
+     "C",
+     "75 N."
+    ],
+    [
+     "D",
+     "80 N."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A uniformly charged sphere, of total charge \\(Q\\), is expanding uniformly about its center. The magnitude of the electric field \\(E\\) at a point \\(r\\) from the center of the sphere as a function of radius of the sphere varies as,</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/5_6_optA.png\" alt=\"E rises linearly to a peak at a dotted mark on the r axis, then falls linearly\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/5_6_optB.png\" alt=\"E rises linearly to a peak at a dotted mark, then decreases as a curve towards zero\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/5_6_optC.png\" alt=\"E constant up to a dotted mark, then decreases as a curve towards zero\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/5_6_optD.png\" alt=\"E rises as an upward-curving curve to a dotted mark, then stays constant\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A disk of mass \\(M\\) and radius \\(R\\) is attached to a spring of constant \\(k\\) as shown in the figure below. The disk rolls back and forth without slipping. The angular frequency of the motion of the disk is,</p><p style=\"text-align:center\"><img src=\"img/5_7_fig.png\" alt=\"Horizontal spring of constant k from a wall attached to the centre of a disk of radius R resting on the floor\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sqrt{k/2M}\\)."
+    ],
+    [
+     "B",
+     "\\(\\sqrt{2k/3M}\\)."
+    ],
+    [
+     "C",
+     "\\(\\sqrt{3k/4M}\\)."
+    ],
+    [
+     "D",
+     "\\(\\sqrt{k/M}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two coherent point radio sources \\(S_1\\) and \\(S_2\\), separated by a distance \\(d = 2.3\\) cm, are radiating radio waves of wavelength \\(\\lambda = 1\\) cm. A detector is moved in the plane of the sources along a circular path of radius \\(R\\) with center at midway between the sources and \\(R \\gt\\gt d\\). The number of interference maxima that will be detected as the detector completes one circle is</p>",
+   "opts": [
+    [
+     "A",
+     "8."
+    ],
+    [
+     "B",
+     "10."
+    ],
+    [
+     "C",
+     "12."
+    ],
+    [
+     "D",
+     "14."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a 3-level system with energies \\(E_1\\), \\(E_2\\) and \\(E_3\\) in ascending order. \\(\\lambda_1\\), \\(\\lambda_2\\) and \\(\\lambda_3\\) are the wavelengths of radiation corresponding to the transitions \\(E_2\\to E_1\\), \\(E_3\\to E_2\\) and \\(E_3\\to E_1\\) respectively. The wavelengths are related by,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\lambda_1 = \\lambda_2\\lambda_3/(\\lambda_3-\\lambda_2)\\)."
+    ],
+    [
+     "B",
+     "\\(\\lambda_2 = \\lambda_3-\\lambda_1\\)."
+    ],
+    [
+     "C",
+     "\\(\\lambda_2 = \\lambda_1\\lambda_3/(\\lambda_1+\\lambda_3)\\)."
+    ],
+    [
+     "D",
+     "\\(\\lambda_3 = \\lambda_1\\lambda_2/(\\lambda_1+\\lambda_2)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Mean free path of cosmic ray proton in water at \\(4^o\\)C is \\(\\lambda\\). If water is cooled to \\(0^o\\)C, then the change in mean free path in water</p>",
+   "opts": [
+    [
+     "A",
+     "will be positive."
+    ],
+    [
+     "B",
+     "will be negative."
+    ],
+    [
+     "C",
+     "will be zero."
+    ],
+    [
+     "D",
+     "cannot be determined."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "dropped",
+   "status_note": "Official Final Answers (Set-A) list 5.11 as DROPPED*, with footnote: “The marks for the physics section will be scaled by a factor of 50/45”. No marks awarded to all; physics section rescaled (section scale = 50/45).",
+   "dropped_award": null,
+   "stem": "<p>In two experiments <b>A</b> and <b>B</b>, the container \\(I\\) contains ice at \\(-30^o\\)C and is kept in thermal contact with another container \\(II\\) containing water at \\(40^o\\)C. The contents, however, are not allowed to mix. The variation of temperature \\(T\\) with time in the two experiments is shown below. Choose the correct statement(s) from the following.</p><p style=\"text-align:center\"><img src=\"img/5_11_graphs.png\" alt=\"Two temperature-versus-time graphs (A) and (B) for containers I and II, each starting at (0,0) axes; in (A) curve I falls and curve II rises to zero then rises further to meet curve I; in (B) curves I and II approach the time axis and meet there\"></p>",
+   "opts": [
+    [
+     "A",
+     "In experiment A, ice melts completely."
+    ],
+    [
+     "B",
+     "In experiment A, water freezes after some time."
+    ],
+    [
+     "C",
+     "In experiment B, water freezes partially."
+    ],
+    [
+     "D",
+     "In experiment B, the total mass of ice at P is more than the initial amount."
+    ]
+   ],
+   "flags": [
+    "Figure does not mark the point P referred to in option D, and the curve labelled I (ice at −30 °C) starts above the time axis while II (water at 40 °C) starts below it; these inconsistencies are probably why the question was dropped (the notice gives no reason)."
+   ]
+  },
+  {
+   "num": "5.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>\\(A\\) and \\(B\\) are two radioactive substances. The half-life of \\(A\\) is same as the average life of \\(B\\). The decay constant of \\(B\\) is 3.33 per day. (assume \\(\\ln 2 = 0.70\\))</p>",
+   "opts": [
+    [
+     "A",
+     "If initially \\(A\\) and \\(B\\) have the same number of nuclei, then the ratio of the number of nuclei of \\(A\\) to that of \\(B\\) will be \\(1/e\\) after 1 day."
+    ],
+    [
+     "B",
+     "If the initial amount of \\(A\\) and \\(B\\) are the same, then the ratio of the number of nuclei of \\(A\\) to that of \\(B\\) will grow exponentially."
+    ],
+    [
+     "C",
+     "If the initial amount of \\(B\\) is twice that of \\(A\\), then the number of nuclei of \\(A\\) and \\(B\\) will be the same after 0.7 days."
+    ],
+    [
+     "D",
+     "85.7% of \\(A\\) will disintegrate in about 3 days."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two concentric, coplanar rigid circular rings of radii \\(r\\) and \\(2r\\) carry currents of magnitude \\(4i\\) and \\(i\\) respectively, in opposite directions. Choose the correct statement(s) from the following.</p>",
+   "opts": [
+    [
+     "A",
+     "The net torque on outer coil is zero."
+    ],
+    [
+     "B",
+     "The net magnetic dipole moment of the coils is zero."
+    ],
+    [
+     "C",
+     "The net force exerted by outer coil on inner coil is zero."
+    ],
+    [
+     "D",
+     "The net magnetic field at center is zero."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key, Final Answers (Set-A) table, PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Light of intensity \\(I_0\\) is incident on air-water interface with an incident angle \\(\\theta\\). The angle between the refracted and the reflected beams is \\(90^o\\). A polarization analyser is inserted in water at a distance of 5cm from the interface. The axis of the analyser makes an angle \\(45^o\\) with respect to the normal to the plane of incidence. Choose the correct statement(s) from the following.</p>",
+   "opts": [
+    [
+     "A",
+     "Intensity of the unpolarized light transmitted through the analyser is less than \\(I_0/2\\)."
+    ],
+    [
+     "B",
+     "Intensity of the light polarized along the normal to the plane of incidence transmitted through the analyser is less than \\(I_0/2\\)."
+    ],
+    [
+     "C",
+     "Intensity of the light polarized along the plane of incidence transmitted through the analyser is less than \\(I_0/2\\)."
+    ],
+    [
+     "D",
+     "Intensity of the light polarized along the plane of incidence reflected from the interface is less than \\(I_0/2\\)."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

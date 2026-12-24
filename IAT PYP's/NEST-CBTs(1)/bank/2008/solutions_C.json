@@ -1,0 +1,126 @@
+{
+ "paper": "2008",
+ "part": "C",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> a carbon's hybridization follows from the number of \\(\\sigma\\) bonds plus lone pairs (its steric number): 4 → sp<sup>3</sup>, 3 → sp<sup>2</sup>, 2 → sp.</p>\n<p>The compound is buta-1,2-diene. IUPAC numbering gives the double bonds the lowest locants, so counting starts from the \\(=\\mathrm{CH_2}\\) end:</p>\n<p>\\[\\mathrm{\\overset{4}{C}H_3{-}\\overset{3}{C}H{=}\\overset{2}{C}{=}\\overset{1}{C}H_2}\\]</p>\n<ul>\n<li>C1 (\\(=\\mathrm{CH_2}\\)): one double bond and two C–H bonds, so 3 \\(\\sigma\\) bonds → sp<sup>2</sup>.</li>\n<li>C2 (the central \\(=\\mathrm{C}=\\)): two double bonds, so only 2 \\(\\sigma\\) bonds → sp. This is the allene carbon, and its two \\(\\pi\\) bonds are perpendicular.</li>\n</ul>\n<p>Option (B), sp<sup>3</sup> and sp<sup>2</sup>, is what you get by numbering from the CH<sub>3</sub> end, which is not IUPAC numbering. (A) and (C) fit neither numbering.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Idea:</b> boiling-point elevation is colligative: \\(\\Delta T_b = i\\,K_b\\,m\\). All four solutions have the same concentration, so \\(\\Delta T_b\\) goes as the van 't Hoff factor \\(i\\), the number of particles each formula unit gives.</p>\n<table><tr><th>Solute</th><th>Dissociation</th><th>\\(i\\)</th></tr>\n<tr><td>I. Sucrose</td><td>non-electrolyte</td><td>1</td></tr>\n<tr><td>II. KBr</td><td>\\(\\ce{K+ + Br-}\\)</td><td>2</td></tr>\n<tr><td>III. \\(\\mathrm{K_3[Fe(CN)_6]}\\)</td><td>\\(\\ce{3K+ + [Fe(CN)6]^3-}\\)</td><td>4</td></tr>\n<tr><td>IV. \\(\\mathrm{K_2CO_3}\\)</td><td>\\(\\ce{2K+ + CO3^2-}\\)</td><td>3</td></tr></table>\n<p>The ferricyanide complex stays together as one ion. So the order is III \\(\\gt\\) IV \\(\\gt\\) II \\(\\gt\\) I.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Idea:</b> with molar masses close together (58–60 g/mol), boiling point depends on the strength of the intermolecular forces: hydrogen bonding \\(\\gt\\) dipole–dipole \\(\\gt\\) London forces only.</p>\n<ul>\n<li>I. 1-Propanol (\\(\\mathrm{CH_3CH_2CH_2OH}\\)): has an O–H group, so it forms intermolecular H-bonds. b.p. ≈ 97 °C.</li>\n<li>IV. Propanal (\\(\\mathrm{CH_3CH_2CHO}\\)): the polar C=O gives strong dipole–dipole attraction but no H-bond donor. b.p. ≈ 49 °C.</li>\n<li>II. Methoxyethane (\\(\\mathrm{CH_3OCH_2CH_3}\\)): a weakly polar ether with no H-bond donor. b.p. ≈ 7 °C.</li>\n<li>III. n-Butane: non-polar, London forces only. b.p. ≈ −0.5 °C.</li>\n</ul>\n<p>So the order is I \\(\\gt\\) IV \\(\\gt\\) II \\(\\gt\\) III.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Step 1 (peroxide effect):</b> with peroxide, HBr adds to 2-methylbut-2-ene, \\(\\mathrm{(CH_3)_2C{=}CHCH_3}\\), by a free-radical, anti-Markovnikov route. \\(\\mathrm{Br^\\bullet}\\) adds to the CH carbon so that the more stable tertiary radical forms. That radical then takes H from HBr:</p>\n<p>\\[\\mathrm{(CH_3)_2C{=}CHCH_3 \\xrightarrow{HBr,\\ ROOR} (CH_3)_2CH{-}CHBr{-}CH_3}\\quad(\\mathbf{M},\\ \\text{2-bromo-3-methylbutane})\\]</p>\n<p><b>Step 2 (Grignard):</b> M gives \\(\\mathrm{(CH_3)_2CH{-}CH(CH_3){-}MgBr}\\), which adds to acetaldehyde. Acid workup gives a secondary alcohol:</p>\n<p>\\[\\mathbf{N} = \\mathrm{(CH_3)_2CH{-}CH(CH_3){-}CH(OH){-}CH_3}\\quad(\\text{3,4-dimethylpentan-2-ol})\\]</p>\n<p><b>Step 3 (acid dehydration):</b> \\(\\mathrm{H_2SO_4}\\)/heat removes water. By Saytzeff's rule, H is lost from C3, the more substituted neighbour, giving the trisubstituted alkene:</p>\n<p>\\[\\mathbf{X} = \\mathrm{CH_3{-}CH{=}C(CH_3){-}CH(CH_3)_2}\\quad(\\text{3,4-dimethylpent-2-ene})\\]</p>\n<p>This is drawing (B): an isopropyl group on an alkene carbon that also carries a methyl.</p>\n<ul>\n<li>(A) is 3,3-dimethylpentan-2-ol. That would come from the Markovnikov bromide (no peroxide), and it is an alcohol, not a dehydration product.</li>\n<li>(C), 3,3-dimethylpent-1-ene, has the wrong carbon skeleton.</li>\n<li>(D), 3,4-dimethylpent-1-ene, is the less substituted (Hofmann-type) alkene, so it is the minor product.</li>\n</ul>\n<p>(A hydride shift to a tertiary cation could give 2,3-dimethylpent-2-ene, but that is not offered. Among the options, (B) is the expected product.)</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> first ionization energy falls down a group, as atoms get bigger, and generally rises across a period.</p>\n<ul>\n<li>B → Al (down group 13): Al's 3p electron is farther from the nucleus and better shielded, so IE<sub>1</sub>(Al) ≈ 578 kJ/mol \\(\\lt\\) IE<sub>1</sub>(B) ≈ 801 kJ/mol.</li>\n<li>Al, P and S are all in period 3. Al is on the left, and its electron is removed from a 3p<sup>1</sup> orbital that is shielded by 3s<sup>2</sup>, so it is the easiest to remove. P (≈1012) and S (≈1000) are much higher. P is slightly above S because of its stable half-filled 3p<sup>3</sup>.</li>\n</ul>\n<p>Order: Al \\(\\lt\\) B \\(\\lt\\) S \\(\\lt\\) P. The smallest is Al.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Idea:</b> NaOCl (bleach) gives the <i>haloform reaction</i> with methyl ketones, \\(\\mathrm{R{-}CO{-}CH_3}\\). The three α-hydrogens of the methyl group are replaced by Cl, and then \\(\\mathrm{OH^-}\\) cleaves off \\(\\mathrm{CCl_3^-}\\). The result is a carboxylate and chloroform:</p>\n<p>\\[\\mathrm{R{-}COCH_3 + 3\\,NaOCl \\rightarrow R{-}COCCl_3 + 3\\,NaOH}\\]\n\\[\\mathrm{R{-}COCCl_3 + NaOH \\rightarrow R{-}COONa + CHCl_3}\\]</p>\n<p>In X, \\(\\mathrm{R = Ph{-}CH{=}C(CH_3){-}}\\). The C=C double bond is not attacked by hypochlorite under these conditions, so</p>\n<p>\\[\\mathrm{Ph{-}CH{=}C(CH_3){-}COCH_3 \\xrightarrow{NaOCl} Ph{-}CH{=}C(CH_3){-}COONa + CHCl_3}\\]</p>\n<p>(A) and (B) would need the C=C bond to be cleaved, which is oxidative cleavage of the kind done by ozone or hot KMnO<sub>4</sub>, not NaOCl. (C) would need HCl-type addition across the double bond, which does not happen.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Idea:</b> during a phase change, the heat supplied goes into breaking the solid's lattice (latent heat of fusion), not into raising the kinetic energy of the particles. So the temperature stays constant until all the solid has melted.</p>\n<ol>\n<li>Solid being heated: T rises with time.</li>\n<li>At the melting point, solid and liquid coexist: T stays constant, giving a horizontal plateau.</li>\n<li>Once all of it is liquid, T rises again. The slope may differ because the liquid's heat capacity is different.</li>\n</ol>\n<p>Only (B) shows rise → plateau → rise. (A) has no plateau. (C) never rises after melting, although heating continues. (D) starts with the plateau, as if the solid were already at its melting point.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Idea:</b> compare \\([\\mathrm{H^+}]\\) (or pH) for each solution.</p>\n<ul>\n<li>(C) 0.1 M acetic acid, a weak acid: \\([\\mathrm{H^+}] \\approx \\sqrt{K_a C} = \\sqrt{1.8\\times10^{-5}\\times0.1} = 1.34\\times10^{-3}\\) M, so pH ≈ 2.87.</li>\n<li>(B) 0.1 M HCl diluted 5000 times: \\(0.1/5000 = 2\\times10^{-5}\\) M of a strong acid, so pH = \\(-\\log(2\\times10^{-5})\\) ≈ 4.70.</li>\n<li>(D) Equimolar \\(\\mathrm{CH_3COOH/CH_3COONa}\\) buffer: \\(\\mathrm{pH = p}K_a + \\log\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]} = 4.74 + 0 = 4.74\\).</li>\n<li>(A) Very dilute phenol: \\(K_a \\approx 10^{-10}\\), so it barely ionizes, and at high dilution the pH is close to 7.</li>\n</ul>\n<p>The lowest pH, and so the most acidic solution, is (C). The trap is (B): HCl is a strong acid, but after 5000-fold dilution it has \\(\\sim 70\\) times less \\(\\mathrm{H^+}\\) than the acetic acid.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Idea (VSEPR):</b> shape depends on the bond pairs and lone pairs around the central atom.</p>\n<table><tr><th>Species</th><th>Bond pairs</th><th>Lone pairs</th><th>Shape</th></tr>\n<tr><td>\\(\\mathrm{NO_3^-}\\)</td><td>3</td><td>0</td><td>trigonal planar</td></tr>\n<tr><td>(A) \\(\\mathrm{SO_3}\\)</td><td>3</td><td>0</td><td>trigonal planar</td></tr>\n<tr><td>(B) \\(\\mathrm{ClF_3}\\)</td><td>3</td><td>2</td><td>T-shaped</td></tr>\n<tr><td>(C) \\(\\mathrm{SO_3^{2-}}\\)</td><td>3</td><td>1</td><td>trigonal pyramidal</td></tr>\n<tr><td>(D) \\(\\mathrm{ClO_2^-}\\)</td><td>2</td><td>2</td><td>bent</td></tr></table>\n<p>Counting S's valence electrons: in \\(\\mathrm{SO_3}\\) all six are used in bonding to three O atoms, so S has no lone pair. In \\(\\mathrm{SO_3^{2-}}\\) the two extra electrons leave one lone pair on S, which pushes the molecule into a pyramid. Only \\(\\mathrm{SO_3}\\) matches the trigonal planar \\(\\mathrm{NO_3^-}\\). The trap is \\(\\mathrm{SO_3^{2-}}\\): it has the same atoms but a different shape.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Idea:</b> radioactive decay is first order. After \\(n\\) half-lives, the activity is \\((1/2)^n\\) of its starting value.</p>\n<p>\\[\\left(\\tfrac12\\right)^n = \\tfrac{1}{32} = \\left(\\tfrac12\\right)^5 \\;\\Rightarrow\\; n = 5\\]</p>\n<p>\\[t = n\\,t_{1/2} = 5 \\times 3.9\\times10^{4}\\ \\text{yr} = 1.95\\times10^{5}\\ \\text{yr}\\]</p>\n<p>(A) is 10 half-lives, which corresponds to 1/1024. (B) and (D) do not correspond to a whole number of half-lives.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p><b>Idea:</b> when a saturated solution is cooled, the extra solute crystallizes out. The graph gives solubility per 100 mL, and the solution uses 1000 mL of water, which is 10 × 100 mL:</p>\n<p>\\[\\text{mass recovered} = 10\\,\\big(S_X - S_Y\\big)\\ \\text{g}\\]</p>\n<p>Readings from the curve (g/100 mL): \\(S_{90}\\approx202,\\ S_{70}\\approx134,\\ S_{60}\\approx106,\\ S_{55}\\approx94\\) (between 83 at 50 °C and 106 at 60 °C), \\(S_{20}\\approx31,\\ S_{10}\\approx19\\).</p>\n<ul>\n<li>(A) 90 → 70 °C: \\(10(202-134) = 680\\) g, which is less than 1 kg. <b>False.</b></li>\n<li>(B) 90 → 55 °C: \\(10(202-94) \\approx 1080\\) g, which is at least 1 kg. <b>True.</b></li>\n<li>(C) 60 → 10 °C: \\(10(106-19) = 870\\) g, which is less than 1 kg. <b>False.</b> The large temperature drop does not help because the starting solubility is low.</li>\n<li>(D) 70 → 20 °C: \\(10(134-31) \\approx 1030\\) g, which is at least 1 kg. <b>True.</b></li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>Idea:</b> a ground-state configuration fills orbitals in Aufbau order, with the half-filled/filled d exceptions. If an electron sits in a higher orbital while a lower one still has room, the configuration is an excited state.</p>\n<ul>\n<li>(A) Cr (24 e<sup>−</sup>): 3d<sup>5</sup>4s<sup>1</sup> is the <i>actual</i> ground state, because the exchange energy of a half-filled d subshell makes it more stable than 3d<sup>4</sup>4s<sup>2</sup>. Not excited.</li>\n<li>(B) Na<sup>+</sup> (10 e<sup>−</sup>): the ground state is 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>. Here one 2p electron has been promoted to 3p (2p<sup>5</sup>3p<sup>1</sup>). <b>Excited.</b></li>\n<li>(C) Si (14 e<sup>−</sup>): 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>2</sup> is the normal ground state. Not excited.</li>\n<li>(D) C (6 e<sup>−</sup>): the ground state is 1s<sup>2</sup>2s<sup>2</sup>2p<sup>2</sup>. Here 2s<sup>1</sup>2p<sup>3</sup> has one 2s electron promoted to 2p, the \"promoted\" state used to explain sp<sup>3</sup> hybridization. <b>Excited.</b></li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Idea (Le Chatelier):</b> \\(\\mathrm{4HCl(g)+O_2(g) \\rightleftharpoons 2H_2O(g)+2Cl_2(g)}\\), with \\(\\Delta H = -112.97\\) kJ (exothermic). Gas moles go from 5 on the left to 4 on the right, so \\(\\Delta n_g = -1\\).</p>\n<ul>\n<li>(A) Raising the temperature favours the endothermic, backward reaction, so \\(K\\) decreases and [Cl<sub>2</sub>] falls. <b>True.</b></li>\n<li>(B) Lowering the total pressure shifts the equilibrium toward the side with more gas moles, the left (5 mol). [Cl<sub>2</sub>] decreases, and it is also diluted by the larger volume. <b>False.</b></li>\n<li>(C) Adding an inert gas at constant pressure makes the volume grow and lowers every partial pressure, which works like a pressure drop. The equilibrium shifts left, toward more gas moles, and [Cl<sub>2</sub>] decreases. <b>False.</b></li>\n<li>(D) A catalyst speeds up the forward and backward reactions equally. It changes how fast equilibrium is reached, but not \\(K\\) or the equilibrium concentrations. <b>True.</b></li>\n</ul><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Idea:</b> a racemic mixture is an equimolar mixture of two <i>enantiomers</i>: the same compound, with configurations R and S at its stereocentre. Assign each structure by the CIP rules.</p>\n<ul>\n<li>(A) Count the chains on the carbinol carbon. The first structure has an ethyl on each side, so it is pentan-3-ol. That molecule has two identical groups on the carbinol carbon, so it is achiral. The second structure has an ethyl and a propyl, so it is hexan-3-ol. These are two different compounds, so <b>not racemic</b>.</li>\n<li>(B) 2-Chloropropanoic acid, with priorities Cl \\(\\gt\\) COOH \\(\\gt\\) CH<sub>3</sub> \\(\\gt\\) H.<br>First Fischer projection: Cl (right) → COOH (bottom) → CH<sub>3</sub> (top) runs clockwise. H is on a horizontal bond, so reverse the result: <b>S</b>.<br>Second: Cl (left) → COOH (right) → CH<sub>3</sub> (bottom) runs clockwise. H is vertical, so the result stands: <b>R</b>.<br>R + S of the same compound make a <b>racemic</b> mixture.</li>\n<li>(C) 2-Bromospiro[4.4]nonane. At C2, Br \\(\\gt\\) C1 (the CH<sub>2</sub> next to the spiro carbon) \\(\\gt\\) C3 \\(\\gt\\) H. Both drawings come out <b>S</b>. The second is just the first turned over by 180°, so they are the same compound and <b>not racemic</b>.</li>\n<li>(D) 2-Chloro-2-iodobutane, with priorities I \\(\\gt\\) Cl \\(\\gt\\) C<sub>2</sub>H<sub>5</sub> \\(\\gt\\) CH<sub>3</sub>.<br>Wedge drawing: Cl is toward the viewer and C<sub>2</sub>H<sub>5</sub> away. Viewed with CH<sub>3</sub> pointing away, I → Cl → C<sub>2</sub>H<sub>5</sub> runs clockwise: <b>R</b>.<br>Fischer projection: I (right) → Cl (left) → C<sub>2</sub>H<sub>5</sub> (bottom) runs anticlockwise. CH<sub>3</sub> is vertical, so the result stands: <b>S</b>.<br>They are enantiomers, so the mixture is <b>racemic</b>.</li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p><b>Idea:</b> for \\(\\mathrm{HA \\rightleftharpoons H^+ + A^-}\\), \\([\\mathrm{HA}] = [\\mathrm{A^-}]\\) exactly when \\(\\mathrm{pH = p}K_a\\). So each pK<sub>a</sub> sits where two neighbouring fraction curves cross at 0.5.</p>\n<ul>\n<li>(A) \\(\\mathrm{H_2Ox}\\) and \\(\\mathrm{HOx^-}\\) cross at pH ≈ 1.2, and \\(\\mathrm{HOx^-}\\) and \\(\\mathrm{Ox^{2-}}\\) cross at pH ≈ 4.2. So pK<sub>a1</sub> = 1.2 and pK<sub>a2</sub> = 4.2. <b>True.</b></li>\n<li>(B) The fraction of \\(\\mathrm{H_2Ox}\\) is \\(\\alpha_0 = \\dfrac{1}{1 + K_{a1}/[\\mathrm{H^+}] + K_{a1}K_{a2}/[\\mathrm{H^+}]^2}\\).<br>At pH 1: \\(\\alpha_0 = 1/(1+10^{-0.2}) \\approx 0.61\\). At pH 2: \\(\\alpha_0 = 1/(1+10^{0.8}+10^{-1.4}) \\approx 0.14\\). The graph agrees, about 0.6 → 0.13.<br>That is a drop of about 78%, not 20%. <b>False.</b></li>\n<li>(C) A buffer works best within \\(\\mathrm{p}K_a \\pm 1\\). The \\(\\mathrm{HOx^-/Ox^{2-}}\\) pair has pK<sub>a2</sub> = 4.2, so it buffers around pH 3.2–5.2, which is about 4 ± 1. <b>True.</b></li>\n<li>(D) To precipitate \\(\\mathrm{CaC_2O_4}\\), you need as much free \\(\\mathrm{Ox^{2-}}\\) as possible. From pH 5 to 7 the \\(\\mathrm{Ox^{2-}}\\) fraction rises from about 0.85 to nearly 1. Below pH 4 the oxalate is mostly protonated. <b>True.</b></li>\n</ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.16": {
+   "html": "<p>The compounds are: (I) heptanamide, \\(\\mathrm{C_6H_{13}CONH_2}\\); (II) methyl hexanoate, \\(\\mathrm{C_5H_{11}COOCH_3}\\); (III) hex-3-enenitrile, \\(\\mathrm{CH_3CH_2CH{=}CHCH_2CN}\\); (IV) 1-methoxyhexane, \\(\\mathrm{C_6H_{13}OCH_3}\\).</p>\n<ul>\n<li>(A) Hofmann bromamide reaction: \\(\\mathrm{RCONH_2 + Br_2 + 4NaOH \\rightarrow RNH_2 + Na_2CO_3 + 2NaBr + 2H_2O}\\), which removes one carbon. So I gives \\(\\mathrm{C_6H_{13}NH_2}\\), hexan-1-amine. Complete reduction of III (C=C to C–C, and \\(\\mathrm{C{\\equiv}N \\rightarrow CH_2NH_2}\\)) gives \\(\\mathrm{CH_3(CH_2)_5NH_2}\\), the same hexan-1-amine. <b>True.</b></li>\n<li>(B) An ether has no multiple bond and no reducible group, so H<sub>2</sub>/Raney Ni does not reduce IV. (III would be the compound reduced, at both its C=C and C≡N.) <b>False.</b></li>\n<li>(C) \\(\\mathrm{LiAlH_4}\\) reduces the polar C≡N to \\(\\mathrm{CH_2NH_2}\\) but leaves the isolated, non-polar C=C alone. The product, \\(\\mathrm{CH_3CH_2CH{=}CHCH_2CH_2NH_2}\\), still has a C=C, so it adds bromine and decolourizes Br<sub>2</sub> water. <b>True.</b></li>\n<li>(D) \\(\\mathrm{LiAlH_4}\\) reduces the ester II to two alcohols: \\(\\mathrm{C_5H_{11}COOCH_3 \\rightarrow C_5H_{11}CH_2OH + CH_3OH}\\), that is hexan-1-ol + methanol. Heating ether IV with dilute \\(\\mathrm{H_2SO_4}\\) at high temperature cleaves (hydrolyses) the C–O bonds: \\(\\mathrm{C_6H_{13}OCH_3 + H_2O \\rightarrow C_6H_{13}OH + CH_3OH}\\). Both give hexan-1-ol (and methanol). <b>True.</b></li>\n</ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

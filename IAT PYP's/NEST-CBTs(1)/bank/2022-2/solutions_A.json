@@ -1,0 +1,254 @@
+{
+ "paper": "2022-2",
+ "part": "A",
+ "solutions": {
+  "1": {
+   "html": "<p>A neuron is polarised: <b>dendrites</b> receive signals and carry them towards the <b>cell body</b> (soma); the summed signal triggers an action potential at the axon hillock, which travels along the <b>axon</b> to the <b>axon terminals (nerve endings)</b>, where neurotransmitter is released at the synapse.</p><p>So the path is dendrite \\(\\to\\) cell body \\(\\to\\) axon \\(\\to\\) nerve ending. (A) and (C) run the signal backwards, ending at the dendrite. (B) puts the axon before the cell body, but the axon begins at the cell body and leads away from it.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2": {
+   "html": "<p>First put both radii in the same unit: \\(r_P = 1\\ \\mu\\text{m}\\), \\(r_Q = 0.01\\ \\text{mm} = 10\\ \\mu\\text{m}\\), so \\(r_Q = 10\\,r_P\\).</p><p>For a sphere \\(A = 4\\pi r^2\\), \\(V = \\tfrac43\\pi r^3\\), and</p>\\[\\frac{A}{V} = \\frac{3}{r}\\quad\\Rightarrow\\quad \\frac{(A/V)_P}{(A/V)_Q} = \\frac{r_Q}{r_P} = \\frac{10}{1} = 10.\\]<p>So the smaller cell P has a surface-area-to-volume ratio 10 times that of Q, which is (B). This is why cells stay small: exchange across the membrane scales with area, demand with volume.</p><ul><li>(A) false: \\(A_P/A_Q = (1/10)^2 = 1/100\\); P has the <i>smaller</i> area.</li><li>(C) false: \\(V_Q/V_P = 10^3 = 1000\\), not 100.</li><li>(D) false: doubling \\(r\\) multiplies area by 4 and volume by 8.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3": {
+   "html": "<p>The Watson–Crick duplex has two defining features:</p><ol><li><b>Complementary base pairing</b> across the axis: adenine with thymine (two H-bonds) and guanine with cytosine (three H-bonds), a purine always facing a pyrimidine.</li><li><b>Antiparallel strands</b>, each a continuous 5'\\(\\to\\)3' sugar–phosphate chain joined by 3'–5' phosphodiester bonds, one running down and the other running up.</li></ol><p>Option (A): strand 1 has A and G; strand 2 has T opposite A and C opposite G. Strand 1 runs 5' (top phosphate) to 3' (bottom), while the sugars of strand 2 are drawn inverted, with its terminal 5'-phosphate at the bottom, so strand 2 runs the opposite way, and its two nucleotides are linked by a phosphodiester bond. Both rules hold.</p><ul><li>(B): the pairs A–T and G–C are right, but the strand-2 sugars face the same way as strand 1 (parallel), and each strand-2 nucleotide carries its own dangling 3'-phosphate with a bare 5' carbon, so they are not a linked antiparallel chain.</li><li>(C): G faces G, purine–purine, not complementary.</li><li>(D): A faces A and G faces G, again purine–purine.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4": {
+   "html": "<p>Down's syndrome is <b>trisomy 21</b>: the child has three copies of chromosome 21. In most cases it arises from <b>non-disjunction</b> (failure of homologues or sister chromatids to separate) during meiosis in a parent, usually during oogenesis in the mother; the risk rises with maternal age. A gamete with two copies of chromosome 21 fuses with a normal gamete, giving a 47-chromosome zygote. The parents themselves are normal, which is why only one child is affected.</p><ul><li>(A) is wrong: a spontaneous point mutation in DNA does not create an extra chromosome.</li><li>(C) is wrong: cells of the uterine wall are the mother's tissue, not the foetus's, so errors there cannot change the foetus's karyotype.</li><li>(D) is wrong: translocation Down's syndrome exists, but it comes from a chromosome rearrangement carried or formed in a parent's germ line, not from DNA replication defects in the child.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5": {
+   "html": "<p>In PCR a product is made between a <b>forward primer</b> (binding the lower strand and extending 5'\\(\\to\\)3' towards the right) and a <b>reverse primer</b> (binding the upper strand and extending towards the left), provided the reverse primer lies downstream of the forward one.</p><p>From the figure, P and Q (red, pointing right) are forward primers near the left end, and S and R (blue, pointing left) are reverse primers near the right end. Every forward primer faces every reverse primer, so each pairing gives its own amplicon:</p>\\[\\text{P–S},\\quad \\text{P–R},\\quad \\text{Q–S},\\quad \\text{Q–R}.\\]<p>The four primer sites are at different positions, so these four products all have different lengths. Two primers facing the same way (P–Q or S–R) cannot amplify anything, because exponential amplification needs a pair that faces each other.</p><p>So there are 4 products of different sizes.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "6": {
+   "html": "<p>Colour blindness here is X-linked recessive: an affected male is X<sup>c</sup>Y, and every daughter of an affected male receives his X<sup>c</sup>.</p><ul><li>I-1 is an affected male (X<sup>c</sup>Y); I-2 is unaffected. Their daughters II-3 and II-4 are unaffected but must have received X<sup>c</sup> from their father, so each is a carrier, <b>X<sup>c</sup>X</b>.</li><li>This is confirmed by II-3's children: her son III-3 is affected (X<sup>c</sup>Y), and III-1 is a colour-blind girl with Turner syndrome (45,X<sup>c</sup>O). Her single X<sup>c</sup> came from her carrier mother, because the father II-2 is normal (XY) and contributed no sex chromosome.</li><li>III-5 is a daughter of II-4 (X<sup>c</sup>X) and II-5 (a normal male, XY). She gets X from her father and either X<sup>c</sup> or X from her mother, so she is <b>X<sup>c</sup>X or XX</b>, with a probability of \\(\\tfrac12\\) each. She cannot be X<sup>c</sup>X<sup>c</sup>, since her father has no X<sup>c</sup> to give.</li></ul><p>So II-3 is X<sup>c</sup>X and III-5 is X<sup>c</sup>X/XX. (B) makes II-3 non-carrier; (C) gives a female the genotype X<sup>c</sup>O; (D) makes III-5 affected.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "7": {
+   "html": "<p>The three terms mean the following:</p><ul><li><b>Differentiation</b>: cells derived from a meristem mature into specialised cells.</li><li><b>Dedifferentiation</b>: mature, non-dividing cells regain the ability to divide.</li><li><b>Redifferentiation</b>: the products of a dedifferentiated tissue mature again.</li></ul><p>Now match each statement:</p><ul><li>(i) Root apical meristem \\(\\to\\) root cap cells: a meristem forming a specialised tissue is <b>differentiation</b>.</li><li>(ii) Leaf mesophyll \\(\\to\\) callus: mature cells start dividing again to form an undifferentiated mass, which is <b>dedifferentiation</b>.</li><li>(iii) Vascular cambium \\(\\to\\) xylem: a meristem (lateral meristem) giving rise to a specialised tissue, which the key treats as <b>differentiation</b>.</li></ul><p>A remark on (iii): NCERT describes secondary tissues formed by the interfascicular cambium, a dedifferentiated tissue, as \"redifferentiated\". Even so, no option pairs (i) differentiation and (ii) dedifferentiation with (iii) redifferentiation. Option (A) is the only one with (i) and (ii) right. (B) calls (i) redifferentiation, but the root apical meristem is a primary meristem, not a dedifferentiated tissue. (C) and (D) get (ii) or (i) wrong.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "8": {
+   "html": "<p>The \"dark reactions\" of photosynthesis (the Calvin cycle) fix CO<sub>2</sub> without light, but they consume the products of the light reactions. For each CO<sub>2</sub> fixed, the cycle uses 3 ATP and 2 NADPH:</p>\\[\\ce{6CO2 + 18ATP + 12NADPH + 12H+} \\longrightarrow \\ce{C6H12O6 + 18ADP + 18P_i + 12NADP+ + 6H2O}\\]<p>ATP powers the phosphorylation of 3-phosphoglycerate and the regeneration of RuBP; NADPH reduces 1,3-bisphosphoglycerate to glyceraldehyde-3-phosphate.</p><ul><li>(B): RuBisCO is the enzyme catalyst, not a consumed molecule, and PEP is used only in C<sub>4</sub>/CAM plants.</li><li>(C): oxaloacetate and coenzyme A belong to the Krebs cycle (respiration).</li><li>(D): ADP and NADP<sup>+</sup> are the spent forms that the Calvin cycle produces, not the energy carriers that drive it.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "9": {
+   "html": "<p>Logistic growth is described by</p>\\[\\frac{dN}{dt} = rN\\left(1-\\frac{N}{K}\\right).\\]<p>This is a downward parabola in \\(N\\). Setting the derivative to zero:</p>\\[\\frac{d}{dN}\\left[rN - \\frac{rN^2}{K}\\right] = r - \\frac{2rN}{K} = 0 \\;\\Rightarrow\\; N = \\frac{K}{2},\\qquad \\left(\\frac{dN}{dt}\\right)_{\\max} = \\frac{rK}{4}.\\]<p>So the growth rate is highest at half the carrying capacity, the inflection point of the S-shaped curve.</p><ul><li>(A) and (D): near \\(K\\) (equilibrium), \\(1 - N/K \\to 0\\), so growth stops.</li><li>(C): at the start, \\(N\\) is small, so \\(rN\\) is small even though resources are plentiful.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "10": {
+   "html": "<p>In the actogram, each row is one day and the thick bar is the active period. In the 12 h light/12 h dark cycle, activity starts at lights-off (24 h on the axis). In continuous darkness, the onset on <b>day 1</b> is still at about 24 h, the same as in the entrained cycle. After that, the bar moves <b>left</b> every day: by day 25 activity starts at roughly 17–18 h.</p><p>That is about 6–7 h of drift over 24 cycles, or roughly 15–17 min earlier per day. So the free-running (endogenous) period is a little <i>shorter</i> than 24 h, about 23.7 h. The clock keeps running without cues, but it is no longer reset to exactly 24 h.</p><ul><li>(D) is correct: immediately after the external cues are removed, the first day's activity matches the previous light–dark timing.</li><li>(A) is false: activity starts slightly <i>earlier</i> each day, an advance rather than a delay.</li><li>(B) is false: the shape of the active bout persists, but the periodicity changes from 24 h to the free-running period of about 23.7 h, so the timing drifts.</li><li>(C) is false: there is one active period per cycle of about 24 h, not about 12 h.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "11": {
+   "html": "<p>The histogram is <b>bimodal</b>: one large peak of narrow bills at about 12.8 mm and a second peak of wide bills at about 15.7 mm, with few birds in between.</p><p>The two sedge seeds are the same size but differ in hardness. Narrow bills handle the soft seeds efficiently and wide, powerful bills crack the hard ones, while intermediate bills do neither job well. Selection that favours both extremes over the intermediate is <b>disruptive (diversifying) selection</b>, and it produces exactly this two-peaked distribution.</p><ul><li>Stabilizing selection would give a single narrow peak at the mean.</li><li>Directional selection would shift a single peak to one side.</li><li>Convergent evolution refers to unrelated species evolving similar traits, not variation within one population.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "12": {
+   "html": "<p><b>Why it was dropped:</b> the official sheet notes a discrepancy in the question/answer and ignores the question for all candidates. Working it shows why: no option gives a consistent set of frequencies.</p><p>Under Hardy–Weinberg equilibrium, \\(p + q = 1\\) and the genotype frequencies are \\(p^2 : 2pq : q^2\\). The 13 non-performers are homozygous recessive, so</p>\\[q^2 = \\frac{13}{107} = 0.1215,\\qquad q = \\sqrt{0.1215} = 0.349 \\approx 0.35,\\]\\[p = 1 - q = 0.651 \\approx 0.65,\\qquad 2pq = 2(0.651)(0.349) = 0.454 \\approx 0.45.\\]<p>So the correct answer is recessive allele 0.35, dominant allele 0.65, heterozygotes 0.45 (about 49 of the 107 people).</p><p>Option (A), \"0.12, 0.65 and 0.44\", looks like the intended answer, but its first number is \\(q^2\\) (the frequency of the recessive <i>genotype</i>), not \\(q\\). Its first two numbers also do not add to 1 (\\(0.12 + 0.65 = 0.77\\)), and 0.454 rounds to 0.45, not 0.44. Options (B), (C) and (D) are further off. With no correct option, the question was ignored.</p><p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "13": {
+   "html": "<p>The schematic shows a cycle. Trees feed carbon to the ectomycorrhizal fungus; the fungus helps the trees take up nutrients and forms truffles underground; voles eat the truffles; the spores pass through the vole gut and are dropped in faecal pellets, which infect new tree roots. So the vole is the fungus's spore disperser.</p><ul><li>(A) False. The tree and the fungus are mutualists, but the vole has no direct relationship with the tree, and the vole is not obligately dependent on truffles (it is not stated to have no other food). The three are not all in direct obligate mutualism with each other.</li><li>(B) True. In this nutrient-poor soil, pines depend on mycorrhizae for nutrients. Young pines that fail to acquire the fungus will grow poorly, so the population could decline over time.</li><li>(C) True. Voles carry the fungal spores to new sites. Fewer voles means less spore dispersal, so seedlings across the habitat are less likely to be colonised, and new pines grow less well.</li><li>(D) False. The fungus takes carbon but gives nutrients in return: both partners benefit, so this is mutualism, not parasitism.</li></ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "14": {
+   "html": "<p>The two genes are autosomal and assort independently. The parents are \\(TtMm \\times TtMm\\).</p><ul><li><i>Tum</i>: a tumour appears whenever \\(T\\) is present (dominant). \\(P(T\\_) = \\tfrac34\\), \\(P(tt) = \\tfrac14\\).</li><li><i>Mat</i>: a benign tumour becomes metastatic only in \\(mm\\) (recessive). \\(P(M\\_) = \\tfrac34\\), \\(P(mm) = \\tfrac14\\).</li></ul><p>The <i>Mat</i> genotype matters only when a tumour exists, so the outcomes are:</p>\\[P(\\text{no tumour}) = P(tt) = \\tfrac14\\]\\[P(\\text{only benign}) = P(T\\_)\\,P(M\\_) = \\tfrac34\\times\\tfrac34 = \\tfrac{9}{16}\\]\\[P(\\text{metastatic}) = P(T\\_)\\,P(mm) = \\tfrac34\\times\\tfrac14 = \\tfrac{3}{16}\\]<p>Check: \\(\\tfrac{4}{16}+\\tfrac{9}{16}+\\tfrac{3}{16} = 1\\).</p><ul><li>(A) False: 1/16 is \\(P(tt\\,mm)\\), which ignores the fact that \\(tt\\) children have no tumour whatever their <i>Mat</i> genotype.</li><li>(B) True: 1/4.</li><li>(C) True: 9/16.</li><li>(D) False: 3/4 counts all tumours, including the metastatic \\(T\\_\\,mm\\) cases.</li></ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "15": {
+   "html": "<p>Reading the figure: pyramid <b>I</b> is upright (producers widest). <b>II</b> has a narrow producer base under a wide herbivore layer, like a single tree supporting many insects. <b>III</b> has producers slightly narrower than herbivores, an inverted base. <b>IV</b> is upright.</p><ul><li>(A) False. An energy pyramid is <i>always</i> upright, because only about 10% of energy passes from one level to the next (second law of thermodynamics). No level can hold more energy than the one feeding it, so II (and secondary carnivores exceeding primary carnivores) cannot be an energy pyramid.</li><li>(B) True. In aquatic ecosystems the standing biomass of phytoplankton is smaller than that of the zooplankton grazing on them (fast turnover), giving an inverted-base biomass pyramid like III. The energy pyramid of the same ecosystem is upright, like I.</li><li>(C) True. Using the 10% law, \\(75\\,000 \\to 7\\,500\\) kcal reaches the herbivores (primary consumers) and \\(7\\,500\\to 750\\) kcal reaches the secondary consumers. An upright terrestrial biomass pyramid such as IV is consistent with this flow.</li><li>(D) True. In a grassland, many grass plants support fewer herbivores and still fewer carnivores, giving an upright number pyramid (I). On a tree, one producer supports many herbivorous insects, which support fewer carnivores, so the base is inverted (II).</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "16": {
+   "html": "<p>To express W, the vector must carry the <b>whole gene</b> (from the start codon to the stop) in the <b>correct orientation</b> downstream of the promoter, and the ends cut in the insert must be able to ligate to the ends cut in the vector. Using two different enzymes that leave incompatible ends gives directional cloning.</p><p>The fragment (P) reads: <i>Bam</i>HI – <i>Hind</i>III – <i>Eco</i>RV – start – gene <i>w</i> – <i>Apa</i>I – <i>Eco</i>RV – <i>Bam</i>HI. The vector MCS (Q), going away from the promoter, reads: <i>Eco</i>RV – <i>Hind</i>III – <i>Bam</i>HI – <i>Apa</i>I. <i>Eco</i>RV leaves blunt ends; the others leave sticky ends.</p><ul><li>(A) <i>Hind</i>III + <i>Apa</i>I: True. The insert is <i>Hind</i>III (sticky, upstream) to <i>Apa</i>I (sticky, downstream) and contains the whole gene. In the vector, <i>Hind</i>III is nearer the promoter than <i>Apa</i>I, so the gene goes in only one way, the right way round.</li><li>(B) <i>Hind</i>III + <i>Eco</i>RV: False. <i>Eco</i>RV cuts on both sides of the gene, so the gene-bearing piece is <i>Eco</i>RV–<i>Eco</i>RV (blunt at both ends). The vector cut with <i>Hind</i>III + <i>Eco</i>RV has one blunt and one <i>Hind</i>III sticky end, so the two cannot ligate into a circle. The <i>Hind</i>III–<i>Eco</i>RV piece of the fragment is a tiny piece upstream of the start, with no gene.</li><li>(C) <i>Eco</i>RV + <i>Apa</i>I: True. The gene-bearing piece runs from the upstream <i>Eco</i>RV (blunt) to <i>Apa</i>I (sticky); the extra downstream <i>Eco</i>RV cut only trims off a small <i>Apa</i>I–<i>Eco</i>RV piece beyond the gene. In the vector, <i>Eco</i>RV lies on the promoter side of <i>Apa</i>I, so the insert enters directionally, in the correct orientation.</li><li>(D) <i>Bam</i>HI + <i>Eco</i>RV: False. Again the gene sits on a blunt <i>Eco</i>RV–<i>Eco</i>RV piece, which cannot join a vector with one <i>Bam</i>HI sticky end. The <i>Bam</i>HI–<i>Eco</i>RV pieces carry no complete gene.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "17": {
+   "html": "<p>In a cladogram, a taxon has every character marked on the path from the root to it, and lacks every character marked on other branches.</p><ul><li>A, B: exoskeleton moulting, no vertebrae. These are <b>arthropods</b>.</li><li>C, D: vertebrae and spiny-rayed fins. These are <b>spiny-rayed (bony) fishes</b>.</li><li>E: vertebrae and lungs, but no amniotic egg. This is a <b>lungfish or amphibian</b>.</li><li>F, G: amniotic egg, no mammary glands. These are <b>reptiles/birds</b>.</li><li>H: amniotic egg and mammary glands. This is a <b>mammal</b>.</li></ul><p>Now each option:</p><ul><li>(A) True. A lungfish fits E (it has lungs but lays non-amniotic eggs), birds fit G (amniotes without mammary glands), and mammals fit H.</li><li>(B) False. A flounder is a spiny-rayed teleost and could be C, but a salamander has lungs (or descends from lunged ancestors) and has no spiny-rayed fins, so it cannot be D. It belongs at E.</li><li>(C) True. Prawns and crabs are crustaceans, arthropods that moult their exoskeleton and have no vertebrae.</li><li>(D) False. Ants are arthropods (they moult and have no vertebrae), so they belong with A and B, not with the amniotes at F.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "18": {
+   "html": "<p>Assign oxidation numbers:</p>\\[\\overset{0}{\\ce{2Na}} + \\overset{0}{\\ce{Cl2}} \\longrightarrow 2\\,\\overset{+1}{\\ce{Na}}\\overset{-1}{\\ce{Cl}}\\]<p>Na goes from 0 to +1: it <b>loses</b> an electron, so it is oxidised, and by giving that electron away it is the <b>reducing agent</b>. Chlorine goes from 0 to −1: it <b>gains</b> electrons, so it is reduced, and it is the <b>oxidising agent</b> because it removes electrons from Na.</p><p>So (D) is correct. (A) gives the right process for Na but the wrong role (an oxidised species is the reducing agent). (B) and (C) reverse the electron transfer.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "19": {
+   "html": "<p>For a first-order reaction, the concentration falls exponentially:</p>\\[C = C_0\\,e^{-kt}.\\]<p>So</p>\\[C_1 = C_0 e^{-30k},\\qquad C_2 = C_0 e^{-40k}.\\]<p>Eliminate \\(k\\) by making the exponentials equal. Raise \\(C_1\\) to the 4th power and \\(C_2\\) to the 3rd, so both exponents become \\(-120k\\):</p>\\[C_1^4 = C_0^4 e^{-120k},\\qquad C_2^3 = C_0^3 e^{-120k}\\;\\Rightarrow\\; \\frac{C_1^4}{C_2^3} = C_0.\\]<p>Check the dimensions: \\(C^4/C^3\\) is a concentration, as it should be. Options (A) and (D) are dimensionless, so they cannot be right. Option (C) has dimensions of 1/concentration, so it also fails. Only (B) has the right form.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "20": {
+   "html": "<p>The energies are ordered by Hund's rule and exchange energy.</p><ul><li><b>Figure 1</b>: two electrons in different p orbitals with <i>parallel</i> spins. Different orbitals keep them apart, which minimises repulsion, and parallel spins give one exchange pair (exchange energy \\(K\\) is stabilising). This is the ground state, with the lowest energy.</li><li><b>Figure 2</b>: different orbitals but <i>opposite</i> spins. Repulsion is still low, but exchange operates only between electrons of the same spin, so there are zero exchanges and no exchange stabilisation. The energy is higher than Figure 1.</li><li><b>Figure 3</b>: both electrons <i>paired in one orbital</i>. They occupy the same region of space, so there is a large Coulomb (pairing) repulsion, and again no exchange. This has the highest energy.</li></ul>\\[E(\\text{Fig 1}) \\lt E(\\text{Fig 2}) \\lt E(\\text{Fig 3}).\\]<p>So (B) is correct. (A) is false because Figures 1 and 2 differ by the exchange energy. (C) is false because Figure 2 has no exchange. (D) is false because Figure 3 is the <i>least</i> stable.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "21": {
+   "html": "<p>The ligand dien, \\(\\ce{NH(CH2CH2NH2)2}\\), is tridentate (N,N,N), so the octahedral complex \\(\\ce{[CoCl3(dien)]}\\) can be <i>fac</i> (the three Cl on one face, all mutually cis) or <i>mer</i> (the three Cl in one plane, two of them trans).</p><ul><li><b>Isomer-1</b>: two Cl are adjacent corners of the square plane (left-back and left-front) and the third is axial (bottom). Every Cl–Co–Cl angle is 90°, so this is <b>facial</b>. The three N (top axial, right-back, right-front) also form a face.</li><li><b>Isomer-2</b>: the three Cl occupy three corners of the square plane. The back-right and front-left Cl are opposite corners, so they are trans (180°). This is <b>meridional</b>. Two N are axial (top and bottom, N–Co–N 180°) and one is in the plane.</li></ul><p>So (A) is correct.</p><ul><li>(B) is false: Isomer-2 has one Cl–Co–Cl angle and one N–Co–N angle of 180°.</li><li>(C) is false: all three Cl are bonded to Co in a neutral, non-ionic complex. There is no free Cl<sup>−</sup> to precipitate AgCl immediately.</li><li>(D) is false: Isomer-2 has only one 180° Cl–Co–Cl angle; the other two are 90°.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "22": {
+   "html": "<p>A salt dissolves when the hydration enthalpy of its ions can pay for breaking the lattice. Both terms depend on ion size, but differently: lattice enthalpy goes roughly as \\(1/(r_+ + r_-)\\), while hydration enthalpy is a sum of separate terms going roughly as \\(1/r_+\\) and \\(1/r_-\\).</p><ul><li><b>LiF</b>: both ions are very small, so the lattice enthalpy is exceptionally high (about 1030 kJ mol<sup>−1</sup>). The two small ions are well matched, and the strong hydration of Li<sup>+</sup> and F<sup>−</sup> still cannot overcome it. LiF is sparingly soluble because of its <b>high lattice enthalpy</b>.</li><li><b>CsI</b>: both ions are very large, so their charge density is low and they are only weakly hydrated. The lattice enthalpy is modest, but the hydration enthalpy is smaller still. CsI's low solubility is due to its <b>low hydration enthalpy</b>.</li></ul><p>So (C) is correct. (A) is wrong for CsI, whose lattice enthalpy is one of the lowest among the alkali halides. (B) is wrong for CsI. (D) reverses the reason for LiF.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "23": {
+   "html": "<p>Work out X, Y and Z from the reactions:</p>\\[\\ce{PCl3 + 3H2O} \\longrightarrow \\ce{H3PO3 (X) + 3HCl}\\]\\[\\ce{4H3PO3} \\xrightarrow{\\Delta} \\ce{3H3PO4 (Y) + PH3}\\quad(\\text{P}: +3 \\to +5 \\text{ and } -3)\\]\\[\\ce{2H3PO4} \\xrightarrow{\\Delta} \\ce{H4P2O7 (Z) + H2O}\\quad(\\text{and on stronger heating } \\ce{HPO3})\\]<ul><li>(A) False: the oxidation states are +3 (X), +5 (Y) and +5 (Z), not +4 for Y.</li><li>(B) True: \\(\\ce{HP(O)(OH)2}\\) has P bonded to H, =O and two OH; \\(\\ce{H3PO4}\\) is \\(\\ce{PO(OH)3}\\); \\(\\ce{H4P2O7}\\) (and polymeric \\(\\ce{HPO3}\\)) is built from PO<sub>4</sub> tetrahedra sharing O. In each case P has four σ-bonds and no lone pair, so it is sp<sup>3</sup> and tetrahedral.</li><li>(C) False: only X, with its P–H bond and P(+3), is a reducing agent. Y and Z contain P(+5) and no P–H bond.</li><li>(D) False: H<sub>3</sub>PO<sub>3</sub> has only two ionisable O–H groups (the P–H hydrogen is not acidic), so its basicity is 2. H<sub>3</sub>PO<sub>4</sub> has a basicity of 3.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "24": {
+   "html": "<p>2-Propanamine is isopropylamine, \\(\\ce{(CH3)2CH-NH2}\\): the NH<sub>2</sub> is on a secondary carbon.</p><p>(A) <b>Hofmann bromamide degradation</b> converts an amide into a primary amine with <i>one carbon fewer</i>, the R group moving from C to N:</p>\\[\\ce{(CH3)2CH-CONH2 + Br2 + 4NaOH} \\longrightarrow \\ce{(CH3)2CH-NH2 + Na2CO3 + 2NaBr + 2H2O}\\]<p>Isobutyramide (2-methylpropanamide) gives exactly 2-propanamine. This is correct.</p><ul><li>(B): NaBH<sub>4</sub> does not normally reduce nitriles. Even with LiAlH<sub>4</sub>, \\(\\ce{(CH3)2CH-C#N}\\) would give \\(\\ce{(CH3)2CH-CH2NH2}\\) (2-methylpropan-1-amine), which keeps the carbon.</li><li>(C): reductive amination of propanal with methylamine gives \\(\\ce{CH3CH2CH2-NH-CH3}\\), a secondary amine (N-methylpropan-1-amine).</li><li>(D): \\(\\ce{(CH3)2CHCH2Cl + NH3}\\) gives \\(\\ce{(CH3)2CHCH2NH2}\\) (isobutylamine), with NH<sub>2</sub> on a primary carbon.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "25": {
+   "html": "<p>Follow the sequence step by step.</p><ol><li><b>Haloform reaction</b>: the methyl ketone \\(\\ce{Ar-CO-CH3}\\) reacts with Br<sub>2</sub>/NaOH to give \\(\\ce{Ar-COO^-}\\) + CHBr<sub>3</sub>; acidification gives the acid. 2'-Methylacetophenone \\(\\to\\) <b>X = 2-methylbenzoic acid</b> (o-toluic acid).</li><li><b>Side-chain oxidation</b>: hot alkaline KMnO<sub>4</sub> oxidises a benzylic CH<sub>3</sub> to COOH, so X \\(\\to\\) <b>Y = benzene-1,2-dicarboxylic acid (phthalic acid)</b> after H<sub>3</sub>O<sup>+</sup>.</li><li><b>Dehydration</b>: P<sub>2</sub>O<sub>5</sub>/heat removes H<sub>2</sub>O from the two neighbouring COOH groups, closing a five-membered ring: \\(\\ce{C6H4(COOH)2} \\longrightarrow \\ce{C6H4(CO)2O + H2O}\\). This gives <b>Z = phthalic anhydride</b>.</li></ol><p>Option (A) is X, not Z. (B) and (C) would need partial oxidation or reduction steps that do not occur here: KMnO<sub>4</sub> takes the methyl all the way to COOH, and the ketone was already removed by the haloform step.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "26": {
+   "html": "<p>HCN adds to C=O by <b>nucleophilic addition</b>: CN<sup>−</sup> attacks the carbonyl carbon, then the alkoxide is protonated, giving a cyanohydrin \\(\\ce{R(R')C(OH)CN}\\).</p><ul><li>P1 (from hexanal): \\(\\ce{CH3(CH2)4-CH(OH)-CN}\\). Its carbon carries H, OH, CN and pentyl, four different groups, so it is <b>chiral</b>.</li><li>P2 (from cyclohexanone): 1-hydroxycyclohexane-1-carbonitrile. The two ring arms from C1 are identical, so it is <b>achiral</b>.</li><li>P3 (from benzaldehyde): \\(\\ce{C6H5-CH(OH)-CN}\\) (mandelonitrile). It carries H, OH, CN and phenyl, so it is <b>chiral</b>.</li></ul><p>So (C) is correct. P1 and P3 are chiral molecules, formed as racemates because CN<sup>−</sup> attacks either face of the planar carbonyl.</p><ul><li>(A) False: this is addition, not substitution.</li><li>(B) False: ketones are less reactive than aldehydes, because two alkyl groups donate electrons (+I) and crowd the carbonyl carbon.</li><li>(D) False: benzaldehyde is <i>less</i> reactive than hexanal, because the phenyl ring conjugates with C=O (+R) and lowers the positive character of the carbonyl carbon.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "27": {
+   "html": "<p>Test each statement.</p><ul><li>(A) False. \\(|\\Psi|^2\\) is a probability <i>density</i> (per unit volume). Only its integral is fixed at 1, so locally it can be larger than 1. For example, for the 1s orbital of a hydrogen-like ion, \\(|\\Psi(0)|^2 = Z^3/(\\pi a_0^3)\\); for He<sup>+</sup> this is \\(8/\\pi \\approx 2.55\\ a_0^{-3}\\), which is greater than 1.</li><li>(B) False. The IE of He is 24.6 eV, while the IE of He<sup>+</sup> is \\(13.6\\times 2^2 = 54.4\\) eV. Removing an electron from the cation is much harder.</li><li>(C) False. For a hydrogen-like ion, \\(E_n = -13.6\\,Z^2/n^2\\) eV. For He<sup>+</sup> at \\(n=2\\): \\(E_2 = -13.6\\times 4/4 = -13.6\\) eV. The first excited state is a <i>bound</i> state at −13.6 eV, not +13.6 eV.</li><li>(D) True. Bond order = ½(bonding − antibonding electrons).<br>\\(\\ce{H2+}\\): \\(\\sigma_{1s}^1\\), so bond order = ½(1 − 0) = ½.<br>\\(\\ce{He2+}\\): \\(\\sigma_{1s}^2\\sigma_{1s}^{*1}\\), so bond order = ½(2 − 1) = ½. The two are the same.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "28": {
+   "html": "<p>The van der Waals equation for 1 mol is</p>\\[\\left(P + \\frac{a}{V^2}\\right)(V-b) = RT.\\]<p>Physically, \\(a\\) measures intermolecular attraction, which pulls molecules together and so lowers \\(V\\) at fixed \\(P, T\\). \\(b\\) is the excluded volume of the molecules themselves, which adds to \\(V\\).</p><p>Formally, write \\(F(V,a,b) = (P + a/V^2)(V-b) - RT = 0\\). On the physical (stable) branch \\(\\partial F/\\partial V \\gt 0\\), which is the condition \\((\\partial P/\\partial V)_T \\lt 0\\). Then</p>\\[\\left(\\frac{\\partial V}{\\partial a}\\right)_{P,T} = -\\frac{(V-b)/V^2}{\\partial F/\\partial V} \\lt 0,\\qquad \\left(\\frac{\\partial V}{\\partial b}\\right)_{P,T} = \\frac{P + a/V^2}{\\partial F/\\partial V} \\gt 0.\\]<ul><li>(A) False: \\(V\\) falls as \\(a\\) rises.</li><li>(B) False: \\(V\\) rises as \\(b\\) rises.</li><li>(C) False: the effects of \\(a\\) and \\(b\\) oppose each other, so increasing both can move \\(V\\) either way.</li><li>(D) True: raising \\(a\\) and lowering \\(b\\) both reduce \\(V\\).</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "29": {
+   "html": "<p>This is an <b>irreversible isothermal</b> expansion against a constant \\(P_{\\text{ext}} = 1\\) atm, from \\(V_1 = 1\\) L to \\(V_2 = 10\\) L at \\(T = 300\\) K.</p><p><b>Work done by the gas:</b></p>\\[w_{\\text{by}} = P_{\\text{ext}}(V_2 - V_1) = 1\\times(10-1) = 9\\ \\text{L atm}.\\]<p>So (A) (10 L atm) is false, and (B) is the reversible formula \\(nRT\\ln(V_2/V_1)\\) with \\(n = 1\\), which applies to neither this path nor this amount.</p><p><b>Entropy change of the gas:</b> \\(S\\) is a state function, so evaluate it along a reversible isothermal path between the same states: \\(\\Delta S = nR\\ln(V_2/V_1)\\). The amount of gas follows from the final state (\\(P = 1\\) atm, \\(V = 10\\) L, \\(T = 300\\) K):</p>\\[nR = \\frac{PV}{T} = \\frac{1\\times 10}{300} = \\frac{1}{30}\\ \\text{L atm K}^{-1}\\quad(n \\approx 0.41\\ \\text{mol}).\\]\\[\\Delta S = \\frac{1}{30}\\times 2.303\\log_{10}\\frac{10}{1} = \\frac{2.303}{30}\\ \\text{L atm K}^{-1}\\approx 0.077\\ \\text{L atm K}^{-1}.\\]<p>This is (D). Option (C) uses \\(R\\) alone, which assumes \\(n = 1\\) mol, but that is inconsistent with the given P, V and T.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "30": {
+   "html": "<p>Iodine oxidises borohydride to diborane:</p>\\[\\ce{2NaBH4 + I2} \\longrightarrow \\ce{B2H6 (X) + 2NaI + H2}\\]<p>Diborane is a colourless, toxic, pyrophoric gas (it ignites in air). It hydrolyses to boric acid:</p>\\[\\ce{B2H6 + 6H2O} \\longrightarrow \\ce{2H3BO3 (Y) + 6H2}\\]<ul><li>(A) True. In B<sub>2</sub>H<sub>6</sub>, H is more electronegative than B (2.20 vs 2.04), so H counts as −1 and B as +3. In B(OH)<sub>3</sub>, B is +3.</li><li>(B) True. B<sub>2</sub>H<sub>6</sub> has four terminal B–H bonds (2c–2e) and two bridging B–H–B hydrogens (3c–2e \"banana\" bonds).</li><li>(C) True. Planar B(OH)<sub>3</sub> units are linked by O–H···O hydrogen bonds into flat sheets, which stack as layers. This is why boric acid is a soft, flaky solid.</li><li>(D) False. Heating B<sub>2</sub>H<sub>6</sub> with NH<sub>3</sub> gives <b>borazine</b>, B<sub>3</sub>N<sub>3</sub>H<sub>6</sub> (\"inorganic benzene\"), not benzene: \\(\\ce{3B2H6 + 6NH3} \\longrightarrow \\ce{2B3N3H6 + 12H2}\\).</li></ul><p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "31": {
+   "html": "<p>E is 4-nitrotoluene.</p><ul><li><b>F</b>: Cl<sub>2</sub>/hν substitutes at the benzylic position, giving 4-nitrobenzyl chloride. <b>G</b>: aqueous KOH replaces Cl by OH (S<sub>N</sub>) to give <b>4-nitrobenzyl alcohol</b>, \\(\\ce{O2N-C6H4-CH2OH}\\), formula C<sub>7</sub>H<sub>7</sub>NO<sub>3</sub>.</li><li><b>H</b>: Cl<sub>2</sub>/FeCl<sub>3</sub> substitutes the ring. CH<sub>3</sub> (o/p-director) and NO<sub>2</sub> (m-director) both direct to C2, ortho to CH<sub>3</sub> and meta to NO<sub>2</sub>, giving 2-chloro-4-nitrotoluene. <b>I</b>: KOH at high temperature and pressure, then H<sub>3</sub>O<sup>+</sup>, gives <b>2-methyl-5-nitrophenol</b>, also C<sub>7</sub>H<sub>7</sub>NO<sub>3</sub>.</li><li><b>J</b>: H<sub>2</sub>/Pd reduces NO<sub>2</sub> to NH<sub>2</sub>, giving 5-amino-2-methylphenol. <b>K</b>: NaNO<sub>2</sub>/HCl at 0–5 °C gives the aryldiazonium chloride. <b>L</b>: warming in water replaces N<sub>2</sub><sup>+</sup> by OH, giving 4-methylbenzene-1,3-diol (4-methylresorcinol).</li></ul><p>Now each option:</p><ul><li>(A) True. G and I have the same formula, C<sub>7</sub>H<sub>7</sub>NO<sub>3</sub>, with different connectivity (benzylic alcohol vs phenol), so they are structural isomers.</li><li>(B) True. L has two strongly activating OH groups. Like phenol, it reacts with Br<sub>2</sub> without a Lewis acid catalyst.</li><li>(C) False. In H the NO<sub>2</sub> is <i>meta</i> to Cl, so it cannot delocalise the negative charge of the Meisenheimer intermediate by resonance. Only o/p-NO<sub>2</sub> activates S<sub>N</sub>Ar, which is why harsh conditions (high temperature and pressure) are needed.</li><li>(D) False. J \\(\\to\\) K is <b>diazotisation</b> (ArNH<sub>2</sub> + HNO<sub>2</sub> \\(\\to\\) ArN<sub>2</sub><sup>+</sup>), not nitration.</li></ul><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "32": {
+   "html": "<p>Ozonolysis cleaves each C=C. Each exocyclic =CH<sub>2</sub> leaves as HCHO, and each ring carbon becomes C=O:</p>\\[\\text{X (1,3,5-trimethylidenecyclohexane)} \\xrightarrow{\\ce{O3};\\ \\text{work-up}} \\text{P (cyclohexane-1,3,5-trione)} + 3\\,\\ce{HCHO}\\]<p>P has three CH<sub>2</sub> groups each flanked by two C=O groups, so it enolises completely. The tri-enol is <b>Q = benzene-1,3,5-triol (phloroglucinol)</b>, whose aromatic ring has six equal C–C bonds (about 1.39 Å), as the question states. The gain in aromatic stabilisation drives the keto–enol equilibrium towards Q.</p><ul><li>(A) True. Q is a phenol with three OH groups, more acidic than phenol (pK<sub>a1</sub> ≈ 8.5 vs 10). A 0.1 M solution has \\(\\text{pH} \\approx \\tfrac12(8.5 + 1) \\approx 4.7\\), acidic enough to turn blue litmus red.</li><li>(B) False. P is a triketone with no CHO group, so it gives no silver mirror with Tollens' reagent.</li><li>(C) True. Q is a planar, cyclic, fully conjugated ring with 6 π electrons (4n + 2, n = 1), so it is aromatic.</li><li>(D) False. Wolff–Kishner reduction (N<sub>2</sub>H<sub>4</sub>/KOH) converts C=O to CH<sub>2</sub>, so P would give cyclohexane, not a triol. Reducing C=O to CH–OH would need NaBH<sub>4</sub> or similar.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "33": {
+   "html": "<p>The Beer–Lambert law states</p>\\[\\log_{10}\\frac{I_0}{I} = \\varepsilon c d\\quad\\Rightarrow\\quad \\frac{I}{I_0} = 10^{-\\varepsilon c d}.\\]<ul><li>(A) True. At fixed \\(\\lambda\\) and \\(d\\), the transmittance \\(I/I_0\\) <b>decays exponentially</b> with \\(c\\): it equals 1 at \\(c = 0\\) and approaches 0 as \\(c\\) grows.</li><li>(B) False. Transmittance cannot <i>increase</i> with concentration, because more absorbing molecules let through less light.</li><li>(C) True. At fixed \\(c\\) and \\(d\\), \\(\\varepsilon(\\lambda) = A(\\lambda)/(cd)\\), so \\(\\varepsilon\\) is the absorbance divided by a constant. Its plot against \\(\\lambda\\) has exactly the shape of the given absorbance spectrum, peaking near 640 nm.</li><li>(D) False. The question states that absorbance depends on \\(\\lambda\\). If \\(\\varepsilon\\) were constant, \\(A\\) would be flat in \\(\\lambda\\), contradicting the sharp peak in the given plot.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "34": {
+   "html": "<p>On an energy profile, the forward and reverse barriers are related by</p>\\[E_a(\\text{forward}) - E_a(\\text{reverse}) = \\Delta H.\\]<p>Every barrier is non-negative, \\(E_a(\\text{reverse}) \\ge 0\\), so</p>\\[E_a(\\text{forward}) \\ge \\Delta H.\\]<ul><li>(A) False. For an <b>endothermic</b> reaction (\\(\\Delta H \\gt 0\\)), the products lie above the reactants, so the barrier must be at least \\(\\Delta H\\) and cannot be zero. Zero is the minimum only for exothermic or thermoneutral reactions.</li><li>(B) True. For an endothermic reaction the lowest possible barrier is \\(E_a = \\Delta H\\), reached when the reverse reaction is barrierless.</li><li>(C) False. As shown, \\(\\Delta H\\) puts a lower bound on \\(E_a\\), so the two are related even though one is kinetic and the other thermodynamic.</li><li>(D) True (as keyed). When two atoms combine, as in \\(\\ce{H + H} \\longrightarrow \\ce{H2}\\) or \\(\\ce{Cl + Cl} \\longrightarrow \\ce{Cl2}\\), no bond has to be broken, and the potential energy falls steadily as they approach. There is no barrier, so \\(E_a = 0\\). (A third body is still needed to carry away the released energy, but that is a matter of collision dynamics, not activation energy.)</li></ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "paper": "2021-1",
+ "part": "B",
+ "solutions": {
+  "M.1": {
+   "html": "<p><b>Idea:</b> the sum is a Riemann sum. With \\(x_k=k/n\\) and width \\(1/n\\),</p>\n\\[\\lim_{n\\to\\infty}\\frac1n\\sum_{k=1}^{n} f\\!\\left(\\tfrac kn\\right)f'\\!\\left(\\tfrac kn\\right)=\\int_0^1 f(x)f'(x)\\,dx .\\]\n<p>The integrand is continuous (both \\(f\\) and \\(f'\\) are), so the limit exists and equals the integral. Since \\(\\frac{d}{dx}\\big[\\tfrac12 f(x)^2\\big]=f(x)f'(x)\\),</p>\n\\[\\int_0^1 f f'\\,dx=\\Big[\\tfrac12 f(x)^2\\Big]_0^1=\\tfrac12\\left(f(1)^2-f(0)^2\\right)=\\tfrac12(36-1)=\\frac{35}{2}.\\]\n<p>(B) \\(25/2\\) comes from wrongly using \\(\\tfrac12(6-1)^2\\). (C) \\(5\\) is \\(f(1)-f(0)\\), which is \\(\\int_0^1 f'\\,dx\\) and drops the factor \\(f\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.2": {
+   "html": "<p><b>Which cards can be used at all?</b> A card needs a neighbour that shares a prime factor with it.</p>\n<ul><li>Card 1 has no prime factor, so it can never be used.</li>\n<li>For a prime \\(p\\) with \\(2p\\gt 25\\), no other card is a multiple of \\(p\\). These are \\(13,17,19,23\\), so they cannot be used either.</li></ul>\n<p>That rules out 5 cards, so \\(N\\le 25-5=20\\). Note also that 11 shares a factor only with 22, so 11 must sit at one end of the row, next to 22.</p>\n<p><b>20 is achievable.</b> One arrangement (each neighbouring pair shares the factor shown in brackets):</p>\n<p>11, 22, 2, 4, 6, 3, 9, 12, 8, 10, 5, 15, 18, 14, 7, 21, 24, 16, 20, 25</p>\n<p>(11–22: 11; 22–2–4–6: 2; 6–3–9–12: 3; 12–8–10: 2; 10–5–15: 5; 15–18: 3; 18–14: 2; 14–7–21: 7; 21–24: 3; 24–16–20: 2; 20–25: 5.) It uses all 20 usable cards, so the largest \\(N\\) is 20. Option (D) 22 is impossible by the counting above; (A) and (C) are possible but not the largest.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.3": {
+   "html": "<p><b>Facts used:</b> \\(\\omega^3=1\\) and \\(1+\\omega+\\omega^2=0\\).</p>\n<p>Reduce the exponent mod 3: \\(2021=3\\cdot 673+2\\), so \\(\\omega^{2021}=\\omega^2\\). Then</p>\n\\[1+\\omega^{2021}=1+\\omega^2=-\\omega .\\]\n<p>So the expression is \\((-\\omega)^{2021}=-\\,\\omega^{2021}\\) (odd power), and again \\(\\omega^{2021}=\\omega^2\\):</p>\n\\[(1+\\omega^{2021})^{2021}=-\\omega^{2}.\\]\n<p>The tempting slips are forgetting the minus sign from the odd power, giving (B) \\(\\omega^2\\), or reducing the second exponent wrongly, giving (D) \\(-\\omega\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.4": {
+   "html": "<p>Count how many friends like each hobby:</p>\n<table><tr><th>Hobby</th><th>Liked by</th><th>Count</th></tr>\n<tr><td>Singing</td><td>Akshay, Bharati, Disha</td><td>3</td></tr>\n<tr><td>Cooking</td><td>Akshay, Charu, Farah</td><td>3</td></tr>\n<tr><td>Painting</td><td>Bharati, Charu</td><td>2</td></tr>\n<tr><td>Gardening</td><td>Disha, Farah</td><td>2</td></tr></table>\n<p>The two least popular hobbies are painting and gardening (2 each). Every other option contains singing or cooking, which have 3 fans each.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.5": {
+   "html": "<p><b>Factorise:</b> \\(205800=2^3\\cdot 3\\cdot 5^2\\cdot 7^3\\) and \\(35k=5\\cdot 7\\cdot k\\). The gcd takes, for each prime, the smaller exponent; it is a perfect square exactly when every one of those exponents is even. Write \\(v_p(k)\\) for the exponent of \\(p\\) in \\(k\\).</p>\n<ul><li>\\(p=2\\): \\(\\min(3,v_2(k))\\) even \\(\\Rightarrow v_2(k)\\in\\{0,2\\}\\).</li>\n<li>\\(p=3\\): \\(\\min(1,v_3(k))\\) even \\(\\Rightarrow v_3(k)=0\\).</li>\n<li>\\(p=5\\): \\(\\min(2,1+v_5(k))\\) even \\(\\Rightarrow 1+v_5(k)\\ge 2\\Rightarrow v_5(k)\\ge1\\).</li>\n<li>\\(p=7\\): \\(\\min(3,1+v_7(k))\\) even \\(\\Rightarrow 1+v_7(k)=2\\Rightarrow v_7(k)=1\\).</li></ul>\n<p>So \\(k=35j\\) where \\(j\\) is not divisible by 3 or 7 and \\(v_2(j)\\in\\{0,2\\}\\). Since \\(k\\le 2940\\), \\(j\\le 84\\).</p>\n<p><b>Count with inclusion–exclusion.</b></p>\n<ul><li>\\(j\\) odd, \\(j\\le 84\\): 42 odd numbers; odd multiples of 3: 14; of 7: 6; of 21: 2. Count \\(=42-14-6+2=24\\).</li>\n<li>\\(j=4i\\), \\(i\\) odd, \\(i\\le 21\\): 11 odd numbers; odd multiples of 3: 4; of 7: 2; of 21: 1. Count \\(=11-4-2+1=6\\).</li></ul>\n<p>Total \\(24+6=30\\) (a direct computer check over \\(k\\le 2940\\) also gives 30).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.6": {
+   "html": "<p><b>Method: summation by parts (Abel summation).</b> With \\(s_0=0\\), each term is \\(a_i=s_i-s_{i-1}\\). Then</p>\n\\[\\sum_{i=1}^{k}a_ib_i=\\sum_{i=1}^{k}s_ib_i-\\sum_{i=1}^{k}s_{i-1}b_i=\\sum_{i=1}^{k}s_ib_i-\\sum_{i=1}^{k-1}s_ib_{i+1}.\\]\n<p>Pull out the last term \\(s_kb_k\\) of the first sum and combine the rest:</p>\n\\[\\sum_{i=1}^{k}a_ib_i=\\sum_{i=1}^{k-1}s_i\\,(b_i-b_{i+1})+s_kb_k ,\\]\n<p>which is option (A).</p>\n<p><b>Check the others with \\(k=2\\)</b> (the true value is \\(a_1b_1+a_2b_2\\)):</p>\n<ul><li>(B): \\(b_1(a_1+a_2)+(b_1+b_2)a_2=a_1b_1+2a_2b_1+a_2b_2\\). Wrong.</li>\n<li>(C): \\((a_1+a_2)(b_2-b_1)+a_1b_1=a_1b_2+a_2b_2-a_2b_1\\). Wrong.</li>\n<li>(D): \\((b_1+b_2)(a_2-a_1)+a_1b_1=a_2b_1+a_2b_2-a_1b_2\\). Wrong.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.7": {
+   "html": "<p>Rewrite using \\(1-\\cos^2x=\\sin^2x\\):</p>\n\\[x^2=\\sin^2x\\iff x=\\sin x\\ \\text{ or }\\ x=-\\sin x .\\]\n<p>On \\([0,\\pi/2]\\):</p>\n<ul><li>\\(x=\\sin x\\): for \\(x\\gt 0\\) we have \\(\\sin x\\lt x\\) (the function \\(x-\\sin x\\) is 0 at 0 and has derivative \\(1-\\cos x\\gt 0\\) on \\((0,\\pi/2]\\)). So only \\(x=0\\).</li>\n<li>\\(x=-\\sin x\\): the left side is \\(\\ge 0\\) and the right side is \\(\\le 0\\) on this interval, so both must be 0. Again only \\(x=0\\).</li></ul>\n<p>So the equation has exactly one root, \\(x=0\\). Students who pick (A) usually forget to check \\(x=0\\); (D) comes from counting \\(x=\\sin x\\) and \\(x=-\\sin x\\) as two different roots although they coincide.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.8": {
+   "html": "<p>Let \\(p=\\log_b a,\\ q=\\log_c b,\\ r=\\log_a c\\). Because \\(a,b,c\\gt1\\), all three are positive, and by the change-of-base rule</p>\n\\[pqr=\\frac{\\ln a}{\\ln b}\\cdot\\frac{\\ln b}{\\ln c}\\cdot\\frac{\\ln c}{\\ln a}=1 .\\]\n<p><b>AM–GM</b> on the three positive terms:</p>\n\\[\\tfrac23p+\\tfrac35q+\\tfrac52r\\ \\ge\\ 3\\sqrt[3]{\\tfrac23\\cdot\\tfrac35\\cdot\\tfrac52\\cdot pqr}=3\\sqrt[3]{1}=3 .\\]\n<p>The given sum equals 3, so equality holds, which forces all three terms to be equal, each equal to 1:</p>\n\\[\\tfrac23p=1\\Rightarrow p=\\log_b a=\\tfrac32 .\\]\n<p>With \\(b=9\\): \\(a=9^{3/2}=27\\). (Check: \\(q=5/3\\) gives \\(c=9^{3/5}\\gt1\\), and then \\(r=\\log_{27}9^{3/5}=\\tfrac35\\cdot\\tfrac23=\\tfrac25\\), as required.) Option (B) 3 would give \\(p=1/2\\) and option (C) 18 is not a power of 9 with exponent \\(3/2\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.9": {
+   "html": "<p><b>Why it was dropped.</b> The official sheet says a discrepancy was found in the question/answer and ignores it for all candidates. Solving it shows why: the value asked for is not among the options.</p>\n<p><b>Working.</b> Both roots satisfy the equation, so subtracting,</p>\n\\[3(\\cos\\alpha-\\cos\\beta)+4(\\sin\\alpha-\\sin\\beta)=0 .\\]\n<p>Using sum-to-product formulas,</p>\n\\[-6\\sin\\tfrac{\\alpha+\\beta}{2}\\sin\\tfrac{\\alpha-\\beta}{2}+8\\cos\\tfrac{\\alpha+\\beta}{2}\\sin\\tfrac{\\alpha-\\beta}{2}=0 .\\]\n<p>Since \\(\\alpha-\\beta\\) is not a multiple of \\(2\\pi\\), \\(\\sin\\frac{\\alpha-\\beta}{2}\\ne0\\), so</p>\n\\[\\tan\\tfrac{\\alpha+\\beta}{2}=\\frac43\\quad\\Rightarrow\\quad \\sin\\tfrac{\\alpha+\\beta}{2}=\\pm\\frac45 .\\]\n<p>(For the two roots in one period, \\(\\alpha,\\beta=\\varphi\\pm\\gamma\\) with \\(\\cos\\varphi=3/5\\), \\(\\sin\\varphi=4/5\\), \\(\\cos\\gamma=7/10\\), giving \\(+4/5\\).) Neither \\(4/5\\) nor \\(-4/5\\) is offered. The options look like neighbouring quantities: \\(4/3\\) is \\(\\tan\\frac{\\alpha+\\beta}{2}\\) (and cannot be a sine, being \\(\\gt1\\)), and \\(24/25=\\dfrac{2\\cdot\\frac43}{1+\\frac{16}{9}}\\) is \\(\\sin(\\alpha+\\beta)\\), which is presumably what was intended.</p>\n<p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "M.10": {
+   "html": "<p><b>Set-up.</b> For \\(y^2=4x\\): focus \\(F=(1,0)\\), directrix \\(x=-1\\). Take \\(P=(t^2,2t)\\), \\(t\\ne0\\). Then \\(T=(-1,2t)\\).</p>\n<p><b>Orthocentre</b> = intersection of two altitudes.</p>\n<ul><li>Side \\(PT\\) is horizontal (\\(y=2t\\)), so the altitude from \\(F\\) is the vertical line \\(x=1\\).</li>\n<li>Side \\(FT\\) has direction \\((-2,\\,2t)\\). The altitude from \\(P\\) is perpendicular to it: \\(-2(x-t^2)+2t(y-2t)=0\\), i.e. \\(ty=x+t^2\\).</li></ul>\n<p>Putting \\(x=1\\): \\(y=\\dfrac{1+t^2}{t}=t+\\dfrac1t\\). So \\(H=\\left(1,\\ t+\\tfrac1t\\right)\\).</p>\n<p><b>Minimise the distance from the origin.</b></p>\n\\[OH^2=1+\\left(t+\\tfrac1t\\right)^2\\ \\ge\\ 1+4=5,\\]\n<p>since \\(|t+1/t|\\ge2\\) by AM–GM, with equality at \\(t=\\pm1\\), i.e. \\(P=(1,\\pm2)\\). Hence the least distance is \\(\\sqrt5\\). (Options \\(\\sqrt2,\\sqrt3,2\\) would need \\(|t+1/t|\\lt2\\), which is impossible for real \\(t\\).)</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.11": {
+   "html": "<p>Each number is a string of 6 digits from \\(\\{1,\\dots,5\\}\\) in which every digit used appears at least twice. Classify by how often the digits appear, i.e. partitions of 6 into parts \\(\\ge2\\): \\(6,\\ 4+2,\\ 3+3,\\ 2+2+2\\).</p>\n<table><tr><th>Pattern</th><th>Choose digits</th><th>Arrangements</th><th>Count</th></tr>\n<tr><td>6</td><td>\\(5\\)</td><td>\\(1\\)</td><td>\\(5\\)</td></tr>\n<tr><td>4 + 2</td><td>\\(5\\cdot4=20\\) (ordered: which is used 4 times)</td><td>\\(\\frac{6!}{4!\\,2!}=15\\)</td><td>\\(300\\)</td></tr>\n<tr><td>3 + 3</td><td>\\(\\binom52=10\\)</td><td>\\(\\frac{6!}{3!\\,3!}=20\\)</td><td>\\(200\\)</td></tr>\n<tr><td>2 + 2 + 2</td><td>\\(\\binom53=10\\)</td><td>\\(\\frac{6!}{2!\\,2!\\,2!}=90\\)</td><td>\\(900\\)</td></tr></table>\n<p>Total \\(=5+300+200+900=1405\\). Option (B) 900 is only the 2+2+2 case; the other options miss or double-count cases.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.12": {
+   "html": "<p>Choosing 3 different numbers and sorting them gives one sequence per 3-element subset, so there are \\(\\binom53=10\\) equally likely outcomes.</p>\n<p>Arithmetic progressions among them: \\((1,2,3),(2,3,4),(3,4,5)\\) with difference 1, and \\((1,3,5)\\) with difference 2. That is 4 favourable subsets.</p>\n\\[P=\\frac{4}{10}=\\frac25 .\\]\n<p>Forgetting \\((1,3,5)\\) gives \\(3/10\\), option (B).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.13": {
+   "html": "<p>The definition of “good” is exactly the definition of a <b>convex</b> function: for \\(a\\lt b\\) and \\(\\lambda\\in[0,1]\\), \\(f(\\lambda a+(1-\\lambda)b)\\le \\lambda f(a)+(1-\\lambda)f(b)\\).</p>\n<p><b>(A) True.</b> Add the inequalities for \\(f\\) and \\(g\\): \\((f+g)(\\lambda a+(1-\\lambda)b)\\le\\lambda(f+g)(a)+(1-\\lambda)(f+g)(b)\\).</p>\n<p><b>(B) False.</b> Take \\(f(x)=0\\) and \\(g(x)=x^2\\), both convex. Then \\(f-g=-x^2\\); its chord from \\(-1\\) to \\(1\\) is the line \\(y=-1\\), which lies below the graph point \\((0,0)\\).</p>\n<p><b>(C) True.</b> Let \\(h=\\max(f,g)\\) and \\(x=\\lambda a+(1-\\lambda)b\\). Then</p>\n\\[f(x)\\le\\lambda f(a)+(1-\\lambda)f(b)\\le\\lambda h(a)+(1-\\lambda)h(b),\\]\n<p>and the same bound holds for \\(g(x)\\). Hence \\(h(x)\\le\\lambda h(a)+(1-\\lambda)h(b)\\). (It is continuous as the max of continuous functions.)</p>\n<p><b>(D) False.</b> Take \\(f(x)=-x\\) (a line, hence convex) and \\(g(x)=x^2\\). Then \\(f\\circ g=-x^2\\), which is not convex. (Composition is guaranteed convex only when the outer function is convex and non-decreasing.)</p>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.14": {
+   "html": "<p><b>Key step.</b> From \\(z^2=k-|z|\\), the number \\(z^2\\) is real. So \\(z\\) is either real or purely imaginary.</p>\n<p><b>Case 1, \\(z=x\\) real.</b> With \\(r=|x|\\): \\(r^2+r=k\\), so \\(r=\\dfrac{-1+\\sqrt{1+4k}}{2}\\), needing \\(k\\ge0\\). For \\(k=0\\): \\(z=0\\). For \\(k\\gt0\\): \\(r\\gt0\\), giving \\(z=\\pm r\\) (two values).</p>\n<p><b>Case 2, \\(z=iy\\), \\(y\\ne0\\).</b> Then \\(z^2=-y^2\\), so with \\(r=|y|\\gt0\\): \\(r^2-r+k=0\\), \\(r=\\dfrac{1\\pm\\sqrt{1-4k}}{2}\\).</p>\n<ul><li>\\(k=0\\): \\(r=1\\), giving \\(z=\\pm i\\).</li>\n<li>\\(k\\gt0\\) (integer, so \\(k\\ge1\\)): \\(1-4k\\lt0\\), no solution.</li>\n<li>\\(k\\lt0\\): exactly one positive root \\(r=\\frac{1+\\sqrt{1-4k}}{2}\\), giving \\(z=\\pm ir\\).</li></ul>\n<p>So \\(S_0=\\{0,i,-i\\}\\) has 3 elements; for \\(k\\gt0\\), \\(S_k=\\{\\pm r\\}\\) (real); for \\(k\\lt0\\), \\(S_k=\\{\\pm ir\\}\\) (imaginary). Every \\(S_k\\) with \\(k\\ne0\\) has exactly 2 elements.</p>\n<p><b>(A) True:</b> 3 elements against 2.</p>\n<p><b>(B) True:</b> for \\(k\\gt0\\) all solutions are real.</p>\n<p><b>(C) True</b> (for the two distinct elements): for \\(k\\gt0\\) the arguments are \\(0\\) and \\(\\pi\\); for \\(k\\lt0\\) they are \\(\\pi/2\\) and \\(-\\pi/2\\). The difference is \\(\\pi\\) either way.</p>\n<p><b>(D) False:</b> for \\(k\\gt0\\) the solutions \\(\\pm r\\) have real part \\(\\pm r\\ne0\\).</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.15": {
+   "html": "<p>Recall: \\(\\mu(n)=0\\) whenever \\(n\\) has a squared prime factor, and \\(\\mu\\) is multiplicative on coprime arguments.</p>\n<p><b>(A) False.</b> For \\(n\\gt1\\), \\(n^2\\) is divisible by \\(p^2\\) for any prime \\(p\\mid n\\), so \\(\\mu(n^2)=0\\). The statement becomes \\(\\mu(n)^2=1\\), which fails when \\(n\\) is not square-free, e.g. \\(n=4\\): \\((0+0)^2=0\\).</p>\n<p><b>(B) False.</b> \\((\\mu(m)+\\mu(n))^2-4\\mu(m)\\mu(n)=(\\mu(m)-\\mu(n))^2\\), so the statement says \\(\\mu(m)=\\mu(n)\\), which coprimality does not guarantee. Counterexample: \\(m=2,\\ n=15\\): \\(\\mu(2)=-1,\\ \\mu(15)=1\\); left side \\(0\\), right side \\(-4\\).</p>\n<p><b>(C) False.</b> Take \\(n=2,\\ m=4\\): \\(\\mu(2)=-1\\ne0\\) and \\(2\\mid4\\), but \\(\\mu(4/2)=\\mu(2)=-1\\) while \\(\\mu(4)/\\mu(2)=0\\). (It fails whenever \\(n\\) and \\(m/n\\) share a prime.)</p>\n<p><b>(D) True.</b> If \\(\\gcd(m,n)=1\\) their prime factors are disjoint. If either has a square factor, so does \\(mn\\) and both sides are 0. Otherwise \\(m\\) has \\(r\\) primes, \\(n\\) has \\(s\\) primes, \\(mn\\) is square-free with \\(r+s\\) primes, and \\(\\mu(mn)=(-1)^{r+s}=\\mu(m)\\mu(n)\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.16": {
+   "html": "<p>Here \\(h(x)=\\dfrac{\\sin(\\cos x)}{\\cos(\\sin x)}\\).</p>\n<p><b>(C) True.</b> \\(\\sin x\\in[-1,1]\\) and cosine is positive on \\([-1,1]\\subset(-\\pi/2,\\pi/2)\\), so \\(\\cos(\\sin x)\\ge\\cos1\\gt0\\). The denominator never vanishes, so \\(h\\) is defined on all of \\(\\mathbb R\\).</p>\n<p><b>(A) False.</b> \\(\\cos x\\in[-1,1]\\), and \\(\\sin(\\cos x)\\) has the same sign as \\(\\cos x\\). At \\(x=\\pi\\): \\(h(\\pi)=\\sin(-1)/\\cos0=-\\sin1\\lt0\\).</p>\n<p><b>(B) True.</b> \\(1/h=\\cos(\\sin x)/\\sin(\\cos x)\\) needs \\(\\sin(\\cos x)\\ne0\\). Since \\(|\\cos x|\\le1\\lt\\pi\\), this happens only when \\(\\cos x=0\\), i.e. \\(x=(2n+1)\\pi/2\\).</p>\n<p><b>(D) True.</b> Need \\(\\sin(\\cos x)\\lt\\cos(\\sin x)\\) for all \\(x\\).</p>\n<ul><li>If \\(\\cos x\\le0\\): left side \\(\\le0\\lt\\) right side.</li>\n<li>If \\(\\cos x\\gt0\\): \\(|\\sin x|+\\cos x\\le\\sqrt2\\lt\\pi/2\\), so \\(0\\lt\\cos x\\lt\\frac\\pi2-|\\sin x|\\le\\frac\\pi2\\). Sine increases on \\([0,\\pi/2]\\), so \\(\\sin(\\cos x)\\lt\\sin\\!\\left(\\frac\\pi2-|\\sin x|\\right)=\\cos(\\sin x)\\).</li></ul>\n<p>Since the denominator is positive, \\(h(x)\\lt1\\) everywhere.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.17": {
+   "html": "<p><b>Write the right side piecewise:</b></p>\n\\[|x|+|x-1|=\\begin{cases}1-2x, & x\\le0\\\\ 1, & 0\\le x\\le1\\\\ 2x-1, & x\\ge1\\end{cases}\\]\n<p>It is always \\(\\ge1\\), so \\(x(t)\\) is increasing. For \\(x\\ge1\\): \\(\\frac{d}{dt}\\left(x-\\tfrac12\\right)=2\\left(x-\\tfrac12\\right)\\), so \\(x-\\tfrac12=\\left(x(t_0)-\\tfrac12\\right)e^{2(t-t_0)}\\). For \\(0\\le x\\le1\\): \\(x\\) grows at rate 1.</p>\n<p><b>(A) True.</b> \\(x(0)=1\\) and \\(x\\ge1\\) afterwards: \\(x(t)=\\tfrac12+\\tfrac12e^{2t}\\), so \\(x(1)=\\tfrac12(1+e^2)\\).</p>\n<p><b>(B) False.</b> From \\(x(0)=0\\): \\(x=t\\) until \\(x=1\\) at \\(t=1\\); then \\(x=\\tfrac12+\\tfrac12e^{2(t-1)}\\), so \\(x(2)=\\tfrac12(1+e^{2})\\), not \\(\\tfrac12(1+e^4)\\).</p>\n<p><b>(C) False.</b> From \\(x(0)=\\tfrac12\\): \\(x=\\tfrac12+t\\) reaches 1 at \\(t=\\tfrac12\\); then \\(x(1)=\\tfrac12+\\tfrac12e^{1}=\\tfrac12(1+e)\\approx1.86\\), not \\(\\tfrac32\\) (\\(\\tfrac32\\) ignores the switch to exponential growth).</p>\n<p><b>(D) False.</b> From \\(x(0)=\\tfrac32\\): \\(x-\\tfrac12=1\\cdot e^{2t}\\), so \\(x(1)=\\tfrac12+e^2\\), not \\(\\tfrac12+\\tfrac12e^2\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.1": {
+   "html": "<p><b>Principle.</b> In vacuum there is no conduction or convection, so the body cools only by radiation. Taking the surroundings to radiate negligibly, Stefan's law gives</p>\n\\[\\frac{dT}{dt}=-kT^4\\quad\\Rightarrow\\quad \\frac{1}{T^3}-\\frac{1}{T_0^3}=3kt .\\]\n<p><b>Apply to the two cases.</b></p>\n\\[T_0\\to\\tfrac{T_0}{2}:\\ \\ 3k\\,\\Delta t=\\frac{8-1}{T_0^3}=\\frac{7}{T_0^3},\\qquad T_0\\to\\tfrac{T_0}{3}:\\ \\ 3k\\,t=\\frac{27-1}{T_0^3}=\\frac{26}{T_0^3}.\\]\n\\[\\frac{t}{\\Delta t}=\\frac{26}{7}\\approx3.71\\quad\\Rightarrow\\quad t\\approx3.7\\,\\Delta t .\\]\n<p>Newton's law of cooling (exponential decay) would give \\(\\ln3/\\ln2\\approx1.6\\), which is not offered; the fourth-power law makes the cooling slow down sharply at low temperature.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.2": {
+   "html": "<p><b>Check whether all the ice can melt.</b> Let each mass be \\(m\\).</p>\n<ul><li>Heat the water can give up cooling from 40&deg;C to 0&deg;C: \\(Q_w=m\\cdot4000\\cdot40=1.6\\times10^5\\,m\\) J.</li>\n<li>Heat needed to melt all the ice: \\(Q_L=m\\cdot3\\times10^5=3.0\\times10^5\\,m\\) J.</li></ul>\n<p>Since \\(Q_w\\lt Q_L\\), the water reaches 0&deg;C before all the ice has melted. Only a fraction \\(1.6/3.0\\approx0.53\\) of the ice melts, and ice and water then coexist at 0&deg;C, so the equilibrium temperature is 0&deg;C.</p>\n<p>Options like 10&deg;C or 20&deg;C come from mixing as if no latent heat were involved (equal masses of water at 40 and 0 would give 20&deg;C).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.3": {
+   "html": "<p><b>Rolling without slipping down an incline.</b> Writing \\(I=\\kappa mR^2\\), energy conservation (or torque about the contact point) gives</p>\n\\[a=\\frac{g\\sin\\theta}{1+\\kappa},\\qquad t=\\sqrt{\\frac{2L(1+\\kappa)}{g\\sin\\theta}} .\\]\n<p>Mass and radius cancel; only \\(\\kappa\\) matters, and a larger \\(\\kappa\\) means a longer time (more of the energy goes into rotation).</p>\n<table><tr><th>Body</th><th>\\(\\kappa\\)</th></tr>\n<tr><td>Hollow cylinder</td><td>\\(1\\)</td></tr>\n<tr><td>Solid cylinder</td><td>\\(1/2\\)</td></tr>\n<tr><td>Solid sphere</td><td>\\(2/5\\)</td></tr></table>\n<p>Slowest to fastest: hollow cylinder, solid cylinder, solid sphere. (A) would hold only for sliding without friction; (C) and (D) misorder \\(\\kappa\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.4": {
+   "html": "<p><b>Volume is conserved</b> when the wire is melted and redrawn: \\(L'A'=LA\\). Doubling the length, \\(L'=2L\\), halves the area, \\(A'=A/2\\).</p>\n\\[R'=\\rho\\frac{L'}{A'}=\\rho\\frac{2L}{A/2}=4\\rho\\frac{L}{A}=4R .\\]\n<p>With the same voltage, \\(I'=\\dfrac{V}{4R}=\\dfrac I4\\).</p>\n<p>(B) \\(2R\\) forgets that the area also shrinks; (A) inverts the change; (C) follows from (A) and is also wrong.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.5": {
+   "html": "<p><b>Idea:</b> elastic collision with a much heavier body reverses the velocity <i>relative to that body</i>.</p>\n<p>All three balls fall together and hit with speed \\(v=\\sqrt{2gH}\\) (downward).</p>\n<ol><li>\\(m_1\\) bounces elastically off the floor: \\(v_1=+v\\) (up).</li>\n<li>\\(m_2\\) (moving down at \\(v\\)) meets \\(m_1\\) (moving up at \\(v\\)). Relative approach speed \\(2v\\); since \\(m_1\\gg m_2\\), \\(m_1\\) is unaffected and \\(m_2\\) leaves at \\(2v\\) relative to it: \\(v_2=v+2v=3v\\).</li>\n<li>\\(m_3\\) (down at \\(v\\)) meets \\(m_2\\) (up at \\(3v\\)). Relative speed \\(4v\\); since \\(m_2\\gg m_3\\): \\(v_3=3v+4v=7v\\).</li></ol>\n<p>Rebound height scales as speed squared, \\(H_r=\\dfrac{v_r^2}{2g}=\\left(\\dfrac{v_r}{v}\\right)^2H\\):</p>\n\\[\\chi=(1^2,\\,3^2,\\,7^2)=(1,\\,9,\\,49).\\]\n<p>(D) \\((1,4,9)\\) uses speeds \\(v,2v,3v\\), forgetting that each lower ball is already moving up when it is struck.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.6": {
+   "html": "<p><b>Einstein's photoelectric equation:</b> \\(\\dfrac{hc}{\\lambda}=\\phi+K_{\\max}\\). Subtracting the two cases removes the work function \\(\\phi\\):</p>\n\\[h\\,c\\left(\\frac1{\\lambda_2}-\\frac1{\\lambda_1}\\right)=K_2-K_1=1.3-0.5=0.8\\ \\text{eV}.\\]\n<p>Numbers: \\(\\dfrac1{250\\ \\text{nm}}-\\dfrac1{310\\ \\text{nm}}=(4.000-3.226)\\times10^{6}=7.742\\times10^{5}\\ \\mathrm{m^{-1}}\\), so \\(c\\,\\Delta(1/\\lambda)=3\\times10^8\\times7.742\\times10^5=2.323\\times10^{14}\\) Hz.</p>\n\\[h=\\frac{0.8\\times1.6\\times10^{-19}\\ \\text{J}}{2.323\\times10^{14}\\ \\text{Hz}}\\approx5.5\\times10^{-34}\\ \\mathrm{J\\,s}.\\]\n<p>This is the value the data give, even though the accepted value is \\(6.63\\times10^{-34}\\) J s; the question asks for the calculated value, so (D) is a trap for those who answer from memory.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.7": {
+   "html": "<p><b>Simple magnifier with the image at the near point \\(D\\):</b></p>\n\\[M=1+\\frac{D}{f}.\\]\n<p>With \\(M=3.5\\) and \\(D=25.0\\) cm: \\(\\dfrac{25}{f}=2.5\\Rightarrow f=10.0\\) cm.</p>\n<p>The size of the diamond (1.0 cm) does not matter for angular magnification. (If the image were at infinity, \\(M=D/f\\) would give \\(f\\approx7.1\\) cm, which is also not offered.)</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.8": {
+   "html": "<p>This is the <b>logistic</b> growth curve. Check its limits.</p>\n<ul><li><b>Early times</b>: while \\(N_0(e^{t/\\tau}-1)\\ll N_s\\), the denominator is \\(\\approx1\\), so \\(N\\approx N_0e^{t/\\tau}\\): slow-then-fast exponential rise. At \\(t=0\\), \\(N=N_0\\).</li>\n<li><b>Late times</b>: \\(e^{t/\\tau}\\) dominates both top and bottom, so \\(N\\to\\dfrac{N_0e^{t/\\tau}}{N_0e^{t/\\tau}/N_s}=N_s\\), a constant ceiling.</li>\n<li>\\(N\\) never decreases: \\(N=\\dfrac{N_s}{1+(N_s/N_0-1)e^{-t/\\tau}}\\), and the denominator falls steadily.</li></ul>\n<p>So the curve rises slowly, then steeply, then levels off at \\(N_s\\): an S-shape, sketch (B). Sketch (A) has a fall, which the formula never shows; (C) decreases; (D) has no saturation.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.9": {
+   "html": "<p><b>Gauss's law</b> for a coaxial cylinder of radius \\(r\\), length \\(\\ell\\). The inner shell carries no stated charge.</p>\n<ul><li>Charge per unit length on the outer shell: \\(\\left(-\\dfrac{\\lambda}{2\\pi R_2}\\right)(2\\pi R_2)=-\\lambda\\).</li>\n<li>For \\(r\\gt R_2\\): enclosed charge per length \\(\\lambda-\\lambda=0\\), so \\(E=0\\). With \\(V(\\infty)=0\\), the potential is \\(0\\) everywhere for \\(r\\ge R_2\\).</li>\n<li>For \\(R_1\\lt r\\lt R_2\\): enclosed \\(\\lambda\\), so \\(E=\\dfrac{\\lambda}{2\\pi\\epsilon_0 r}\\) radially outward.</li></ul>\n<p><b>Potential:</b></p>\n\\[V(r)=V(R_2)+\\int_r^{R_2}E\\,dr'=0+\\frac{\\lambda}{2\\pi\\epsilon_0}\\ln\\frac{R_2}{r}.\\]\n<p>It is positive, as it should be near a positive line charge. (C) has the wrong sign; (A) and (D) use \\(4\\pi\\epsilon_0\\), the point-charge factor.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.10": {
+   "html": "<p><b>Lenses</b> (thin, used at normal incidence) do not change the polarization, so the beam reaches the first mirror travelling along \\(+x\\) with \\(\\vec E\\parallel y\\).</p>\n<p><b>First mirror</b> (at 45&deg;) turns the beam from \\(+x\\) to \\(+y\\). The plane of incidence is the \\(xy\\)-plane and \\(\\vec E\\) lies in it. After reflection \\(\\vec E\\) must be perpendicular to the new direction \\(+y\\) and still lie in that plane, so \\(\\vec E\\parallel x\\).</p>\n<p><b>Second mirror</b> turns the beam from \\(+y\\) to \\(-x\\), again in the \\(xy\\)-plane. \\(\\vec E\\) (along \\(x\\), in the plane) becomes perpendicular to \\(-x\\) within the plane, i.e. \\(\\vec E\\parallel y\\).</p>\n<p>So the output is still linearly polarized along \\(y\\). Reflection at a mirror does not depolarize light, which rules out (D). Nothing rotates \\(\\vec E\\) out of the \\(xy\\)-plane, which rules out (A) and (B).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.11": {
+   "html": "<p><b>Forces on one electron</b> (the electrons sit at 120&deg; on a circle of radius \\(r\\); write \\(k=1/4\\pi\\epsilon_0\\)).</p>\n<ul><li>Attraction by the nucleus: \\(\\dfrac{kZe^2}{r^2}\\) inward.</li>\n<li>Distance to each other electron: \\(2r\\sin60^\\circ=\\sqrt3\\,r\\). Each repels with \\(\\dfrac{ke^2}{3r^2}\\), at \\(30^\\circ\\) to the outward radius. Two of them give an outward radial force \\(2\\cdot\\dfrac{ke^2}{3r^2}\\cos30^\\circ=\\dfrac{1}{\\sqrt3}\\dfrac{ke^2}{r^2}\\). Their tangential parts cancel.</li></ul>\n<p>Net inward force \\(=\\left(Z-\\dfrac1{\\sqrt3}\\right)\\dfrac{ke^2}{r^2}\\): the electron behaves like a hydrogen-like electron with \\(Z_{\\text{eff}}=Z-1/\\sqrt3\\).</p>\n<p><b>Bohr conditions</b> \\(mvr=\\hbar\\) (ground state) and \\(\\dfrac{mv^2}{r}=\\dfrac{kZ_{\\text{eff}}e^2}{r^2}\\) give</p>\n\\[r=\\frac{\\hbar^2}{mkZ_{\\text{eff}}e^2}=\\frac{a_B}{Z-1/\\sqrt3}.\\]\n<p>(A) and (B) treat the screening as \\(1/3\\) or \\(2/3\\) of an electron charge, ignoring the geometry of the forces.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.12": {
+   "html": "<p><b>Hydrostatic balance</b> for a thin layer: \\(dp=-\\rho g\\,dh\\), with ideal gas density \\(\\rho=\\dfrac{pM}{RT}\\). At constant \\(T\\):</p>\n\\[\\frac{dp}{p}=-\\frac{Mg}{RT}\\,dh\\quad\\Rightarrow\\quad p(h)=p_0\\,e^{-Mgh/RT}.\\]\n<p>With constant composition, the oxygen concentration is proportional to \\(p\\) (\\(n/V=p/RT\\)).</p>\n<p><b>Numbers:</b></p>\n\\[\\frac{Mgh}{RT}=\\frac{0.029\\times9.8\\times1000}{8.314\\times290}=\\frac{284.2}{2411}\\approx0.118,\\qquad e^{-0.118}\\approx0.889 .\\]\n<p>Reduction \\(\\approx1-0.889=0.111\\), i.e. about 11%.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.13": {
+   "html": "<p>Invert the model: \\(P=-\\dfrac1k\\ln\\!\\left(1-\\dfrac VA\\right)\\). Useful integral:</p>\n\\[\\int_0^{V_m}P\\,dV=P_mV_m-\\int_0^{P_m}V\\,dP=P_mV_m-A\\left[P_m-\\frac{1-e^{-kP_m}}{k}\\right].\\]\n<p>With \\(P_m=2717\\) Pa: inhalation gives \\(\\approx2.73\\) J, exhalation \\(\\approx1.91\\) J.</p>\n<p><b>(A) True.</b> The inhale curve lies above the exhale curve, so over the cycle the body does net work equal to the loop area: \\(2.73-1.91\\approx0.82\\) J.</p>\n<p><b>(B) False.</b> \\(\\dfrac{dV}{dP}=Ake^{-kP}\\), which equals \\(Ak\\) at \\(P=0\\). So \\(\\dfrac{dP}{dV}=\\dfrac1{Ak}=\\dfrac1{3.57\\times10^{-3}\\times0.964\\times10^{-3}}\\approx2.9\\times10^5\\ \\mathrm{Pa\\,m^{-3}}\\ne0\\). The graph also starts with a finite, non-zero slope.</p>\n<p><b>(C) True.</b> \\(V=0\\) when \\(P=0\\). \\(P\\) is gauge pressure, so this is absolute pressure equal to atmospheric.</p>\n<p><b>(D) True</b> (in the model's intended sense). Treat the lung air as an ideal diatomic gas with \\(U=\\tfrac52PV\\), using the gauge pressure and starting from \\(V=0\\):</p>\n\\[\\Delta U=\\tfrac52P_mV_m=2.5\\times2717\\times3.31\\times10^{-3}\\approx22.5\\ \\text{J},\\qquad Q=\\Delta U+W_{\\text{in}}\\approx22.5+2.7\\approx25\\ \\text{J}.\\]\n<p>This is a crude model: real inhalation draws in new air, and absolute pressure would give a far larger number. But it is the reading that the question's data are built for.</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.14": {
+   "html": "<p><b>Field of a long wire:</b> \\(B=\\dfrac{\\mu_0I}{2\\pi r}\\). Treated as uniform over the coil, the flux linkage is \\(N\\Phi=n\\,B\\,a\\) with \\(a=0.05\\times0.04=2.0\\times10^{-3}\\ \\mathrm{m^2}\\).</p>\n<p><b>(B) True.</b> \\(B=\\dfrac{4\\pi\\times10^{-7}\\times2.0}{2\\pi\\times2.0}=2.0\\times10^{-7}\\) T.</p>\n<p>Mutual inductance:</p>\n\\[M=\\frac{n\\Phi}{I}=\\frac{n\\mu_0a}{2\\pi r}=\\frac{250\\times(2\\times10^{-7})\\times2.0\\times10^{-3}}{2.0}=5.0\\times10^{-8}\\ \\text{H}.\\]\n<p><b>(A) False.</b> \\(M\\) depends only on geometry and \\(n\\), not on the current. Doubling \\(I\\) doubles the flux, not \\(M\\).</p>\n<p><b>(C) True.</b> \\(M\\propto1/r\\), so going from 2.0 m to 1.0 m doubles it.</p>\n<p><b>(D) True.</b> \\(M\\propto n\\).</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.15": {
+   "html": "<p><b>Energy conservation:</b> total energy \\(E=V(+\\infty)+E_0\\). The particle can go only where \\(V(x)\\le E\\) and turns back where \\(V=E\\).</p>\n<p><b>(A) False.</b> For (ii), \\(V(\\infty)=E_0\\), so \\(E=2E_0\\). The barrier peak is \\(V(5)=2.5E_0\\gt E\\), so the particle turns back <i>before</i> reaching \\(x=5\\): at \\(1.5e^{-(x-5)^2}=1\\), i.e. \\(x=5+\\sqrt{\\ln1.5}\\approx5.64\\) m. It never reaches \\(x=5\\).</p>\n<p><b>(B) False.</b> For (iv), \\(V(\\infty)=0\\), so \\(E=E_0\\). As \\(x\\to10\\), the factor \\(1/(x-10)^2\\) blows up (the bracket \\(\\approx1\\)), so \\(V\\to\\infty\\). The particle turns back near \\(x\\approx11\\) m, where \\(V\\approx E_0\\).</p>\n<p><b>(C) True.</b> For (iii), \\(E=2E_0\\) and \\(V(x)\\le E_0\\) everywhere (it is a well), so the kinetic energy stays \\(\\ge E_0\\gt0\\). Nothing stops it reaching the origin.</p>\n<p><b>(D) True.</b> For (i), \\(E=2E_0\\) and \\(V=E_0\\left(1+e^{-x^2}\\right)\\) increases steadily as \\(x\\) decreases from \\(+\\infty\\) to 0, up to \\(V(0)=2E_0\\). So \\(KE=E-V\\) falls monotonically, reaching zero at the origin.</p>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.16": {
+   "html": "<p><b>(A) False.</b> One curie emits \\(3.7\\times10^{10}\\) photons per second (one per decay), all taken through \\(1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2\\). So \\(I_0=3.7\\times10^{14}\\ \\mathrm{m^{-2}s^{-1}}\\), and with \\(E=1\\ \\text{MeV}=1.6\\times10^{-13}\\) J,</p>\n\\[EI_0\\approx1.6\\times10^{-13}\\times3.7\\times10^{14}\\approx59\\ \\mathrm{W\\,m^{-2}},\\]\n<p>of order \\(10^2\\), not \\(0.1\\).</p>\n<p><b>(B) False.</b> \\(I(3/\\mu)=I_0e^{-3}\\approx0.050\\,I_0\\). The value \\(0.37I_0\\) (\\(=e^{-1}\\)) occurs at \\(x=1/\\mu\\).</p>\n<p><b>(C) True.</b> \\(EI\\) is energy per area per time: \\(\\mathrm{ML^2T^{-2}}/(\\mathrm{L^2T})=\\mathrm{MT^{-3}}\\). \\(\\sigma\\) is mass per area: \\(\\mathrm{ML^{-2}}\\). So \\(EI/\\sigma\\) has dimensions \\(\\mathrm{L^2T^{-3}}\\).</p>\n<p><b>(D) True.</b> Beta particles are charged. They lose energy continuously by ionisation and are stopped within millimetres of tissue. Gamma photons interact only occasionally and penetrate much further, so beta rays have the larger attenuation constant.</p>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.17": {
+   "html": "<p><b>Non-relativistic momentum</b> (150 eV is tiny compared with \\(m_ec^2=511\\) keV):</p>\n\\[p=\\sqrt{2mE}=\\sqrt{2\\times9.11\\times10^{-31}\\times150\\times1.6\\times10^{-19}}\\approx6.6\\times10^{-24}\\ \\mathrm{kg\\,m\\,s^{-1}}.\\]\n\\[\\lambda=\\frac hp=\\frac{6.63\\times10^{-34}}{6.6\\times10^{-24}}\\approx1.0\\times10^{-10}\\ \\text{m}=0.1\\ \\text{nm}.\\]\n<p><b>(A) False.</b> Visible light is 400–700 nm, more than 1000 times longer than 0.1 nm.</p>\n<p><b>(B) True.</b> Fringe width \\(\\beta=\\dfrac{\\lambda D}{d}=\\dfrac{1.0\\times10^{-10}\\times1}{1\\times10^{-4}}=1\\times10^{-6}\\) m, well below \\(10^{-4}\\) m.</p>\n<p><b>(C) False.</b> 150 eV against 511 keV: smaller by a factor of about 3400.</p>\n<p><b>(D) True.</b> \\(p\\approx6.6\\times10^{-24}\\) kg m s\\(^{-1}\\), of order \\(10^{-24}\\).</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "paper": "2020-1",
+ "part": "A",
+ "solutions": {
+  "G.1": {
+   "html": "<p><b>Idea:</b> follow what each challenge does. The challenger swaps only when the other person has <i>fewer</i> marbles, so after a challenge the challenger always holds the smaller count and the other person the larger.</p>\n<p>Let the starting counts be \\(a, b, c\\) (all different).</p>\n<ol>\n<li><b>Anwara challenges Babita.</b> If \\(b \\lt a\\) they swap. Either way, afterwards Anwara has \\(\\min(a,b)\\) and Babita has \\(\\max(a,b)\\).</li>\n<li><b>Cathy challenges Babita.</b> If Babita has fewer than Cathy they swap, so Babita ends with the larger of the two. Babita already held \\(\\max(a,b)\\), so she now holds \\(\\max(a,b,c)\\): Babita has the most, and nothing later touches her.</li>\n<li><b>Anwara challenges Cathy.</b> If Cathy has fewer than Anwara they swap, so Anwara ends with the smaller of the two and Cathy with the larger.</li>\n</ol>\n<p>So at the end Babita has the most, and of the other two Anwara has fewer than Cathy: \\(m_A \\lt m_C \\lt m_B\\). Checking all six starting orders (e.g. \\(a,b,c = 3,1,2\\) gives \\(1,3,2\\)) always gives this same result.</p>\n<p>(A), (C) and (D) all put someone other than Babita on top, which step 2 rules out.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "G.2": {
+   "html": "<p>Match each disease with the kind of organism that causes it:</p>\n<ul>\n<li>p. <b>Encephalitis</b> (e.g. Japanese encephalitis) is caused by a <b>virus</b>: p &ndash; ii.</li>\n<li>q. <b>Malaria</b> is caused by <i>Plasmodium</i>, a <b>protozoan parasite</b>: q &ndash; iii.</li>\n<li>r. <b>Filariasis</b> (elephantiasis) is caused by <i>Wuchereria</i>, a <b>parasitic nematode</b> (roundworm): r &ndash; iv.</li>\n<li>s. <b>Typhoid</b> is caused by <i>Salmonella typhi</i>, a <b>bacterium</b>: s &ndash; i.</li>\n</ul>\n<p>Only (D) has all four pairs right. (A) wrongly gives typhoid to a nematode and filariasis to bacteria; (B) and (C) misplace malaria and encephalitis.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "G.3": {
+   "html": "<p><b>Idea:</b> all signals leave at the same instant and arrive together, so every source is the same signal travel time, and hence (on ground) the same distance \\(d\\), from the satellite. Points at distance \\(d\\) from the satellite lie on a sphere centred on the satellite.</p>\n<p>Sources at one altitude lie on a sphere of radius \\(r\\) centred on the Earth's centre. Two spheres meet in a <b>circle</b>, centred on the line joining the Earth's centre to the satellite, i.e. around the point directly below the satellite on the equator. So the sources lie on circular arcs around that point, not along a line of latitude; this rules out (B) and (C). Nothing forbids having both ground and sea-bed sources, so (A) is also wrong.</p>\n<p><b>Which circle is bigger?</b> With the satellite at distance \\(D\\) from the centre, the circle lies at height \\(x = \\dfrac{r^2 + D^2 - d^2}{2D}\\) along the axis and has radius \\(\\rho\\), where</p>\n\\[ \\rho^2 = r^2 - x^2,\\qquad \\frac{d(\\rho^2)}{dr} = 2r\\left(1 - \\frac{x}{D}\\right) \\gt 0 \\quad (\\text{since } x \\lt D). \\]\n<p>So for the same distance, a smaller sphere (the sea bed, \\(r = R - h\\)) gives a smaller circle. On top of that, the signal travels more slowly in water, so for the same travel time the sea-bed sources must be even closer to the satellite, which shrinks their circle further. The ground sources therefore lie on the larger circle.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "G.4": {
+   "html": "<p><b>Idea:</b> a rule \"if P then Q\" is broken only by a card that has P on one side and not-Q on the other. Here P = vowel, Q = even number, so the only violating card is <i>vowel with an odd number</i>. Turn exactly the cards that could be that.</p>\n<ul>\n<li><b>A</b> (vowel): an odd number behind it would break the rule. <b>Turn it.</b></li>\n<li><b>D</b> (consonant): the rule says nothing about consonants. No need.</li>\n<li><b>4</b> (even): a vowel or a consonant behind it are both allowed. No need. (Turning 4 is the common mistake: it tests the converse \"even &rArr; vowel\", which was never claimed.)</li>\n<li><b>7</b> (odd): a vowel behind it would break the rule. <b>Turn it.</b></li>\n</ul>\n<p>So the minimum set is A and 7 (the Wason selection task).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "G.5": {
+   "html": "<p>CMYK is the subtractive colour model used in printing. Its four inks are <b>C</b>yan, <b>M</b>agenta, <b>Y</b>ellow and <b>K</b>ey (black). Cyan, magenta and yellow each absorb one primary of light (red, green, blue), and black is added for sharp text and deep shadows.</p>\n<p>Black, yellow and cyan are all in the set. Maroon is not one of the four; it is a dark red made by mixing magenta and yellow with some black. Do not confuse maroon with magenta.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "G.6": {
+   "html": "<p><b>Look at the two repeat units in the passage.</b></p>\n<ul>\n<li>Polycarbonate-1 (bisphenol-A polycarbonate) contains two benzene rings per repeat unit: it is aromatic.</li>\n<li>Polycarbonate-2 (PADC, CR-39) is built from allyl groups, &ndash;CH<sub>2</sub>CH<sub>2</sub>O&ndash; (diglycol) links and carbonate groups. It has no benzene ring at all: it is aliphatic.</li>\n</ul>\n<p>So \"both are aromatic\" is false, and (A) is the INCORRECT statement asked for.</p>\n<p>The other statements are correct:</p>\n<ul>\n<li>(B) The carbonate group &ndash;O&ndash;C(=O)&ndash;O&ndash; is joined to the chain by ordinary covalent C&ndash;O bonds in both polymers.</li>\n<li>(C) Oxygen content differs. Repeat unit of PC-1 is C<sub>16</sub>H<sub>14</sub>O<sub>3</sub> (M = 254), so O = 48/254 &asymp; 19%. Repeat unit of PADC is C<sub>12</sub>H<sub>18</sub>O<sub>7</sub> (M = 274), so O = 112/274 &asymp; 41%.</li>\n<li>(D) The passage says the lens polymers themselves do not change in light; the tint comes from added photochromic compounds such as naphthopyran.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.7": {
+   "html": "<p><b>What the reaction does:</b> UV light breaks the C&ndash;O bond of the pyran ring in naphthopyran (the bond between the O and the carbon carrying R<sub>1</sub> and R<sub>2</sub>). The ring opens to a coloured, conjugated keto form: the O becomes a C=O group and the opened side chain becomes a C=C&ndash;C=C unit. Rotation about the bonds of that open chain gives two geometric forms, Isomer-1 and Isomer-2, which differ only in how the chain is oriented about its double bond.</p>\n<ul>\n<li>(C) says bond rotation is irrelevant. That is the INCORRECT statement: after ring opening, rotation about the bonds of the chain is exactly what produces two different isomers. Without it, only one open form would result.</li>\n<li>(A) Correct. Naphthopyran keeps an intact naphthalene unit (two fused aromatic rings). In the open isomers one of those rings has become a non-aromatic cyclohexadienone, leaving only one benzene ring.</li>\n<li>(B) Correct. The two isomers are stereoisomers with the same atoms and bonds, so they have the same number of double bonds.</li>\n<li>(D) Correct. The ring opening is a C&ndash;O bond cleavage.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "G.8": {
+   "html": "<p><b>From the passage:</b> UV light splits silver chloride, \\(\\mathrm{AgCl}\\xrightarrow{\\text{UV}}\\mathrm{Ag} + \\mathrm{Cl}\\). The silver atoms cluster and absorb UV and visible light, darkening the lens. The doped Cu<sup>+</sup> ion then <i>reduces</i> the chlorine atom so that it cannot escape from the glass:</p>\n\\[ \\mathrm{Cu^{+}} + \\mathrm{Cl} \\longrightarrow \\mathrm{Cu^{2+}} + \\mathrm{Cl^{-}} \\]\n<ul>\n<li>(A) says copper ions are unaffected by chlorine atoms. That is the INCORRECT statement: Cu<sup>+</sup> reacts with Cl and is oxidised to Cu<sup>2+</sup>. (In the dark, Cu<sup>2+</sup> later takes an electron back from Ag, which is how the lens clears.)</li>\n<li>(B) Correct: the passage says the silver clusters absorb UV and visible light.</li>\n<li>(C) Correct: in the doped salt, silver, chlorine and copper are present as ions (Ag<sup>+</sup>, Cl<sup>&minus;</sup>, Cu<sup>+</sup>).</li>\n<li>(D) Correct: AgCl is decomposed by UV light; this is the darkening reaction.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.9": {
+   "html": "<p><b>Decoding the five lines.</b> Count the signs and match them with the names, counting a joint consonant (kh, nh, sh) as one sign:</p>\n<table>\n<tr><th>Line</th><th>Signs</th><th>Name</th></tr>\n<tr><td>3</td><td>10</td><td>T-U-T-A-N-KH-A-M-U-N (Tutankhamun)</td></tr>\n<tr><td>1</td><td>9</td><td>C-L-E-O-P-A-T-R-A (Cleopatra)</td></tr>\n<tr><td>2</td><td>9</td><td>N-E-F-E-R-T-I-T-I (Nefertiti)</td></tr>\n<tr><td>5</td><td>9</td><td>H-A-T-SH-E-P-S-U-T (Hatshepsut)</td></tr>\n<tr><td>4</td><td>8</td><td>A-M-E-NH-O-T-E-P (Amenhotep)</td></tr>\n</table>\n<p>Line 3 is the only one with 10 signs, and its pattern fits Tutankhamun exactly: the half-loaf appears in positions 1 and 3 (t), the bird in 4 and 7 (a), the zigzag water line in 5 and 10 (n), and the coiled-rope sign in 2 and 9 (u). The owl is m and the solid disc is kh. With these signs fixed, the others fall into place: the half-loaf (t) and bird (a) near the end of line 1 give Cleopatra, the repeated pairs of strokes in line 2 give the i of Nefertiti, and so on.</p><p>In line 1 (Cleopatra) the second sign is the <b>lion</b>, standing for the second letter, <b>l</b>. The lion appears in no other name, which fits, since no other name has an l.</p>\n<p>The others: f is the horned snake in Nefertiti, m is the owl, and p is the small square stool (in Cleopatra, Hatshepsut and Amenhotep).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "G.10": {
+   "html": "<p><b>Decoding the five lines.</b> Count the signs and match them with the names, counting a joint consonant (kh, nh, sh) as one sign:</p>\n<table>\n<tr><th>Line</th><th>Signs</th><th>Name</th></tr>\n<tr><td>3</td><td>10</td><td>T-U-T-A-N-KH-A-M-U-N (Tutankhamun)</td></tr>\n<tr><td>1</td><td>9</td><td>C-L-E-O-P-A-T-R-A (Cleopatra)</td></tr>\n<tr><td>2</td><td>9</td><td>N-E-F-E-R-T-I-T-I (Nefertiti)</td></tr>\n<tr><td>5</td><td>9</td><td>H-A-T-SH-E-P-S-U-T (Hatshepsut)</td></tr>\n<tr><td>4</td><td>8</td><td>A-M-E-NH-O-T-E-P (Amenhotep)</td></tr>\n</table>\n<p>Line 3 is the only one with 10 signs, and its pattern fits Tutankhamun exactly: the half-loaf appears in positions 1 and 3 (t), the bird in 4 and 7 (a), the zigzag water line in 5 and 10 (n), and the coiled-rope sign in 2 and 9 (u). The owl is m and the solid disc is kh. With these signs fixed, the others fall into place: the half-loaf (t) and bird (a) near the end of line 1 give Cleopatra, the repeated pairs of strokes in line 2 give the i of Nefertiti, and so on.</p><p>In Cleopatra (line 1) the fourth letter, <b>o</b>, is written with the coiled-rope sign. In Tutankhamun (line 3) the same coiled rope stands for <b>u</b> (positions 2 and 9), and in Hatshepsut it is the u again. In Amenhotep the o is also the coiled rope. So <b>o and u share one symbol</b>.</p>\n<p>The other pairs are different signs: s is the long horizontal bolt but t is the half-loaf; m is the owl but n is the zigzag water line; e is the upright reed leaf but i (in Nefertiti) is the pair of strokes.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.1": {
+   "html": "<p><b>Idea:</b> the pK<sub>a</sub> of a carboxyl group measures how easily it gives up H<sup>+</sup> to become the charged carboxylate (&ndash;COO<sup>&minus;</sup>). Anything that makes the negative charge less comfortable makes the group hold on to its proton, so the pK<sub>a</sub> <i>rises</i>.</p>\n<ul>\n<li><b>P, Asp on the surface:</b> the side chain sits in water, just like free aspartic acid. Water stabilises the charge, so the pK<sub>a</sub> stays about 3.65.</li>\n<li><b>Q, Asp surrounded by negative residues:</b> a new negative charge next to other negative charges is repelled, so ionisation is disfavoured. The pK<sub>a</sub> rises, but only moderately, because the group is still exposed to water.</li>\n<li><b>R, Asp buried in a hydrophobic core:</b> the core has a very low dielectric constant and no water to solvate an ion, so the charged form is strongly disfavoured. The pK<sub>a</sub> rises the most; buried carboxylates can have pK<sub>a</sub> values of 7 or more.</li>\n</ul>\n<p>So: no change in P, modest increase in Q, larger increase in R. (C) and (D) wrongly predict a decrease, and (B) ignores the effect of the surroundings.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.2": {
+   "html": "<p><b>Idea:</b> in exponential growth with no lag phase the cell number doubles every generation time: \\(N = N_0\\,2^{n}\\), where \\(n\\) is the number of generations.</p>\n\\[ n = \\frac{1.5\\ \\text{h}}{30\\ \\text{min}} = \\frac{90}{30} = 3 \\]\n\\[ N = 3.2\\times10^{6}\\times2^{3} = 3.2\\times10^{6}\\times8 = 2.56\\times10^{7}\\ \\text{cells/mL} \\]\n<p>(C) \\(1.28\\times10^7\\) is only two doublings, and (D) \\(3.20\\times10^7\\) is a tenfold rise, not three doublings.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.3": {
+   "html": "<p><b>Reading the graph:</b></p>\n<ul>\n<li><b>P:</b> about 20&ndash;25 &deg;C with 150&ndash;400 cm rain: hot and wet, a tropical rainforest.</li>\n<li><b>Q:</b> about 7&ndash;20 &deg;C with very little rain (about 20 cm): a desert.</li>\n<li><b>R:</b> about &minus;10 to 0 &deg;C: cold, like tundra or taiga.</li>\n</ul>\n<p><b>Principle:</b> regulators (endotherms) make their own heat and lose it through their surface. Heat loss scales with surface area, heat production with volume, and a bigger body has a smaller surface-area-to-volume ratio. So in a cold climate a large body conserves heat better (Bergmann's rule), and small regulators lose heat too fast. In a warm climate heat loss is not a problem, so both small and large regulators do well.</p>\n<p>That gives (B): both sizes in warm P, only large ones in cold R.</p>\n<ul>\n<li>(A) has it backwards: small regulators would struggle in cold R.</li>\n<li>(C) and (D): a conformer's body temperature follows its surroundings, so warm biomes suit them best and cold R is the hardest place for them, not the only place they survive. Large ectotherms (e.g. big reptiles) are common in warm tropical regions like P.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.4": {
+   "html": "<p>Match each set of features with an organism:</p>\n<ul>\n<li><b>Slide 1</b>, unicellular, two nuclei, ciliated, no cell wall: <i>Paramoecium</i>, a ciliate protozoan with a macronucleus and a micronucleus and a pellicle instead of a cell wall.</li>\n<li><b>Slide 2</b>, unicellular, chloroplast, one nucleus, two flagella, cell wall: <i>Chlamydomonas</i>, a unicellular green alga with a cup-shaped chloroplast.</li>\n<li><b>Slide 3</b>, unicellular, one nucleus, no flagella, cell wall: <i>Saccharomyces</i> (yeast), a unicellular fungus with a chitin-containing wall.</li>\n</ul>\n<p>(A) swaps slides 1 and 2. (C) fails because <i>Amoeba</i> has one nucleus and no cilia, and <i>Euglena</i> has no cell wall. (D) fails because <i>Spirogyra</i> is filamentous and <i>Aspergillus</i> is a multicellular mould.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.5": {
+   "html": "<p><b>Step 1, chromosome number:</b> the egg is a haploid gamete, so \\(n = 6\\) and the diploid cell has \\(2n = 12\\) chromosomes.</p>\n<p><b>Step 2, Anaphase I:</b> DNA was replicated before meiosis, so each of the 12 chromosomes consists of two sister chromatids. In Anaphase I the <i>homologous chromosomes</i> separate, but sister chromatids stay joined at the centromere, and the cell has not yet divided. So the cell still has 12 chromosomes, each with 2 chromatids:</p>\n\\[ 12 \\times 2 = 24\\ \\text{chromatids}. \\]\n<p>12 would be the chromosome count, 6 the haploid number, and 3 has no meaning here.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.6": {
+   "html": "<p><b>Idea:</b> the genes assort independently, so look at each trait on its own and read the parents' genotypes from the ratio.</p>\n<p><b>Flower colour:</b></p>\n\\[ \\text{magenta} = 615 + 198 = 813, \\qquad \\text{white} = 605 + 211 = 816 \\]\n<p>That is 1 : 1, the result of a test cross, \\(Mm \\times mm\\).</p>\n<p><b>Flower position:</b></p>\n\\[ \\text{axillary} = 615 + 605 = 1220, \\qquad \\text{terminal} = 198 + 211 = 409, \\qquad \\frac{1220}{409} \\approx 2.98 \\]\n<p>That is 3 : 1, the result of crossing two heterozygotes, \\(Aa \\times Aa\\).</p>\n<p>Combined: \\(MmAa \\times mmAa\\). Check: it predicts \\((1:1)\\times(3:1) = 3:1:3:1\\), i.e. about 611 : 204 : 611 : 204 out of 1629, which matches the observed 615 : 198 : 605 : 211.</p>\n<p>(C) \\(MmAa \\times MmAa\\) would give 9 : 3 : 3 : 1. (A) and (D) cross two homozygotes, so every offspring would be \\(MmAa\\), magenta and axillary.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.7": {
+   "html": "<p><b>The three modes of selection:</b> <i>stabilizing</i> selection favours the intermediate or existing optimum and removes extremes, so the trait stays the same and its variation shrinks. <i>Directional</i> selection shifts the average towards one extreme. <i>Disruptive</i> selection favours both extremes, splitting the population into two forms.</p>\n<p><b>Species X</b> (tiny Narcondam island): it kept the long, pointed beak of its Myanmar ancestor, and almost every bird has it, because that beak is exactly what is needed to extract the one food source, <i>Wallacea</i> larvae from coconut trees. Birds with other beaks are selected against, so the ancestral form is held fixed with little variation: <b>stabilizing selection</b>. (D) is correct.</p>\n<ul>\n<li>(A) Directional selection would have moved X's beak away from the ancestral form; it did not change.</li>\n<li>(B) and (C) For species Y the ancestral long pointed beak has become rare, and two different forms (short blunt for nuts, long blunt for lizards) dominate. Favouring two different extremes is <i>disruptive</i> selection, not directional (one shift) or stabilizing (no shift).</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.8": {
+   "html": "<p>Here an embryo and a seed form from the female gamete <i>without fertilisation</i>, and the offspring are genetically identical to the parent. Asexual reproduction through seeds is called <b>apomixis</b>. It occurs naturally in some grasses, citrus and members of the sunflower family, and switching on <i>BBM1</i> in the egg is a real strategy for engineering apomictic crops.</p>\n<ul>\n<li>Aneuploidy is a gain or loss of single chromosomes.</li>\n<li>Polyembryony is more than one embryo in a seed. It can accompany apomixis, but it is not the name for seeds made without fertilisation.</li>\n<li>Autogamy is self-pollination within one flower. It still involves fertilisation, so the offspring are not clones.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.9": {
+   "html": "<p>Selenite broth is a <b>selective</b> (enrichment) medium. Sodium selenite at high concentration is toxic to <i>E. coli</i> and most other gut coliforms, while <i>Salmonella</i> tolerates it and keeps multiplying. Faecal samples contain many bacteria, so the medium suppresses the competitors and lets the pathogen outgrow them. The basis of growth is <b>selection</b> by the medium.</p>\n<ul>\n<li>Amensalism is an interaction in which one <i>organism</i> harms another without being affected. Here the inhibitor is a chemical in the medium, not another organism.</li>\n<li>Synergism means organisms helping each other, which is not happening.</li>\n<li>Adaptation would be a change that develops in the organism over time. <i>Salmonella</i> already tolerates selenite; the medium only selects it.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.10": {
+   "html": "<p><b>Reading the gel</b> (a circular plasmid cut at \\(k\\) sites gives \\(k\\) linear fragments that add up to the plasmid size):</p>\n<ul>\n<li><b>P</b> (<i>Eco</i>RI): one 12.5 kb band, so the plasmid is 12.5 kb with <b>one</b> <i>Eco</i>RI site.</li>\n<li><b>P&prime;</b> (<i>Eco</i>RI + <i>Hind</i>III): 9.5 + 3.0 = 12.5 kb, two fragments, so there is <b>one</b> <i>Hind</i>III site, 3.0 kb from the <i>Eco</i>RI site.</li>\n<li><b>Q</b> (<i>Eco</i>RI): again one 12.5 kb linear band, so colony 2 still has exactly one <i>Eco</i>RI site and the same plasmid size.</li>\n<li><b>Q&prime;</b> (<i>Eco</i>RI + <i>Hind</i>III): 5.5 + 4.0 + 3.0 = 12.5 kb, three fragments, so there are three cuts. The 3.0 kb piece is unchanged, while the 9.5 kb piece is split into 5.5 + 4.0 kb. One <i>Eco</i>RI site plus two <i>Hind</i>III sites: a mutation created an <b>extra <i>Hind</i>III site</b> inside the 9.5 kb region.</li>\n</ul>\n<p>The alternatives do not fit:</p>\n<ul>\n<li>(B) Losing the <i>Eco</i>RI site would leave Q uncut (no linear 12.5 kb band) and Q&prime; as a single 12.5 kb band.</li>\n<li>(C) Losing the <i>Hind</i>III site would give a single 12.5 kb band in Q&prime;.</li>\n<li>(D) A new <i>Eco</i>RI site would give two bands in Q.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.11": {
+   "html": "<p><b>The pathway:</b> SLR1 is a repressor that blocks the activator of growth genes. GA binds its receptor GID1, the GA&ndash;GID1 complex binds SLR1, and SLR1 is degraded, freeing the activator, so the plant grows tall. GA works by removing a brake.</p>\n<ul>\n<li><b>(A) True.</b> RNAi against <i>SLR1</i> removes the repressor. The activator is always free, so the plants are tall (with GA, and in fact even without it).</li>\n<li><b>(B) False.</b> If SLR1 can no longer bind the transcriptional activator, it cannot repress it, so the growth genes stay on and the plants are tall, not short.</li>\n<li><b>(C) False.</b> Without GA, SLR1 does stay bound to the activator, but that <i>blocks</i> growth; such plants are dwarf.</li>\n<li><b>(D) True.</b> Without functional GID1, GA cannot be perceived, SLR1 is never degraded, and the plants remain dwarf however much GA is present (a GA-insensitive dwarf).</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.12": {
+   "html": "<p><b>Why it was dropped:</b> the response sheet states that a discrepancy was found in the question or its answer, and the question was ignored for all candidates; no option is marked correct.</p>\n<p><b>Solving it as printed.</b> The table fixes a dominance series: \\(C^{B}\\) is dominant over both others (\\(C^{B}C^{R}\\) and \\(C^{B}c\\) are blue), \\(C^{R}\\) is dominant over \\(c\\) (\\(C^{R}c\\) is red), and \\(cc\\) is white. So \\(C^{B} \\gt C^{R} \\gt c\\).</p>\n<ul>\n<li><b>(A) True.</b> \\(C^{B}C^{B}\\times C^{B}C^{R}\\) gives \\(C^{B}C^{B}\\) and \\(C^{B}C^{R}\\), all blue.</li>\n<li><b>(B) True.</b> \\(C^{B}C^{R}\\times C^{B}C^{R}\\) gives \\(1\\,C^{B}C^{B} : 2\\,C^{B}C^{R} : 1\\,C^{R}C^{R}\\), i.e. 75% blue, 25% red.</li>\n<li><b>(C) True.</b> \\(C^{R}c\\times C^{B}c\\) gives \\(C^{B}C^{R}\\) (blue), \\(C^{B}c\\) (blue), \\(C^{R}c\\) (red), \\(cc\\) (white), 25% each. Exactly 25% red, which satisfies \"at least 25%\".</li>\n<li><b>(D) True.</b> \\(C^{B}C^{R}\\times cc\\) gives \\(C^{B}c\\) (blue) and \\(C^{R}c\\) (red), 50% each.</li>\n</ul>\n<p>As printed, all four statements follow from the table, which is consistent with the key's having been found faulty.</p>\n<p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "B.13": {
+   "html": "<p><b>Idea:</b> a gene is kept by natural selection only while its function helps the organism. Gene \\(P\\) does one thing: it detects temperatures below 13 &deg;C and triggers avoidance.</p>\n<ul>\n<li><b>(A) True.</b> Sensing dangerous cold and moving away from it protects the body from cold injury, so the gene is beneficial in humans.</li>\n<li><b>(B) True.</b> Laboratory ambient temperature (about 20&ndash;25 &deg;C) is above 13 &deg;C, so the gene's function is never needed there. Since \\(P\\) has no other role, loss-of-function mutants should survive normally.</li>\n<li><b>(C) True.</b> Fish living permanently in water below 13 &deg;C would receive a constant \"avoid this\" signal from an environment they cannot leave. The function is useless or harmful there, so the gene may be lost or silenced over evolution.</li>\n<li><b>(D) False.</b> Hyperactivating the gene in cold-water fish would make the useless avoidance signal even stronger. Nothing makes that necessary; if anything, selection would act the other way.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.14": {
+   "html": "<p><b>Relation used:</b> \\(\\Delta G^\\circ = -RT\\ln K\\). At 298 K:</p>\n\\[ K = 10^{5}:\\quad \\Delta G^\\circ = -(8.314)(298)\\ln 10^{5} \\approx -28.5\\ \\text{kJ mol}^{-1} \\]\n\\[ K = 10^{10}:\\quad \\Delta G^\\circ = -(8.314)(298)\\ln 10^{10} \\approx -57.0\\ \\text{kJ mol}^{-1} \\]\n<p>Because \\(\\ln 10^{10} = 2\\ln 10^{5}\\), a step with \\(K = 10^{10}\\) has exactly twice the \\(\\Delta G^\\circ\\) of a step with \\(K = 10^{5}\\). Physically, closing P's ring forms <i>two</i> subunit contacts at once (the new subunit touches both ends), which doubles the free-energy gain. Q's linear chain adds only one contact at every step.</p>\n<ul>\n<li><b>(A) False.</b> For Q the last step also has \\(K = 10^{5}\\), so its \\(\\Delta G^\\circ\\) is the same as the earlier steps, not half.</li>\n<li><b>(B) True.</b> Overall hexamer formation from monomers M is \\([\\text{hexamer}] = K_{\\text{tot}}[\\text{M}]^{6}\\), with \\(K_{\\text{tot}} = 10^{30}\\) for P but only \\(10^{25}\\) for Q. To get the same amount of functional hexamer, Q needs \\(10^{5/6}\\approx 6.8\\) times more free monomer, so cells must keep Q at a higher concentration.</li>\n<li><b>(C) False.</b> P's final step differs (\\(-57\\) vs \\(-28.5\\) kJ mol<sup>&minus;1</sup>).</li>\n<li><b>(D) True.</b> For P the final step's \\(\\Delta G^\\circ\\) is twice that of each earlier step, as computed above.</li>\n</ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.15": {
+   "html": "<p><b>Idea:</b> timing. The virus is cleared within 6&ndash;8 days of symptoms, and the infection itself began a few days before symptoms. The first defence against a virus already inside the body is the <b>innate</b> immune response, which acts within hours to days. The specific antibody (humoral) response takes one to two weeks to build up useful levels.</p>\n<ul>\n<li><b>(A) True.</b> Macrophages engulf virus particles and infected-cell debris, and natural killer cells kill virus-infected cells. These are the innate cellular defences that control early infection.</li>\n<li><b>(B) Not the intended answer.</b> Specific antibodies against SARS-CoV-2 usually become detectable only around 1&ndash;2 weeks after symptom onset, so they are not regarded as the main cause of clearance in such a short course. (In reality the adaptive response is starting by then, but the question contrasts the fast innate response with the slower humoral one.)</li>\n<li><b>(C) False.</b> Saliva, tears and nasal mucus are barriers that stop entry. Once cells are infected, they cannot clear the virus.</li>\n<li><b>(D) True.</b> Infected cells release interferons and other cytokines. These put neighbouring cells into an antiviral state and activate NK cells and macrophages: a key early mechanism for controlling a viral infection.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

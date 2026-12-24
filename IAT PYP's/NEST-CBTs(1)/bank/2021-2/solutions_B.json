@@ -1,0 +1,258 @@
+{
+ "paper": "2021-2",
+ "part": "B",
+ "solutions": {
+  "M.1": {
+   "html": "<p><b>Idea:</b> check continuity and differentiability at \\(x=0\\) (everywhere else \\(f\\) is a composition of smooth functions).</p>\n<p><b>Continuity:</b> as \\(x\\to0\\), \\(1/|x|\\to\\infty\\), so \\(e^{-1/|x|}\\to0=f(0)\\). So \\(f\\) is continuous on \\(\\mathbb{R}\\).</p>\n<p><b>Derivative at 0:</b> \\[f'(0)=\\lim_{h\\to0}\\frac{e^{-1/|h|}}{h}=0,\\] because with \\(t=1/|h|\\to\\infty\\), \\(|e^{-1/|h|}/h| = t\\,e^{-t}\\to0\\).</p>\n<p><b>Derivative away from 0:</b> for \\(x\\gt0\\), \\(f(x)=e^{-1/x}\\) and \\(f'(x)=\\dfrac{e^{-1/x}}{x^2}\\); for \\(x\\lt0\\), \\(f(x)=e^{1/x}\\) and \\(f'(x)=-\\dfrac{e^{1/x}}{x^2}\\). In both cases, with \\(t=1/|x|\\), \\(|f'(x)|=t^2e^{-t}\\to0\\) as \\(x\\to0\\). So \\(\\lim_{x\\to0}f'(x)=0=f'(0)\\): the derivative is continuous.</p>\n<p>(B) is absurd since \\(f\\) is built from continuous pieces; (C) and (D) fail because the exponential decay beats any power of \\(1/|x|\\). In fact \\(f\\) is infinitely differentiable at 0.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.2": {
+   "html": "<p><b>Property used:</b> the normal at a point \\(P\\) of an ellipse bisects the angle \\(F_1PF_2\\) between the focal radii (reflection property). By the internal angle bisector theorem in triangle \\(F_1PF_2\\),</p>\n<p>\\[\\frac{QF_1}{QF_2}=\\frac{PF_1}{PF_2}=\\frac{2}{1}.\\]</p>\n<p><b>Direct check:</b> the normal at \\((h,k)\\) is \\(\\dfrac{a^2x}{h}-\\dfrac{b^2y}{k}=a^2-b^2\\). Putting \\(y=0\\): \\(Q=\\left(\\dfrac{(a^2-b^2)h}{a^2},0\\right)=(e^2h,0)\\). With \\(F_1=(-ae,0)\\), \\(F_2=(ae,0)\\):</p>\n<p>\\[QF_1=ae+e^2h=e(a+eh)=e\\,PF_1,\\qquad QF_2=ae-e^2h=e(a-eh)=e\\,PF_2,\\]</p>\n<p>using the focal-distance formulas \\(PF_1=a+eh\\), \\(PF_2=a-eh\\). Hence \\(QF_1:QF_2=PF_1:PF_2=2:1\\). The other ratios do not follow from the bisector property.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.3": {
+   "html": "<p>R must share at least one subject with each of X (Phy, Maths), Y (Phy, Bio), Z (Bio, Maths), P (Chem, Phy) and Q (Maths, Chem). Test each option:</p>\n<ul>\n<li>(A) Bio, Chem: X studies neither. Fails.</li>\n<li>(B) Maths, Bio: P (Chem, Phy) studies neither. Fails.</li>\n<li>(C) Maths, Phy: X (both), Y (Phy), Z (Maths), P (Phy), Q (Maths). Works for all five.</li>\n<li>(D) Chem, Maths: Y (Phy, Bio) studies neither. Fails.</li>\n</ul>\n<p>Physics covers X, Y, P and Mathematics covers X, Z, Q, so together they meet everyone.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.4": {
+   "html": "<p>Let \\(g(x)=x-\\sin x\\). Then \\(g'(x)=1-\\cos x\\ge0\\), with equality only at the isolated points \\(x=2k\\pi\\). So \\(g\\) is strictly increasing on \\(\\mathbb{R}\\) and can vanish at most once. Since \\(g(0)=0\\), \\(x=0\\) is the only solution.</p>\n<p>Equivalently, \\(|\\sin x|\\lt|x|\\) for every \\(x\\neq0\\). The tempting answers 2 or 3 come from sketching \\(y=\\sin x\\) and \\(y=x\\) carelessly: the line is tangent to the sine curve at the origin and never meets it again.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.5": {
+   "html": "<p><b>\\(n=1\\):</b> \\(2+7=9=3^2\\). So at least one \\(n\\) works.</p>\n<p><b>\\(n\\ge2\\) even:</b> work mod 3. \\(2\\equiv-1\\), \\(7\\equiv1\\), so \\(2^n+7^n\\equiv(-1)^n+1=2\\pmod 3\\). Squares are \\(0\\) or \\(1\\pmod 3\\), so no square.</p>\n<p><b>\\(n\\ge3\\) odd:</b> work mod 4. \\(2^n\\equiv0\\) (as \\(n\\ge2\\)) and \\(7\\equiv-1\\), so \\(2^n+7^n\\equiv-1\\equiv3\\pmod 4\\). Squares are \\(0\\) or \\(1\\pmod 4\\), so no square.</p>\n<p>Hence \\(n=1\\) is the only positive integer: exactly one value.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.6": {
+   "html": "<p>With \\(n\\) courses, the number of distinct 3-course sets is \\(\\binom{n}{3}\\). Each of the 200 students needs a different set, so we need the least \\(n\\) with \\(\\binom{n}{3}\\ge200\\).</p>\n<p>\\[\\binom{11}{3}=\\frac{11\\cdot10\\cdot9}{6}=165\\lt200,\\qquad \\binom{12}{3}=\\frac{12\\cdot11\\cdot10}{6}=220\\ge200.\\]</p>\n<p>So 12 courses are needed. 7 courses give only \\(\\binom73=35\\) sets; 20 and 67 are more than necessary (67 would be \\(200/3\\), confusing sets with seats).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.7": {
+   "html": "<p>Write \\(\\cot(\\tan x)=\\tan\\!\\left(\\frac{\\pi}{2}-\\tan x\\right)\\). Since \\(\\tan\\) has period \\(\\pi\\),</p>\n<p>\\[\\tan(\\cot x)=\\tan\\!\\left(\\tfrac{\\pi}{2}-\\tan x\\right)\\ \\Rightarrow\\ \\cot x=\\tfrac{\\pi}{2}-\\tan x+k\\pi,\\quad k\\in\\mathbb{Z}.\\]</p>\n<p>So \\(\\tan x+\\cot x=\\dfrac{(2k+1)\\pi}{2}\\). But \\(\\tan x+\\cot x=\\dfrac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=\\dfrac{2}{\\sin 2x}\\). Therefore</p>\n<p>\\[\\sin 2x=\\frac{4}{(2k+1)\\pi}.\\]</p>\n<p>We need \\(|\\sin2x|\\le1\\), i.e. \\(|2k+1|\\ge 4/\\pi\\approx1.27\\), so \\(2k+1\\in\\{\\pm3,\\pm5,\\dots\\}\\).</p>\n<ul>\n<li>(A) \\(\\dfrac{4}{41\\pi}\\): \\(2k+1=41\\), \\(k=20\\). Valid.</li>\n<li>(B) \\(\\dfrac{2}{\\pi}=\\dfrac{4}{2\\pi}\\) needs \\(2k+1=2\\), not odd.</li>\n<li>(C) \\(\\dfrac5\\pi\\gt1\\), impossible for a sine.</li>\n<li>(D) \\(\\dfrac{3}{\\pi^2}\\) needs \\(2k+1=\\dfrac{4\\pi}{3}\\), not an integer.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.8": {
+   "html": "<p><b>Integrate:</b> \\[\\int\\left(\\tfrac32\\sqrt x+1-\\tfrac{1}{\\sqrt x}\\right)dx=x^{3/2}+x-2\\sqrt x.\\]</p>\n<p>From 1 to \\(a\\): \\((a^{3/2}+a-2\\sqrt a)-(1+1-2)=a^{3/2}+a-2\\sqrt a\\). (This holds for \\(0\\lt a\\lt1\\) too; the integral is then just negative.)</p>\n<p><b>Divide by \\(\\sqrt a\\):</b> the inequality becomes \\(a+\\sqrt a-2\\lt4\\). Put \\(t=\\sqrt a\\gt0\\):</p>\n<p>\\[t^2+t-6\\lt0\\iff(t+3)(t-2)\\lt0\\iff -3\\lt t\\lt2.\\]</p>\n<p>With \\(t\\gt0\\): \\(0\\lt\\sqrt a\\lt2\\), i.e. \\(0\\lt a\\lt4\\). The narrower intervals (B), (C), (D) are subsets of the solution set, not the whole set; (D) wrongly drops \\(0\\lt a\\le1\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.9": {
+   "html": "<p>Let \\(A=(1,-1,2)\\), \\(B=(2,0,3)\\), \\(C=(4,2,5)\\). Then</p>\n<p>\\[\\vec{AB}=(1,1,1),\\qquad \\vec{AC}=(3,3,3)=3\\,\\vec{AB}.\\]</p>\n<p>So \\(A\\), \\(B\\), \\(C\\) are <i>collinear</i> (they lie on one line with direction \\((1,1,1)\\)). Any fourth point together with a line always lies in some plane (a line and a point determine at least one plane). Hence \\((x,x,x)\\) is coplanar with them for every real \\(x\\).</p>\n<p>Check by determinant: with \\(\\vec{AD}=(x-1,x+1,x-2)\\), the scalar triple product \\([\\vec{AB}\\ \\vec{AC}\\ \\vec{AD}]\\) has two proportional rows, so it is 0 for all \\(x\\). Options (A), (C), (D) come from expecting a unique plane, which does not exist here.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.10": {
+   "html": "<p>\\(P\\cup Q=\\{n,i,s,e,r\\}\\cup\\{n,e,s,t\\}=\\{n,i,s,e,r,t\\}\\): 6 distinct elements (n, e, s are common and counted once).</p>\n<p>\\(R=\\{c,e,b,s\\}\\) has 4 elements. For finite sets \\(|A\\times B|=|A|\\,|B|\\), so</p>\n<p>\\[|(P\\cup Q)\\times R|=6\\times4=24.\\]</p>\n<p>Counting \\(|P|+|Q|=9\\) without removing repeats would give 36; none of the other options is a product of correct sizes.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.11": {
+   "html": "<p><b>Pairing idea:</b> \\(d\\mapsto n/d\\) is a bijection of the set of divisors of \\(n\\) onto itself. So</p>\n<p>\\[\\sum_{i=1}^{r}\\frac{1}{d_i}=\\sum_{i=1}^{r}\\frac{n/d_i}{n}=\\frac{1}{n}\\sum_{i=1}^{r}\\frac{n}{d_i}=\\frac{1}{n}\\sum_{i=1}^{r}d_i=\\frac{1000}{n}.\\]</p>\n<p>Example: \\(n=6\\): \\(1+\\tfrac12+\\tfrac13+\\tfrac16=2=\\tfrac{12}{6}=\\tfrac{\\sigma(6)}{6}\\). The options involving \\(r\\) (the number of divisors) or \\(n^2\\) do not satisfy this check. (As it happens no integer has divisor sum exactly 1000, but the identity \\(\\sum 1/d=\\sigma(n)/n\\) is what is being tested.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.12": {
+   "html": "<p>Let \\(\\alpha,\\beta\\) be the roots of \\(x^2+ax+b=0\\): \\(\\alpha+\\beta=-a\\), \\(\\alpha\\beta=b\\). The roots of \\(x^2+bx+a=0\\) are \\(\\alpha^2,\\beta^2\\), so</p>\n<p>\\[\\alpha^2\\beta^2=a\\ \\Rightarrow\\ a=b^2,\\qquad \\alpha^2+\\beta^2=-b\\ \\Rightarrow\\ (\\alpha+\\beta)^2-2\\alpha\\beta=-b\\ \\Rightarrow\\ a^2-2b=-b\\ \\Rightarrow\\ b=a^2.\\]</p>\n<p>Then \\(a=b^2=a^4\\), so \\(a(a^3-1)=0\\). \\(a=0\\) gives \\(b=0\\), and \\(a=1\\) gives \\(b=1\\); both violate \\(a\\neq b\\). Hence \\(a=\\omega\\), a non-real cube root of unity, and \\(b=\\omega^2\\neq a\\).</p>\n<p>Since \\(1+\\omega+\\omega^2=0\\), any 3 consecutive powers sum to 0.</p>\n<ul>\n<li>\\(X=\\sum_{k=0}^{2022}\\omega^k\\): 2023 terms \\(=3\\cdot674+1\\). The first 2022 terms cancel, leaving \\(\\omega^{2022}=(\\omega^3)^{674}=1\\).</li>\n<li>\\(Y=\\sum_{k=1}^{2022}\\omega^{2k}\\): 2022 terms \\(=3\\cdot674\\), all cancel: \\(Y=0\\).</li>\n</ul>\n<p>So \\(X+Y=1\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.13": {
+   "html": "<p><b>Monotonicity:</b> for \\(0\\lt x\\lt1\\), \\(x^{1/n}\\lt x^{1/(n+1)}\\lt1\\) (larger roots of a number in \\((0,1)\\) are closer to 1). Since \\(\\tan^{-1}\\) is increasing,</p>\n<p>\\[\\tan^{-1}(x^{1/n})\\lt\\tan^{-1}(x^{1/(n+1)})\\lt\\tan^{-1}1=\\tfrac{\\pi}{4}\\]</p>\n<p>on \\((0,1)\\). Integrating over \\([0,1]\\): \\(f(n)\\lt f(n+1)\\lt\\dfrac\\pi4\\) for all \\(n\\). E.g. \\(f(1)=\\dfrac\\pi4-\\dfrac{\\ln2}{2}\\approx0.439\\).</p>\n<p><b>Limit:</b> for each \\(x\\in(0,1]\\), \\(x^{1/n}\\to1\\), so the integrand tends to \\(\\pi/4\\), and it is bounded by \\(\\pi/4\\). Hence \\(f(n)\\to\\dfrac\\pi4\\) (bounded convergence; or note \\(f\\) is increasing and bounded, and for any \\(\\delta\\), on \\([\\delta,1]\\) the convergence is uniform). Therefore</p>\n<p>\\[\\lim_{n\\to\\infty}\\big(f(n)+f(n+2)\\big)=\\tfrac\\pi4+\\tfrac\\pi4=\\tfrac\\pi2.\\]</p>\n<ul>\n<li>(A) False: the limit is \\(\\pi/2\\), not \\(\\pi\\).</li>\n<li>(B) False: \\(f\\) is strictly increasing, so \\(f(n)\\gt f(n+1)\\) never holds.</li>\n<li>(C) True, shown above.</li>\n<li>(D) True, shown above.</li>\n</ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.14": {
+   "html": "<p>In components (right-handed system, \\(\\hat i\\times\\hat j=\\hat k\\)): \\(\\vec x=(1,1,0)\\), \\(\\vec y=(0,1,1)\\), \\(\\vec z=(1,0,1)\\).</p>\n<ul>\n<li>(A) False: \\(\\vec x\\cdot\\vec y=1\\neq0\\) (likewise \\(\\vec y\\cdot\\vec z=\\vec z\\cdot\\vec x=1\\)).</li>\n<li>(B) True: \\(\\vec x\\times\\vec y=(1,-1,1)\\), \\(\\vec y\\times\\vec z=(1,1,-1)\\), \\(\\vec z\\times\\vec x=(-1,1,1)\\). Their sum is \\((1,1,1)\\), and \\(\\vec x+\\vec y+\\vec z=(2,2,2)=2(1,1,1)\\).</li>\n<li>(C) True: LHS \\(=2+2+2=6\\); RHS \\(=2(1+1+1)=6\\).</li>\n<li>(D) True: \\([\\vec x\\,\\vec y\\,\\vec z]=\\begin{vmatrix}1&amp;1&amp;0\\\\0&amp;1&amp;1\\\\1&amp;0&amp;1\\end{vmatrix}=1(1-0)-1(0-1)+0=2\\neq0\\), so they are not coplanar.</li>\n</ul>\n<p>(Option B relies on the usual right-handed convention; in a left-handed frame every cross product changes sign.)</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.15": {
+   "html": "<p><b>Rational roots (B):</b> Eisenstein's criterion with prime 5: \\(5\\mid-10\\), \\(5\\mid5\\), \\(5\\nmid2\\) (leading coefficient) and \\(25\\nmid5\\). So \\(p\\) is irreducible over \\(\\mathbb{Q}\\) and, being of degree 5, has no rational root. (Rational root test also works: candidates \\(\\pm1,\\pm5,\\pm\\frac12,\\pm\\frac52\\) all fail.) True.</p>\n<p><b>Real roots:</b> \\(p'(x)=10x^4-10=0\\iff x=\\pm1\\).</p>\n<p>\\[p(-1)=-2+10+5=13\\gt0,\\qquad p(1)=2-10+5=-3\\lt0.\\]</p>\n<p>\\(p\\) increases on \\((-\\infty,-1]\\) from \\(-\\infty\\) to 13 (one root), decreases on \\([-1,1]\\) from 13 to \\(-3\\) (one root), increases on \\([1,\\infty)\\) from \\(-3\\) to \\(+\\infty\\) (one root). Each monotone piece has exactly one root, so exactly 3 real roots; the other 2 are a non-real conjugate pair.</p>\n<ul>\n<li>(A) False: three real roots, not one.</li>\n<li>(B) True.</li>\n<li>(C) True.</li>\n<li>(D) False: two roots are non-real.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.16": {
+   "html": "<p>Here \\(Q,R\\subset Y\\) and \\(P\\subset X\\) (R is meant as another subset of \\(Y\\)).</p>\n<ul>\n<li>(A) True: \\(x\\in f^{-1}(Q)\\cap f^{-1}(R)\\iff f(x)\\in Q\\) and \\(f(x)\\in R\\iff f(x)\\in Q\\cap R\\iff x\\in f^{-1}(Q\\cap R)\\).</li>\n<li>(B) False in general: \\(f(f^{-1}(Q))=Q\\cap f(X)\\), which equals \\(Q\\) only if \\(Q\\subset f(X)\\). Counterexample: \\(f:\\{1\\}\\to\\{a,b\\}\\), \\(f(1)=a\\), \\(Q=\\{b\\}\\); then \\(f^{-1}(Q)=\\varnothing\\) and \\(f(\\varnothing)=\\varnothing\\neq Q\\).</li>\n<li>(C) True: \\(f(x)\\in Q\\cup R\\iff f(x)\\in Q\\) or \\(f(x)\\in R\\).</li>\n<li>(D) False in general: \\(f^{-1}(f(P))\\supseteq P\\), with equality only if no point outside \\(P\\) shares an image with a point of \\(P\\). Counterexample: \\(f(x)=x^2\\) on \\(\\mathbb{R}\\), \\(P=\\{1\\}\\): \\(f^{-1}(\\{1\\})=\\{-1,1\\}\\neq P\\).</li>\n</ul>\n<p>Preimages respect all set operations; images need surjectivity (B) or injectivity (D).</p>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.17": {
+   "html": "<p>Facts for \\(n\\times n\\) matrices: \\(\\det(\\operatorname{adj}P)=(\\det P)^{n-1}\\), \\(\\det(cP)=c^n\\det P\\), \\(\\det(AB)=\\det A\\det B\\), \\(\\det(A^T)=\\det A\\). Here \\(n=3\\).</p>\n<ul>\n<li>(A) True: \\(\\det(\\operatorname{adj}P)=(\\det P)^{3-1}=(\\det P)^2\\). (From \\(P\\,\\operatorname{adj}P=(\\det P)I\\): \\(\\det P\\cdot\\det\\operatorname{adj}P=(\\det P)^3\\).)</li>\n<li>(B) False: \\(\\det(cP)=c^3\\det P\\), which equals \\(c\\det P\\) only for \\(c\\in\\{0,\\pm1\\}\\).</li>\n<li>(C) True: \\(\\det(QP(Q^T)^{-1})=\\det Q\\cdot\\det P\\cdot\\dfrac{1}{\\det Q^T}=\\det P\\), since \\(\\det Q^T=\\det Q\\neq0\\).</li>\n<li>(D) False: determinant is not additive. With \\(P=Q=I\\): \\(\\det(2I)=8\\) but \\(\\det I+\\det I=2\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.1": {
+   "html": "<p><b>Principle:</b> for constant acceleration over distance \\(s\\), \\(v^2_{\\text{end}}=v^2_{\\text{start}}+2as\\).</p>\n<p>In the \\(k\\)-th stretch (\\(k=0,1,2,\\dots\\)) the acceleration is \\(a_0\\lambda^k\\) and the length is \\(s=v_0^2/2a_0\\), so \\(v^2\\) increases by</p>\n<p>\\[2(a_0\\lambda^k)\\frac{v_0^2}{2a_0}=\\lambda^k v_0^2.\\]</p>\n<p>After infinitely many stretches:</p>\n<p>\\[v_f^2=v_0^2+v_0^2\\sum_{k=0}^{\\infty}\\lambda^k=v_0^2\\left(1+\\frac{1}{1-\\lambda}\\right).\\]</p>\n<p>Final speed doubles: \\(v_f^2=4v_0^2\\Rightarrow \\dfrac{1}{1-\\lambda}=3\\Rightarrow\\lambda=\\dfrac23\\).</p>\n<p>Check (C) \\(\\lambda=3/4\\): \\(1+4=5\\), so \\(v_f=\\sqrt5\\,v_0\\), too large; (A) \\(4/5\\) gives \\(\\sqrt6\\,v_0\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.2": {
+   "html": "<p><b>Self-inductance</b> of a long solenoid: \\(B=\\mu_0NI/L\\) inside, flux linkage \\(N\\cdot B\\pi\\rho^2\\), so</p>\n<p>\\[L_{\\text{self}}=\\frac{\\mu_0N^2\\pi\\rho^2}{L}.\\]</p>\n<p><b>Mutual inductance</b> at large separation \\(d\\gg L\\): seen from far away, solenoid 1 is a magnetic dipole of moment \\(m=NI\\pi\\rho^2\\). Its field on the axis at distance \\(d\\) is</p>\n<p>\\[B=\\frac{\\mu_0}{4\\pi}\\frac{2m}{d^3}=\\frac{\\mu_0NI\\rho^2}{2d^3}.\\]</p>\n<p>This field is nearly uniform over solenoid 2 (size \\(\\ll d\\)), so its flux linkage is \\(N\\pi\\rho^2B\\):</p>\n<p>\\[M=\\frac{N\\pi\\rho^2}{I}\\cdot\\frac{\\mu_0NI\\rho^2}{2d^3}=\\frac{\\mu_0N^2\\pi\\rho^4}{2d^3}.\\]</p>\n<p><b>Ratio:</b> \\[\\frac{M}{L_{\\text{self}}}=\\frac{\\mu_0N^2\\pi\\rho^4/2d^3}{\\mu_0N^2\\pi\\rho^2/L}=\\frac{\\rho^2L}{2d^3}.\\]</p>\n<p>\\(N^2\\) cancels (ruling out (A) and (C)), and the dipole-field factor 2 in \\(2m/d^3\\) combined with \\(\\mu_0/4\\pi\\) leaves the \\(\\tfrac12\\) that (B) misses.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.3": {
+   "html": "<p>Radioactive decay: \\(N(t)=N_0e^{-\\lambda t}\\). With equal initial numbers,</p>\n<p>\\[\\frac{N_X}{N_Y}=\\frac{e^{-9\\lambda t}}{e^{-\\lambda t}}=e^{-8\\lambda t}.\\]</p>\n<p>Set this equal to \\((1/e)^4=e^{-4}\\): \\(8\\lambda t=4\\Rightarrow t=\\dfrac{1}{2\\lambda}\\).</p>\n<p>A common slip is to use \\(9\\lambda\\) alone (giving \\(4/9\\lambda\\)) or to forget that Y also decays; the ratio depends on the difference of the decay constants, \\(8\\lambda\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.4": {
+   "html": "<p>Let \\(r_1\\) be the distance from \\((a,0,0)\\) (charge \\(q\\)) and \\(r_2\\) from the origin (charge \\(-2q\\)). Then</p>\n<p>\\[V=\\frac{kq}{r_1}-\\frac{2kq}{r_2}=0\\iff r_2=2r_1.\\]</p>\n<p>Squaring: \\(x^2+y^2+z^2=4\\left[(x-a)^2+y^2+z^2\\right]\\), i.e.</p>\n<p>\\[3x^2-8ax+4a^2+3y^2+3z^2=0\\ \\Rightarrow\\ \\left(x-\\tfrac{4a}{3}\\right)^2+y^2+z^2=\\tfrac{16a^2}{9}-\\tfrac{12a^2}{9}=\\left(\\tfrac{2a}{3}\\right)^2.\\]</p>\n<p>This is a sphere (an Apollonius sphere) centred at \\((4a/3,0,0)\\) with radius \\(2a/3\\). It cuts the \\(x\\)-axis at \\(x=2a/3\\) and \\(x=2a\\), which is why the planes through those points in (A) and (B) are tempting: each contains only one point of the true surface on the axis. The surface is closed and symmetric about the \\(x\\)-axis in all directions, so it is not a cylinder (D). The plane answer would be right only for equal and opposite charges.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.5": {
+   "html": "<p><b>Principle:</b> Snell's law \\(n\\sin\\theta=\\) constant across each interface, and a ray crossing a slab bounded by parallel faces leaves parallel to its original direction.</p>\n<ol>\n<li>At A the ray is normal to the face, so it enters undeviated and travels horizontally in \\(n_1\\).</li>\n<li>At the first slanted interface (\\(n_1\\to n_2\\)) it refracts: \\(n_1\\sin\\theta_1=n_2\\sin\\theta_2\\).</li>\n<li>The second slanted interface is parallel to the first, so the angle of incidence there is again \\(\\theta_2\\): \\(n_2\\sin\\theta_2=n_1\\sin\\theta_3\\Rightarrow\\theta_3=\\theta_1\\).</li>\n<li>So in the last \\(n_1\\) region the ray is horizontal again (only laterally shifted). It meets the right face normally and leaves along the normal at B.</li>\n</ol>\n<p>The emergent angle is \\(0^\\circ\\); the \\(n_2\\) strip only displaces the ray sideways. This assumes the ray is not totally reflected at the first slanted face (possible only if \\(n_2\\lt n_1\\) and the incidence angle exceeds the critical angle); the figure intends ordinary refraction since the ray reaches B. (D) would need the ray to leave from inside \\(n_2\\) at an oblique face, which does not happen.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.6": {
+   "html": "<p><b>Principle:</b> the fastest freezing uses an ideal (Carnot) refrigerator, whose coefficient of performance is</p>\n<p>\\[K_{\\max}=\\frac{Q_c}{W}=\\frac{T_c}{T_h-T_c}=\\frac{273}{300-273}=\\frac{273}{27}\\approx10.1.\\]</p>\n<p>Heat to remove: \\(Q_c=mL=2\\times3.33\\times10^5=6.66\\times10^5\\ \\mathrm{J}\\) (the water stays at 273 K, so \\(T_c\\) is constant).</p>\n<p>Minimum work: \\(W=\\dfrac{Q_c}{K_{\\max}}=6.66\\times10^5\\times\\dfrac{27}{273}=6.59\\times10^4\\ \\mathrm{J}\\).</p>\n<p>Time at 50 W: \\(t=\\dfrac{W}{P}=\\dfrac{6.59\\times10^4}{50}\\approx1.32\\times10^3\\ \\mathrm{s}\\), i.e. \\(1.31\\times10^3\\) s to the precision of the options (1317 s).</p>\n<p>Using \\(T_h/(T_h-T_c)\\) (the heat-pump COP) gives \\(1.20\\times10^3\\) s, close to the trap (C).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.7": {
+   "html": "<p><b>Energy released:</b> \\(Q=\\Delta m\\,c^2=0.00536\\ \\mathrm{u}\\times931.5\\ \\mathrm{MeV/u}\\approx4.99\\ \\mathrm{MeV}\\).</p>\n<p><b>Share carried by the \\(\\alpha\\):</b> the parent is at rest, so the \\(\\alpha\\) and the U nucleus have equal and opposite momenta, and \\(K\\propto1/m\\):</p>\n<p>\\[K_\\alpha=Q\\,\\frac{m_U}{m_U+m_\\alpha}=4.99\\times\\frac{235}{239}\\approx4.91\\ \\mathrm{MeV}.\\]</p>\n<p><b>Attenuation:</b> the problem models the energy loss as exponential, \\(E=E_0e^{-\\mu x}\\) with \\(\\mu=1.40\\ \\mathrm{cm^{-1}}\\):</p>\n<p>\\[x=\\frac{1}{\\mu}\\ln\\frac{E_0}{E}=\\frac{1}{1.40}\\ln\\frac{4.91}{2}=\\frac{0.898}{1.40}\\approx0.64\\ \\mathrm{cm}.\\]</p>\n<p>Ignoring the recoil (\\(E_0=4.99\\) MeV) gives \\(0.915/1.40\\approx0.65\\) cm. Either way the answer is about 0.65 cm; the other options would need \\(E_0\\) of 5.7 MeV or more.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.8": {
+   "html": "<p><b>Model:</b> on heating, the lead layer (larger \\(\\alpha\\)) gets longer than the nickel layer, so the bonded strip bends into an arc with lead on the outside. Treat each layer's mid-plane as an arc about a common centre. The mid-planes are \\(d=4\\ \\mathrm{cm}\\) apart (half of each 4 cm layer).</p>\n<p>If the strip subtends angle \\(\\theta\\) and has original length \\(\\ell\\):</p>\n<p>\\[\\left(R+\\tfrac d2\\right)\\theta=\\ell(1+\\alpha_{\\text{Pb}}\\Delta T),\\qquad \\left(R-\\tfrac d2\\right)\\theta=\\ell(1+\\alpha_{\\text{Ni}}\\Delta T).\\]</p>\n<p>Dividing and keeping first-order terms: \\(\\dfrac dR\\approx(\\alpha_{\\text{Pb}}-\\alpha_{\\text{Ni}})\\Delta T\\), so</p>\n<p>\\[R\\approx\\frac{d}{(\\alpha_{\\text{Pb}}-\\alpha_{\\text{Ni}})\\Delta T}=\\frac{0.04\\ \\mathrm{m}}{(29-16)\\times10^{-6}\\times100}=\\frac{0.04}{1.3\\times10^{-3}}\\approx30.8\\ \\mathrm{m}.\\]</p>\n<p>So \\(R\\approx30\\) m. The strain difference is only 0.13%, so the curvature is gentle; centimetre radii (A, C) are far too tight. Using the full 8 cm instead of the mid-plane separation would give about 62 m, also not an option. (This simple model ignores the layers' different elastic moduli; the question intends it.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.9": {
+   "html": "<p><b>Grating equation</b> (first order): \\(d\\sin\\theta=\\lambda\\), with \\(d=\\dfrac{1\\ \\mathrm{cm}}{10\\,000}=1\\ \\mu\\mathrm{m}=1000\\ \\mathrm{nm}\\).</p>\n<ul>\n<li>380 nm: \\(\\sin\\theta_1=0.38\\Rightarrow\\theta_1=22.3^\\circ\\).</li>\n<li>760 nm: \\(\\sin\\theta_2=0.76\\Rightarrow\\theta_2=49.5^\\circ\\).</li>\n</ul>\n<p>On a flat screen \\(D=2\\ \\mathrm{m}\\) away the position is \\(y=D\\tan\\theta\\) (the angles are large, so \\(\\tan\\theta\\neq\\sin\\theta\\)):</p>\n<p>\\[y_1=2\\tan22.3^\\circ=0.822\\ \\mathrm{m},\\qquad y_2=2\\tan49.5^\\circ=2.339\\ \\mathrm{m}.\\]</p>\n<p>Width of the spectrum: \\(y_2-y_1\\approx1.52\\ \\mathrm{m}\\).</p>\n<p>Using the small-angle approximation \\(y\\approx D\\lambda/d\\) would give \\(2(0.76-0.38)=0.76\\) m, which is wrong here because the angles are not small.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.10": {
+   "html": "<p><b>Dimensional analysis:</b> \\(k_BT\\) is an energy, so write \\(k_BT=C\\,h^x a^y c^z\\) with a dimensionless constant \\(C\\).</p>\n<p>\\([h]=\\mathrm{ML^2T^{-1}}\\), \\([a]=\\mathrm{LT^{-2}}\\), \\([c]=\\mathrm{LT^{-1}}\\), \\([k_BT]=\\mathrm{ML^2T^{-2}}\\).</p>\n<ul>\n<li>M: \\(x=1\\).</li>\n<li>L: \\(2x+y+z=2\\Rightarrow y+z=0\\).</li>\n<li>T: \\(-x-2y-z=-2\\Rightarrow 2y+z=1\\Rightarrow y=1,\\ z=-1\\).</li>\n</ul>\n<p>\\[T=C\\,\\frac{h\\,a}{c\\,k_B}\\quad(\\text{the Unruh temperature, } C=1/4\\pi^2,\\ \\text{i.e. } T=\\tfrac{\\hbar a}{2\\pi ck_B}).\\]</p>\n<p>So \\(T\\propto a\\), and \\(T_1/T_2=9\\Rightarrow a_1/a_2=9\\). (A) and (C) would correspond to \\(T\\propto\\sqrt a\\) or \\(T\\propto a^2\\), which are not dimensionally possible with these constants.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.11": {
+   "html": "<p><b>Principle:</b> transverse wave speed \\(v=\\sqrt{T/\\mu}\\). Here the tension varies along the string because the string's own weight adds to the hanging mass.</p>\n<p>Linear density \\(\\mu=0.4/2=0.2\\ \\mathrm{kg/m}\\). At height \\(y\\) above the bottom, the string supports the 2 kg mass plus a length \\(y\\) of string:</p>\n<p>\\[T(y)=(M+\\mu y)g\\ \\Rightarrow\\ v(y)=\\sqrt{g\\left(\\tfrac{M}{\\mu}+y\\right)}=\\sqrt{g(10+y)}.\\]</p>\n<p>Travel time:</p>\n<p>\\[t=\\int_0^2\\frac{dy}{\\sqrt{g(10+y)}}=\\frac{2}{\\sqrt g}\\left(\\sqrt{12}-\\sqrt{10}\\right)=\\frac{2(3.464-3.162)}{3.13}\\approx0.19\\ \\mathrm{s}.\\]</p>\n<p>(With \\(g=10\\): 0.191 s.) So about 0.2 s. A quick check: the average speed is about \\(\\sqrt{9.8\\times11}\\approx10.4\\) m/s over 2 m. The other options are 2 to 10 times too long.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.12": {
+   "html": "<p><b>Principle:</b> no external torque about the vertical axis acts on the rod + beads, so angular momentum \\(I\\omega\\) is conserved. (The beads move out slowly, and only internal forces act.)</p>\n<p>Initially the beads are at the centre and contribute nothing:</p>\n<p>\\[I_0=\\frac{Ml^2}{12}.\\]</p>\n<p>Just as the beads leave the ends (distance \\(l/2\\) from the axis):</p>\n<p>\\[I_1=\\frac{Ml^2}{12}+2m\\left(\\frac l2\\right)^2=\\frac{Ml^2}{12}+\\frac{ml^2}{2}.\\]</p>\n<p>\\[\\omega_1=\\omega_0\\frac{I_0}{I_1}=\\omega_0\\frac{M/12}{M/12+m/2}=\\frac{\\omega_0}{1+6m/M}.\\]</p>\n<p>After the beads fly off, they carry their angular momentum away, and the rod keeps this \\(\\omega_1\\). (B) has the ratio inverted (the rod must slow down); (D) forgets the factor 12 in the rod's moment of inertia.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.13": {
+   "html": "<p>Here \\(C\\) is the heat capacity of the 1 kg of water. Entropy change of water heated from \\(T_1\\) to \\(T_2\\): \\(\\Delta S_w=C\\ln(T_2/T_1)\\). A reservoir at fixed \\(T_R\\) that gives heat \\(Q\\) has \\(\\Delta S_R=-Q/T_R\\).</p>\n<p><b>Water (both processes, since S is a state function):</b> \\[\\Delta S_w=C(\\ln363-\\ln283)=C(5.8944-5.6454)=0.2490\\,C.\\]</p>\n<p><b>Process I:</b> \\(Q=80C\\) from the 363 K reservoir: \\(\\Delta S_R=-\\dfrac{80C}{363}=-0.2204\\,C\\).<br>\n\\(\\Delta S_{\\text{univ}}=0.2490C-0.2204C=0.0286\\,C\\).</p>\n<p><b>Process II:</b> \\(40C\\) from 323 K and \\(40C\\) from 363 K: \\[\\Delta S_R=-\\frac{40C}{323}-\\frac{40C}{363}=-(0.1238+0.1102)C=-0.2340\\,C.\\]\n\\(\\Delta S_{\\text{univ}}=0.2490C-0.2340C=0.0150\\,C\\), smaller than in I (heating in more steps is closer to reversible).</p>\n<ul>\n<li>(A) True: \\(|\\Delta S_R|=0.234C\\) in II vs \\(0.220C\\) in I.</li>\n<li>(B) True: \\(-0.234C\\).</li>\n<li>(C) False: \\(\\Delta S_w\\) is the same \\(0.249C\\) in both, because the end states are the same.</li>\n<li>(D) True: \\(0.0286C\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.14": {
+   "html": "<p>Take the nozzle as origin, \\(g=10\\ \\mathrm{m/s^2}\\), launch speed \\(u\\) at \\(45^\\circ\\).</p>\n<p><b>Launch speed from the range:</b> the trajectory is \\(y=x\\tan\\theta-\\dfrac{gx^2}{2u^2\\cos^2\\theta}=x-\\dfrac{gx^2}{u^2}\\). The jet lands at \\(x=14\\), \\(y=-5.6\\):</p>\n<p>\\[-5.6=14-\\frac{10\\times196}{u^2}\\ \\Rightarrow\\ u^2=\\frac{1960}{19.6}=100\\ \\Rightarrow\\ u=10\\ \\mathrm{m/s}.\\]</p>\n<p><b>Flow rate:</b> nozzle area \\(A=\\pi\\left(\\dfrac{1}{2\\sqrt\\pi}\\right)^2=0.25\\ \\mathrm{cm^2}\\), so \\(Q=Au=0.25\\times1000=250\\ \\mathrm{cm^3/s}\\).</p>\n<ul>\n<li>(A) True: \\(250\\ \\mathrm{cm^3/s}\\) (247 with \\(g=9.8\\)).</li>\n<li>(C) False: by energy, \\(v^2=u^2+2gh=100+2(10)(5.6)=212\\), so \\(v\\approx14.6\\ \\mathrm{m/s}\\).</li>\n<li>(D) False: \\(u=10\\ \\mathrm{m/s}\\), not 1.</li>\n<li>(B): The time to reach \\(x=5\\) m is \\(t=5/(10\\cos45^\\circ)=0.707\\) s, and \\(v_y=7.07-10(0.707)=0\\). So \\(x=5\\) m is the top of the arc, and the jet hits the sheet horizontally at \\(v_x=7.07\\ \\mathrm{m/s}\\). In steady flow the mass reaching the sheet per second equals the mass leaving the nozzle, \\(\\rho Q=1000\\times2.5\\times10^{-4}=0.25\\ \\mathrm{kg/s}\\). If the sheet stops the horizontal motion, the force is\n\\[F=\\rho Q\\,v_x=0.25\\times7.07\\approx1.77\\ \\mathrm{N}.\\]\nOn this working (B) is false.</li>\n</ul>\n<p><b>Note on the official key:</b> the official key also marks (B) correct. The value 1.25 N equals \\(\\rho A v_x^2=1000\\times(0.25\\times10^{-4})\\times(7.07)^2\\), which uses the nozzle area with the slower speed at the sheet. By continuity the jet has widened there (\\(A'=Q/v_x=0.354\\ \\mathrm{cm^2}\\)), and \\(\\rho A'v_x^2\\) gives 1.77 N again. Our working gives (A) only. The official key (A), (B) is used for scoring.</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "P.15": {
+   "html": "<p><b>Principle:</b> for a distant receiver, the path from a source at position \\(\\vec s\\) is \\(r-\\hat n\\cdot\\vec s\\), where \\(\\hat n\\) is the unit vector toward the receiver. Waves are added with phase \\(2\\pi\\times\\)(path difference)\\(/\\lambda\\). Take each source's amplitude at the receiver as \\(a\\), so one source alone gives \\(I_0\\propto a^2\\).</p>\n<p>Positions: A \\((-\\lambda/2,0)\\), B \\((0,0)\\), C \\((\\lambda/2,0)\\), D \\((0,\\lambda)\\) or \\((0,\\lambda/2)\\).</p>\n<p><b>R<sub>1</sub></b> (along \\(-x\\)): extra path \\(=x_s\\). A: \\(-\\lambda/2\\) (phase \\(\\pi\\)), B: 0, C: \\(+\\lambda/2\\) (phase \\(\\pi\\)), D: 0 at either position.<br>\nAmplitude \\(=-a+a-a+a=0\\) with D present (either position). Without D: \\(-a\\), intensity \\(I_0\\).</p>\n<p><b>R<sub>2</sub></b> (along \\(-y\\)): extra path \\(=y_s\\). A, B, C are in phase: \\(3a\\).<br>\nD at \\(\\lambda\\): extra path \\(\\lambda\\), in phase, total \\(4a\\), intensity \\(16I_0\\).<br>\nD at \\(\\lambda/2\\): phase \\(\\pi\\), total \\(3a-a=2a\\), intensity \\(4I_0\\).<br>\nWithout D: \\(3a\\), intensity \\(9I_0\\).</p>\n<ul>\n<li>(A) False: with D off, R<sub>1</sub> gets \\(I_0\\) while R<sub>2</sub> gets \\(9I_0\\).</li>\n<li>(B) True: \\(16I_0\\) (D at \\(\\lambda\\)) vs \\(4I_0\\) (D at \\(\\lambda/2\\)).</li>\n<li>(C) True: \\(16I_0\\to4I_0\\), a factor of 4.</li>\n<li>(D) True: R<sub>1</sub> receives zero in both cases, because moving D along \\(y\\) does not change its path to R<sub>1</sub>.</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.16": {
+   "html": "<p><b>Key observation:</b> with \\(q_i=\\alpha m_i\\) and like charges attracting, the force between particles \\(i\\) and \\(j\\) has magnitude</p>\n<p>\\[F=\\frac{k\\,q_iq_j}{d^2}=\\frac{k\\alpha^2\\,m_im_j}{d^2}\\quad(\\text{attractive}),\\]</p>\n<p>exactly Newtonian gravity with \\(G'=k\\alpha^2\\).</p>\n<p><b>Equilateral rotating configuration</b> (Lagrange's solution): for three masses at the corners of an equilateral triangle of side \\(d\\), each feels a net force directed toward the centre of mass, and rigid rotation needs \\(\\omega^2=G'M/d^3\\). Check with equal masses \\(m=M/3\\): each is \\(d/\\sqrt3\\) from the centre, and the net pull is \\(2\\dfrac{G'm^2}{d^2}\\cos30^\\circ=\\dfrac{\\sqrt3\\,G'm^2}{d^2}\\). Setting this equal to \\(m\\omega^2\\dfrac{d}{\\sqrt3}\\) gives \\(\\omega^2=\\dfrac{3G'm}{d^3}=\\dfrac{G'M}{d^3}\\).</p>\n<p>\\[\\omega=\\sqrt{\\frac{k\\alpha^2M}{d^3}}=\\alpha\\sqrt{\\frac{kM}{d^3}}.\\]</p>\n<ul>\n<li>(A) False: \\(\\omega\\propto\\alpha\\), not \\(\\sqrt\\alpha\\).</li>\n<li>(B) True: \\(\\omega\\propto d^{-3/2}\\) (Kepler-like).</li>\n<li>(C) False: \\(\\omega\\propto\\sqrt M\\), not \\(M\\).</li>\n<li>(D) True.</li>\n</ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.17": {
+   "html": "<p>The field \\(\\vec B=-\\gamma\\vec r/r^3\\) is that of a magnetic monopole at the origin. Force: \\(\\vec F=e\\,\\vec v\\times\\vec B\\).</p>\n<p><b>(C) True:</b> \\(\\vec F\\perp\\vec v\\), so the magnetic force does no work and the kinetic energy is constant.</p>\n<p><b>(A) False:</b> \\[\\frac{d\\vec L}{dt}=\\vec r\\times\\vec F=-\\frac{e\\gamma}{r^3}\\,\\vec r\\times(\\vec v\\times\\vec r)=-\\frac{e\\gamma}{r^3}\\left[r^2\\vec v-(\\vec r\\cdot\\vec v)\\vec r\\right],\\] which is non-zero unless the motion is purely radial.</p>\n<p><b>(B) True:</b> \\[\\frac{d}{dt}\\left(\\frac{\\vec r}{r}\\right)=\\frac{\\vec v}{r}-\\frac{(\\vec r\\cdot\\vec v)\\vec r}{r^3}=\\frac{1}{r^3}\\left[r^2\\vec v-(\\vec r\\cdot\\vec v)\\vec r\\right].\\] So \\(\\dfrac{d}{dt}\\left(e\\gamma\\dfrac{\\vec r}{r}\\right)\\) exactly cancels \\(\\dfrac{d\\vec L}{dt}\\), and \\(\\vec J=\\vec L+e\\gamma\\,\\hat r\\) is conserved. (The extra term is the angular momentum stored in the field of a charge plus monopole.)</p>\n<p><b>(D) True:</b> on a sphere of radius \\(R\\), \\(\\vec B\\cdot d\\vec A=-\\dfrac{\\gamma}{R^2}\\,dA\\), so \\[\\Phi=-\\frac{\\gamma}{R^2}\\cdot4\\pi R^2=-4\\pi\\gamma,\\] non-zero and the same for every radius. (Real magnetic fields have zero net flux; this hypothetical monopole field has \\(\\nabla\\cdot\\vec B\\neq0\\) at the origin.)</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

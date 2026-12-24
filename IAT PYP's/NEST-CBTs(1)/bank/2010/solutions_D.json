@@ -1,0 +1,154 @@
+{
+ "paper": "2010",
+ "part": "D",
+ "solutions": {
+  "2.1": {
+   "html": "<p><b>Idea:</b> what enzymes are made of, and what a catalyst can and cannot change.</p>\n<ul>\n<li>(i) <b>True.</b> Most enzymes are proteins, but not all: catalytic RNAs (ribozymes) such as RNase P, self-splicing introns and the peptidyl transferase of the ribosome are enzymes.</li>\n<li>(ii) <b>True.</b> This is the same fact stated directly: some RNAs are enzymes.</li>\n<li>(iii) <b>True.</b> The active site binds the transition state more tightly than the substrate or product (Pauling's idea). That stabilises the transition state and lowers the activation energy \\(E_a\\).</li>\n<li>(iv) <b>False.</b> A catalyst speeds up the forward and reverse reactions by the same factor. \\(K_{eq}=k_f/k_r\\) and \\(\\Delta G^\\circ=-RT\\ln K_{eq}\\) stay the same; only the time to reach equilibrium gets shorter.</li>\n<li>(v) <b>False.</b> Because enzymes speed up both directions, they catalyse reversible reactions (for example carbonic anhydrase, \\(\\mathrm{CO_2+H_2O \\rightleftharpoons H_2CO_3}\\)).</li>\n</ul>\n<p>So (i), (ii) and (iii) are true. Options B and C include (iv), and D includes (v), so they fail.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p><b>Idea:</b> how a eukaryotic pre-mRNA is processed.</p>\n<p>The primary transcript contains exons and introns. Splicing removes <b>all the introns</b> and joins the exons. Not every exon codes for protein, though. The first and last exons carry the 5′ and 3′ untranslated regions (UTRs), which hold the ribosome-binding/Kozak context, regulatory elements and the polyadenylation signal. These non-coding exonic sequences stay in the mature mRNA, along with the 5′ cap and poly(A) tail.</p>\n<ul>\n<li>(A) and (D) are wrong because introns are gone from mRNA that is ready for translation.</li>\n<li>(C) is wrong because the UTR exons are kept. Only the open reading frame codes, not the whole mRNA.</li>\n</ul>\n<p>So a mature mRNA has coding exons plus non-coding exons (UTRs).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p><b>Idea:</b> the two meiotic arrests in mammalian oogenesis.</p>\n<ol>\n<li>Primary oocytes form before birth and arrest in prophase I (diplotene).</li>\n<li>Just before ovulation, the LH surge restarts meiosis I. The oocyte finishes division I and gives off the first polar body. The resulting <b>secondary oocyte</b> begins meiosis II but arrests again at <b>metaphase II</b>, and it is ovulated in that arrested state.</li>\n<li>Only when a sperm enters (a Ca<sup>2+</sup> wave releases the arrest) does the oocyte finish meiosis II and give off the second polar body.</li>\n</ol>\n<p>So meiosis II is completed <b>after fertilisation</b>. (A) is wrong: when the primary oocyte forms, meiosis I has not even finished. (B) describes the completion of meiosis I, not II. (D) is far too late, since the zygote has already cleaved many times by implantation.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p><b>Idea:</b> emissions trading under the Kyoto Protocol.</p>\n<ul>\n<li>(i) <b>False.</b> Caps were set as reductions from each industrialised (Annex I) country's own 1990 emissions (about 5% overall for 2008–2012). They were not set in proportion to land area or population, and developing countries had no binding cap.</li>\n<li>(ii) <b>True.</b> One carbon credit corresponds to one tonne of CO<sub>2</sub>, or the same warming effect from another greenhouse gas (CO<sub>2</sub>-equivalent, via its global-warming potential).</li>\n<li>(iii) <b>True.</b> Credits can be traded between countries and companies (emissions trading, Clean Development Mechanism, Joint Implementation).</li>\n<li>(iv) <b>True.</b> That is the purpose of trading. An emitter that goes over its allowance buys credits from one that emitted less than its allowance.</li>\n</ul>\n<p>The true set is (ii), (iii) and (iv). A and D include the false (i), and B leaves out the true (iii).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p><b>Idea:</b> recall the design of the Meselson–Stahl experiment (1958).</p>\n<ul>\n<li>(i) <b>Used.</b> <i>E. coli</i> was grown for many generations in a defined synthetic medium whose only nitrogen source was \\(\\ce{^{15}NH4Cl}\\), so all the DNA became \"heavy\". The cells were then moved to \\(\\ce{^{14}N}\\) medium.</li>\n<li>(iii) <b>Used.</b> DNA was extracted after each generation and spun in a CsCl <b>equilibrium density-gradient</b> centrifuge, where DNA bands at its buoyant density. After one generation there was a single hybrid (\\(^{15}\\)N/\\(^{14}\\)N) band. After two generations there were equal hybrid and light bands. This is exactly what semi-conservative replication predicts and rules out the conservative and dispersive models.</li>\n<li>(ii) <b>Not used.</b> [<sup>3</sup>H]-thymidine with autoradiography is how Taylor (1957, chromosomes of <i>Vicia faba</i>) and Cairns (1963, <i>E. coli</i> chromosome) studied replication. It was not part of Meselson and Stahl's work.</li>\n</ul>\n<p>So the answer is (i) and (iii) only.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p><b>Idea:</b> general properties of hormones. We need the statement that is <i>not</i> true.</p>\n<ul>\n<li>(A) True. Endocrine hormones are released into the blood and act on distant target cells that carry the right receptors.</li>\n<li>(B) True. Several hormones come from amino acids: thyroxine and adrenaline/noradrenaline from tyrosine, and melatonin from tryptophan. Peptide hormones are chains of amino acids.</li>\n<li>(C) True. Autocrine signalling exists, where a hormone acts on the cell or gland that secretes it (for example, some growth factors, and insulin's feedback on β-cells).</li>\n<li>(D) <b>Not true.</b> Hormone lifetimes vary a great deal. Adrenaline lasts seconds to minutes, but thyroxine (T<sub>4</sub>) has a plasma half-life of about a week, and steroid hormones carried on binding proteins last hours. \"Always short-lived\" is therefore false.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p><b>Idea:</b> a single-locus probe shows the two alleles (two bands) a person carries at one locus. Each child inherits one of the two alleles from each parent, so <b>every child must share at least one band with the father</b>.</p>\n<table>\n<tr><th>Lane</th><th>Bands</th></tr>\n<tr><td>1</td><td>A, C</td></tr>\n<tr><td>2</td><td>C, D</td></tr>\n<tr><td>3</td><td>B, C</td></tr>\n<tr><td>4</td><td>B, D</td></tr>\n<tr><td>5</td><td>A, B</td></tr>\n</table>\n<p>Test each lane as the possible father:</p>\n<ul>\n<li>Lane 3 (B, C): lane 1 shares C, lane 2 shares C, lane 4 shares B, lane 5 shares B. Every lane shares a band, so this works.</li>\n<li>Lane 1 (A, C) fails because lane 4 (B, D) shares nothing with it. Lane 2 (C, D) fails against lane 5 (A, B). Lane 4 fails against lane 1, and lane 5 fails against lane 2.</li>\n</ul>\n<p>So lane 3 is the father. The children's other bands (A, D, D, A from lanes 1, 2, 4, 5) all come from the mother, who would be A/D. That is a consistent check. The children are in lanes 1, 2, 4 and 5.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Idea:</b> membrane fluidity and chilling stress.</p>\n<p>Unsaturated fatty acids have <i>cis</i> double bonds that kink their chains, so they cannot pack tightly. Thylakoid membranes rich in unsaturated lipids therefore stay fluid at low temperatures instead of turning into a rigid gel phase. That fluidity is needed for the plastoquinone shuttle, for D1-protein repair in PSII, and for the membrane proteins of the electron-transport chain to work.</p>\n<p>When a membrane stiffens in the cold, light is still absorbed, but electron transport and repair slow down. Excess excitation then damages PSII, which is <b>low-temperature (chilling) photoinhibition</b>. Plant P1 has more unsaturated thylakoid lipids, so it resists this better than P2. Chilling-tolerant plants are known to have more unsaturated thylakoid lipids.</p>\n<ul>\n<li>(B) Lipid saturation alone does not set the overall rate of photosynthesis under normal conditions.</li>\n<li>(C) and (D) Efficiency in low light and the CO<sub>2</sub> compensation point depend on things like antenna size and the C<sub>3</sub>/C<sub>4</sub> pathway, not on how saturated the membrane lipids are.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>Idea:</b> source–sink translocation in the phloem.</p>\n<p>Mature leaves are <b>sources</b>: they fix more carbon than they use. The <sup>14</sup>CO<sub>2</sub> is fixed into sugars there, loaded into the phloem as sucrose, and carried by mass flow (pressure flow) to <b>sinks</b>, the tissues that are growing fast and importing carbon. Young, expanding leaves and shoot apices are strong sinks, so after some time the label builds up there.</p>\n<ul>\n<li>(B) Guard cells have few chloroplasts and play no part in long-distance sugar transport.</li>\n<li>(C) The mature leaf is labelled first, but it exports its assimilates, so after \"some time\" it does not hold the most label.</li>\n<li>(D) Senescing leaves are sources: they remobilise their contents outward. Roots are sinks, but weaker than actively growing shoot tissue, and the option pairs them with senescing leaves.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p><b>Idea:</b> which generation is dominant in bryophytes and in pteridophytes.</p>\n<p>In mosses the <b>gametophyte</b> is the dominant, long-lived, photosynthetic plant. The sporophyte (foot, seta, capsule) stays attached to it and depends on it for nutrition, and it withers once the spores are shed. In ferns the <b>sporophyte</b> is the dominant, independent, vascular plant that can live for many years, while the gametophyte (the prothallus) is small and short-lived.</p>\n<ul>\n<li>(A) Wrong. Both groups show alternation of generations.</li>\n<li>(B) Wrong. Both are obligate aerobes, like all land plants.</li>\n<li>(C) Wrong as a \"major difference\". Mosses have no true vascular bundles at all, and the xylem of most ferns is made of tracheids, with vessels only in a few (for example <i>Pteridium</i>, <i>Marsilea</i>).</li>\n<li>(D) Right. The fern sporophyte lives far longer than the short-lived, dependent moss sporophyte.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p><b>Idea:</b> how metabolic rate scales with size, and how endotherms respond to temperature.</p>\n<p>Heat is lost through the surface, which scales as \\(L^2\\), while heat-producing tissue scales with volume, \\(L^3\\). So \\(\\text{SA}/V\\propto 1/L\\), and small animals lose heat faster per gram. Whole-body BMR follows Kleiber's law, \\(\\text{BMR}\\propto M^{0.75}\\). Dividing by mass gives the mass-specific rate:</p>\n\\[\\frac{\\text{BMR}}{M}\\propto M^{-0.25},\\]\n<p>which <b>falls</b> as body mass rises. A shrew uses far more O<sub>2</sub> per gram than an elephant. Graph (B) plots mL O<sub>2</sub>/g/hr falling with body mass, which matches.</p>\n<ul>\n<li>(A) Total BMR (mL O<sub>2</sub>/hr) <i>increases</i> with mass, since a bigger animal uses more O<sub>2</sub> in total.</li>\n<li>(C) and (D) For a mammal (an endotherm), metabolic rate is flat within the thermoneutral zone and <i>rises</i> as the environment gets colder below it. It does not climb steadily with environmental temperature. A rising line describes an ectotherm, not a mammal.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p><b>Idea:</b> one organism can only win if a condition arises in which only it can grow. GE and OG grow equally well on glucose and do not interfere with each other, so a phase is needed where the only carbon source is something GE can use and OG cannot. That carbon source is <b>ethanol</b>.</p>\n<p>Where can ethanol come from? It is made by <i>fermenting</i> glucose, which happens under <b>anaerobic</b> conditions (\\(\\mathrm{C_6H_{12}O_6 \\rightarrow 2\\,C_2H_5OH + 2\\,CO_2}\\)). Using ethanol as a carbon and energy source means oxidising it through respiration, which needs <b>O<sub>2</sub></b>.</p>\n<ul>\n<li>(C) <b>Anaerobic, then aerobic:</b> in the first phase both microbes ferment glucose and grow equally, and GE builds up ethanol. Once the glucose is used up and the culture turns aerobic, only GE can grow on the ethanol. GE keeps multiplying while OG cannot, so GE takes over the culture. This fits.</li>\n<li>(A) Aerobic throughout: glucose is respired completely to CO<sub>2</sub>, no ethanol forms, and the two grow equally.</li>\n<li>(B) Anaerobic throughout: ethanol forms but cannot be respired without O<sub>2</sub>, so GE gains nothing.</li>\n<li>(D) Aerobic then anaerobic: no ethanol is made in the aerobic phase, and later there is no glucose or O<sub>2</sub> left to use.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p><b>Idea:</b> the critical packing parameter decides what shape lipids assemble into:</p>\n\\[P=\\frac{v}{a\\,l},\\]\n<p>where \\(v\\) is the volume of the hydrophobic tail, \\(a\\) the area of the headgroup and \\(l\\) the tail length.</p>\n<ul>\n<li>\\(P\\lt \\tfrac13\\): cone-shaped molecule, giving spherical micelles (one layer, tails inward).</li>\n<li>\\(\\tfrac13\\lt P\\lt \\tfrac12\\): cylindrical micelles.</li>\n<li>\\(\\tfrac12\\lt P\\lt 1\\): truncated cones or cylinders, giving bilayers and vesicles.</li>\n</ul>\n<p>Here there is <b>one</b> short tail with \\(l\\ll a\\). The tail volume is about (chain cross-section) \\(\\times\\, l\\), and a single chain's cross-section (about 0.2 nm<sup>2</sup>) is small next to the large headgroup area, so \\(P\\ll 1/3\\). The molecule is a cone with a wide head and narrow tail. Cones pack into a highly curved surface: a sphere with the heads on the outside and the tails filling the centre. That is a micelle, a <b>monolayered spherical</b> structure, which is how single-tailed detergents and lysophospholipids behave.</p>\n<p>Bilayers (C, D) need roughly cylindrical, two-tailed molecules with \\(P\\approx 1\\). A flat monolayer (A) cannot keep its tails away from water.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p><b>Idea:</b> cooperative binding. When one O<sub>2</sub> binds, hemoglobin shifts from the T state to the R state, which raises the affinity of the other three sites. This gives the sigmoidal curve (Hill coefficient \\(n\\approx 2.8\\)). In the strongly cooperative limit, binding is essentially all-or-none: each Hb carries either 0 or 4 O<sub>2</sub>, and partly loaded forms are rare.</p>\n<p>Let there be \\(N\\) Hb and \\(N\\) O<sub>2</sub>, with all O<sub>2</sub> bound. If every occupied Hb carries 4 O<sub>2</sub>:</p>\n\\[4\\,N_{\\text{full}}=N\\;\\Rightarrow\\;N_{\\text{full}}=\\frac{N}{4}.\\]\n<p>So about one-quarter of the Hb molecules are fully loaded and about three-quarters are empty. That is (C).</p>\n<p>Compare the non-cooperative case. If the 4 sites filled independently with occupancy \\(p=1/4\\), a binomial distribution would give \\(P(0)=(3/4)^4\\approx0.32\\), \\(P(1)=4(1/4)(3/4)^3\\approx0.42\\), \\(P(2)\\approx0.21\\), \\(P(3)\\approx0.05\\) and \\(P(4)\\approx0.004\\). Even then, (A) \"almost all\" and (D) \"most\" with one O<sub>2</sub> would be wrong. Real Hb is cooperative, which makes singly and doubly loaded forms rarer still, so (A), (B) and (D) all fail.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.15": {
+   "html": "<p><b>Idea:</b> the ribosome is a ribozyme.</p>\n<p>Ramakrishnan, Steitz and Yonath solved the atomic structures of the ribosomal subunits. The structure of the large subunit showed that <b>no protein lies within about 18 Å of the peptidyl-transferase centre</b>. The peptide bond is made by the <b>23S rRNA</b> (28S in eukaryotes), so an RNA component is the catalyst.</p>\n<ul>\n<li>(A) Wrong. The ribosomal proteins are mainly structural and help with assembly. They do not catalyse peptide-bond formation.</li>\n<li>(C) Wrong. Ribosomes bind mRNA, not DNA. (In bacteria transcription and translation can be coupled, but the ribosome still reads the mRNA.)</li>\n<li>(D) Wrong. During elongation the ribosome holds the mRNA <i>and</i> up to three tRNAs (in the A, P and E sites) at the same time.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.16": {
+   "html": "<p><b>Idea:</b> chemiosmosis. Incubating the vesicles overnight lets their inside reach the pH of the first tube. After the transfer, the outside takes the pH of the second tube. ATP synthase makes ATP only when protons flow through it <b>from the F<sub>o</sub> side toward the F<sub>1</sub> side</b>, the way they flow from the intermembrane space into the matrix of a mitochondrion. In the figure the F<sub>1</sub> head sticks <b>outward</b>, so ATP is made only if H<sup>+</sup> flows from inside to outside, which needs the inside to be more acidic.</p>\n<table>\n<tr><th>Expt</th><th>Inside pH</th><th>Outside pH</th><th>H<sup>+</sup> flow</th></tr>\n<tr><td>1</td><td>8.0</td><td>4.0</td><td>outside to inside</td></tr>\n<tr><td>2</td><td>4.0</td><td>8.0</td><td>inside to outside</td></tr>\n<tr><td>3</td><td>7.0</td><td>7.0</td><td>none</td></tr>\n</table>\n<p>In experiments 1 and 2 the difference is 4 pH units, a \\(10^4\\)-fold difference in [H<sup>+</sup>] (about \\(2.303RT\\times4\\approx 23\\ \\text{kJ mol}^{-1}\\) of driving force at 298 K).</p>\n<ul>\n<li>(A) <b>True.</b> Both experiments 1 and 2 have a 4-unit pH difference across the membrane at the moment of transfer.</li>\n<li>(B) <b>False.</b> In experiment 1 the protons would flow inward, from the F<sub>1</sub> side toward the F<sub>o</sub> side, which is the wrong direction for synthesis. Only experiment 2 makes ATP.</li>\n<li>(C) <b>False.</b> With no gradient there is no driving force. Making ATP is uphill (\\(\\Delta G^{\\circ\\prime}\\approx+30.5\\ \\text{kJ mol}^{-1}\\)), and the enzyme cannot do it without energy from a proton-motive force.</li>\n<li>(D) <b>True.</b> In experiment 2 the acidic interior drives protons out through F<sub>o</sub> to the F<sub>1</sub> side, turning the rotor, and ATP is made from the ADP and P<sub>i</sub> outside.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.17": {
+   "html": "<p><b>Reading the graph:</b> the dashed diagonal is the iso-osmotic line, where blood equals the medium. It passes through about 400 mOsm/kg at 40% sea water, so full sea water is about 1000 mOsm/kg. A flat curve means the animal regulates its blood osmolality. A curve that follows the diagonal means the animal conforms to the medium.</p>\n<ul>\n<li>Curve I stays at about 400 mOsm/kg from roughly 5% to 100% sea water. That is an <b>osmoregulator</b> with a wide tolerance (euryhaline). It is hyperosmotic to the medium below 40% and hypo-osmotic above.</li>\n<li>Curve II is only shown from about 10% to 62% sea water, a narrow range. Its blood rises from about 260 to 600 mOsm/kg. Above about 35% it runs along the diagonal (it <b>conforms</b>). Below that it stays above the diagonal, meaning it hyper-regulates in dilute water.</li>\n</ul>\n<p>Judging each option:</p>\n<ul>\n<li>(A) <b>True.</b> Type I keeps its blood osmolality almost constant over a 20-fold change in salinity. Only active physiological regulation (ion pumps, kidneys, gills) can do that.</li>\n<li>(B) <b>False.</b> Type II's blood osmolality more than doubles (about 260 to 600) across its range, so it is not held within a narrow range.</li>\n<li>(C) <b>False.</b> Type I survives 5–100% sea water while regulating steadily, which is exactly what estuaries with fluctuating salinity demand. It is the type most <i>likely</i> to live there.</li>\n<li>(D) <b>False.</b> Below about 35% sea water, type II's blood is clearly hyperosmotic to the medium. It takes in water by osmosis and loses salts, so it must spend energy taking up ions and excreting water. Even where it conforms, it still has to regulate individual ions.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.18": {
+   "html": "<p><b>Idea:</b> troglomorphy, the set of traits that evolve in permanently dark caves where food is scarce. Traits with no use in darkness are lost (they cost energy to build), and non-visual senses are strengthened.</p>\n<ul>\n<li>(A) <b>True.</b> No light means no photosynthesis and no primary producers in the cave. The food web runs on detritus washed or carried in (bat guano, plant debris), so troglobites are detritivores or predators on other cave animals.</li>\n<li>(B) <b>True.</b> Pigment is useless for camouflage, signalling or UV protection in the dark, so troglobites are typically white or translucent (for example the cave fish <i>Astyanax</i> and the olm <i>Proteus</i>).</li>\n<li>(C) <b>False.</b> Touch and chemical senses become <i>more</i> important, so antennae and other appendages are usually <b>elongated</b> and carry more sensory hairs. They are not reduced.</li>\n<li>(D) <b>True.</b> Eyes and photoreceptors shrink or disappear (anophthalmia, regressed eyes in cave fish and insects).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.19": {
+   "html": "<p><b>Idea:</b> DNA content through the cell cycle. Call the normal diploid content 2C.</p>\n<table>\n<tr><th>Phase</th><th>DNA content</th></tr>\n<tr><td>G<sub>0</sub> / G<sub>1</sub></td><td>2C</td></tr>\n<tr><td>S (replication under way)</td><td>between 2C and 4C</td></tr>\n<tr><td>G<sub>2</sub></td><td>4C</td></tr>\n<tr><td>M, before cytokinesis</td><td>4C</td></tr>\n</table>\n<p>In a flow-cytometry histogram this shows up as a 2C peak (G<sub>0</sub>/G<sub>1</sub>), a spread of cells between the peaks (S), and a 4C peak (G<sub>2</sub>/M).</p>\n<ul>\n<li>(A) <b>Normal.</b> Resting and G<sub>1</sub> cells are diploid (2C).</li>\n<li>(B) <b>Normal.</b> In early M phase (prophase, metaphase) the chromosomes have already been copied and have not yet separated into daughter cells, so the content is 4C.</li>\n<li>(C) <b>Normal.</b> S-phase cells are partway through copying their DNA, so their content is intermediate.</li>\n<li>(D) <b>Normal.</b> After S phase, G<sub>2</sub> cells hold twice the G<sub>1</sub> amount (4C).</li>\n</ul>\n<p>All four pairs are normal.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.20": {
+   "html": "<p><b>Expected behaviour of single mutants</b> (haploid, inducer = lactose/IPTG):</p>\n<ul>\n<li><i>I</i><sup>−</sup> (no repressor): constitutive, active with or without inducer.</li>\n<li><i>O</i><sup>c</sup> (repressor cannot bind): constitutive.</li>\n<li><i>Z</i><sup>−</sup>: no active β-galactosidase under any condition.</li>\n</ul>\n<p><b>Assigning the symbols:</b></p>\n<ul>\n<li>\\(a^-b^+c^+\\) is constitutive, so <i>a</i> is a regulatory region (<i>I</i> or <i>O</i>).</li>\n<li>\\(a^+b^+c^-\\) is constitutive, so <i>c</i> is the other regulatory region.</li>\n<li>So <i>b</i> must be <i>Z</i>. This fits \\(a^+b^-c^-\\) and \\(a^-b^-c^-\\), both of which show no activity because the enzyme itself is defective whatever the regulation does. (Check another assignment: if <i>c</i> were <i>Z</i>, then \\(a^+b^+c^-\\) would show no activity, not constitutive activity. That contradicts the data.)</li>\n</ul>\n<p>Judging each option:</p>\n<ul>\n<li>(A) <b>False.</b> \\(a^-b^+c^-\\) has both regulatory regions mutant and an intact <i>Z</i>, so it is constitutive (++, ++). \\(a^+b^-c^-\\) has a defective <i>Z</i>, so it shows (−−, −−). The results are opposite.</li>\n<li>(B) <b>True.</b> With <i>Z</i> intact, a mutation in either <i>a</i> or <i>c</i> makes the operon constitutive, as rows 3 and 4 show.</li>\n<li>(C) <b>True.</b> As deduced above, <i>b</i> is <i>lacZ</i>.</li>\n<li>(D) <b>True.</b> In haploids, <i>I</i><sup>−</sup> and <i>O</i><sup>c</sup> look identical (both constitutive). Telling them apart needs a partial diploid (F′) <i>cis/trans</i> test: <i>I</i><sup>+</sup> on the second copy rescues <i>I</i><sup>−</sup> in <i>trans</i> because the repressor diffuses, but <i>O</i><sup>c</sup> acts only in <i>cis</i>. No such data are given.</li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

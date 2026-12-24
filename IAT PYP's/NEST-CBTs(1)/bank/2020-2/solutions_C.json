@@ -1,0 +1,119 @@
+{
+ "paper": "2020-2",
+ "part": "C",
+ "solutions": {
+  "C.1": {
+   "html": "<p><b>Idea:</b> HI cleaves ethers by protonating the oxygen and letting I<sup>&#8722;</sup> attack the carbon that can undergo substitution. The aryl C&#8211;O bond (sp<sup>2</sup> carbon, partial double-bond character from resonance) is never broken, so the phenyl side always leaves as phenol.</p>\n<p><b>Step 1 (cleavage):</b> I<sup>&#8722;</sup> attacks the allylic CH<sub>2</sub> (S<sub>N</sub>2, easy at an allylic carbon):</p>\n\\[\\ce{Ph-O-CH2-CH=CH2 + HI}\\rightarrow\\ce{Ph-OH + I-CH2-CH=CH2}\\]\n<p><b>Step 2 (excess HI):</b> the C=C of allyl iodide adds HI by Markovnikov's rule: H<sup>+</sup> goes to the terminal CH<sub>2</sub>, giving the more stable secondary carbocation, which I<sup>&#8722;</sup> captures:</p>\n\\[\\ce{I-CH2-CH=CH2 + HI}\\rightarrow\\ce{I-CH2-CH(I)-CH3}\\]\n<p>So X = phenol and Y = 1,2-diiodopropane.</p>\n<p>(A) and (B) wrongly break the aryl C&#8211;O bond to give iodobenzene. (D) stops at allyl iodide, ignoring that excess HI adds across the remaining double bond.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.2": {
+   "html": "<p><b>Idea:</b> both half-reactions consume H<sup>+</sup>, so their potentials depend on pH through the Nernst equation (298 K, gases at 1 atm):</p>\n\\[E = E^\\circ - \\frac{0.0591}{n}\\log\\frac{1}{[\\mathrm{H^+}]^{m}} = E^\\circ - 0.0591\\,\\frac{m}{n}\\,\\mathrm{pH}\\]\n<p>For both couples the ratio of protons to electrons is \\(m/n = 1\\) (2H<sup>+</sup>/2e and 4H<sup>+</sup>/4e), so each potential falls by 0.0591 V per pH unit.</p>\n<p><b>Hydrogen couple</b> (\\(E^\\circ = 0\\) V, the SHE):</p>\n\\[E = 0 - 0.0591\\times 7 = -0.414\\ \\mathrm{V}\\approx -0.41\\ \\mathrm{V}\\]\n<p><b>Oxygen couple</b> (\\(E^\\circ = 1.23\\) V):</p>\n\\[E = 1.23 - 0.0591\\times 7 = 1.23 - 0.414 = +0.816\\ \\mathrm{V}\\approx +0.82\\ \\mathrm{V}\\]\n<p>These are the familiar biochemical standard potentials \\(E^{\\circ\\prime}\\). Options (A), (C) and (D) keep one or both of the pH&nbsp;0 values (0.0 V or 1.23 V), forgetting that [H<sup>+</sup>] = 10<sup>&#8722;7</sup> M shifts both potentials.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.3": {
+   "html": "<p><b>Set-up:</b> with real 1s orbitals, the LCAO MOs are</p>\n\\[\\Phi_\\mathrm{b} = N_\\mathrm{b}(\\Psi_\\mathrm{X}+\\Psi_\\mathrm{Y}),\\qquad \\Phi_\\mathrm{a} = N_\\mathrm{a}(\\Psi_\\mathrm{X}-\\Psi_\\mathrm{Y})\\]\n\\[\\Phi_\\mathrm{a}^2 = N_\\mathrm{a}^2\\left(\\Psi_\\mathrm{X}^2+\\Psi_\\mathrm{Y}^2-2\\Psi_\\mathrm{X}\\Psi_\\mathrm{Y}\\right)\\]\n<ul>\n<li><b>(A) True.</b> At the equilibrium distance the bonding MO is well below the 1s level and the antibonding MO well above it. As the nuclei are pulled apart, the overlap (and the resonance integral) shrinks, so the splitting decreases. Both levels converge on the separated-atom energy (H + H<sup>+</sup>): \\(\\Phi_\\mathrm{b}\\) rises and \\(\\Phi_\\mathrm{a}\\) falls.</li>\n<li><b>(B) False.</b> The cross term in \\(\\Phi_\\mathrm{a}^2\\) is \\(-2N_\\mathrm{a}^2\\Psi_\\mathrm{X}\\Psi_\\mathrm{Y}\\). It <i>removes</i> density from the internuclear region; the bonding MO is the one that gains density there.</li>\n<li><b>(C) False.</b> On the mid-plane \\(\\Psi_\\mathrm{X}=\\Psi_\\mathrm{Y}\\), so \\(\\Phi_\\mathrm{a}=0\\). That plane is a nodal plane and the probability density there is 0, not 0.5.</li>\n<li><b>(D) False.</b> An electron in \\(\\Phi_\\mathrm{a}\\) is kept out of the region between the nuclei, where it would feel both nuclei at once. So it feels <i>less</i> electron&#8211;nuclei attraction than an electron in \\(\\Phi_\\mathrm{b}\\), which is why \\(\\Phi_\\mathrm{a}\\) is higher in energy.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.4": {
+   "html": "<p><b>Idea:</b> a salt crystallises as a hydrate when its cation has a high charge density (charge/size), so it binds water molecules strongly enough to pay for incorporating them in the lattice.</p>\n<ul>\n<li>LiCl: Li<sup>+</sup> is very small and strongly hydrated. LiCl is deliquescent and crystallises as LiCl&#183;H<sub>2</sub>O (and LiCl&#183;2H<sub>2</sub>O).</li>\n<li>MgCl<sub>2</sub>: small, doubly charged Mg<sup>2+</sup>; the familiar solid is MgCl<sub>2</sub>&#183;6H<sub>2</sub>O.</li>\n<li>SrCl<sub>2</sub>: Sr<sup>2+</sup> is doubly charged; it forms SrCl<sub>2</sub>&#183;6H<sub>2</sub>O.</li>\n<li>KCl: K<sup>+</sup> is large and singly charged (low charge density). KCl crystallises anhydrous; it has no stable hydrate.</li>\n</ul>\n<p>Every option except (C) contains KCl, so only (C) has three hydrate-forming chlorides.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.5": {
+   "html": "<p><b>Idea:</b> a complex is optically active only if it has no improper symmetry element (no mirror plane and no centre of inversion). For octahedral complexes:</p>\n<ul>\n<li><b>(i) <i>cis</i>-[Fe(NH<sub>3</sub>)<sub>2</sub>(CN)<sub>4</sub>]<sup>&#8722;</sup></b> (type MA<sub>2</sub>B<sub>4</sub>, monodentate only): the plane containing Fe and both NH<sub>3</sub> ligands (plus two CN<sup>&#8722;</sup>) is a mirror plane. Achiral.</li>\n<li><b>(ii) <i>trans</i> isomer:</b> has a centre of symmetry and several mirror planes. Achiral.</li>\n<li><b>(iii) <i>cis</i>-[CrCl<sub>2</sub>(C<sub>2</sub>O<sub>4</sub>)<sub>2</sub>]<sup>3&#8722;</sup></b> (type M(AA)<sub>2</sub>B<sub>2</sub>): the two oxalate chelate rings are arranged like a propeller with only a C<sub>2</sub> axis. Its mirror image (&#916; vs &#923;) cannot be superimposed, so it exists as a pair of enantiomers. Chiral.</li>\n<li><b>(iv) <i>trans</i>-[CrCl<sub>2</sub>(C<sub>2</sub>O<sub>4</sub>)<sub>2</sub>]<sup>3&#8722;</sup>:</b> both oxalates lie in the equatorial plane, which is a mirror plane. Achiral.</li>\n</ul>\n<p>So only (iii) shows optical isomerism. (D) fails because cis-MA<sub>2</sub>B<sub>4</sub> has a mirror plane; chirality from the cis arrangement needs chelate rings.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.6": {
+   "html": "<p><b>Relation:</b> with \\(\\Delta n = (c+d)-(a+b) = 1\\),</p>\n\\[\\frac{K_\\mathrm{p}}{K_\\mathrm{c}} = RT \\quad\\Longrightarrow\\quad \\ln\\frac{K_\\mathrm{p}}{K_\\mathrm{c}} = \\ln R + \\ln T\\]\n<p>The usual convention is \\(K_\\mathrm{p}\\) with pressures in atm and \\(K_\\mathrm{c}\\) with concentrations in mol L<sup>&#8722;1</sup>, so \\(R = 0.0821\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}\\).</p>\n<ul>\n<li><b>(C) True.</b> \\(K_\\mathrm{p}=K_\\mathrm{c}\\) requires \\(RT = 1\\):\n\\[T = \\frac{1}{R} = \\frac{1}{0.0821}\\approx 12.2\\ \\mathrm{K}\\]</li>\n<li><b>(A) False.</b> \\(K_\\mathrm{p}\\gt K_\\mathrm{c}\\) only when \\(RT\\gt 1\\), i.e. \\(T\\gt 12.2\\) K. Below that, \\(K_\\mathrm{p}\\lt K_\\mathrm{c}\\), so \"always\" is wrong.</li>\n<li><b>(B) False.</b> The plot of \\(\\ln(K_\\mathrm{p}/K_\\mathrm{c})\\) vs \\(\\ln T\\) has slope 1 and intercept \\(\\ln R = \\ln 0.0821 \\approx -2.50\\). Since \\(\\ln 12.2 \\approx +2.50\\), the option has the sign wrong: \\(\\ln(1/0.0821) = -\\ln R\\).</li>\n<li><b>(D) False</b> for the standard units. \\(R = 8.314\\) J K<sup>&#8722;1</sup> mol<sup>&#8722;1</sup> would apply only with pressures in Pa and concentrations in mol m<sup>&#8722;3</sup>, which is not how \\(K_\\mathrm{p}\\) and \\(K_\\mathrm{c}\\) are normally defined.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.7": {
+   "html": "<p><b>Reading the isotherm.</b> The gas is compressed from H towards E at constant \\(T\\) (below the critical temperature):</p>\n<ul>\n<li><b>H &#8594; G:</b> only vapour; \\(P\\) rises as \\(V\\) falls, and \\(n_\\mathrm{G}=1\\).</li>\n<li><b>G &#8594; F:</b> horizontal line. Vapour and liquid coexist at one pressure, the vapour pressure at \\(T\\). Volume drops as vapour condenses, so \\(n_\\mathrm{G}\\) falls from 1 to 0 <i>at constant P</i>.</li>\n<li><b>F &#8594; E:</b> only liquid, which is nearly incompressible, so the line is steep; \\(n_\\mathrm{G}=0\\).</li>\n</ul>\n<p><b>As a function of \\(P\\):</b> \\(n_\\mathrm{G}\\) stays at its high value up to the vapour pressure. At that single pressure it drops vertically to its low value, then stays low as \\(P\\) rises further. That is plot (B).</p>\n<p><b>Why not the others:</b></p>\n<ul>\n<li>(A) plots \\(n_\\mathrm{G}\\) against \\(V\\) but has it high at <i>small</i> \\(V\\) and low at large \\(V\\), which is backwards. In the two-phase region \\(V = n_\\mathrm{G}V_\\mathrm{m,g}+(1-n_\\mathrm{G})V_\\mathrm{m,l}\\), so \\(n_\\mathrm{G}\\) is linear in \\(V\\) but <i>rises</i> with \\(V\\).</li>\n<li>(C) shows \\(n_\\mathrm{G}\\) falling over a range of pressures, but condensation of a pure substance happens at one pressure (the flat F&#8211;G segment).</li>\n<li>(D) a constant \\(n_\\mathrm{G}\\) ignores condensation altogether.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.8": {
+   "html": "<p><b>Target:</b> 2-butanone is CH<sub>3</sub>&#8211;CO&#8211;CH<sub>2</sub>CH<sub>3</sub>. Propanoyl chloride, CH<sub>3</sub>CH<sub>2</sub>COCl, already supplies the C<sub>2</sub>H<sub>5</sub>CO&#8211; part, so we need a reagent that delivers one CH<sub>3</sub> group and <i>stops at the ketone</i>.</p>\n<p><b>Dialkylcadmium</b> reagents are much less nucleophilic than Grignard reagents. They react with the very reactive acid chloride but not with the ketone formed, so the ketone survives even with excess reagent:</p>\n\\[\\ce{2CH3CH2COCl + (CH3)2Cd}\\rightarrow\\ce{2CH3CH2COCH3 + CdCl2}\\]\n<p><b>Why not the others:</b></p>\n<ul>\n<li>(A) CH<sub>3</sub>MgCl adds to the acid chloride, then (in excess) adds again to the ketone. After work-up this gives the tertiary alcohol 2-methylbutan-2-ol, not 2-butanone.</li>\n<li>(C) (C<sub>2</sub>H<sub>5</sub>)<sub>2</sub>Cd transfers an ethyl group, giving 3-pentanone (C<sub>2</sub>H<sub>5</sub>COC<sub>2</sub>H<sub>5</sub>).</li>\n<li>(D) CH<sub>3</sub>O<sup>&#8722;</sup> is an oxygen nucleophile. It gives the ester methyl propanoate, CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub>.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.9": {
+   "html": "<p><b>Idea:</b> N<sup>3&#8722;</sup>, O<sup>2&#8722;</sup>, F<sup>&#8722;</sup>, Na<sup>+</sup> and Mg<sup>2+</sup> are isoelectronic: each has 10 electrons (the Ne configuration). With the same number of electrons, the ion with the larger nuclear charge \\(Z\\) pulls the electron cloud in more tightly, so the radius decreases as \\(Z\\) increases:</p>\n<table><tr><th>Ion</th><td>N<sup>3&#8722;</sup></td><td>O<sup>2&#8722;</sup></td><td>F<sup>&#8722;</sup></td><td>Na<sup>+</sup></td><td>Mg<sup>2+</sup></td></tr>\n<tr><th>Z</th><td>7</td><td>8</td><td>9</td><td>11</td><td>12</td></tr>\n<tr><th>Radius (pm, approx.)</th><td>171</td><td>140</td><td>133</td><td>102</td><td>72</td></tr></table>\n<p>In increasing order: \\(\\mathrm{Mg^{2+}\\lt Na^{+}\\lt F^{-}\\lt O^{2-}\\lt N^{3-}}\\).</p>\n<p>(A) puts Na<sup>+</sup> below Mg<sup>2+</sup>, but Mg<sup>2+</sup> has the higher \\(Z\\) and is smaller. (C) and (D) make cations larger than anions, which reverses the effect of nuclear charge.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.10": {
+   "html": "<p><b>Step 1:</b> PCl<sub>5</sub> replaces the carbonyl oxygen of a ketone by two chlorines on the same carbon:</p>\n\\[\\ce{C5H8O + PCl5}\\rightarrow\\ce{C5H8Cl2 + POCl3}\\]\n<p>X is 1,1-dichlorocyclopentane (a gem-dichloride), which matches the formula C<sub>5</sub>H<sub>8</sub>Cl<sub>2</sub>.</p>\n<p><b>Step 2:</b> alcoholic KOH on heating removes one HCl by E2. The base takes a &#946;-H from the adjacent CH<sub>2</sub> while Cl<sup>&#8722;</sup> leaves from C-1:</p>\n\\[\\ce{C5H8Cl2 + KOH}\\ \\xrightarrow{\\text{EtOH},\\ \\Delta}\\ \\ce{C5H7Cl + KCl + H2O}\\]\n<p>Y is 1-chlorocyclopentene.</p>\n<p><b>Why it stops there:</b> the remaining chlorine is vinylic. Its C&#8211;Cl bond is strengthened by resonance, and alcoholic KOH does not remove it. A second elimination would also have to form a triple bond (cyclopentyne) or a cumulated diene inside a five-membered ring, both far too strained. So (D) cyclopentadiene is not formed.</p>\n<p>(A) cyclopentene has lost both chlorines but has only one C=C, so it would need a reduction step as well as an elimination. (B) the gem-diol would come from hydrolysis by aqueous base, not elimination by alcoholic KOH, and gem-diols revert to the ketone anyway.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.11": {
+   "html": "<p><b>Steps of the synthesis:</b></p>\n<ol>\n<li>Acrolein + EtOH/HCl &#8594; I. HCl adds 1,4 across the conjugated C=C&#8211;C=O system: H<sup>+</sup> goes on oxygen, and Cl<sup>&#8722;</sup> attacks the terminal (&#946;) carbon. At the same time EtOH/H<sup>+</sup> converts the CHO into the diethyl acetal: Cl&#8211;CH<sub>2</sub>CH<sub>2</sub>CH(OEt)<sub>2</sub>.</li>\n<li>I + KOH/EtOH &#8594; II. Dehydrochlorination re-forms the C=C: CH<sub>2</sub>=CH&#8211;CH(OEt)<sub>2</sub>. The acetal protects the aldehyde from base and from the oxidant used next.</li>\n<li>II + neutral KMnO<sub>4</sub> &#8594; III. Syn-dihydroxylation: HOCH<sub>2</sub>CH(OH)CH(OEt)<sub>2</sub>.</li>\n<li>III + H<sub>3</sub>O<sup>+</sup> &#8594; glyceraldehyde (the acetal is hydrolysed back to CHO).</li>\n</ol>\n<p><b>Options:</b></p>\n<ul>\n<li><b>(A) False (per the key).</b> Permanganate oxidation produces KOH as it proceeds (3 C=C + 2 MnO<sub>4</sub><sup>&#8722;</sup> + 4 H<sub>2</sub>O &#8594; 3 diol + 2 MnO<sub>2</sub> + 2 OH<sup>&#8722;</sup>). Under alkaline conditions KMnO<sub>4</sub> attacks the 1,2-diol further: it cleaves the C&#8211;C bond and oxidises the CH<sub>2</sub>OH, destroying III. That is why the scheme specifies neutral (buffered) permanganate. (Cold, dilute alkaline KMnO<sub>4</sub> is the textbook diol reagent for simple alkenes, so this option is the most debatable. The key, however, treats it as not equivalent.)</li>\n<li><b>(B) True.</b> Simple Markovnikov addition would put Cl on the middle CH carbon. Here Cl ends up on the terminal CH<sub>2</sub>, because the conjugated carbonyl makes the &#946;-carbon the electrophilic site. The result is formally anti-Markovnikov.</li>\n<li><b>(C) False.</b> HCl in diethyl ether provides no ethanol, so no acetal can form. The product is 3-chloropropanal, Cl&#8211;CH<sub>2</sub>CH<sub>2</sub>CHO, not I.</li>\n<li><b>(D) True.</b> KOH removes the H on the carbon next to the acetal, and Cl leaves from the adjacent carbon. This is a 1,2- (&#946;-) elimination (dehydrohalogenation, E2).</li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.12": {
+   "html": "<p><b>Compute the two quantities for d<sup>n</sup> in an octahedral field</b> (CFSE = \\(-4x+6y\\) Dq for \\(x\\) electrons in t<sub>2g</sub> and \\(y\\) in e<sub>g</sub>; magnitudes shown, pairing energy ignored):</p>\n<table><tr><th>n</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>\n<tr><th>|CFSE| weak field (high spin)</th><td>0</td><td>4</td><td>8</td><td>12</td><td>6</td><td>0</td><td>4</td><td>8</td><td>12</td><td>6</td><td>0</td></tr>\n<tr><th>|CFSE| strong field (low spin)</th><td>0</td><td>4</td><td>8</td><td>12</td><td>16</td><td>20</td><td>24</td><td>18</td><td>12</td><td>6</td><td>0</td></tr>\n<tr><th>Unpaired e<sup>&#8722;</sup> weak field</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td></tr>\n<tr><th>Unpaired e<sup>&#8722;</sup> strong field</th><td>0</td><td>1</td><td>2</td><td>3</td><td>2</td><td>1</td><td>0</td><td>1</td><td>2</td><td>1</td><td>0</td></tr></table>\n<p>Spin-only moment \\(\\mu = \\sqrt{n_u(n_u+2)}\\) BM rises and falls with the number of unpaired electrons \\(n_u\\).</p>\n<p><b>Matching the figures:</b></p>\n<ul>\n<li>Fig. 1: CFSE peaks at d<sup>3</sup> and d<sup>8</sup>, zero at d<sup>0</sup>, d<sup>5</sup>, d<sup>10</sup>. This is <b>weak field</b>.</li>\n<li>Fig. 2: CFSE has a single maximum at d<sup>6</sup> (t<sub>2g</sub><sup>6</sup>, 24 Dq). This is <b>strong field</b>.</li>\n<li>Fig. 3: moment peaks at d<sup>3</sup> and d<sup>8</sup>, zero at d<sup>6</sup>. This is <b>strong field</b>.</li>\n<li>Fig. 4: moment has a single maximum at d<sup>5</sup> (5 unpaired). This is <b>weak field</b>.</li>\n</ul>\n<p>(A) False: Fig. 4 is weak field. (B) True: Figs 1 and 4 are both weak field. (C) True: Figs 2 and 3 are both strong field. (D) False: Fig. 3 is strong field.</p><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.13": {
+   "html": "<p><b>Facts used:</b> heat \\(q\\) depends on the path, but entropy \\(S\\) is a state function. For an ideal gas at constant \\(T\\), \\(\\Delta S = R\\ln(V_\\mathrm{f}/V_\\mathrm{i})\\) per mole. A reversible adiabatic step has \\(\\Delta S = 0\\).</p>\n<p><b>Entropy from P to R</b> via the states Q (any path between the same states gives the same \\(\\Delta S\\)):</p>\n\\[\\Delta S_{\\mathrm{P\\to R}} = \\Delta S_{\\mathrm{P\\to Q}} + \\Delta S_{\\mathrm{Q\\to R}} = R\\ln\\frac{V_2}{V_1} + 0\\]\n<p>P &#8594; Q is irreversible, but P and Q are both at \\(T_1\\), so \\(\\Delta S_{\\mathrm{P\\to Q}}\\) is still \\(R\\ln(V_2/V_1)\\). Hence</p>\n\\[\\Delta S_{\\mathrm{R\\to P}} = R\\ln\\frac{V_1}{V_2}\\lt 0\\quad (\\text{since } V_2\\gt V_1)\\]\n<ul>\n<li><b>(A) True.</b> A relation \\(\\sum q_i/T_i = 0\\) holds only for reversible heat exchanges (Clausius equality). P &#8594; Q is irreversible, so \\(q_1/T_1\\) is not equal to \\(\\Delta S\\). Also, \\(q_2\\) is not exchanged at a single temperature, so the relation cannot be used.</li>\n<li><b>(B) False.</b> Heat is not a state function. Different paths between states give different \\(q\\); the first law fixes \\(\\Delta U\\), not \\(q\\).</li>\n<li><b>(C) True.</b> As shown above, \\(\\Delta S_{\\mathrm{R\\to P}} = R\\ln(V_1/V_2)\\).</li>\n<li><b>(D) True.</b> The cycle can be carried out: the gas is returned from R to P by transferring heat to the surroundings. For the gas, \\(\\Delta S_{\\mathrm{R\\to P}} = R\\ln(V_1/V_2)\\) is negative. A negative system entropy change is allowed, because the second law restricts only the total (system + surroundings).</li>\n</ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.14": {
+   "html": "<p><b>Link to thermodynamics:</b> from \\(\\ln K = -\\Delta H^\\circ/RT + \\Delta S^\\circ/R\\),</p>\n\\[\\log_{10}K = \\frac{\\Delta S^\\circ}{2.303R} - \\frac{\\Delta H^\\circ}{2.303R\\,T}\\quad\\Longrightarrow\\quad \\Delta H^\\circ = 2.303R\\,\\mathrm{B},\\quad \\Delta S^\\circ = 2.303R\\,\\mathrm{A}\\]\n<p>With \\(R = 1.987\\ \\mathrm{cal\\,K^{-1}\\,mol^{-1}}\\):</p>\n\\[\\text{p-toluic: } \\Delta H = 2.303\\times1.987\\times2000 \\approx 9150\\ \\mathrm{cal\\,mol^{-1}}\\]\n\\[\\text{benzoic: } \\Delta H = 2.303\\times1.987\\times1700 \\approx 7780\\ \\mathrm{cal\\,mol^{-1}}\\]\n\\[\\Delta S_\\text{benzoic} = 2.303\\times1.987\\times2.090 \\approx +9.6\\ \\mathrm{cal\\,K^{-1}\\,mol^{-1}}\\]\n<p>(The tabulated \\(K\\) values agree: e.g. for benzoic acid the slope between 327 K and 353 K is \\(\\log(13.0/5.19)/(1/327-1/353)\\approx 1.8\\times10^{3}\\), close to B = 1700.)</p>\n<ul>\n<li><b>(A) True.</b> \\(\\Delta H \\approx 9.15\\) kcal mol<sup>&#8722;1</sup>, i.e. approximately 9000 cal mol<sup>&#8722;1</sup>.</li>\n<li><b>(B) True.</b> Dissociating the dimer breaks two O&#8211;H&#183;&#183;&#183;O bonds, so each is worth about \\(7.78/2 \\approx 3.9 \\approx 4\\) kcal mol<sup>&#8722;1</sup>.</li>\n<li><b>(C) False.</b> A = +2.090 is positive, so \\(\\Delta S\\) is positive (about +9.6 cal K<sup>&#8722;1</sup> mol<sup>&#8722;1</sup>). This is expected, since one dimer becomes two molecules.</li>\n<li><b>(D) True.</b> p-Toluic acid has the larger \\(\\Delta H\\) of dissociation (9.15 vs 7.78 kcal mol<sup>&#8722;1</sup>), so its hydrogen bonds are stronger (about 4.6 vs 3.9 kcal mol<sup>&#8722;1</sup> each). The electron-donating p-CH<sub>3</sub> makes the C=O oxygen a better H-bond acceptor.</li>\n</ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.15": {
+   "html": "<p><b>What each reaction gives</b> (C = number of carbons):</p>\n<ul>\n<li><b>(I)</b> 4,4-dimethylhexanamide (8 C) with Br<sub>2</sub>/NaOH: Hofmann bromamide degradation. It loses the carbonyl carbon as CO<sub>3</sub><sup>2&#8722;</sup> and gives the amine CH<sub>3</sub>CH<sub>2</sub>C(CH<sub>3</sub>)<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (7 C). Not chiral.</li>\n<li><b>(II)</b> 2,2-dimethylpentanal (7 C) has no &#945;-H. Conc. KOH brings about the Cannizzaro reaction, giving 2,2-dimethylpentan-1-ol and potassium 2,2-dimethylpentanoate, both 7 C. Not chiral.</li>\n<li><b>(III)</b> 1-chloro-2-methylbutane (5 C). Its C-2 carries H, CH<sub>3</sub>, C<sub>2</sub>H<sub>5</sub> and CH<sub>2</sub>Cl, so it is chiral. KCN gives the nitrile X, CH<sub>3</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CN (6 C). H<sub>2</sub>/Ni reduces it to CH<sub>3</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (6 C).</li>\n<li><b>(IV)</b> methyl 4-methylhexanoate (8 C). Its C-4 is a stereocentre. Aqueous NaOH saponifies the ester to sodium 4-methylhexanoate (7 C) and methanol (1 C).</li>\n</ul>\n<p><b>Options:</b></p>\n<ul>\n<li><b>(A) True.</b> Only in (II) do the products keep the reactant's carbon count (7 &#8594; 7). In (IV) the products have 7 C and 1 C, not 8.</li>\n<li><b>(B) True.</b> In (III) and (IV) the stereocentre is not touched by the reaction (S<sub>N</sub>2 occurs at the CH<sub>2</sub>Cl carbon; hydrolysis occurs at the ester). An optically active reactant therefore gives an optically active product. (I) and (II) have no stereocentre.</li>\n<li><b>(C) False (per the key).</b> (I) does give an amine with one carbon fewer. But (IV) also gives a product, the carboxylate (7 C from an 8 C ester), with one carbon fewer. So (I) is not <i>the</i> reaction with this property, and the option, which names (I) alone, is incomplete. (A), (B) and (D), by contrast, each name the complete set of reactions.</li>\n<li><b>(D) True.</b> Only (III) adds a carbon (via CN<sup>&#8722;</sup>), going from 5 C to 6 C.</li>\n</ul>\n<p><b>Note on the official key:</b> read literally, (C) is a true statement about reaction (I). It is marked wrong only on the reading that \"the reaction\" claims uniqueness, which (IV) breaks. The official key (A), (B), (D) is used for scoring.</p><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

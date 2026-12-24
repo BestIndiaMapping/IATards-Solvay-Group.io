@@ -1,0 +1,185 @@
+{
+ "paper": "2018",
+ "part": "A",
+ "solutions": {
+  "1": {
+   "html": "<p><b>Idea:</b> work with the relative angular speed of the two hands.</p>\n<p>Minute hand: \\(360^\\circ/60\\ \\text{min} = 6^\\circ/\\text{min}\\). Hour hand: \\(360^\\circ/720\\ \\text{min} = 0.5^\\circ/\\text{min}\\). The minute hand gains \\(5.5^\\circ\\) per minute on the hour hand, so it must gain a full \\(360^\\circ\\) between successive overlaps:</p>\n\\[ t = \\frac{360^\\circ}{5.5^\\circ/\\text{min}} = \\frac{720}{11}\\ \\text{min} \\approx 65.45\\ \\text{min}. \\]\n<p>Number of overlaps in 24 h:</p>\n\\[ N = \\frac{1440}{720/11} = 22. \\]\n<p>Equivalently, in 12 hours the minute hand makes 12 turns and the hour hand 1, so the minute hand laps it \\(12-1 = 11\\) times; in 24 hours that is 22. The tempting 24 assumes one overlap every hour, but there is no overlap between 11 and 1 o'clock other than at 12:00 itself.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2": {
+   "html": "<p>Colostrum is rich in ready-made antibodies, mainly secretory IgA (with some IgG and IgM), produced by the mother's immune system. The infant receives these antibodies without making them itself, which is the definition of <b>passive immunity</b> (here, naturally acquired passive immunity). It gives immediate protection, especially of the gut lining, but fades over weeks because the baby's body does not produce more of these antibodies.</p>\n<p>Active immunity would need the infant's own B cells to be stimulated by an antigen (infection or vaccination). Autoimmunity is an immune attack on one's own tissues. Innate immunity refers to non-specific defences (skin, phagocytes, complement) that one is born with, not antibodies transferred from the mother.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3": {
+   "html": "<p>Date each event:</p>\n<ul><li>(iv) Fluorescence: observed for centuries; named and explained by G. G. Stokes in <b>1852</b>.</li>\n<li>(ii) X-rays: discovered by W. C. Röntgen in <b>1895</b>. He noticed a fluorescent screen glowing near a cathode-ray tube, so the discovery depended on fluorescence.</li>\n<li>(iii) Radioactivity: discovered by H. Becquerel in <b>1896</b>, while testing whether fluorescent uranium salts emit X-ray-like rays.</li>\n<li>(i) The electron in cathode rays: identified by J. J. Thomson in <b>1897</b>.</li></ul>\n<p>Order from earliest to latest: (iv), (ii), (iii), (i). The logic of the history helps: fluorescence led to X-rays, and the search for X-rays from fluorescent salts led to radioactivity, all just before Thomson's measurement of \\(e/m\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4": {
+   "html": "<p>A three-way catalytic converter (Pt, Pd, Rh on a ceramic honeycomb) does two jobs. It <b>oxidises</b> CO and unburnt hydrocarbons and it <b>reduces</b> nitrogen oxides:</p>\n\\[ \\mathrm{2CO + O_2 \\rightarrow 2CO_2} \\]\n\\[ \\mathrm{C}_x\\mathrm{H}_y + \\left(x + \\tfrac{y}{4}\\right)\\mathrm{O_2} \\rightarrow x\\,\\mathrm{CO_2} + \\tfrac{y}{2}\\,\\mathrm{H_2O} \\]\n\\[ \\mathrm{2NO + 2CO \\rightarrow N_2 + 2CO_2} \\]\n<p>The products are carbon dioxide, nitrogen and water, all relatively harmless (CO<sub>2</sub> is a greenhouse gas but not toxic). The other options are wrong. Solid carbon (soot) would clog the converter. Ammonia and nitrous oxide are pollutants the converter is designed to avoid. Alkanes are themselves unburnt hydrocarbons.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5": {
+   "html": "<p>Heated metal ions emit light at characteristic wavelengths (flame colours): strontium gives <b>crimson red</b>, barium gives <b>apple green</b>, copper gives blue or blue-green, and magnesium gives a brilliant white.</p>\n<p>The light from a firework mixes <i>additively</i>, like light on a screen, not like paint. In additive mixing, red + green = <b>yellow</b>. So Sr + Ba gives a yellow effect. (In practice yellow is usually made with sodium salts, but sodium is not offered.)</p>\n<p>The other pairs fail. Sr + Cu (red + blue) gives purple or magenta. Ba + Cu (green + blue) gives cyan or teal. Ba + Mg gives green washed out by white.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "6": {
+   "html": "<p>The passage defines carbon credits as allowances that <i>permit</i> a company to emit a set amount of carbon dioxide (counted as carbon). A company that exceeds its allowance must buy permits from a company that has spare credits. This buying and selling of permits is called carbon trading.</p>\n<p>So what is traded is the <b>right to emit</b>, not the gas or any physical carbon. Options (B) and (C) wrongly have physical CO<sub>2</sub> or solid carbon changing hands. Option (D) describes nothing mentioned in the passage.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "7": {
+   "html": "<p>The passage says the company was fined \"for failing to obtain allowances for almost 2000 tonnes of carbon\". In other words, about 2000 tonnes of its emissions were <b>beyond its allowance</b>.</p>\n<p>It emitted 4500 tonnes in total, so it held allowances for only about \\(4500 - 2000 = 2500\\) tonnes. Option (B) confuses this covered amount with the excess. Option (C) leaves out \"in excess of the allowance\", and emitting CO<sub>2</sub> within one's credits is not an offence. Option (D)'s 6500 tonnes appears nowhere in the passage.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "8": {
+   "html": "<p>According to the Agency, the company produced 4500 tonnes of carbon. Under the scheme, every tonne emitted must be covered by an allowance, either its own credits or permits bought from others. So the company should have held (procured) allowances for the full <b>4500 tonnes</b>. It was short by about 2000 tonnes.</p>\n<p>The other options fail. (B): the Agency never asked for a 2500-tonne cut; its complaint was missing permits, and the excess was about 2000 tonnes. (C): permissions were due <i>within</i> the deadline, not a month after it. (D): making other gases has nothing to do with the breach.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "9": {
+   "html": "<p>From the figure, the hexagonal numbers go 1, 6, 15, 28. The differences are 5, 9, 13, rising by 4 each time, because each new layer adds a hexagon that shares two sides with the previous one. The next difference is 17:</p>\n\\[ H_5 = 28 + 17 = 45. \\]\n<p>In closed form, \\(H_n = n(2n-1)\\): \\(H_1=1,\\ H_2=6,\\ H_3=15,\\ H_4=28,\\ H_5 = 5\\times 9 = 45\\). The options 46 to 48 come from adding the wrong difference (for example 18 instead of 17).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "10": {
+   "html": "<p>The general formulas (they match the figure) are</p>\n\\[ T_n=\\frac{n(n+1)}{2},\\quad S_n=n^2,\\quad P_n=\\frac{n(3n-1)}{2},\\quad H_n=n(2n-1). \\]\n<p>First values: \\(T\\): 1, 3, 6, 10, 15. \\(S\\): 1, 4, 9, 16, 25. \\(P\\): 1, 5, 12, 22, 35. \\(H\\): 1, 6, 15, 28, 45.</p>\n<ul><li>(A) \\(P_4 - S_4 = 22 - 16 = 6\\), but \\(T_4 = 10\\). <b>False</b>, so this is the INCORRECT statement. In general \\(P_n - S_n = \\frac{n(n-1)}{2} = T_{n-1}\\), the <i>third</i> triangular number here.</li>\n<li>(B) \\(H_n = P_n + T_{n-1}\\), since \\(\\frac{n(3n-1)}{2} + \\frac{n(n-1)}{2} = 2n^2 - n\\). Check: \\(6 = 5+1,\\ 15 = 12+3,\\ 28 = 22+6\\). True.</li>\n<li>(C) \\(T_n + T_{n-1} = \\frac{n(n+1)+n(n-1)}{2} = n^2\\). Check: \\(4 = 3+1,\\ 9 = 6+3\\). True.</li>\n<li>(D) \\(P_5 + T_5 = 35 + 15 = 50 = 2\\times 25 = 2S_5\\). True; in general \\(P_n + T_n = 2n^2\\).</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "11": {
+   "html": "<p><b>Concept:</b> the pressure-flow (Münch) model of phloem transport, compared with xylem transport.</p>\n<ul><li><b>1, bidirectional:</b> phloem carries sugars from any source (mature leaf, storage organ) to any sink (root, fruit, young leaf). Within the plant this can be upward or downward, and the direction can change with season.</li>\n<li><b>2, unidirectional:</b> xylem sap moves only upward, from root to leaves, driven by transpiration pull.</li>\n<li><b>3, by active transport:</b> sucrose is loaded into sieve tubes against its concentration gradient by H<sup>+</sup>/sucrose symporters, using ATP (via proton pumps).</li>\n<li><b>4, by osmosis:</b> at the sink, sugar is unloaded, the solute potential in the sieve tube rises, and water follows osmotically out of the phloem (much of it back to the xylem).</li></ul>\n<p>The other options misuse the terms. \"By osmosis\" or \"by diffusion\" cannot describe the overall direction of phloem flow. Loading is not passive. Xylem flow is not bidirectional.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "12": {
+   "html": "<p>The four whorls, from outside in, normally express:</p>\n<table><tr><th>Whorl</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>\n<tr><td>Wild type</td><td>A → sepal</td><td>A+B → petal</td><td>B+C → stamen</td><td>C → carpel</td></tr>\n<tr><td>B lost</td><td>A → sepal</td><td>A → sepal</td><td>C → carpel</td><td>C → carpel</td></tr></table>\n<p>Without class B, whorl 2 has only A and becomes sepals, and whorl 3 has only C and becomes carpels. The flower is sepal, sepal, carpel, carpel, as seen in <i>apetala3</i> and <i>pistillata</i> mutants.</p>\n<p>The other options: (B) is the pattern for loss of C, where A spreads inwards (strictly sepal, petal, petal, sepal, repeating). (C) is loss of A, where C spreads outwards. (D) is the normal wild-type flower.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "13": {
+   "html": "<p>The two genes assort independently, so treat each separately. For \\(Pp\\times Pp\\): \\(P\\_\\) (dominant phenotype) \\(=3/4\\), \\(pp=1/4\\). The same holds for \\(Q\\).</p>\n<p>\"Expresses only one of the two dominant alleles\" means the dominant phenotype for exactly one gene:</p>\n\\[ P(P\\_\\,qq) + P(pp\\,Q\\_) = \\tfrac34\\cdot\\tfrac14 + \\tfrac14\\cdot\\tfrac34 = \\tfrac{3}{16}+\\tfrac{3}{16} = \\tfrac{6}{16} = \\tfrac38. \\]\n<p>This is the \"3 + 3\" in the 9 : 3 : 3 : 1 dihybrid ratio. The traps: 3/16 counts only one of the two single-dominant classes, 9/16 is both dominant, and 15/16 is at least one dominant.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "14": {
+   "html": "<p><b>Concept:</b> osmoregulation by antidiuretic hormone (ADH, vasopressin).</p>\n<p>In dehydration, water is lost while solutes stay, so the <b>plasma osmolality rises</b> (ii). Osmoreceptors in the hypothalamus detect this and the posterior pituitary <b>releases more ADH</b>, so (i) is wrong. ADH acts on the collecting ducts (and distal tubules), inserting aquaporin-2 channels. This <b>increases</b> their permeability to water, so (iii) is wrong. The result is <b>more water reabsorbed</b> (iv) and a small volume of concentrated urine.</p>\n<p>The consequences are (ii) and (iv). Statements (i) and (iii) describe the opposite situation, too much water intake or diabetes insipidus. Option (D) wrongly includes (i).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "15": {
+   "html": "<p><b>Concept:</b> only the energy that stays in the prey's body as biomass can pass to the next trophic level. Energy lost in respiration (as heat) and in faeces and urine is not available to the predator.</p>\n\\[ E_{\\text{available to lion}} = 150 - 54 - 84 = 12\\ \\text{kJ} \\]\n\\[ \\text{Efficiency} = \\frac{12}{150}\\times 100\\% = 8\\%. \\]\n<p>10% is the textbook \"ten percent law\" rule of thumb, not what these data give. 92% is the fraction <i>lost</i>, \\((54+84)/150\\). 20% has no basis in the numbers.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "16": {
+   "html": "<p><b>What went wrong:</b> the table gives data for only four animals, labelled M, N, O and Q (there is no P). Every option, however, lists five animals in order \"M to Q\". The options cannot be matched one-to-one to the table rows, and NEST ignored the question for all candidates.</p>\n<p><b>Solving as far as possible:</b> mass-specific resting metabolic rate rises steeply as body size falls in endotherms, and it is low in ectotherms.</p>\n<ul><li>Q (0.04, warm-blooded): a very large mammal, the whale.</li>\n<li>M (0.33, warm-blooded): a medium mammal, the dog.</li>\n<li>N (0.03, cold-blooded): the turtle.</li>\n<li>O (2.30, warm-blooded): a small mammal, the mouse.</li></ul>\n<p>The only option with M = dog, N = turtle and whale last is (B): Dog, Turtle, Fruitfly, Mouse, Whale. That fits if the original table had a fifth row, with the fruit fly (cold-blooded) as O and the mouse (2.30) as P, and one row was lost in printing. As printed, though, O is a warm-blooded animal with the mouse's value, which contradicts (B)'s \"O = fruit fly\". So no option can be marked from the table as given.</p>\n<p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "17": {
+   "html": "<p>Absorbing vitamin B<sub>12</sub> requires <b>intrinsic factor</b>, a glycoprotein secreted by the <b>parietal (oxyntic) cells</b> of the stomach's fundus and body. These are the same cells that secrete HCl. B<sub>12</sub> binds intrinsic factor and the complex is absorbed in the terminal ileum. Removing part of the stomach removes these cells, so B<sub>12</sub> is not absorbed even if the diet contains it. The result is pernicious (megaloblastic) anaemia.</p>\n<p>The other options fail. (B): humans have no B<sub>12</sub>-producing intestinal cells; B<sub>12</sub> is made only by microbes and comes from food. (C): chief cells secrete pepsinogen and gastric lipase, not intrinsic factor. (D): goblet cells secrete mucus.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "18": {
+   "html": "<p>A diploid human cell has 46 chromosomes.</p>\n<ul><li><b>G1:</b> unreplicated, each chromosome is one chromatid, so 46 chromatids.</li>\n<li><b>G2:</b> after S phase each chromosome has two sister chromatids, so \\(46\\times 2 = 92\\).</li>\n<li><b>Prophase:</b> still replicated and now condensed, so 92.</li>\n<li><b>Post-cytokinesis:</b> sister chromatids separated at anaphase and each daughter cell has 46 single-chromatid chromosomes, so 46 per cell.</li></ul>\n<p>The sequence is 92, 92, 46, 46. Option (B) gets G2 wrong because it forgets the S phase. Option (D) counts chromosomes in a haploid cell instead of chromatids in a diploid one.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "19": {
+   "html": "<p>Compare the two organelles:</p>\n<ul><li>(A) Both make ATP by chemiosmosis using an ATP synthase (oxidative phosphorylation and photophosphorylation). Common.</li>\n<li>(B) Both have a double envelope membrane, a relic of endosymbiosis. Common.</li>\n<li>(C) The electron transport chains differ. In mitochondria, electrons from NADH/FADH<sub>2</sub> pass through complexes I–IV (ubiquinone, cytochrome c) to the final acceptor <b>O<sub>2</sub></b>. In chloroplasts, electrons from water pass through PSII, plastoquinone, cytochrome b<sub>6</sub>f, plastocyanin, PSI and ferredoxin to the final acceptor <b>NADP<sup>+</sup></b>. The acceptor sets are not the same, so this property is <b>not</b> shared.</li>\n<li>(D) Both carry their own DNA and are inherited mostly through the maternal cytoplasm, giving non-Mendelian (extranuclear) inheritance. Common.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "20": {
+   "html": "<p><b>Method:</b> look for an ORF that starts with ATG (AUG in mRNA) and reaches a stop codon after exactly five codons. Check both strands, each read 5′→3′.</p>\n<p><b>Top strand</b> 5′-TAC ATG ATC ATT TCA CGG AAT TTC TAG-…: this gives Met-Ile-Ile-Ser-Arg-Asn-Phe-stop, a <b>heptapeptide</b>. Not the answer, which rules out (C).</p>\n<p><b>Bottom strand</b> read 5′→3′, i.e. the reverse complement of the top strand: 5′-TAC ATG CTA GAA ATT CCG TGA AAT GAT CAT GTA-3′. From the ATG:</p>\n\\[ \\text{AUG}\\ \\text{CUA}\\ \\text{GAA}\\ \\text{AUU}\\ \\text{CCG}\\ \\text{UGA} \\]\n<p>This reads Met-Leu-Glu-Ile-Pro-stop, a <b>pentapeptide</b>. The mRNA is 5′-AUG CUA GAA AUU CCG UGA-3′, and the top strand is its template.</p>\n<p>Option (A), 3′-AGU GCC UUA AAG AUC GUA-5′, is exactly this mRNA written 3′→5′. Read it backwards and you get AUG CUA GAA AUU CCG UGA. Option (B) has the same letters with the polarity reversed, so it would read AGU GCC… from the 5′ end: wrong. Option (D) is only the bottom DNA strand with U written for T. Read 5′→3′ it is CCG UGA AAU GAU CAU GUA, which neither starts with AUG nor encodes the pentapeptide.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "21": {
+   "html": "<p><b>Reading the graphs:</b> grown alone, <i>P. aurelia</i> and <i>P. caudatum</i> each level off near 190–200, while <i>P. bursaria</i> levels off near 130. Grown together (Exp. 4), <i>P. aurelia</i> rises to about 140 and <i>P. caudatum</i> peaks around day 8 and then declines towards extinction. In Exp. 5, <i>P. caudatum</i> (about 60) and <i>P. bursaria</i> (about 25) coexist, both well below their solo levels.</p>\n<ul><li>(A) <b>False.</b> The plateau (carrying capacity) for <i>P. bursaria</i> (about 130) is clearly lower than for the other two (about 190).</li>\n<li>(B) <b>True</b> (as keyed). <i>P. aurelia</i> and <i>P. caudatum</i> compete for exactly the same resources in the same part of the culture, so their niches completely overlap. That is why one excludes the other (Gause's competitive exclusion principle). By contrast, <i>P. caudatum</i> and <i>P. bursaria</i> coexist because they use different parts of the tube (bursaria feeds lower down, on yeast), i.e. their niches are partly separated. Strictly, after exclusion <i>P. caudatum</i> has no realised niche left; the option's intended meaning is complete niche overlap.</li>\n<li>(C) <b>True.</b> In mixed culture <i>P. aurelia</i> keeps growing and drives <i>P. caudatum</i> out. It is the better competitor and converts the shared food into population faster and more efficiently.</li>\n<li>(D) <b>False.</b> In Exp. 5 both species end far below their solo plateaus (caudatum 190 → about 60, bursaria 130 → about 25). Competition harms both; it helps neither.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "22": {
+   "html": "<p><b>Trace each input through the circuit:</b></p>\n<ul><li>No IPTG: LacI represses P<sub><i>lac</i></sub>, so no NstP. With IPTG: LacI is inactivated, P<sub><i>lac</i></sub> is on, and NstP is made.</li>\n<li>No arabinose: AraC does not activate P<sub><i>ara</i></sub>, so no NstQ. With arabinose: AraC activates P<sub><i>ara</i></sub>, and NstQ is made.</li>\n<li>P<sub><i>nst</i></sub> needs <b>both</b> NstP and NstQ together to drive <i>gfp</i>.</li></ul>\n<table><tr><th>IPTG</th><th>Ara</th><th>NstP</th><th>NstQ</th><th>GFP</th></tr>\n<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>\n<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>\n<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>\n<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table>\n<ul><li>(A) <b>True:</b> GFP appears only when IPTG and arabinose are both present.</li>\n<li>(B) <b>False:</b> one inducer gives only one of the two activator proteins. That would be an OR gate.</li>\n<li>(C) <b>True:</b> output is high only when both inputs are high, which is the AND truth table.</li>\n<li>(D) <b>False:</b> a NOR gate would give output only when <i>neither</i> input is present, the first row, where GFP is off.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "23": {
+   "html": "<p><b>Michaelis–Menten:</b> \\(V = \\dfrac{V_{max}[S]}{K_M + [S]}\\), where \\(K_M\\) is the substrate concentration giving \\(V_{max}/2\\).</p>\n<ul><li>\\(K_M\\) is a property of a particular enzyme–substrate pair; it measures affinity and does not depend on enzyme amount.</li>\n<li>\\(V_{max} = k_{cat}[E]_T\\), so it is proportional to the enzyme concentration and also depends on the enzyme's turnover number \\(k_{cat}\\).</li></ul>\n<p>The graph shows equal \\(K_M\\) and different \\(V_{max}\\).</p>\n<ul><li>(A) <b>False.</b> The same enzyme at two concentrations gives exactly this picture, so \"can never be the same enzyme\" is wrong.</li>\n<li>(B) <b>False.</b> Different affinities would give different \\(K_M\\) values, but here \\(K_{M1}=K_{M2}\\).</li>\n<li>(C) <b>True.</b> If \\([E]_1 \\gt [E]_2\\), then \\(V_{max1} \\gt V_{max2}\\) with \\(K_M\\) unchanged.</li>\n<li>(D) <b>True.</b> Two different enzymes can have the same \\(K_M\\) (same affinity) but different \\(k_{cat}\\) or amounts, giving different \\(V_{max}\\).</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "24": {
+   "html": "<p><b>Method:</b> a repeating trinucleotide (XYZ)<sub>n</sub> can be read in three frames, XYZ, YZX and ZXY, and each frame gives a homopolymer. A repeating tetranucleotide gives a single repeating tetrapeptide, because the four codons recur in all frames.</p>\n<p><b>(UUAC)<sub>n</sub>:</b> UUACUUACUUAC… reads UUA CUU ACU UAC, which gives Leu-Leu-Thr-Tyr. So UUA = Leu, CUU = Leu, ACU = Thr and UAC = Tyr.</p>\n<p><b>Cross-checks:</b> (UAC)<sub>n</sub> has codons UAC, ACU, CUA giving Thr, Leu, Tyr. This fits UAC = Tyr and ACU = Thr, which leaves CUA = Leu. (UUC)<sub>n</sub> has UUC, UCU, CUU giving Ser, Leu, Phe, so CUU = Leu, consistent. (CAA)<sub>n</sub> has CAA, AAC, ACA giving Thr, Asn, Gln. Thr shares the AC- start with ACU, which fits third-position degeneracy, so ACA = Thr, as the standard genetic code confirms.</p>\n<ul><li>(A) <b>False:</b> ACU is Thr, not Leu; UUA is Leu, not Thr.</li>\n<li>(B) <b>True:</b> CUU–Leu, ACA–Thr, UAC–Tyr.</li>\n<li>(C) <b>False:</b> UAC is Tyr; CUU is Leu.</li>\n<li>(D) <b>True:</b> UUA–Leu, ACU–Thr, UAC–Tyr, read directly from the tetranucleotide.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "25": {
+   "html": "<p><b>Hardy–Weinberg equilibrium:</b> allele and genotype frequencies stay constant (\\(p^2 + 2pq + q^2 = 1\\)) only when no evolutionary force acts. That means no mutation, no gene flow, no selection, no genetic drift (large population) and random mating.</p>\n<ul><li>(A) <b>False.</b> Any mutation changes allele frequencies, and one that raises fitness adds selection on top. Equilibrium requires no mutation.</li>\n<li>(B) <b>True.</b> No migration (gene flow), so alleles are neither added nor removed.</li>\n<li>(C) <b>True.</b> Equal survival (and reproduction) for all genotypes means no natural selection.</li>\n<li>(D) <b>True.</b> New allele combinations from meiotic recombination must not be preferentially multiplied, meaning no selection or drift favouring particular combinations. Recombination alone reshuffles alleles without changing their frequencies.</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "paper": "2009",
+ "part": "B",
+ "solutions": {
+  "2.1": {
+   "html": "<p>A curve meets every straight line only if it meets every vertical line \\(x=c\\), every horizontal line \\(y=c\\), and every slanted line \\(y=mx+k\\).</p>\n<ul>\n<li>(I) \\(y=x^2\\ge 0\\): it misses \\(y=-1\\).</li>\n<li>(III) \\(x=t^2\\ge 0\\): it misses \\(x=-1\\).</li>\n<li>(II) \\(y=x^3\\), with \\(x=t\\) taking every real value. A line \\(y=mx+k\\) meets it where \\(x^3-mx-k=0\\). This is a real cubic, so it always has a real root. Vertical lines are met because \\(x\\) takes every real value.</li>\n<li>(IV) \\(x=t^3\\), \\(y=t^5\\) is the curve \\(y=x^{5/3}\\), with \\(x\\) taking every real value. The function \\(h(x)=x^{5/3}-mx-k\\) is continuous. Because \\(5/3\\gt 1\\), \\(h\\to+\\infty\\) as \\(x\\to+\\infty\\) and \\(h\\to-\\infty\\) as \\(x\\to-\\infty\\). So \\(h\\) has a zero, and every line is met.</li>\n</ul>\n<p>Only (II) and (IV) qualify. Options (A), (C) and (D) all include a curve that misses some line.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>\\(A\\setminus B\\) is the set of elements of \\(A\\) that are not in \\(B\\). We need \\(A\\setminus B=\\{3,8\\}\\):</p>\n<ul>\n<li>3 and 8 must not be in \\(B\\).</li>\n<li>5 and 9 (the rest of \\(A\\)) must be in \\(B\\), or they would also appear in \\(A\\setminus B\\).</li>\n<li>The elements of \\(X\\) outside \\(A\\), namely 1, 2, 4, 6, 7, have no effect on \\(A\\setminus B\\). Each can be in or out of \\(B\\).</li>\n</ul>\n<p>So there are \\(2^5=32\\) such subsets. Option \\(2^7\\) wrongly leaves 5 and 9 free as well.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p>There are 36 equally likely outcomes for two throws. The number of ways to get each sum is:</p>\n<table><tr><th>\\(s\\)</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>\n<tr><th>ways</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td></tr></table>\n<p>We need at least \\(\\frac23\\cdot 36=24\\) favourable outcomes using as few sums as possible, so we take the most likely sums first:</p>\n<ul>\n<li>4 sums: \\(6+5+5+4=20\\lt 24\\). Not enough.</li>\n<li>5 sums: \\(6+5+5+4+4=24\\), giving \\(T=\\{5,6,7,8,9\\}\\) and \\(P(T)=\\frac{24}{36}=\\frac23\\).</li>\n</ul>\n<p>Any four sums give at most 20 outcomes, so the smallest size is 5.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p>Let the radius fall at the constant rate \\(\\frac{dR}{dt}=-k\\). Then</p>\n\\[V=\\tfrac43\\pi R^3\\Rightarrow \\frac{dV}{dt}=4\\pi R^2\\frac{dR}{dt},\\qquad S=4\\pi R^2\\Rightarrow \\frac{dS}{dt}=8\\pi R\\frac{dR}{dt}.\\]\n<p>Setting the two rates numerically equal:</p>\n\\[4\\pi R^2 k=8\\pi R k\\ \\Rightarrow\\ R=2.\\]\n<p>The rate \\(k\\) cancels, so \\(R\\) is fully determined. Option (D) is wrong, and the factors of \\(\\pi\\) in (B) and (C) cancel out.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>Take the parabola \\(y^2=4ax\\). A circle touching it at two distinct points must, by symmetry, have its centre on the axis. The points of contact are then \\(P(at^2,2at)\\) and \\(Q(at^2,-2at)\\).</p>\n<p>At a point of tangency the circle and the parabola share a tangent, so the radius to \\(P\\) lies along the parabola's normal at \\(P\\). The normal at \\(P\\) is</p>\n\\[y=-tx+2at+at^3.\\]\n<p>Putting \\(y=0\\) gives \\(x=2a+at^2\\), so the centre is \\(C(at^2+2a,\\,0)\\). The midpoint of \\(PQ\\) is \\(M(at^2,0)\\). Hence</p>\n\\[CM=2a.\\]\n<p>This is a constant, independent of \\(t\\) and of the radius. It equals the semi-latus rectum \\(2a\\); the full latus rectum is \\(4a\\), so (C) is off by a factor of 2. (D) fails because \\(\\tfrac12PQ=2a|t|\\) varies with \\(t\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p>Since \\(AB\\parallel CD\\), triangles \\(AOB\\) and \\(COD\\) are similar, with</p>\n\\[\\frac{[AOB]}{[COD]}=\\left(\\frac{AB}{CD}\\right)^2=\\frac{40}{10}=4\\ \\Rightarrow\\ \\frac{OA}{OC}=\\frac{OB}{OD}=2.\\]\n<p>Triangles \\(AOD\\) and \\(COD\\) share the vertex \\(D\\) and have bases \\(OA\\) and \\(OC\\) on the same line, so</p>\n\\[[AOD]=2[COD]=20.\\]\n<p>In the same way, \\([BOC]=\\tfrac12[AOB]=20\\). (In general \\([AOD]=[BOC]=\\sqrt{10\\cdot 40}=20\\).)</p>\n\\[T=10+40+20+20=90\\ \\mathrm{cm^2}.\\]\n<p>The data fix \\(T\\) uniquely, so (A) and (B) are false. The value 70 would mean adding only one 20.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p>Complete the squares:</p>\n\\[f(x)=-\\left(x-\\tfrac b2\\right)^2+1+\\tfrac{b^2}{4}\\ \\Rightarrow\\ \\max f=1+\\tfrac{b^2}{4},\\]\n\\[g(x)=(x+1)^2+c-1\\ \\Rightarrow\\ \\min g=c-1.\\]\n<p>The condition \\(\\max f\\le\\min g\\) becomes</p>\n\\[1+\\tfrac{b^2}{4}\\le c-1\\ \\Rightarrow\\ c\\ge 2+\\tfrac{b^2}{4}\\ge 2.\\]\n<p>Equality holds when \\(b=0\\), \\(c=2\\): then \\(\\max f=1=\\min g\\). So the least possible value of \\(c\\) is 2. The values 0 and 1 violate the inequality for every \\(b\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p>A homogeneous system always has the solution \\(x=y=z=0\\). It has infinitely many solutions exactly when the coefficient determinant is zero:</p>\n\\[\\begin{vmatrix}a&1&1\\\\1&a&1\\\\1&1&a\\end{vmatrix}=a^3-3a+2=(a-1)^2(a+2).\\]\n<p>So \\(a=1\\) or \\(a=-2\\).</p>\n<p>Check: for \\(a=1\\) all three equations are \\(x+y+z=0\\), which has a whole plane of solutions. For \\(a=-2\\), adding the equations gives \\(0=0\\), and \\(x=y=z\\) is a line of solutions.</p>\n<p>The other values in the options, \\(a=-1\\) and \\(a=2\\), both give a determinant of 4, which is non-zero. For those, only the trivial solution exists.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p>Use \\(\\sin u\\approx u\\) as \\(u\\to0\\), i.e. \\(\\lim_{u\\to0}\\frac{\\sin u}{u}=1\\):</p>\n\\[\\frac{\\sin(\\pi x^2/2)}{\\left(\\sin(\\pi x/2)\\right)^2}\n=\\frac{\\sin(\\pi x^2/2)}{\\pi x^2/2}\\cdot\\left(\\frac{\\pi x/2}{\\sin(\\pi x/2)}\\right)^2\\cdot\\frac{\\pi x^2/2}{\\pi^2x^2/4}.\\]\n<p>The first two factors tend to 1, and the last one equals \\(\\dfrac{2}{\\pi}\\). So the limit is \\(\\dfrac{2}{\\pi}\\).</p>\n<p>Option (D) inverts the ratio. Option (B) would hold only if the \\(\\pi\\) factors matched.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p>Compare the two pieces at \\(x=0\\), one derivative at a time.</p>\n<ul>\n<li>Continuity: \\(e^{0}=1\\) on the left and \\(\\tfrac32e^0-\\tfrac12=1\\) on the right, so \\(f\\) is continuous with \\(f(0)=1\\).</li>\n<li>First derivative: on the left \\(3e^{3x}\\to3\\); on the right \\(3e^{2x}\\to3\\). Both one-sided derivatives equal 3, so \\(f'(0)=3\\) exists.</li>\n<li>Second derivative: on the left \\(9e^{3x}\\to9\\); on the right \\(6e^{2x}\\to6\\). The derivative of \\(f'\\) from the left at 0 is 9 and from the right is 6, so \\(f''(0)\\) does not exist.</li>\n</ul>\n<p>So \\(f\\) is differentiable at 0 but not twice differentiable there. (A) and (B) fail because the first two checks pass. (D) fails because of the mismatch \\(9\\ne6\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p>Here \\(f'(x)=1+\\cos x\\ge0\\), with equality only at the isolated points \\(x=(2k+1)\\pi\\).</p>\n<p><b>(A) False.</b> A derivative that vanishes only at isolated points does not stop strict increase. If \\(x_1\\lt x_2\\), then \\(f(x_2)-f(x_1)=\\int_{x_1}^{x_2}(1+\\cos t)\\,dt\\gt0\\), because the integrand is positive except at finitely many points. So \\(f\\) is strictly increasing on all of \\(\\mathbb R\\), including at the odd multiples of \\(\\pi\\). Compare \\(x^3\\) at 0.</p>\n<p><b>(B) True.</b> \\(f\\) is continuous, so it is bounded on every bounded interval. Also \\(f(x)\\ge x-1\\to\\infty\\) and \\(f(x)\\le x+1\\to-\\infty\\) as \\(x\\to-\\infty\\), so \\(f\\) is unbounded on \\(\\mathbb R\\).</p>\n<p><b>(C) True.</b> For \\(0\\lt x\\le\\pi\\), \\(\\sin x\\ge0\\), so \\(f(x)\\gt0\\). For \\(x\\gt\\pi\\), \\(f(x)\\ge x-1\\gt0\\). Since \\(f\\) is odd, \\(f(x)\\lt0\\) for \\(x\\lt0\\). So apart from the origin, the graph lies in quadrants I and III only.</p>\n<p><b>(D) True.</b> \\(f(x)=x\\iff\\sin x=0\\iff x=k\\pi\\), for every integer \\(k\\). Since \\(\\sin x\\) changes sign at each \\(k\\pi\\), the graph actually crosses the line there, infinitely often.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p>Take the walls as the coordinate axes. A circle of radius \\(r\\) touching both walls has its centre at \\((r,r)\\). The given point on the edge is \\((a,b)\\), so</p>\n\\[(a-r)^2+(b-r)^2=r^2\\ \\Rightarrow\\ r^2-2(a+b)r+(a^2+b^2)=0\\ \\Rightarrow\\ r=a+b\\pm\\sqrt{2ab}.\\]\n<p><b>(A) False.</b> The radius is found explicitly from the data.</p>\n<p><b>(B) True.</b> For any \\(a,b\\gt0\\), the discriminant is \\(4\\cdot 2ab\\gt0\\), so \\(r\\) is always real.</p>\n<p><b>(C) True.</b> The two roots are distinct because \\(\\sqrt{2ab}\\gt0\\). Both are positive because their product is \\(a^2+b^2\\gt0\\) and their sum is \\(2(a+b)\\gt0\\). Geometrically, the point lies either on the near arc of a small table or on the far arc of a big one.</p>\n<p><b>(D) True.</b> By AM–GM, \\(a+b\\ge2\\sqrt{ab}\\), so the smaller root satisfies</p>\n\\[r\\ge(2-\\sqrt2)\\sqrt{ab}\\approx0.586\\sqrt{ab}\\gt\\tfrac{9}{16}\\sqrt{ab}=0.5625\\sqrt{ab}.\\]\n<p>The larger root satisfies \\(r=a+b+\\sqrt2\\sqrt{ab}\\lt a+b+2\\sqrt{ab}=(\\sqrt a+\\sqrt b)^2\\).</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p>This is the Beta integral: \\(I(m,n)=\\dfrac{m!\\,n!}{(m+n+1)!}\\).</p>\n<p><b>(A) True.</b> For \\((m,n)\\ne(0,0)\\), \\(0\\lt x^m(1-x)^n\\lt1\\) on \\((0,1)\\), so the integral over an interval of length 1 is less than 1. For \\((0,0)\\) it equals 1.</p>\n<p><b>(B) False.</b> We have</p>\n\\[\\frac{I(m,n)}{I(m+1,n-1)}=\\frac{m!\\,n!}{(m+1)!\\,(n-1)!}=\\frac{n}{m+1}.\\]\n<p>So the inequality holds only when \\(n\\lt m+1\\). Counter-example: \\(I(0,2)=\\tfrac13\\gt I(1,1)=\\tfrac16\\).</p>\n<p><b>(C) True.</b> \\(I(2,1)=\\int_0^1(x^2-x^3)\\,dx=\\tfrac13-\\tfrac14=\\tfrac1{12}\\). The formula agrees: \\(2!\\,1!/4!=2/24\\).</p>\n<p><b>(D) True.</b> On \\((0,1)\\), \\(x^{m+1}\\lt x^m\\), so \\(I(m+1,n)\\lt I(m,n)\\) for each fixed \\(n\\).</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p>Here \\(z*w=z\\bar w\\), so \\(z*z=|z|^2\\).</p>\n<p><b>(A) False.</b></p>\n\\[(z*w)*u=z\\bar w\\,\\bar u,\\qquad z*(w*u)=z\\,\\overline{w\\bar u}=z\\bar w\\,u.\\]\n<p>These differ unless \\(u\\) is real. For example, \\(z=w=1\\), \\(u=i\\) gives \\(-i\\) and \\(i\\).</p>\n<p><b>(B) True.</b> \\(z\\bar w=1\\Rightarrow\\bar w=1/z\\Rightarrow w=1/\\bar z\\). This is defined for \\(z\\ne0\\) and is the only solution.</p>\n<p><b>(C) True.</b> \\(\\sqrt{z*z}=|z|\\), so the statement is \\(|z|+|w|\\ge|z+w|\\), the triangle inequality.</p>\n<p><b>(D) True.</b> \\((z+w)*(z+w)+(z-w)*(z-w)=|z+w|^2+|z-w|^2=2|z|^2+2|w|^2\\). The cross terms \\(\\pm(z\\bar w+\\bar zw)\\) cancel. This is the parallelogram law.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.1": {
+   "html": "<p>The aim is to turn the relation into a straight line whose slope and intercept are the unknowns.</p>\n<p>At \\(x=0\\), \\(A(0)=b\\), so \\(b\\) is measured directly. Then</p>\n\\[A(x)-A(0)=cx^n\\ \\Rightarrow\\ \\ln[A(x)-A(0)]=\\ln c+n\\ln x.\\]\n<p>A plot of \\(\\ln[A-A(0)]\\) against \\(\\ln x\\) should be a straight line if the theory is right, which checks the relation. The slope gives \\(n\\) and the intercept gives \\(\\ln c\\), all from one fit.</p>\n<ul>\n<li>(B) is trial and error over \\(n\\). It is slow and gives no clean estimate of \\(n\\).</li>\n<li>(C) needs \\(n\\) to be known already.</li>\n<li>(D) fails because \\(\\ln(b+cx^n)\\) is not linear in \\(\\ln x\\) when \\(b\\ne0\\).</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p>Inserting a dielectric raises the capacitance from \\(C\\) to \\(KC\\), with \\(K\\gt1\\).</p>\n<ul>\n<li>(a) Battery disconnected: the charge \\(Q=CV\\) is fixed. Then \\(U_a=\\dfrac{Q^2}{2KC}\\), which falls by a factor of \\(K\\). The field does work pulling the slab in.</li>\n<li>(b) Battery connected: \\(V\\) is fixed. Then \\(U_b=\\tfrac12 KCV^2\\), which rises by a factor of \\(K\\). The battery supplies the extra charge and energy.</li>\n</ul>\n<p>So \\(U_b\\) increases and \\(U_a\\) decreases. Options (A), (B) and (C) each get at least one of the two cases backwards.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p>The reflected light is completely polarised only at Brewster's angle. There the reflected and refracted rays are perpendicular: \\(i+r'=90^\\circ\\), where \\(r'\\) is the angle of refraction.</p>\n<p>The figure shows light travelling in medium I and reflecting at the interface with medium II. Snell's law gives \\(n_I\\sin i=n_{II}\\sin r'=n_{II}\\cos i\\), so</p>\n\\[\\tan i=\\frac{n_{II}}{n_I}\\ \\Rightarrow\\ i=\\tan^{-1}\\!\\left(\\frac{n_{II}}{n_I}\\right).\\]\n<ul>\n<li>(C) is Brewster's angle for light coming from medium II.</li>\n<li>(B) uses \\(\\sin\\) in place of \\(\\tan\\). That looks like the critical-angle formula, and the critical angle has nothing to do with polarisation.</li>\n<li>(A) need not hold: Brewster's angle exists whichever medium is denser, and \\(i\\gt45^\\circ\\) only if \\(n_{II}\\gt n_I\\).</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p>The counting rate is proportional to the activity, which falls by half every half-life:</p>\n\\[R=R_0\\left(\\tfrac12\\right)^{t/T_{1/2}}.\\]\n<p>Fifteen minutes is \\(15/5=3\\) half-lives, so</p>\n\\[R=\\frac{12000}{2^3}=1500\\ \\text{counts/s}.\\]\n<p>The other values are wrong: 6000 is one half-life, 4000 divides by 3 instead of by \\(2^3\\), and 750 is four half-lives.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p>The two coils are identical and coaxial, and they are very close together (\\(d\\ll R\\)). Almost all of the flux produced by one coil therefore passes through the other, so the coupling is nearly perfect:</p>\n\\[|M|=k\\sqrt{L_1L_2}\\approx L,\\qquad k\\approx1.\\]\n<p>So \\(|L_1|\\approx|M_{21}|\\). The opposite currents only make the mutual flux oppose the self flux, which changes the sign of the mutual term, not its size.</p>\n<ul>\n<li>(A) is false: a self-inductance is always positive, and \\(L_1=L_2\\).</li>\n<li>(B) is false: reciprocity gives \\(M_{12}=M_{21}\\) always.</li>\n<li>(D) is false: \\(|M|\\le\\sqrt{L_1L_2}=L_1\\).</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p>Use energy accounting. The source delivers charge \\(Q=CV\\) at the constant emf \\(V\\), so it does work \\(W=QV=CV^2\\). The capacitor ends up storing \\(\\tfrac12CV^2\\). The rest is dissipated in \\(R\\):</p>\n\\[H=CV^2-\\tfrac12CV^2=\\tfrac12CV^2.\\]\n<p>Direct check: \\(H=\\int_0^\\infty\\frac{V^2}{R}e^{-2t/RC}\\,dt=\\frac{V^2}{R}\\cdot\\frac{RC}{2}=\\tfrac12CV^2\\). This does not depend on \\(R\\).</p>\n<p>A small \\(R\\) gives a large current for a short time, and a large \\(R\\) gives a small current for a long time. The two effects cancel exactly, so (A) and (B) are wrong. The current decays exponentially, so the integral over infinite time is finite, and (C) is wrong.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p>On a v–t graph, the slope is the acceleration, the sign of \\(v\\) tells whether the position is increasing or decreasing, and the area under the curve is the displacement.</p>\n<ul>\n<li>At P, \\(v\\lt0\\), so the position is decreasing with time. The curve is concave up there and the slope keeps growing, so the acceleration is increasing. This is exactly (C).</li>\n<li>At Q, \\(v\\gt0\\), so the position is increasing. But the curve is flattening (concave down), so the acceleration is decreasing. (D) is false.</li>\n<li>(A) and (B) compare \"displacement at P\" and \"displacement at Q\". The negative area from P to the crossing point is clearly larger than the positive area from the crossing to Q, so the position at Q is actually lower than at P. Both claims that it is larger are wrong. The acceleration comparison in (B) is also not clear from the graph.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p>Drops leave the tap at equal time intervals, and each falls freely. Let \\(T\\) be the time to fall the full height, so \\(H=\\tfrac12gT^2\\). At any instant, the ages \\(t\\) of the drops in the air are spread uniformly over \\(0\\) to \\(T\\). (This treats the drops as a continuous stream, which is fine when there are many of them.)</p>\n<p>A drop of age \\(t\\) has fallen \\(\\tfrac12gt^2\\). Since the drops are equal, the centre of mass is at the average fall:</p>\n\\[\\langle\\text{fall}\\rangle=\\frac1T\\int_0^T\\tfrac12gt^2\\,dt=\\tfrac12g\\cdot\\frac{T^2}{3}=\\frac H3.\\]\n<p>So the centre of mass is \\(H-\\frac H3=\\frac{2H}{3}\\) above the ground.</p>\n<p>It is above the midpoint because the drops are bunched near the tap, where they move slowly. The answer \\(H/2\\) would be right only for evenly spaced drops. \\(H/3\\) is the distance below the tap, not the height above the ground.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p>A scattering angle above \\(150^\\circ\\) means the projectile bounces almost straight back. Two conditions are needed.</p>\n<ul>\n<li><b>Small impact parameter.</b> A large deflection needs a nearly head-on collision, so that a strong force acts along the line of approach. A projectile that passes at a large impact parameter is only slightly deflected. This is the logic of Rutherford's backscattering.</li>\n<li><b>\\(m_1\\lt m_2\\).</b> In an elastic collision with a target at rest, the largest possible scattering angle for \\(m_1\\gt m_2\\) satisfies \\(\\sin\\theta_{\\max}=m_2/m_1\\), which is less than \\(90^\\circ\\). A heavy projectile can never bounce back off a light target, just as a bowling ball cannot rebound from a ping-pong ball. Backscattering is possible only if \\(m_1\\lt m_2\\).</li>\n</ul>\n<p>Options (A), (C) and (D) each break at least one of these conditions.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p>In the rotating frame, liquid at radius \\(r\\) in the horizontal tube feels a centrifugal force per unit volume of \\(\\rho\\omega^2 r\\). Balancing this against the pressure gradient:</p>\n\\[\\frac{dp}{dr}=\\rho\\omega^2r\\ \\Rightarrow\\ p(d)-p(0)=\\tfrac12\\rho\\omega^2d^2.\\]\n<p>The extra pressure at the bottom of an outer column must be supported by extra liquid height \\(h\\), with \\(\\rho gh=\\tfrac12\\rho\\omega^2d^2\\). So</p>\n\\[h=\\frac{(d\\omega)^2}{2g}.\\]\n<p>The outer columns stand higher than the central one, the same way the free surface of a spinning liquid forms a paraboloid \\(z=\\omega^2r^2/2g\\). The central column stays lowest, which rules out (A) and (D). (B) drops the factor \\(\\tfrac12\\) that comes from integrating \\(r\\,dr\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Wave speed.</b> Each wave travels at \\(v=\\omega/k=2\\pi\\nu/k\\):</p>\n\\[v_1=\\frac{2\\pi(100)}{2\\pi/3}=300\\ \\mathrm{m/s},\\qquad v_2=\\frac{2\\pi(200)}{4\\pi/3}=300\\ \\mathrm{m/s}.\\]\n<p>So (C) is true under every reading.</p>\n<p><b>Motion at the origin.</b> At \\(x=0\\),</p>\n\\[y=A[\\sin(200\\pi t)+\\sin(400\\pi t)]=2A\\sin(300\\pi t)\\cos(100\\pi t).\\]\n<p>The status of (A), (B) and (D) depends on what \"intensity at an instant\" means for two waves whose frequencies are 100 Hz and 200 Hz. These are not close, so there is no clean beat. Three readings give three different answers:</p>\n<ul>\n<li><b>Intensity taken as the instantaneous displacement squared.</b> \\(y=0\\) at \\(t=0,\\ \\tfrac1{300},\\ \\tfrac1{200}\\) s, so (B) is true and (A) is false, because \\(t=0\\) is a zero, not a maximum. Key: (B), (C).</li>\n<li><b>Intensity taken as the envelope \\(2A|\\cos100\\pi t|\\) squared.</b> This is a maximum at \\(t=0\\) and zero at \\(t=\\tfrac1{200}\\) s, but at \\(t=\\tfrac1{300}\\) s it is only \\(\\tfrac14\\) of the peak. So (A) and (B) are both false, and the peak is 4 times a single wave's intensity, not 2. Key: (C) only.</li>\n<li><b>Time-averaged intensity.</b> Waves of different frequency do not interfere on average, so the intensities add, giving \\(2\\times\\) a single wave's intensity (taking \\(I\\propto A^2\\)). That makes (D) true, while (A) and (B) have no meaning. Key: (C), (D).</li>\n</ul>\n<p>Since \"intensity at an instant\" has no single meaning here, the answer depends entirely on which reading is chosen. No one option set can be defended.</p>\n<p><b>Answer:</b> Not scored: no defensible answer as printed.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p>The parent (\\(A=200\\)) is at rest, so the \\(\\alpha\\) particle (\\(A=4\\)) and the daughter (\\(A=196\\)) fly apart with equal and opposite momenta \\(p\\).</p>\n<p><b>(A) True.</b> \\(\\lambda=h/p\\), and both particles have the same \\(|p|\\), so their wavelengths are equal.</p>\n<p><b>(B) False.</b> With equal momenta, \\(K=p^2/2m\\), so kinetic energy is inversely proportional to mass. The \\(\\alpha\\) carries \\(196/4=49\\) times the kinetic energy of the recoil nucleus.</p>\n<p><b>(C) True.</b> Sharing \\(Q\\) in inverse proportion to mass:</p>\n\\[K_\\alpha=Q\\,\\frac{196}{200}=5\\times0.98=4.9\\ \\mathrm{MeV},\\qquad K_{\\text{recoil}}=0.1\\ \\mathrm{MeV}.\\]\n<p><b>(D) False.</b> \\(pc=\\sqrt{2m_\\alpha c^2K_\\alpha}=\\sqrt{2(3727)(4.9)}\\approx191\\ \\mathrm{MeV}\\), so</p>\n\\[\\lambda=\\frac{hc}{pc}=\\frac{1240\\ \\mathrm{MeV\\,fm}}{191\\ \\mathrm{MeV}}\\approx6.5\\ \\mathrm{fm}=6.5\\times10^{-15}\\ \\mathrm m.\\]\n<p>That is about \\(10^{-5}\\) Å, not 1 Å.</p>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p>By Gauss's law, the flux out of any closed surface equals the enclosed charge divided by \\(\\varepsilon_0\\). Here \\(\\Phi_{\\rm I},\\dots,\\Phi_{\\rm IV}\\) are the fluxes out of the closed boundaries of the four regions.</p>\n<p>The flux through each internal face (on \\(x=0\\) or \\(y=0\\)) is counted once outward from each side, so it cancels. Therefore</p>\n\\[\\Phi_{\\rm I}+\\Phi_{\\rm II}+\\Phi_{\\rm III}+\\Phi_{\\rm IV}=\\Phi_S=0.\\]\n<p><b>(A) False.</b> Zero net flux only means the net enclosed charge is zero. Equal positive and negative charges inside give \\(\\Phi_S=0\\) as well.</p>\n<p><b>(B) True.</b> \\(|\\Phi_{\\rm I}|\\ne|\\Phi_{\\rm II}|\\), so they cannot both be zero. Whichever is non-zero encloses charge.</p>\n<p><b>(C) True.</b> If \\(\\Phi_{\\rm I}+\\Phi_{\\rm II}\\) were 0, then \\(|\\Phi_{\\rm I}|=|\\Phi_{\\rm II}|\\), which contradicts the data. So \\(\\Phi_{\\rm III}+\\Phi_{\\rm IV}=-(\\Phi_{\\rm I}+\\Phi_{\\rm II})\\ne0\\), and at least one of \\(\\Phi_{\\rm III},\\Phi_{\\rm IV}\\) is non-zero.</p>\n<p><b>(D) True.</b> At least one of the fluxes is non-zero, so the sum of their magnitudes is positive.</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Work at constant pressure (per mole).</b></p>\n\\[W_{\\rm by}=P\\Delta V=R\\left[(T_2-T_1)+\\alpha(T_2^2-T_1^2)\\right]=R\\Delta T\\,[1+\\alpha(T_1+T_2)].\\]\n<p>For an ideal gas this would be \\(R\\Delta T\\). The work is \"70% higher\", so</p>\n\\[1+\\alpha(T_1+T_2)=1.7\\ \\Rightarrow\\ T_1+T_2=700\\ \\mathrm K\\ \\Rightarrow\\ T_2=400\\ \\mathrm K,\\quad W=1.7R(100)=170R.\\]\n<p><b>Internal energy and heat.</b> The result depends on which \"ideal-gas specific heat\" is used:</p>\n<ul>\n<li>Using \\(C_V=\\tfrac52R\\) with \\(U=U(T)\\): \\(\\Delta U=250R\\), so (A) holds, and \\(Q=250R+170R=420R\\).</li>\n<li>Using \\(C_P=\\tfrac72R\\) for a constant-pressure process: \\(Q=350R\\), and then \\(\\Delta U=350R-170R=180R\\).</li>\n</ul>\n<p>Neither reading gives 450R or 520R. The value 520R would need \\(\\Delta U=350R\\), which is option (B)'s figure; that comes from using \\(C_P\\Delta T\\) as the change in internal energy, which is wrong.</p>\n<p><b>Why the question is inconsistent.</b> For this equation of state,</p>\n\\[\\left(\\frac{\\partial U}{\\partial V}\\right)_T=T\\left(\\frac{\\partial P}{\\partial T}\\right)_V-P=\\frac{R\\alpha T^2}{V}\\ne0.\\]\n<p>So \\(U\\) cannot depend on \\(T\\) alone, and \\(C_P-C_V\\ne R\\). The gas therefore cannot have both of the ideal-gas specific heats, and the two readings above really do conflict. The stem also says work is done \"on\" the gas, although the gas expands and does the work itself.</p>\n<p>Depending on the reading, the answer is (A) alone, nothing at all, or the setter's apparent (B), (D), which is internally wrong. No single option set can be defended.</p>\n<p><b>Answer:</b> Not scored: no defensible answer as printed.</p>",
+   "key_used": [],
+   "disagree": false
+  }
+ }
+}

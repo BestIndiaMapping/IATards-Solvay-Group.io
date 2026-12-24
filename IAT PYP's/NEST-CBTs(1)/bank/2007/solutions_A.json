@@ -1,0 +1,192 @@
+{
+ "paper": "2007",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p><b>Idea:</b> natural selection acts on whichever variants leave more offspring. When individuals near the mean do worse than <i>both</i> smaller and larger individuals, this is <b>disruptive (diversifying) selection</b>.</p>\n<p>Each generation, the middle of the bell curve is thinned out while the two flanks (up to the stated limit on either side of \\(\\mu\\)) reproduce more. Over many generations the single peak at \\(\\mu\\) sinks and two peaks build up, one at a smaller size and one at a larger size. Each peak is again roughly bell-shaped about its own new mean. In the language of the passage this is <i>branching</i>: two diverging forms from one ancestral population.</p>\n<ul>\n<li>(A) fails: the temperature rise does not <i>cause</i> mutations; it selects among variation already present. Nor does the population die out, since the extremes are favoured.</li>\n<li>(C) fails: a flat distribution would mean every size does equally well, but the mean is disadvantaged, so the centre falls below the flanks.</li>\n<li>(D) fails: interbreeding cannot keep the old peak in place when the mean is selected against every generation. Conservation needs the absence of such selection.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p><b>Idea:</b> a distribution changes only when some trait values leave more offspring than others. If body size is unrelated to reproductive success, selection has nothing to act on and the distribution stays where it is. This is the <i>conservation</i> of the passage.</p>\n<p>The two isolated groups experienced climatic change, yet after many generations both still have the same mean \\(\\mu\\) <i>and</i> the same shape. The simplest explanation is that, in the new environments, body size makes no difference to how many offspring an individual leaves, which is option (B).</p>\n<ul>\n<li>(A) fails: saying the two environments were similar to each other does not explain why neither of them changed the distribution. Two similar new environments could both shift it the same way.</li>\n<li>(C) fails: if the mean were better adapted than both extremes (stabilising selection), the tails would be trimmed and the curve would become <i>narrower</i>. That changes the shape, which contradicts the data.</li>\n<li>(D) fails: it describes a narrowing of the curve, again a change of shape, which was not observed.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>Darwin's theory has three ingredients: individuals in a population <b>vary</b>, much of that variation is <b>inherited</b>, and in a given environment some variants <b>leave more offspring</b> than others. The favoured variants therefore become more common in later generations, and the species is modified. The driver is differential reproductive success set by the environment. This is option (D).</p>\n<ul>\n<li>(A) and (B) are teleological. Organisms have no instinct or desire that steers heritable change toward a goal or a \"perfect fit\". Variation arises without regard to need.</li>\n<li>(C) is a caricature of \"survival of the fittest\". What counts is reproduction, not strong individuals killing weak ones. Organisms also do not \"modify themselves\"; populations change across generations.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>The passage defines two things.</p>\n<ul>\n<li>The Joule&ndash;Thomson coefficient is the slope of a constant-enthalpy curve: \\(\\mu = \\left(\\dfrac{\\partial T}{\\partial P}\\right)_H\\).</li>\n<li>The inversion curve is the locus of the <i>maxima</i> of these constant-enthalpy curves.</li>\n</ul>\n<p>At a maximum of a smooth curve the slope is zero. Every point of the inversion curve is the maximum of some isenthalp, so \\(\\mu = 0\\) at every point on it. Inside the curve (lower pressures) the isenthalps rise with pressure, so \\(\\mu \\gt 0\\) and throttling cools the gas. Outside it they fall, so \\(\\mu \\lt 0\\) and throttling heats the gas. The inversion curve is the boundary where \\(\\mu\\) changes sign.</p>\n<ul>\n<li>(B) confuses \"maximum of \\(T\\)\" with \"maximum of \\(\\mu\\)\". \\(T\\) is maximum along each isenthalp; \\(\\mu\\), its slope, is zero there.</li>\n<li>(C) and (D) contradict \\(\\mu = 0\\) everywhere on the curve.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>In throttling the gas moves along an isenthalp from high pressure \\(P_i\\) to low pressure (close to \\(P=0\\) in the figure). Its final temperature \\(T_f\\) is where that isenthalp meets the low-pressure axis.</p>\n<p><b>Where is the drop largest for a fixed \\(T_i\\)?</b> Raising \\(P_i\\) at fixed \\(T_i\\) puts the gas on a different isenthalp. Since \\(\\left(\\partial H/\\partial P\\right)_T = -C_P\\,\\mu\\), the enthalpy, and with it \\(T_f\\), decreases as \\(P_i\\) increases while \\(\\mu \\gt 0\\). It increases once \\(\\mu \\lt 0\\). So \\(T_f\\) is lowest, and \\(T_i - T_f\\) is largest, when the starting point has \\(\\mu = 0\\), i.e. lies on the inversion curve. Graphically, starting at the top of an isenthalp gives the full fall down to the axis. This holds for every \\(T_i\\) the curve spans, roughly 100 K to 620 K, so (D) is correct.</p>\n<ul>\n<li>(A) false: above about 620 K, or at pressures outside the inversion curve, \\(\\mu \\lt 0\\) and throttling <i>heats</i> nitrogen.</li>\n<li>(B) false: cooling happens anywhere inside the inversion curve, for example at room temperature (about 300 K) and moderate pressure, not only below 100 K.</li>\n<li>(C) false: the drop clearly depends on the starting point. The isenthalps have different heights above the axis.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>Each curve in the figure is a constant-enthalpy curve: <i>all</i> the \\((T,P)\\) points along it share one value of enthalpy \\(H\\), and different curves have different \\(H\\). So one value of \\(H\\) corresponds to a whole curve of \\((T,P)\\) states, i.e. many different pairs. That is statement (D), and it is exactly why throttling can change \\(T\\) and \\(P\\) while keeping \\(H\\) fixed.</p>\n<ul>\n<li>(A) false: the region inside the inversion curve is crossed by many isenthalps with different \\(H\\).</li>\n<li>(B) false: the inversion curve is not an isenthalp, so being outside it says nothing about whether \\(H\\) is larger. Each isenthalp runs both inside and outside it.</li>\n<li>(C) false: fixing only \\(T\\) or only \\(P\\) leaves the other free, and \\(H\\) changes as you move along a horizontal or vertical line that cuts several curves. Both are needed to fix the state.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>For about two thousand years mathematicians tried to prove Euclid's fifth (parallel) postulate from the other four, and all attempts failed. In the 19th century Gauss, Lobachevsky and Bolyai built a consistent geometry in which <i>many</i> lines through the point miss the given line (hyperbolic geometry). Riemann's work led to a geometry in which <i>none</i> do (elliptic geometry, like great circles on a sphere). Because these geometries satisfy the other postulates but not the parallel postulate, the postulate cannot follow from the others. It is <b>independent</b>, and dropping it gives non-Euclidean geometries, which is option (C).</p>\n<ul>\n<li>(A) is the opposite of the truth.</li>\n<li>(B) is false: Riemann did not prove the postulate. His work helped show it is unprovable.</li>\n<li>(D) contradicts itself: non-Euclidean geometries are defined by not satisfying it.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>Copernicus (<i>De revolutionibus</i>, 1543) put the Sun near the centre but kept the ancient belief in perfect uniform <b>circular</b> motion. To fit the observations he still needed small epicycles. Kepler, working from Tycho Brahe's precise data on Mars, found that circles could not fit, and in 1609 announced that planets move in <b>ellipses</b> with the Sun at one focus (his first law). That is the key difference, option (A).</p>\n<ul>\n<li>(B) and (D) wrongly say Kepler had circular orbits.</li>\n<li>(D) is also an anachronism: the inverse-square law came from Newton (1687), after Kepler.</li>\n<li>(C) is wrong because Copernicus did not use ellipses. Precession of orbits (for example Mercury's perihelion) belongs to much later physics.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>Put rough dates on each item:</p>\n<table><tr><th>Item</th><th>Date</th></tr>\n<tr><td>Democritus' atomic hypothesis</td><td>about 400 BC (philosophy, not evidence)</td></tr>\n<tr><td>Boyle's law</td><td>1662</td></tr>\n<tr><td>Newton's corpuscular theory of light</td><td>about 1704</td></tr>\n<tr><td>Dalton's laws of chemical combination / atomic theory</td><td>1803&ndash;1808</td></tr>\n<tr><td>Faraday's laws of electrolysis</td><td>1833&ndash;34</td></tr>\n<tr><td>Kinetic theory of gases (Clausius, Maxwell, Boltzmann)</td><td>1857&ndash;1870s</td></tr>\n<tr><td>Thomson's discovery of the electron</td><td>1897</td></tr>\n<tr><td>Einstein's theory of Brownian motion</td><td>1905 (confirmed by Perrin, 1908)</td></tr>\n</table>\n<p>(B), Dalton, then kinetic theory, then Einstein, is in the right order, and each item is genuine evidence for atoms: chemical proportions, gas behaviour explained by molecular motion, and finally a way to count molecules from visible jiggling.</p>\n<ul>\n<li>(A) fails: Faraday (1833) comes after Boyle (1662) and Dalton.</li>\n<li>(C) fails: Thomson (1897) comes after Dalton, and Democritus offered speculation, not evidence.</li>\n<li>(D) fails: Newton's light corpuscles are not evidence for atoms or molecules, so this is not a list of the evidence even though the dates happen to rise.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>Dates of the four landmarks:</p>\n<ol type=\"a\">\n<li>Griffith, 1928: heat-killed virulent (smooth) pneumococci \"transformed\" live non-virulent (rough) cells into virulent ones. Some \"transforming principle\" existed, but its identity was unknown.</li>\n<li>Avery, MacLeod and McCarty, 1944: purified the transforming principle. Transformation survived protease and RNase but was destroyed by DNase, so the principle was DNA.</li>\n<li>Hershey and Chase, 1952: with T2 phage labelled with \\(^{32}\\)P (DNA) or \\(^{35}\\)S (protein), only the \\(^{32}\\)P label entered the bacteria and passed to progeny phage.</li>\n<li>Watson and Crick, 1953: proposed the double helix, which showed how DNA could be copied.</li>\n</ol>\n<p>So the order is a, b, c, d. Every other option puts Avery's 1944 work before Griffith's 1928 discovery, or the 1953 structure before an earlier experiment.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea: X-inactivation (Lyon hypothesis).</b> Early in development of a female mammal, one of the two X chromosomes in each cell is randomly switched off and condensed into a Barr body. All descendants of that cell keep the same X inactive.</p>\n<p>A female heterozygous for the X-linked anhidrotic dysplasia allele is therefore a mosaic of two cell populations:</p>\n<ul>\n<li>patches where the normal X is active, so sweat glands develop;</li>\n<li>patches where the mutant X is active, so no sweat glands form.</li>\n</ul>\n<p>Her skin shows a <b>mosaic pattern</b> of areas with and without sweat glands. This is the classic textbook example of X-inactivation in humans.</p>\n<ul>\n<li>(A) would describe a hemizygous male or a homozygous female.</li>\n<li>(B) ignores X-inactivation. The trait is not hidden as an ordinary recessive would be.</li>\n<li>(D) is wrong because the effect is all-or-none per patch (a gland is present or absent), not uniformly reduced activity.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p>Mosses show alternation of generations with a dominant <b>haploid gametophyte</b>.</p>\n<ul>\n<li>The zygote (2n) grows into the <b>sporophyte</b> (stage A), which is <b>2n</b>.</li>\n<li>Meiosis in the sporophyte's capsule produces <b>spores</b> (stage B), which are <b>n</b>.</li>\n<li>Spores germinate into male and female <b>gametophytes</b>, which are <b>n</b>. Stage C, the female gametophyte and the egg it makes by mitosis, is <b>n</b>. Egg (n) + sperm (n) gives the zygote (2n) again.</li>\n</ul>\n<p>So A, B, C = 2n, n, n.</p>\n<ul>\n<li>(A) makes spores diploid, but they are products of meiosis.</li>\n<li>(B) makes the sporophyte haploid.</li>\n<li>(D) brings in 3n, which occurs only in the endosperm of flowering plants, not in mosses.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p>In the cross \\(Aa \\times Aa\\) the offspring are \\(AA : Aa : aa = 1 : 2 : 1\\). Since A is dominant, black pigmentation appears in \\(AA\\) and \\(Aa\\):</p>\n\\[P(\\text{black}) = \\tfrac14 + \\tfrac24 = \\tfrac34\\]\n<p>Each offspring is an independent event, so the probability that all six are black is</p>\n\\[P = \\left(\\tfrac34\\right)^6 = \\frac{729}{4096} \\approx 0.178 \\approx 0.18\\]\n<p>Distractors:</p>\n<ul>\n<li>0.75 is the probability for <i>one</i> offspring.</li>\n<li>0.24 and 0.14 come from no valid calculation. For comparison, exactly five black out of six would be \\(6\\cdot(3/4)^5(1/4)\\approx 0.36\\).</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Reading the graph.</b></p>\n<ul>\n<li>P supplies nearly all the energy at the start and is steadily used up, nearly exhausted by about 800 km.</li>\n<li>Q takes over as P runs down, carries most of the later migration, then falls during spawning.</li>\n<li>R contributes almost nothing during steady swimming but supplies almost all the energy during spawning.</li>\n</ul>\n<p><b>Matching to fuels.</b> Migrating salmon stop feeding, so they live on reserves.</p>\n<ul>\n<li>Steady, aerobic, long-duration swimming is fuelled first by stored <b>fat</b>, the most energy-dense reserve (about 37 kJ g<sup>&minus;1</sup>). That is P.</li>\n<li>As fat is depleted, the fish break down body (muscle) <b>protein</b> for energy. Spawning salmon are visibly wasted. That is Q.</li>\n<li>Spawning involves short, intense bursts of swimming and digging. These rely on fast, partly anaerobic glycolysis of <b>carbohydrate</b> (muscle glycogen/glucose), because fat can only be oxidised aerobically and too slowly for bursts. That is R.</li>\n</ul>\n<p>So P = fat, Q = protein, R = carbohydrate.</p>\n<ul>\n<li>(A) and (D) make protein the first reserve. Protein is structural and is burned mainly once fat runs low.</li>\n<li>(C) and (D) make fat the burst fuel, which it cannot be.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p>Each child gets one set of 22 autosomes from each parent, so the autosomal DNA is split equally. The difference lies in the sex chromosomes.</p>\n<ul>\n<li><b>Daughter</b> (XX): one X from the mother and one X from the father, so equal amounts from each.</li>\n<li><b>Son</b> (XY): his X from the mother, his Y from the father. The human X (about 156 Mb) is roughly three times larger than the Y (about 57 Mb).</li>\n</ul>\n<p>So the son received more chromosomal DNA from his mother than from his father, which is option (D).</p>\n<ul>\n<li>(A) is true for the daughter but not the son.</li>\n<li>(B) is wrong: the daughter gets equal amounts.</li>\n<li>(C) reverses the X/Y size difference.</li>\n</ul>\n<p>Mitochondrial DNA, which also comes only from the mother, would strengthen (D), but the question concerns chromosomal DNA.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> competition for food is strongest between species whose diets (food niches) overlap most.</p>\n<ul>\n<li>Lion (carnivore) and elephant (herbivore) eat completely different food.</li>\n<li>Spider (predator of insects) and butterfly (nectar feeder) do not share food. The butterfly may even be the spider's prey.</li>\n<li>Honey bee (nectar and pollen) and beetle (varied diets) overlap little in general.</li>\n<li>Horse and zebra are closely related equids. Both are grazers of grasses and occupy nearly the same feeding niche, so they compete most.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Method: capture&ndash;recapture (Lincoln&ndash;Petersen).</b> If \\(M\\) marked animals are mixed into a population of size \\(N\\), and a later catch of \\(n\\) contains \\(m\\) marked ones, then \\(\\dfrac{m}{n} = \\dfrac{M}{N}\\).</p>\n<p><b>Catla:</b> \\(M = 100\\), \\(n = 50\\), \\(m = 5\\):</p>\n\\[N_{\\text{Catla}} = \\frac{M\\,n}{m} = \\frac{100 \\times 50}{5} = 1000\\]\n<p><b>Rohu:</b> no Rohu were tagged, so Lincoln&ndash;Petersen cannot be applied to them directly. The only defensible extra assumption is that the net caught both species with the same efficiency. The catch took \\(50/1000 = 5\\%\\) of the Catla, so</p>\n\\[N_{\\text{Rohu}} = \\frac{30}{0.05} = 600\\]\n<p>Equivalently, the Rohu : Catla ratio in the catch, \\(30:50\\), applied to 1000 Catla gives 600.</p>\n<p><b>Why no option works:</b></p>\n<ul>\n<li>600 is not among the options.</li>\n<li>500 \\((=50\\times 50/5)\\), 300 \\((=30\\times 50/5)\\) and 1500 \\((=30\\times 50)\\) can only be reached by misusing the formula: the catch size is put in place of the number tagged, or the tagged fraction of the Catla is applied to the Rohu catch.</li>\n<li>30 is just the number of Rohu caught, which is far below any reasonable estimate since only a fraction of the pond is sampled.</li>\n</ul>\n<p>No option can be defended, so the question is not scored.</p>\n<p><b>Answer:</b> Not scored: no defensible answer as printed.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p>In a compound microscope the objective forms a magnified real image, and the eyepiece magnifies that image again. Magnifications in series multiply:</p>\n\\[M = m_{\\text{objective}} \\times m_{\\text{eyepiece}} = 44 \\times 4 = 176\\]\n<p>Dividing, adding, or adding a square has no optical basis. Two lenses magnifying one after the other scale the image by the product of their factors.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea: metabolic rate does not scale in proportion to body mass.</b> Whole-body metabolic rate scales roughly as \\(M^{3/4}\\) (Kleiber's law), so the rate per kilogram scales as \\(M^{-1/4}\\). Small animals burn far more energy per kg than large ones. A large part of the reason is that they have more surface area per unit volume and lose heat faster.</p>\n<p>Food was given in proportion to body weight, i.e. a fixed amount per kg, set right for the goat.</p>\n<ul>\n<li>Mouse and rabbit (smaller than the goat) need <i>more</i> food per kg than that, so they are <b>under-fed</b>.</li>\n<li>Buffalo (larger than the goat) needs <i>less</i> food per kg, so it is <b>over-fed</b>.</li>\n</ul>\n<p>As a rough check, a 25 g mouse needs about \\((0.025/30)^{-1/4} \\approx 6\\) times more food per kg than a 30 kg goat.</p>\n<ul>\n<li>(B) is wrong because it calls the rabbit over-fed.</li>\n<li>(C) is wrong because it calls the mouse and rabbit over-fed.</li>\n<li>(D) is wrong because it calls the buffalo under-fed.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Logic of the experiment.</b> The labelling reagent is <i>membrane-impermeable</i>, and it was applied to <i>intact</i> cells. It can therefore reach only the parts of proteins exposed on the outer surface of the plasma membrane. Proteins inside the cell, such as haemoglobin and cytoskeletal proteins like spectrin on the inner face, are never touched.</p>\n<p>Because the reagent was in <i>excess</i>, every accessible free NH<sub>2</sub> group should react. Every protein has at least an N-terminal amino group and usually lysine side chains. So the labelled 25% of total protein is the fraction that is exposed on the cell surface, which is option (C). This is the classic surface-labelling method for working out which membrane proteins face outward.</p>\n<ul>\n<li>(A) fails: label is reported as a share of total protein, and RBCs are mostly protein (haemoglobin) apart from water.</li>\n<li>(B) fails: essentially all proteins have free amino groups.</li>\n<li>(D) fails: with excess reagent, surface proteins would not be left unlabelled.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Idea: R-loop / heteroduplex mapping of introns.</b> Mature eukaryotic mRNA has had its introns spliced out. When it hybridises to its gene, the exon sequences pair with the DNA template strand. Each intron, present in the DNA but missing from the mRNA, has nothing to pair with and bulges out as a single-stranded loop.</p>\n<p>In the figure, the loops grow out of strand I, while strand II runs straight along without loops. Strand II also has an unpaired tail at the right end, as expected for the mRNA's poly(A) tail.</p>\n<ul>\n<li><b>(A) True.</b> The strand that loops must contain extra sequence, so I is DNA and II is the mRNA.</li>\n<li><b>(B) False.</b> Introns, and therefore loops, are characteristic of eukaryotic genes. Bacterial genes have essentially none, and their mRNA would pair along its whole length. The DNA is eukaryotic.</li>\n<li><b>(C) False.</b> It reverses the assignment.</li>\n<li><b>(D) True.</b> Region P lies flat between two loops, so it is paired with the mRNA and is an exon. Region Q is a loop of unpaired DNA, so it is an intron.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p>The figure shows a <b>substrate cycle</b> at the main control point of glycolysis:</p>\n<ul>\n<li>Reaction B: fructose-6-phosphate + ATP \\(\\to\\) fructose-1,6-bisphosphate, catalysed by phosphofructokinase-1 (PFK). This is the committed step of glycolysis.</li>\n<li>Reaction A: fructose-1,6-bisphosphate \\(\\to\\) fructose-6-phosphate + P<sub>i</sub>, catalysed by fructose-1,6-bisphosphatase. This step belongs to gluconeogenesis.</li>\n</ul>\n<p><b>Regulation.</b> PFK is allosterically <i>inhibited</i> by high ATP and by citrate. Both signal that the cell already has plenty of energy and of carbon entering the citric acid cycle. It is activated by AMP. Fructose-1,6-bisphosphatase is inhibited by AMP, which is low when ATP is high, so it runs when energy is abundant. The cell therefore stops breaking glucose down and starts making it.</p>\n<ul>\n<li><b>(A) True.</b> High ATP inhibits PFK and leaves the bisphosphatase active, so reaction A is favoured.</li>\n<li><b>(B) True.</b> High citrate inhibits PFK (and also stimulates the bisphosphatase), so reaction A is favoured.</li>\n<li><b>(C) False.</b> PFK is inhibited by ATP even though ATP is its substrate, because ATP also binds a separate allosteric site.</li>\n<li><b>(D) False.</b> Citrate inhibits PFK.</li>\n</ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Reading the pathway.</b> A \\(\\to\\) B \\(\\to\\) C, then C branches into C \\(\\to\\) D \\(\\to\\) E and C \\(\\to\\) F \\(\\to\\) G \\(\\to\\) H. The feedback controls are:</p>\n<ul>\n<li>E inhibits the step C \\(\\to\\) D.</li>\n<li>H inhibits its own branch at C \\(\\to\\) F.</li>\n<li>H also inhibits the first step, A \\(\\to\\) B.</li>\n</ul>\n<p>This is the usual pattern of branched-pathway feedback: each end product shuts its own branch, and one end product also controls the common first step.</p>\n<p><b>Excess E.</b> E blocks C \\(\\to\\) D, so C is no longer drained into the D&ndash;E branch. The C that builds up is diverted down the other branch, so F, G and H are made faster and <b>H rises</b>. The extra H inhibits A \\(\\to\\) B, so <b>less A enters the pathway</b>.</p>\n<ul>\n<li><b>(A) True.</b> Through the rise in H, the flow of A into the pathway decreases.</li>\n<li><b>(B) False.</b> C \\(\\to\\) D is inhibited, so D falls; it does not rise.</li>\n<li><b>(C) True.</b> More C goes down the F&ndash;G&ndash;H branch, so H increases.</li>\n<li><b>(D) False.</b> Flow through G increases with the diversion. Flow through B falls once H inhibits A \\(\\to\\) B. Neither is unaffected.</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p>The balanced reaction of the nitrogenase complex is</p>\n\\[\\mathrm{N_2 + 8H^+ + 8e^- + 16\\,ATP \\longrightarrow 2NH_3 + H_2 + 16\\,ADP + 16\\,P_i}\\]\n<p>The 8 electrons come from reduced ferredoxin or flavodoxin. Each electron transfer from the Fe protein to the MoFe protein hydrolyses 2 ATP, giving \\(8 \\times 2 = 16\\) ATP.</p>\n<p>The printed equation is short of two species:</p>\n<ul>\n<li><b>(A) True.</b> Hydrolysis of 16 ATP produces 16 ADP and 16 P<sub>i</sub>. Only P<sub>i</sub> is shown, so ADP is missing from the products.</li>\n<li><b>(B) False.</b> Nitrogenase is irreversibly damaged by O<sub>2</sub>. Nodules use leghaemoglobin and heterocysts exclude oxygen precisely to protect it. O<sub>2</sub> is not a reactant, and water is not a product.</li>\n<li><b>(C) False.</b> Fixing N<sub>2</sub> means breaking the very strong N&equiv;N triple bond. It is energetically expensive and consumes ATP; it does not make ATP.</li>\n<li><b>(D) True.</b> Reducing N<sub>2</sub> to 2NH<sub>3</sub> and 2H<sup>+</sup> to H<sub>2</sub> needs \\(6 + 2 = 8\\) electrons. Without \\(8e^-\\) the equation does not balance in charge (left side +8, right side 0).</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p><b>Idea:</b> water moves passively from higher (less negative) to lower (more negative) water potential \\(\\Psi\\). For water to go soil \\(\\to\\) root \\(\\to\\) leaf, we need</p>\n\\[\\Psi_{\\text{soil}} \\gt \\Psi_{\\text{root}} = -3\\ \\text{atm} \\gt \\Psi_{\\text{leaf}}\\]\n<p>Water potential in soil and in living plant tissue is zero (pure water) or negative, never positive.</p>\n<ul>\n<li><b>(A) True.</b> \\(-1 \\gt -3 \\gt -5\\), so water flows soil \\(\\to\\) root \\(\\to\\) leaf.</li>\n<li><b>(B) False.</b> Soil at +3 atm is impossible for moist soil open to the air. Also the leaf at \\(-2\\) is higher than the root at \\(-3\\), so water would flow from leaf to root.</li>\n<li><b>(C) False.</b> A leaf at +5 atm is impossible, because transpiring leaves have strongly negative \\(\\Psi\\). Water would also flow out of the leaf toward the root.</li>\n<li><b>(D) True.</b> \\(-0.5 \\gt -3 \\gt -15\\). A very moist soil and a strongly transpiring leaf make a steep, correct gradient.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.16": {
+   "html": "<p>Compare the genotypes with the phenotypes:</p>\n<ul>\n<li>XXY is <i>female</i> even though it carries a Y, so the Y does not make a fly male.</li>\n<li>XO is <i>male</i> even with no Y at all, so maleness does not need a Y.</li>\n<li>Flies with two X (XX, XXY) are female; flies with one X (XY, XO) are male. With two autosome sets in each case, X : A = 1.0 gives a female and X : A = 0.5 gives a male. This is Bridges' <b>genic balance</b> theory of sex determination in <i>Drosophila</i>.</li>\n<li>XO males are sterile while XY males are fertile, so the Y carries genes needed for sperm formation.</li>\n</ul>\n<p>Judging each option:</p>\n<ul>\n<li><b>(A) True.</b> The X : autosome ratio decides sex.</li>\n<li><b>(B) False.</b> Adding or removing the Y does not change sex (XXY female, XO male).</li>\n<li><b>(C) False as stated.</b> Every fly here has at least one X, so the <i>presence</i> of X cannot be what separates males from females. What matters is the <i>number</i> of X chromosomes relative to the autosomes, which is statement (A).</li>\n<li><b>(D) True.</b> XO males are sterile, so the Y is needed for male fertility.</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

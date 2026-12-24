@@ -1,0 +1,233 @@
+{
+ "paper": "2020-1",
+ "part": "B",
+ "solutions": {
+  "M.1": {
+   "html": "<p>A relation is a subset of \\(T\\times T\\). Look at what each property demands of the pairs \\((a,b)\\) with \\(a\\ne b\\).</p>\n<ul><li>Symmetric: if \\((a,b)\\in R\\) then \\((b,a)\\in R\\).</li><li>Antisymmetric: \\((a,b)\\) and \\((b,a)\\) can both be in \\(R\\) only if \\(a=b\\).</li></ul>\n<p>If \\(R\\) is both and \\((a,b)\\in R\\) with \\(a\\ne b\\), symmetry puts \\((b,a)\\in R\\) and antisymmetry then forces \\(a=b\\), a contradiction. So \\(R\\) contains only diagonal pairs \\((a,a)\\). Conversely every subset of the diagonal \\(\\{(a,a):a\\in T\\}\\) is both symmetric and antisymmetric. The diagonal has \\(n\\) elements, so</p>\n\\[|\\mathcal{S}\\cap\\mathcal{A}|=2^n.\\]\n<p>Why the others fail:</p>\n<ul><li>(A) The empty relation (and the identity relation) lies in both sets, so the intersection is not empty.</li>\n<li>(C) \\(|\\mathcal{S}|=2^{n}\\cdot 2^{n(n-1)/2}\\) (each diagonal pair free, each unordered pair \\(\\{a,b\\}\\) in or out together), while \\(|\\mathcal{A}|=2^{n}\\cdot 3^{n(n-1)/2}\\) (each unordered pair: neither, only \\((a,b)\\), or only \\((b,a)\\)). These differ for every \\(n\\ge 2\\).</li>\n<li>(D) \\(\\mathcal{S}\\cup\\mathcal{A}\\) is a set of relations, \\(T\\times T\\) is a set of ordered pairs; they are different kinds of objects.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.2": {
+   "html": "<p>Test the two properties separately.</p>\n<p><b>Injective?</b> No: \\(f(\\mathrm{I})=\\mathrm{I}^2=\\mathrm{I}\\) and \\(f(-\\mathrm{I})=(-\\mathrm{I})^2=\\mathrm{I}\\), two different inputs with the same output.</p>\n<p><b>Surjective?</b> Use the determinant: \\(\\det(X^2)=(\\det X)^2\\ge 0\\). So no matrix with negative determinant can be a square. For example</p>\n\\[\\begin{pmatrix}1&0\\\\0&-1\\end{pmatrix},\\quad \\det=-1\\lt 0,\\]\n<p>has no preimage, and \\(f\\) is not onto. (Even a positive determinant that is not a perfect square, such as \\(\\mathrm{diag}(2,1)\\), cannot be reached, since \\(\\det X\\) is an integer.)</p>\n<p>So \\(f\\) is neither injective nor surjective. Options (B), (C) and (D) each claim at least one of these properties, and both have counterexamples.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.3": {
+   "html": "<p>Each exterior angle of a regular \\(n\\)-gon is \\(\\dfrac{2\\pi}{n}\\), each interior angle \\(\\pi-\\dfrac{2\\pi}{n}\\).</p>\n<p><b>Quick route (turning of directions).</b> Walking along the boundary, the direction turns by \\(2\\pi/n\\) at each vertex. From side \\(A_1A_2\\) to side \\(A_4A_5\\) there are three turns (at \\(A_2,A_3,A_4\\)), so the two lines make an angle of \\(6\\pi/n\\). The ray \\(PA_2\\) points along \\(A_2\\to A_1\\) and the ray \\(PA_4\\) along \\(A_4\\to A_5\\); the angle between them at \\(P\\) is \\(\\pi-\\dfrac{6\\pi}{n}\\).</p>\n<p><b>Check with the quadrilateral \\(A_2A_3A_4P\\).</b> At \\(A_2\\) and \\(A_4\\) its angles are the exterior angles \\(2\\pi/n\\). The vertex \\(A_3\\) lies inside triangle \\(A_2PA_4\\), so the quadrilateral is a \"dart\" with reflex angle \\(2\\pi-(\\pi-2\\pi/n)=\\pi+2\\pi/n\\) at \\(A_3\\). The angles sum to \\(2\\pi\\):</p>\n\\[\\angle P=2\\pi-\\Big(\\pi+\\frac{2\\pi}{n}\\Big)-\\frac{4\\pi}{n}=\\pi-\\frac{6\\pi}{n}.\\]\n<p>Set this equal to \\(\\dfrac{2\\pi}{3}\\):</p>\n\\[\\pi-\\frac{6\\pi}{n}=\\frac{2\\pi}{3}\\ \\Rightarrow\\ \\frac{6\\pi}{n}=\\frac{\\pi}{3}\\ \\Rightarrow\\ n=18.\\]\n<p>A common slip is to use the convex angle \\(\\pi-2\\pi/n\\) at \\(A_3\\), which gives \\(n=6\\), excluded by \\(n\\gt 6\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.4": {
+   "html": "<p>Let \\(N=\\dfrac{2^\\ell(2^\\ell-1)}{3}\\). Since \\(\\ell\\) is even, \\(2^\\ell=4^{\\ell/2}\\equiv 1 \\pmod 3\\), so \\(m=\\dfrac{2^\\ell-1}{3}\\) is an integer, and it is odd (because \\(2^\\ell-1\\) is odd). Thus \\(N=2^\\ell m\\) with \\(m\\) odd and \\(m\\gt 1\\).</p>\n<ol><li><b>Halving:</b> \\(N\\) is even, and we can halve exactly \\(\\ell\\) times: after \\(\\ell\\) steps we reach \\(m\\). None of the intermediate values \\(2^k m\\) equals 1. (\\(\\ell\\) steps)</li>\n<li><b>Odd step:</b> \\(f(m)=3m+1=(2^\\ell-1)+1=2^\\ell\\). (1 step)</li>\n<li><b>Halving again:</b> \\(2^\\ell\\to 2^{\\ell-1}\\to\\cdots\\to 1\\). (\\(\\ell\\) steps)</li></ol>\n<p>The value 1 first appears at the very last step, so the least \\(i\\) is</p>\n\\[i=\\ell+1+\\ell=2\\ell+1.\\]\n<p>Options (A), (B), (D) miscount by one: forgetting the \\(3m+1\\) step gives \\(2\\ell\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.5": {
+   "html": "<p>Write \\(\\alpha=a+ib\\) and \\(z=x+iy\\). Then</p>\n\\[\\alpha\\overline{z}+\\overline{\\alpha}z=2\\,\\mathrm{Re}(\\overline{\\alpha}z)=2(ax+by),\\]\n<p>so the line \\(\\alpha\\overline{z}+\\overline{\\alpha}z=-1\\) is \\(2ax+2by=-1\\), whose normal vector is \\((a,b)\\), i.e. the complex number \\(\\alpha\\) itself. Likewise the second line has normal \\(\\beta=c+id\\).</p>\n<p>Two lines are perpendicular exactly when their normals are perpendicular:</p>\n\\[ac+bd=0 \\iff \\mathrm{Re}(\\overline{\\alpha}\\beta)=0\\iff \\overline{\\alpha}\\beta+\\alpha\\overline{\\beta}=0,\\]\n<p>since \\(\\alpha\\overline{\\beta}=\\overline{\\overline{\\alpha}\\beta}\\) and \\(w+\\overline{w}=2\\,\\mathrm{Re}\\,w\\).</p>\n<p>(A) says \\(\\mathrm{Im}(\\overline{\\alpha}\\beta)=0\\): the normals are parallel, so the lines are parallel, not perpendicular. (B) and (D) involve \\(\\alpha\\beta\\) rather than \\(\\overline{\\alpha}\\beta\\); they test \\(\\mathrm{Im}(\\alpha\\beta)\\) and \\(\\mathrm{Re}(\\alpha\\beta)\\), which relate to reflection in the real axis, not to the angle between the lines.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.6": {
+   "html": "<p>For a \\(2\\times2\\) matrix, \\(\\det(A-x\\mathrm{I})=x^2-(\\mathrm{tr}A)\\,x+\\det A\\). If 0 is its only root (counting real and complex), the quadratic must be \\(x^2\\), so \\(\\mathrm{tr}A=0\\) and \\(\\det A=0\\).</p>\n<p>By the Cayley–Hamilton theorem \\(A\\) satisfies its characteristic polynomial:</p>\n\\[A^2-(\\mathrm{tr}A)A+(\\det A)\\mathrm{I}=0\\ \\Rightarrow\\ A^2=0.\\]\n<p>Why not the others: (D) need not hold, e.g. \\(A=\\begin{pmatrix}0&1\\\\0&0\\end{pmatrix}\\ne 0\\) has characteristic polynomial \\(x^2\\). (B) is impossible, since \\(\\mathrm{I}\\) has eigenvalue 1. (C) together with \\(A^2=0\\) would force \\(A=0\\), which the same example shows is not required.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "M.7": {
+   "html": "<p>A two-digit prime cannot end in an even digit or 5, and for \\(ba\\) to be a prime as well, the first digit \\(a\\) also has to be 1, 3, 7 or 9. So both digits come from \\(\\{1,3,7,9\\}\\). Check the 16 candidates:</p>\n<table><tr><th>\\(ab\\)</th><th>prime?</th><th>\\(ba\\)</th><th>prime?</th></tr>\n<tr><td>11</td><td>yes</td><td>11</td><td>yes</td></tr>\n<tr><td>13, 31</td><td>yes</td><td>31, 13</td><td>yes</td></tr>\n<tr><td>17, 71</td><td>yes</td><td>71, 17</td><td>yes</td></tr>\n<tr><td>37, 73</td><td>yes</td><td>73, 37</td><td>yes</td></tr>\n<tr><td>79, 97</td><td>yes</td><td>97, 79</td><td>yes</td></tr>\n<tr><td>19, 39, 33, 77, 93, 99, 91</td><td colspan=\"3\">fail (\\(19\\to91=7\\cdot13\\); 39, 33, 77, 93, 99 composite)</td></tr></table>\n<p>The special primes are 11, 13, 17, 31, 37, 71, 73, 79, 97: nine of them. Note that 13 and 31 count as two different numbers \\(ab\\); counting pairs instead of numbers gives the wrong options.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.8": {
+   "html": "<p>Put \\(x=0\\): \\(|f(0)|\\le 0\\), so \\(f(0)=0\\). Now look at the difference quotient for \\(h\\ne 0\\):</p>\n\\[\\left|\\frac{f(h)-f(0)}{h}\\right|=\\frac{|f(h)|}{|h|}\\le\\frac{h^2}{|h|}=|h|\\ \\xrightarrow{h\\to 0}\\ 0.\\]\n<p>By the squeeze theorem the limit exists and equals 0, so \\(f'(0)\\) exists and \\(f'(0)=0\\).</p>\n<p>The bound \\(|f(x)|\\le x^2\\) traps \\(f\\) between the parabolas \\(\\pm x^2\\), which touch the \\(x\\)-axis tangentially at 0; any curve squeezed between them must have a horizontal tangent there. Hence (A), (B) and (D) are all ruled out.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "M.9": {
+   "html": "<p>The locus \\(|\\mathbf{x}-\\mathbf{a}|=2|\\mathbf{x}-\\mathbf{b}|\\) is a sphere (Apollonius sphere). Square both sides:</p>\n\\[|\\mathbf{x}|^2-2\\mathbf{a}\\cdot\\mathbf{x}+|\\mathbf{a}|^2=4|\\mathbf{x}|^2-8\\mathbf{b}\\cdot\\mathbf{x}+4|\\mathbf{b}|^2\\]\n\\[\\Rightarrow\\ |\\mathbf{x}|^2-\\tfrac{2}{3}(4\\mathbf{b}-\\mathbf{a})\\cdot\\mathbf{x}+\\tfrac{4|\\mathbf{b}|^2-|\\mathbf{a}|^2}{3}=0.\\]\n<p>With \\(|\\mathbf{a}|^2=33\\), \\(|\\mathbf{b}|^2=2\\) and \\(4\\mathbf{b}-\\mathbf{a}=(3,-4,0)\\):</p>\n\\[|\\mathbf{x}|^2-\\tfrac{2}{3}(3,-4,0)\\cdot\\mathbf{x}-\\tfrac{25}{3}=0.\\]\n<p>Centre \\(\\mathbf{c}=\\tfrac13(3,-4,0)=(1,-\\tfrac43,0)\\), with \\(|\\mathbf{c}|=\\tfrac53\\). Radius:</p>\n\\[r^2=|\\mathbf{c}|^2+\\tfrac{25}{3}=\\tfrac{25}{9}+\\tfrac{75}{9}=\\tfrac{100}{9},\\qquad r=\\tfrac{10}{3}.\\]\n<p>The farthest point of a sphere from the origin is at distance \\(|\\mathbf{c}|+r\\):</p>\n\\[|\\mathbf{x}|_{\\max}=\\tfrac53+\\tfrac{10}{3}=5.\\]\n<p>(A) is \\(|\\mathbf{c}|\\) alone; and since the origin lies inside the sphere (\\(|\\mathbf{c}|\\lt r\\)), the minimum is \\(r-|\\mathbf{c}|=\\tfrac53\\), the same number. (C) and (D) come from a wrong centre or radius.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "M.10": {
+   "html": "<p>Use the mean value theorem on \\([n,n+1]\\): there is \\(\\xi_n\\in(n,n+1)\\) with</p>\n\\[f(n+1)-f(n)=f'(\\xi_n).\\]\n<p>As \\(n\\to\\infty\\), the left side tends to \\(1-1=0\\) because \\(f(x)\\to 1\\). The right side tends to \\(\\alpha\\) because \\(\\xi_n\\to\\infty\\) and \\(f'(x)\\to\\alpha\\). Hence \\(\\alpha=0\\).</p>\n<p>Intuition: if \\(\\alpha\\ne0\\), say \\(\\alpha\\gt0\\), then \\(f'(x)\\gt\\alpha/2\\) for all large \\(x\\), so \\(f\\) would grow at least linearly and could not settle at 1 (similarly for \\(\\alpha\\lt0\\)). That rules out (A), (B) and (C), which all have \\(\\alpha\\ne0\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.11": {
+   "html": "<p>The condition \\(f''\\ge0\\) on \\([0,1]\\) means \\(f\\) is convex there. Judge each option.</p>\n<ul><li><b>(C) True.</b> \\(f''\\ge 0\\) means \\(f'\\) is non-decreasing, so \\(x_1\\lt x_2\\Rightarrow f'(x_1)\\le f'(x_2)\\).</li>\n<li><b>(A) True.</b> A convex function lies above its tangent lines. The tangent at \\(x=0\\) is \\(y=f(0)+f'(0)x=1-x\\). (Formally, by Taylor with remainder, \\(f(x)=1-x+\\tfrac12 f''(\\xi)x^2\\ge 1-x\\).)</li>\n<li><b>(D) True.</b> The tangent at \\(x=1\\) is \\(y=f(1)+f'(1)(x-1)=2+5(x-1)=5x-3\\), so \\(f(x)\\ge 5x-3\\).</li>\n<li><b>(B) True.</b> From (A) and (D), \\(f(x)\\ge\\max(1-x,\\,5x-3)\\). The first line decreases, the second increases; they cross where \\(1-x=5x-3\\), i.e. \\(x=\\tfrac23\\), at height \\(\\tfrac13\\). So the maximum of the two is never below \\(\\tfrac13\\) and \\(f(x)\\ge\\tfrac13\\) on \\([0,1]\\).</li></ul>\n<p>All four statements hold, in agreement with the official key.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.12": {
+   "html": "<p>From the parabola, \\(x^2=k(y+5)\\). Substitute into the circle:</p>\n\\[k(y+5)+y^2=25\\ \\Rightarrow\\ y^2+ky+5k-25=0\\ \\Rightarrow\\ (y+5)(y+k-5)=0.\\]\n<p>So \\(y=-5\\) or \\(y=5-k\\). A root gives real points only if \\(x^2=k(y+5)\\ge0\\), i.e. \\(y\\ge-5\\).</p>\n<ul><li>\\(y=-5\\) gives \\(x=0\\): the point \\((0,-5)\\) (the vertex of every \\(\\mathsf{P}_k\\)) is always on the circle.</li>\n<li>\\(y=5-k\\): for \\(1\\le k\\le 9\\), \\(y\\in[-4,4]\\) and \\(x^2=k(10-k)\\gt0\\), giving two extra points \\((\\pm\\sqrt{k(10-k)},\\,5-k)\\). For \\(k=10\\) it is again \\((0,-5)\\); for \\(k\\gt10\\), \\(y\\lt-5\\) and there are no real points.</li></ul>\n<p>Now the options:</p>\n<ul><li><b>(A) True.</b> Any \\(k=1,\\dots,9\\) gives three distinct points, e.g. \\(k=1\\): \\((0,-5),(\\pm3,4)\\).</li>\n<li><b>(B) True.</b> \\((0,-5)\\) is common for every \\(k\\).</li>\n<li><b>(C) False.</b> More than one intersection happens only for \\(k=1,\\dots,9\\), finitely many values.</li>\n<li><b>(D) True.</b> Every \\(k\\ge10\\) gives exactly one point, \\((0,-5)\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.13": {
+   "html": "<p>Let \\(OA=a,\\ OB=b,\\ OC=c,\\ OD=d\\) and \\(\\theta=\\angle AOB\\). The four angles at \\(O\\) are \\(\\theta\\) or \\(\\pi-\\theta\\), all with sine \\(\\sin\\theta\\), so</p>\n\\[[ABO]=\\tfrac12ab\\sin\\theta,\\ [BCO]=\\tfrac12bc\\sin\\theta,\\ [CDO]=\\tfrac12cd\\sin\\theta,\\ [DAO]=\\tfrac12da\\sin\\theta.\\]\n<ul><li><b>(A) True.</b> \\([ABO]\\cdot[CDO]=\\tfrac14abcd\\sin^2\\theta=[BCO]\\cdot[ADO]\\), for every convex quadrilateral.</li>\n<li><b>(B) True.</b> \\(\\mathtt{P}(ABO)+\\mathtt{P}(CDO)=(a+b+|AB|)+(c+d+|CD|)\\) and \\(\\mathtt{P}(BCO)+\\mathtt{P}(ADO)=(b+c+|BC|)+(a+d+|AD|)\\). Both contain \\(a+b+c+d\\), so they are equal exactly when \\(|AB|+|CD|=|BC|+|AD|\\). (The option prints the last term without bars; it means \\(|AD|\\).)</li>\n<li><b>(C) False.</b> Perimeters do not factor like areas. Take \\(\\theta=90^\\circ\\), \\(a=1,b=2,c=3,d=4\\): \\(|AB|=\\sqrt5,\\ |BC|=\\sqrt{13},\\ |CD|=5,\\ |DA|=\\sqrt{17}\\). Then \\((3+\\sqrt5)(7+5)\\approx62.8\\) but \\((5+\\sqrt{13})(5+\\sqrt{17})\\approx78.5\\).</li>\n<li><b>(D) True.</b> If, say, \\(BD\\) is bisected (\\(b=d\\)): \\([ABO]+[CDO]=\\tfrac12\\sin\\theta\\,(ab+cb)=\\tfrac12 b(a+c)\\sin\\theta\\) and \\([BCO]+[ADO]=\\tfrac12\\sin\\theta\\,(bc+ab)\\), the same. The case \\(a=c\\) is symmetric. Both sides then equal half the area of \\(ABCD\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.14": {
+   "html": "<p>Key idea: \\(\\big(e^{x}P(x)\\big)'=e^{x}\\big(P(x)+P'(x)\\big)\\), so the roots of \\(P+P'\\) are the critical points of \\(g(x)=e^xP(x)\\). Let \\(P\\) have degree \\(n\\ge1\\) and distinct roots \\(r_1\\lt r_2\\lt\\cdots\\lt r_k\\) with multiplicities \\(m_1,\\dots,m_k\\) (\\(\\sum m_i=n\\)).</p>\n<ul><li>A root of multiplicity \\(m_i\\) of \\(P\\) is a root of multiplicity \\(m_i-1\\) of \\(P'\\), hence of \\(P+P'\\): this gives \\(\\sum(m_i-1)=n-k\\) roots.</li>\n<li>Rolle's theorem on \\([r_i,r_{i+1}]\\), where \\(g\\) vanishes at both ends: \\(k-1\\) more roots, one in each gap.</li>\n<li>\\(g(x)\\to0\\) as \\(x\\to-\\infty\\) and \\(g(r_1)=0\\), so \\(g'\\) also vanishes somewhere in \\((-\\infty,r_1)\\): one more root.</li></ul>\n<p>Total \\((n-k)+(k-1)+1=n=\\deg(P+P')\\), so these are all the roots.</p>\n<ul><li><b>(A) True.</b> At a repeated root \\(r\\), \\(P(r)=P'(r)=0\\), so \\(P(r)+P'(r)=0\\).</li>\n<li><b>(D) True.</b> All \\(n\\) roots found above are real.</li>\n<li><b>(C) True.</b> If the roots of \\(P\\) are distinct (\\(k=n\\)), the \\(n\\) roots lie one in each of the disjoint open intervals \\((-\\infty,r_1),(r_1,r_2),\\dots,(r_{n-1},r_n)\\), so they are distinct.</li>\n<li><b>(B) False.</b> Distinctness can fail when \\(P\\) has a repeated root: \\(P=x^3\\) gives \\(P+P'=x^3+3x^2=x^2(x+3)\\), a double root at 0.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "M.15": {
+   "html": "<p>Use \\(\\mathtt{P}(X\\mid Y)=\\mathtt{P}(X\\cap Y)/\\mathtt{P}(Y)\\) throughout.</p>\n<ul><li><b>(A) False.</b> \\(\\mathtt{P}(A\\mid B)=\\mathtt{P}(B\\mid A)\\) means \\(\\dfrac{\\mathtt{P}(A\\cap B)}{\\mathtt{P}(B)}=\\dfrac{\\mathtt{P}(A\\cap B)}{\\mathtt{P}(A)}\\), which holds if \\(\\mathtt{P}(A)=\\mathtt{P}(B)\\) <i>or</i> \\(\\mathtt{P}(A\\cap B)=0\\). For disjoint events with \\(\\mathtt{P}(A)=0.2,\\ \\mathtt{P}(B)=0.5\\) both conditionals are 0 though \\(\\mathtt{P}(A)\\ne\\mathtt{P}(B)\\), so the \"only if\" direction fails.</li>\n<li><b>(B) True.</b> \\(\\mathtt{P}(A\\cap B)+\\mathtt{P}(A^c\\cap B)=\\mathtt{P}(B)\\); divide by \\(\\mathtt{P}(B)\\). Conditioning on \\(B\\) gives a genuine probability, so complements work as usual.</li>\n<li><b>(C) False.</b> The law of total probability needs weights: \\(\\mathtt{P}(A)=\\mathtt{P}(A\\mid B)\\mathtt{P}(B)+\\mathtt{P}(A\\mid B^c)\\mathtt{P}(B^c)\\). Without them it fails, e.g. if \\(A\\) is the whole sample space the right side is \\(1+1=2\\).</li>\n<li><b>(D) True.</b> Write out both sides:\n\\[\\text{LHS}=\\frac{\\mathtt{P}(AB)}{\\mathtt{P}(B)}\\cdot\\frac{\\mathtt{P}(BC)}{\\mathtt{P}(C)}\\cdot\\frac{\\mathtt{P}(CA)}{\\mathtt{P}(A)},\\qquad \\text{RHS}=\\frac{\\mathtt{P}(AB)}{\\mathtt{P}(A)}\\cdot\\frac{\\mathtt{P}(BC)}{\\mathtt{P}(B)}\\cdot\\frac{\\mathtt{P}(CA)}{\\mathtt{P}(C)}.\\]\nBoth equal \\(\\dfrac{\\mathtt{P}(AB)\\mathtt{P}(BC)\\mathtt{P}(CA)}{\\mathtt{P}(A)\\mathtt{P}(B)\\mathtt{P}(C)}\\).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.1": {
+   "html": "<p>Small oscillations about a stable equilibrium \\(x_0\\) of a potential \\(V(x)\\) have \\(\\omega=\\sqrt{V''(x_0)/m}\\) (the potential near \\(x_0\\) is \\(\\tfrac12V''(x_0)(x-x_0)^2\\), like a spring with \\(k=V''(x_0)\\)).</p>\n<p><b>Equilibrium:</b></p>\n\\[V'(x)=-\\frac{2P}{x^3}+\\frac{Q}{x^2}=0\\ \\Rightarrow\\ x_0=\\frac{2P}{Q}.\\]\n<p><b>Curvature:</b></p>\n\\[V''(x)=\\frac{6P}{x^4}-\\frac{2Q}{x^3}=\\frac{1}{x_0^3}\\Big(\\frac{6P}{x_0}-2Q\\Big)=\\frac{1}{x_0^3}(3Q-2Q)=\\frac{Q}{x_0^3}=\\frac{Q^4}{8P^3}\\gt0,\\]\n<p>so the equilibrium is stable. Hence</p>\n\\[\\omega=\\sqrt{\\frac{V''(x_0)}{m}}=\\sqrt{\\frac{Q^4}{8mP^3}}.\\]\n<p>The other options differ only in the numerical factor, which comes from \\(x_0^3=8P^3/Q^3\\); for instance using \\(x_0=P/Q\\) or forgetting the cube gives the wrong constant.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.2": {
+   "html": "<p>The local wave speed in a medium is \\(v=c/\\eta\\): where \\(\\eta\\) is larger the wave travels more slowly.</p>\n<p>Here \\(\\eta=\\sqrt{1-\\rho/\\rho_c}\\) and \\(\\rho\\) increases with the radial distance \\(r\\) from the axis. So \\(\\eta\\) is largest on the axis and decreases outward, which means the light is slowest on the axis and faster further out.</p>\n<p>An initially flat wavefront therefore gets its outer parts ahead of its central part: the edges move further in \\(+z\\) while the centre lags behind. The wavefront becomes curved with its middle trailing, i.e. concave in the direction of propagation, and the rays (normal to the wavefront) bend inward toward the axis. The medium acts like a converging (graded-index) lens.</p>\n<p>That is sketch 4, whose arrows converge toward the axis. Sketch 1 (flat) would need uniform \\(\\eta\\); sketch 2 (tilted) would need \\(\\eta\\) varying linearly across the beam; sketch 3 (centre leading, rays diverging) would need \\(\\eta\\) increasing outward. Sketch 4 is option (D).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.3": {
+   "html": "<p>Write power as \\(G^a c^b h^d\\) and match dimensions, with \\([G]=\\mathrm{M^{-1}L^3T^{-2}}\\), \\([c]=\\mathrm{LT^{-1}}\\), \\([h]=\\mathrm{ML^2T^{-1}}\\), \\([\\text{power}]=\\mathrm{ML^2T^{-3}}\\):</p>\n\\[\\begin{aligned}\\mathrm{M}:&\\ -a+d=1\\\\ \\mathrm{L}:&\\ 3a+b+2d=2\\\\ \\mathrm{T}:&\\ -2a-b-d=-3\\end{aligned}\\]\n<p>Adding the L and T equations gives \\(a+d=-1\\); with \\(d-a=1\\) this gives \\(d=0,\\ a=-1\\), then \\(b=5\\). So \\(h\\) drops out and</p>\n\\[P=\\frac{c^5}{G}=\\frac{(3\\times10^8)^5}{6.67\\times10^{-11}}=\\frac{2.43\\times10^{42}}{6.67\\times10^{-11}}\\approx3.6\\times10^{52}\\ \\mathrm{W}.\\]\n<p>This is the \"Planck power\", of order \\(10^{52}\\) W. The other orders of magnitude correspond to no dimensionally consistent combination (for comparison, the Sun radiates about \\(4\\times10^{26}\\) W, which is the trap in option A).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.4": {
+   "html": "<p>Recognise the three kinds of spectrum:</p>\n<ul><li><b>Atomic hydrogen gas:</b> a line spectrum. In the visible range these are the Balmer lines at 656, 486, 434 and 410 nm, very narrow.</li>\n<li><b>Incandescent bulb:</b> a hot filament (about 2500–3000 K) emits a broad continuous (blackbody-like) spectrum, peaking in the near infrared by Wien's law, \\(\\lambda_{\\max}=b/T\\approx 2.9\\times10^{-3}/3000\\ \\mathrm{m}\\approx 1\\ \\mu\\mathrm{m}\\), and rising steadily across the visible.</li>\n<li><b>Blue LED:</b> a single band about 20–30 nm wide, centred near 430–470 nm, set by the semiconductor band gap.</li></ul>\n<p>In the figure, a (dashed) is one smooth peak around 420 nm, roughly 30 nm wide: the blue LED. b (dotted) is a very broad hump peaking near 780 nm and extending to 1000 nm: the incandescent bulb. c (solid) is a set of sharp lines at about 410, 434, 486 and 656 nm: the Balmer lines of hydrogen.</p>\n<p>So a: blue LED, b: incandescent bulb, c: hydrogen. The other options swap the continuous spectrum and the line spectrum or the LED band.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.5": {
+   "html": "<p><b>Conserved quantity.</b> The forces on the bob are gravity (vertical) and the tension (directed at the pivot). Neither exerts a torque about the vertical axis through the pivot: tension passes through the pivot, and gravity is parallel to the axis. So the angular momentum about that axis is conserved even while the string is lengthened:</p>\n\\[L_z=mr^2\\omega=\\text{constant}.\\]\n<p><b>Circular motion condition.</b> For the conical pendulum, \\(T\\cos\\theta=mg\\) and \\(T\\sin\\theta=mr\\omega^2\\), so \\(\\tan\\theta=r\\omega^2/g\\). Geometry gives \\(\\tan\\theta=r/h\\). Hence</p>\n\\[\\omega^2=\\frac{g}{h}.\\]\n<p><b>Combine.</b> \\(r^2\\omega=r^2\\sqrt{g/h}=\\text{const}\\Rightarrow r^4/h=\\text{const}\\Rightarrow h\\propto r^4.\\)</p>\n<p>So \\(a=4\\). Taking, say, \\(\\omega\\) or \\(\\theta\\) as constant would give the wrong exponents 1, 2 or 3.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.6": {
+   "html": "<p>In a standing wave, adjacent antinodes are half a wavelength apart, so \\(\\lambda/2=1\\ \\mathrm{m}\\) and \\(\\lambda=2\\ \\mathrm{m}\\). The speed of sound is</p>\n\\[v=f\\lambda=225\\times2=450\\ \\mathrm{m\\,s^{-1}}.\\]\n<p>For an ideal gas \\(v=\\sqrt{\\gamma RT/M}\\), and for a monatomic gas \\(\\gamma=5/3\\). With \\(T=300\\) K:</p>\n\\[M=\\frac{\\gamma RT}{v^2}=\\frac{(5/3)(8.314)(300)}{450^2}=\\frac{4157}{202500}\\approx0.0205\\ \\mathrm{kg\\,mol^{-1}}.\\]\n<p>So \\(M\\approx0.02\\ \\mathrm{kg\\,mol^{-1}}\\) (close to neon). Using \\(\\lambda=1\\) m (antinode spacing taken as a full wavelength) gives 0.08, and using \\(\\gamma=1.4\\) or Newton's isothermal formula gives other wrong values.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.7": {
+   "html": "<p><b>Field of one coil on its axis</b> at distance \\(x\\) from its centre:</p>\n\\[B_1=\\frac{\\mu_0NIR^2}{2(R^2+x^2)^{3/2}}=\\frac{(4\\pi\\times10^{-7})(1000)(2.0)(0.0625)}{2(1.0625)^{3/2}}\\approx7.2\\times10^{-5}\\ \\mathrm{T}.\\]\n<p><b>One co-axial pair.</b> The two coils carry current in the same sense, so their fields at \\(P\\) point the same way along their common axis and add: \\(B_{\\text{pair}}=2B_1\\approx1.43\\times10^{-4}\\ \\mathrm{T}\\).</p>\n<p><b>Both pairs.</b> The second pair is identical but its axis is perpendicular to the first, so its field at \\(P\\) is perpendicular. The fields add as vectors:</p>\n\\[B=\\sqrt{B_{\\text{pair}}^2+B_{\\text{pair}}^2}=\\sqrt2\\times1.43\\times10^{-4}\\approx2.0\\times10^{-4}\\ \\mathrm{T}.\\]\n<p>Option A is a single pair, D a single coil, and B (\\(3.0\\times10^{-4}\\) T) is the four magnitudes added as scalars, ignoring that the two pairs are perpendicular. Of the printed values, \\(1.7\\times10^{-4}\\) T is the one closest to \\(2.0\\times10^{-4}\\) T.</p>\n<p><b>Note on the official key:</b> the standard on-axis formula gives about \\(2.0\\times10^{-4}\\) T, which is not printed. The official key (C), \\(1.7\\times10^{-4}\\) T, can only be defended as the nearest option (\"closest to\"); it is not what the formula gives. The official key is used for scoring.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.8": {
+   "html": "<p>The de Broglie wavelength is \\(\\lambda=h/p\\), and for a non-relativistic particle \\(p=\\sqrt{2mK}\\), where \\(K\\) is the kinetic energy.</p>\n<p>Total energy is conserved. Initially \\(K=E\\) (potential zero). In the region where the potential energy is \\(-V\\), the kinetic energy becomes</p>\n\\[K'=E-(-V)=E+V.\\]\n<p>Therefore</p>\n\\[\\frac{\\lambda'}{\\lambda}=\\sqrt{\\frac{E}{E+V}}=\\Big(1+\\frac{V}{E}\\Big)^{-1/2},\\qquad \\lambda'=\\lambda\\Big(1+\\frac{V}{E}\\Big)^{-1/2}.\\]\n<p>The particle speeds up in the attractive region, so its wavelength gets shorter: (C) has it longer, and (B) and (D) treat the potential as \\(+V\\) (the particle slowing down).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.9": {
+   "html": "<p>A rod of length \\(L\\) changes by \\(\\Delta L=L\\alpha\\,\\Delta T\\). For the difference \\(L_s-L_c\\) to stay constant at all temperatures, both rods must expand by the same amount:</p>\n\\[L_s\\alpha_s\\,\\Delta T=L_c\\alpha_c\\,\\Delta T\\ \\Rightarrow\\ \\frac{L_s}{L_c}=\\frac{\\alpha_c}{\\alpha_s}=\\frac{1.7}{1.1}.\\]\n<p>With \\(L_s-L_c=4\\) cm:</p>\n\\[L_c\\Big(\\frac{1.7}{1.1}-1\\Big)=4\\ \\Rightarrow\\ L_c=\\frac{4\\times1.1}{0.6}=7.33\\ \\mathrm{cm},\\qquad L_s=11.33\\ \\mathrm{cm}.\\]\n<p>Check: \\(11.33\\times1.1=12.47\\) and \\(7.33\\times1.7=12.47\\) (in units of \\(10^{-5}\\) cm per K). The steel rod, with the smaller coefficient, has to be the longer one. No other pair of options satisfies \\(L_s\\alpha_s=L_c\\alpha_c\\); for example (C) gives \\(17.2\\) against \\(19.8\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "P.10": {
+   "html": "<p><b>Outside the plates (\\(P_2\\)).</b> Each sheet of charge gives a field \\(\\sigma/2\\epsilon_0\\) on both sides. Outside, the fields of \\(+\\sigma\\) and \\(-\\sigma\\) are opposite and cancel: \\(E_2=0\\). (Gauss: a pillbox enclosing both plates encloses zero net charge.)</p>\n<p><b>Between the plates (\\(P_1\\)).</b> In vacuum the two fields add to \\(\\sigma/\\epsilon_0\\). The dielectric of relative permittivity \\(\\kappa=2\\) is polarised, and its bound surface charges reduce the field by the factor \\(\\kappa\\):</p>\n\\[E_1=\\frac{\\sigma}{\\kappa\\epsilon_0}=\\frac{\\sigma}{2\\epsilon_0}.\\]\n<p>(Equivalently, \\(D=\\sigma\\) from Gauss's law for free charge, and \\(E=D/\\kappa\\epsilon_0\\).)</p>\n<p>So the magnitudes are \\(\\sigma/2\\epsilon_0\\) and 0. (A) and (B) swap or ignore the dielectric; (C) gives a negative \"magnitude\" and a non-zero outside field.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.11": {
+   "html": "<p>For a hydrogen-like ion, the ground-state energy is \\(E_1=-13.6Z^2\\) eV. The longest wavelength that can ionise it carries exactly the ionisation energy:</p>\n\\[E=\\frac{hc}{\\lambda}=\\frac{1240\\ \\mathrm{eV\\,nm}}{3.65\\ \\mathrm{nm}}\\approx 340\\ \\mathrm{eV}.\\]\n<ul><li><b>(B) True.</b> \\(13.6Z^2=340\\Rightarrow Z^2=25\\Rightarrow Z=5\\).</li>\n<li><b>(C) True.</b> In a Bohr orbit, by the virial theorem, \\(K=-E\\) and \\(U=2E\\). With \\(E=-340\\) eV, \\(K=+340\\) eV.</li>\n<li><b>(A) False.</b> The potential energy is \\(U=2E=-680\\) eV. It is negative (bound electron), not \\(+680\\) eV.</li>\n<li><b>(D) False.</b> The ground-state orbit radius is \\(a_0/Z=0.0529/5\\approx0.0106\\) nm, about 0.01 nm, not 0.1 nm.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "P.12": {
+   "html": "<p>Let the source speed be \\(u=\\omega R\\). The observed frequency is \\(f=f_0\\,\\dfrac{v}{v-u\\cos\\phi}\\), where \\(u\\cos\\phi\\) is the velocity component toward the detector. It is extreme when the source moves straight toward or away from the detector, which happens at the two points where the line from the detector is tangent to the circle.</p>\n<p><b>Geometry.</b> The detector is at \\(\\sqrt2R\\) from the centre, so the tangent length is \\(\\sqrt{2R^2-R^2}=R\\).</p>\n<p><b>Speeds.</b></p>\n\\[\\frac{f_{\\max}}{f_{\\min}}=\\frac{v+u}{v-u}=\\frac{1200}{800}=1.5\\ \\Rightarrow\\ 2.5u=0.5v\\ \\Rightarrow\\ u=\\frac{v}{5}=66\\ \\mathrm{m\\,s^{-1}}.\\]\n<ul><li><b>(D) True.</b> \\(u=66\\ \\mathrm{m\\,s^{-1}}\\).</li>\n<li><b>(B) True.</b> \\(f_0=f_{\\max}\\dfrac{v-u}{v}=1200\\times\\dfrac{264}{330}=960\\) Hz (check: \\(800\\times\\dfrac{396}{330}=960\\)).</li>\n<li><b>(A) False.</b> \\(R=\\dfrac{u}{\\omega}=\\dfrac{66}{\\pi/10}=\\dfrac{660}{\\pi}\\approx210\\) m, not 240 m.</li>\n<li><b>(C) True.</b> The 800 Hz signal is emitted at the tangent point where the source moves directly away; its distance from the detector is the tangent length \\(R\\approx210\\) m.</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.13": {
+   "html": "<p>Use \\(\\vec E=-\\nabla\\phi\\) for the potential and Gauss's law, \\(Q_{\\text{enc}}(R)=4\\pi\\epsilon_0R^2E(R)\\), for the charge.</p>\n<ul><li><b>(A) True.</b> With \\(\\phi=\\dfrac{q\\,e^{-r/\\lambda}}{4\\pi\\epsilon_0r}\\):\n\\[-\\frac{d\\phi}{dr}=\\frac{q}{4\\pi\\epsilon_0}\\Big(\\frac{e^{-r/\\lambda}}{r^2}+\\frac{e^{-r/\\lambda}}{\\lambda r}\\Big)=\\frac{q}{4\\pi\\epsilon_0r^2}\\Big(1+\\frac{r}{\\lambda}\\Big)e^{-r/\\lambda},\\]\nwhich is the given field, and \\(\\phi\\to0\\) as \\(r\\to\\infty\\).</li></ul>\n<p>The enclosed charge is</p>\n\\[Q_{\\text{enc}}(R)=q\\Big(1+\\frac{R}{\\lambda}\\Big)e^{-R/\\lambda}.\\]\n<ul><li><b>(B) True.</b> As \\(R\\to\\infty\\), \\(Q_{\\text{enc}}\\to0\\): the total charge in all space is zero.</li>\n<li><b>(C) False.</b> \\(\\dfrac{dQ_{\\text{enc}}}{dR}=-\\dfrac{qR}{\\lambda^2}e^{-R/\\lambda}\\lt0\\), so the flux \\(Q_{\\text{enc}}/\\epsilon_0\\) <i>decreases</i> as \\(R\\) grows, i.e. it <i>increases</i> as \\(R\\) is decreased.</li>\n<li><b>(D) True.</b> As \\(R\\to0\\), \\(Q_{\\text{enc}}\\to q\\gt0\\): a point charge \\(+q\\) sits at the origin, surrounded by a negative cloud of total charge \\(-q\\) (this is the screened Coulomb, or Yukawa, potential).</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.14": {
+   "html": "<p>The block moves with the turntable until the friction needed exceeds \\(\\mu mg\\). It needs a tangential acceleration \\(a_t=\\alpha r\\) and a centripetal acceleration \\(a_c=\\omega^2r\\), with \\(\\omega=\\alpha t\\).</p>\n\\[a_t=0.5\\times0.1=0.05\\ \\mathrm{m\\,s^{-2}},\\qquad a_c=(0.5t)^2(0.1)=0.025t^2.\\]\n<p>Sliding starts when \\(\\sqrt{a_t^2+a_c^2}=\\mu g=0.09\\times10=0.9\\ \\mathrm{m\\,s^{-2}}\\):</p>\n\\[a_c=\\sqrt{0.81-0.0025}\\approx0.899\\ \\Rightarrow\\ t_s^2=\\frac{0.899}{0.025}\\approx36\\ \\Rightarrow\\ t_s\\approx6\\ \\mathrm{s}.\\]\n<ul><li><b>(B) True.</b> \\(t_s\\approx6\\) s (5.99 s; with \\(g=9.8\\), 5.9 s).</li>\n<li><b>(C) False.</b> \\(\\omega=\\alpha t_s=0.5\\times6=3\\ \\mathrm{rad\\,s^{-1}}\\), not 6.</li>\n<li><b>(D) True.</b> \\(\\theta=\\tfrac12\\alpha t_s^2=\\tfrac12(0.5)(36)=9\\) rad.</li>\n<li><b>(A) False.</b> The angle \\(\\varphi\\) between the net acceleration and the radial direction satisfies \\(\\tan\\varphi=a_t/a_c\\), which changes with time. It is \\(\\pi/4\\) only at \\(t=\\sqrt2\\) s; at \\(t_s\\), \\(\\tan\\varphi=0.05/0.9\\) and \\(\\varphi\\approx3^\\circ\\).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "P.15": {
+   "html": "<p>Entropy change \\(\\Delta S=\\int dQ/T\\) for each part. Take \\(T_0=273\\) K and \\(T_k=298\\) K.</p>\n<p><b>Ice/water system.</b></p>\n\\[\\Delta S_{\\text{melt}}=\\frac{mL}{T_0}=\\frac{30\\times333}{273}=\\frac{9990}{273}\\approx37\\ \\mathrm{J\\,K^{-1}},\\]\n\\[\\Delta S_{\\text{warm}}=mc\\ln\\frac{T_k}{T_0}=30\\times4.2\\times\\ln\\frac{298}{273}\\approx11\\ \\mathrm{J\\,K^{-1}}.\\]\n<p>So the ice (then water) gains about \\(48\\ \\mathrm{J\\,K^{-1}}\\).</p>\n<p><b>Kitchen.</b> It supplies \\(Q=9990+30\\times4.2\\times25=9990+3150=13140\\) J at a nearly constant 298 K:</p>\n\\[\\Delta S_{\\text{kitchen}}=-\\frac{13140}{298}\\approx-44\\ \\mathrm{J\\,K^{-1}}.\\]\n<ul><li><b>(A) False.</b> The kitchen loses heat, so its entropy falls by about \\(44\\ \\mathrm{J\\,K^{-1}}\\).</li>\n<li><b>(B) True.</b> \\(9990/273\\approx36.6\\to37\\ \\mathrm{J\\,K^{-1}}\\).</li>\n<li><b>(C) False.</b> \\(-48\\ \\mathrm{J\\,K^{-1}}\\) is just the negative of the ice's gain. The kitchen gives heat at the higher temperature 298 K, so its loss is smaller, \\(-44\\ \\mathrm{J\\,K^{-1}}\\). The net change, \\(+48-44\\approx+4\\ \\mathrm{J\\,K^{-1}}\\gt0\\), is what makes the process irreversible.</li>\n<li><b>(D) True.</b> The ice absorbs heat, so its entropy increases (by about \\(48\\ \\mathrm{J\\,K^{-1}}\\)).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "paper": "2009",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p><b>Idea:</b> the passage says that in a reversible process the entropy of the <i>universe</i> (system plus environment) stays constant.</p>\n<p>\\[ \\Delta S_{\\text{univ}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{env}} = 0 \\quad\\Rightarrow\\quad \\Delta S_{\\text{sys}} = -\\Delta S_{\\text{env}} \\]</p>\n<p>That holds for every reversible process, which is option (C).</p>\n<ul>\n<li>(A), (D) False. Only the <i>total</i> is fixed; each part can change. In a reversible isothermal expansion of \\(n\\) mol of ideal gas, \\(\\Delta S_{\\text{sys}} = nR\\ln(V_2/V_1) \\gt 0\\), and the reservoir that supplies the heat loses exactly that much entropy.</li>\n<li>(B) False. At constant T and P a reversible process keeps G constant (\\(\\Delta G = 0\\)), as the passage says; reversibility never requires G to rise.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p><b>Idea:</b> supercooled steam is vapour below its normal condensation temperature. Its sudden condensation is a <b>spontaneous, irreversible</b> change, so the Second Law requires \\(\\Delta S_{\\text{univ}} \\gt 0\\).</p>\n<ul>\n<li>System: gas turns into the more ordered liquid, so \\(\\Delta S_{\\text{sys}} \\lt 0\\).</li>\n<li>Environment: the latent heat released flows into it, so \\(\\Delta S_{\\text{env}} = q/T \\gt 0\\).</li>\n</ul>\n<p>\\[ \\Delta S_{\\text{env}} + \\Delta S_{\\text{sys}} \\gt 0 \\;\\Rightarrow\\; |\\Delta S_{\\text{env}}| \\gt |\\Delta S_{\\text{sys}}| \\]</p>\n<p>A rough check for 1 mol at 363 K (90 &deg;C), ignoring heat-capacity corrections: \\(\\Delta S_{\\text{sys}} \\approx -40700/373 \\approx -109\\ \\text{J K}^{-1}\\), while \\(\\Delta S_{\\text{env}} \\approx +40700/363 \\approx +112\\ \\text{J K}^{-1}\\). The environment gains more than the system loses, because the heat is delivered at a lower temperature than 373 K.</p>\n<ul>\n<li>(A) False: a spontaneous change at constant T, P has \\(\\Delta G \\lt 0\\), not 0.</li>\n<li>(C) False: \\(\\Delta S_{\\text{univ}} = 0\\) only for reversible processes.</li>\n<li>(D) False: the environment absorbs heat, so its entropy rises.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p><b>Idea:</b> at constant T and P a process runs by itself only if \\(\\Delta G \\le 0\\). A process with \\(\\Delta G \\gt 0\\) is <b>non-spontaneous</b>: it happens only if something drives it, as the passage says some biological processes must.</p>\n<p>In cells the driver is coupling to a strongly downhill reaction, for example ATP hydrolysis (\\(\\Delta G^{\\circ\\prime} \\approx -30.5\\ \\text{kJ mol}^{-1}\\)). The coupled pair has \\(\\Delta G_{\\text{total}} \\lt 0\\), so the Second Law is satisfied overall.</p>\n<ul>\n<li>(A) False: a reversible process at constant T, P has \\(\\Delta G = 0\\), not an increase; and biological processes run at finite rates.</li>\n<li>(B) False: the passage stresses that the laws are never violated. G of the <i>system</i> can rise when external work is supplied.</li>\n<li>(D) False: including the driving reaction, the entropy of the universe still increases.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p><b>Idea:</b> work out where the three planes meet.</p>\n<p>Plane C is not parallel to \\(l_1\\), so it cuts \\(l_1\\) in exactly one point P. P lies on \\(l_1\\), so it lies in both A and B; it also lies in C. Hence P is on \\(l_2 = A\\cap C\\) and on \\(l_3 = B\\cap C\\). All three lines pass through P: they are <b>concurrent</b>, option (B).</p>\n<ul>\n<li>(A) False. The angle between two planes equals the angle between their normals, so the normals make \\(60^\\circ\\), not \\(30^\\circ\\).</li>\n<li>(C) False. Lines in A parallel to \\(l_1\\) are parallel to lines in B along \\(l_1\\) (angle \\(0^\\circ\\)); the angles between lines of A and B range from \\(0^\\circ\\) to \\(90^\\circ\\).</li>\n<li>(D) False. \\(l_2\\) and \\(l_3\\) lie in C, but \\(l_1\\) meets C only at P, so the three lines are not coplanar.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p><b>Method:</b> express everything as a fraction of the whole committee.</p>\n<ul>\n<li>Men \\(=\\tfrac23\\), so women \\(=\\tfrac13\\).</li>\n<li>Men from Rajya Sabha \\(=\\tfrac38\\times\\tfrac23=\\tfrac14\\).</li>\n<li>Women from Rajya Sabha \\(=\\tfrac25-\\tfrac14=\\tfrac{8-5}{20}=\\tfrac{3}{20}\\).</li>\n<li>Women from Lok Sabha \\(=\\tfrac13-\\tfrac{3}{20}=\\tfrac{20-9}{60}=\\tfrac{11}{60}\\).</li>\n</ul>\n<p>Check: total from Lok Sabha \\(=1-\\tfrac25=\\tfrac35\\); men from Lok Sabha \\(=\\tfrac23-\\tfrac14=\\tfrac5{12}\\); and \\(\\tfrac5{12}+\\tfrac{11}{60}=\\tfrac{25+11}{60}=\\tfrac35\\). Option (B), \\(\\tfrac5{12}\\), is the Lok Sabha <i>men</i>, and (C), \\(\\tfrac3{20}\\), the Rajya Sabha women.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p><b>Idea:</b> the shaded region is the triangle minus three circular sectors.</p>\n<p>Arcs of radius \\(a/2\\) centred at the vertices meet at the midpoints of the sides. At each vertex the sector angle is the triangle's angle, \\(60^\\circ = \\pi/3\\), so each sector has area</p>\n<p>\\[ \\tfrac12\\left(\\tfrac a2\\right)^2\\cdot\\tfrac{\\pi}{3} = \\frac{\\pi a^2}{24}. \\]</p>\n<p>The three sectors together: \\(3\\cdot\\dfrac{\\pi a^2}{24} = \\dfrac{\\pi a^2}{8}\\). The triangle has area \\(\\dfrac{\\sqrt3}{4}a^2 = \\dfrac{2\\sqrt3\\,a^2}{8}\\). So</p>\n<p>\\[ A = \\frac{2\\sqrt3\\,a^2}{8} - \\frac{\\pi a^2}{8} = \\frac{a^2}{8}\\left(2\\sqrt3-\\pi\\right) \\approx 0.0403\\,a^2 . \\]</p>\n<p>This is small, as the figure shows. Option (D), \\(\\sqrt3a^2/16\\), is a quarter of the triangle, far too large.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p><b>Idea:</b> a rotation keeps the <i>cyclic order</i> of the three regions; only a reflection reverses it.</p>\n<p>Go round each triangle clockwise: left region, then right region, then bottom region.</p>\n<table>\n<tr><th>Shape</th><th>Left &rarr; right &rarr; bottom</th><th>Same cycle as (i)?</th></tr>\n<tr><td>(i)</td><td>hatched &rarr; white &rarr; black</td><td>reference</td></tr>\n<tr><td>(ii)</td><td>black &rarr; hatched &rarr; white</td><td>yes</td></tr>\n<tr><td>(iii)</td><td>black &rarr; white &rarr; hatched</td><td>no (reversed)</td></tr>\n<tr><td>(iv)</td><td>hatched &rarr; black &rarr; white</td><td>no (reversed)</td></tr>\n<tr><td>(v)</td><td>white &rarr; black &rarr; hatched</td><td>yes</td></tr>\n</table>\n<p>(ii) is (i) turned by \\(120^\\circ\\) and (v) by \\(240^\\circ\\). (iii) and (iv) are mirror images of (i), which no rotation in the plane can produce.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p><b>Pattern:</b> in Group 1 the square is divided into \\(4\\times4\\), then \\(3\\times3\\), then \\(2\\times2\\) cells: each step removes one line in each direction.</p>\n<p>Group 2 uses the same idea on a diamond (a square turned by \\(45^\\circ\\)), starting from \\(3\\times3\\) and then \\(2\\times2\\). One more step removes the last line in each direction, leaving an <b>undivided diamond</b>: Fig (iii).</p>\n<p>Fig (i) and Fig (iv) repeat earlier stages, and Fig (ii) is undivided but has the wrong orientation (a square, not a diamond).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p><b>Pattern:</b> the sequence is two series interleaved, at the odd and even positions.</p>\n<ul>\n<li>Odd positions: 20, 17, 14, 11, <b>8</b> (subtract 3 each time).</li>\n<li>Even positions: 18, 16, 14, 12, <b>10</b> (subtract 2 each time).</li>\n</ul>\n<p>The 9th term is 8 and the 10th is 10, giving the pair 8, 10. None of the other pairs fits both series.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p><b>Pattern:</b> look at the differences between successive terms:</p>\n<p>\\[ 26-24=2,\\; 29-26=3,\\; 34-29=5,\\; 41-34=7 . \\]</p>\n<p>These are the consecutive primes 2, 3, 5, 7. The next primes are 11 and 13, so the missing terms are \\(41+11=52\\) and \\(52+13=65\\).</p>\n<p>Check the others: (A) gives differences 9, 11; (B) 2, 4; (C) 6, 12. Only (D) continues the prime pattern.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p><b>Pattern:</b> each figure has three features: arms (up, horizontal or down), body and feet. Body and feet always go together:</p>\n<ul>\n<li>triangle body with plain feet;</li>\n<li>box body with curled feet;</li>\n<li>half-circle body with crossed feet.</li>\n</ul>\n<p>Each group contains one figure of each body type, and one figure with each arm position.</p>\n<p>Group 3 already has a half-circle with horizontal arms and a triangle with arms down. The missing figure needs a <b>box body, curled feet and arms up</b>. That is Fig (i).</p>\n<p>Fig (ii) has plain feet (they belong to the triangle), Fig (iii) has horizontal arms (already used in Group 3), and Fig (iv) has crossed feet and arms down.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>Fred Hoyle (with Bondi and Gold, 1948) proposed the <b>steady state theory</b>: the universe expands but keeps the same average density, because matter is continuously created. J.V. Narlikar, Hoyle's student, worked with him on its theoretical basis (the Hoyle&ndash;Narlikar theory of gravity, the C-field) and later on the quasi-steady-state cosmology.</p>\n<p>They were in fact the leading <i>opponents</i> of the big bang (Hoyle even coined the name, dismissively), so (A) and (C) are wrong. The static model with a cosmological constant (D) is Einstein's 1917 model.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p>In the quark model, protons and neutrons are <b>baryons</b> made of three quarks: the proton is \\(uud\\), with charges \\(+\\tfrac23+\\tfrac23-\\tfrac13=+1\\). The electron is a <b>lepton</b>, and leptons are elementary: no internal structure has been found in them.</p>\n<p>A quark&ndash;antiquark pair (B) makes a <i>meson</i> such as the pion, not an electron. (C) ignores the proton's quark structure, which deep inelastic scattering revealed. (D) is false because the electron contains no quarks at all.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p>In 1919 Rutherford passed \\(\\alpha\\) particles from a radioactive source through nitrogen gas and detected fast protons. The nitrogen nuclei had been turned into oxygen:</p>\n<p>\\[ {}^{14}_{7}\\mathrm{N} + {}^{4}_{2}\\mathrm{He} \\longrightarrow {}^{17}_{8}\\mathrm{O} + {}^{1}_{1}\\mathrm{H} \\]</p>\n<p>Check: mass numbers \\(14+4=17+1\\); charges \\(7+2=8+1\\). This was the first artificial transmutation of one element into another.</p>\n<p>The other options are later: fission of <sup>235</sup>U (A) was found in 1938 (Hahn, Strassmann, Meitner); the neutron itself (needed for B) was discovered only in 1932; and fusion reactions (C) were studied later still.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p><b>Alfred Russel Wallace</b>, working in the Malay Archipelago, reached the idea of natural selection independently. His letter to Darwin led to the joint presentation of their papers at the Linnean Society in 1858, a year before <i>On the Origin of Species</i>.</p>\n<p>Thomas Malthus (A) was earlier; his essay on population inspired both men but he proposed no theory of evolution. Pasteur (C) is known for germ theory and Kirchhoff (D) for circuit laws and spectroscopy.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p>The oldest widely accepted fossil evidence of life (stromatolites and microfossils) is about 3.5 billion years old, and chemical traces may go back to about 3.8 billion years. Of the options, only \"about 3 billion years\" has the right order of magnitude.</p>\n<p>The other figures belong to much later events: about 5 million years ago the human lineage split from that of chimpanzees, modern humans appeared within the last few hundred thousand years, and agriculture began about 10,000 years ago.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p>The <b>Haber process</b> (Haber; scaled up by Bosch) makes ammonia from nitrogen and hydrogen over an iron catalyst, at about 200 atm and 400&ndash;450 &deg;C:</p>\n<p>\\[ \\mathrm{N_2} + 3\\,\\mathrm{H_2} \\rightleftharpoons 2\\,\\mathrm{NH_3} \\qquad \\Delta H \\approx -92\\ \\text{kJ} \\]</p>\n<p>The ammonia is used mainly for fertilisers. Hydrogen sulphide, uranium hexafluoride and hydrochloric acid are made by quite different routes.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p>Frederick Sanger worked out the complete amino-acid sequence of <b>insulin</b>, the first protein to be sequenced. It showed that a protein has a definite sequence, and it earned him the 1958 Nobel Prize in Chemistry. He won a second one in 1980 for his method of sequencing DNA.</p>\n<p>Gas chromatography (A) is due to Martin and James, and the maser (D) to Townes. Electron&ndash;positron annihilation (B) follows from Dirac's theory and Anderson's discovery of the positron.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.19": {
+   "html": "<p>\\(V-E+F\\) takes the same value, 2, however a polyhedron (topologically a sphere) is stretched or deformed. A quantity that survives such deformations is a <b>topological invariant</b>, here the Euler characteristic. This makes Euler's formula one of the earliest results of <b>topology</b>.</p>\n<p>For a cube: \\(8-12+6=2\\); for a tetrahedron: \\(4-6+4=2\\). On a torus-shaped polyhedron the value is 0, which shows that it depends on the shape's topology. The formula involves counting, but it is not mainly a result of combinatorics, chaos theory or coordinate geometry.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.20": {
+   "html": "<p><b>James Clerk Maxwell</b> gave the kinetic theory its mathematical form. In 1860 he derived the distribution of molecular speeds in a gas (the Maxwell distribution, later generalised by Boltzmann), and from it pressure, viscosity and diffusion.</p>\n<p>Faraday (A) worked on electricity and magnetism; Kelvin (C) on thermodynamics and the absolute temperature scale. Einstein (D) belongs to the 20th century: his 1905 Brownian-motion paper supported the atomic picture but came after the theory was formulated.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.21": {
+   "html": "<p>Stem cells are undifferentiated animal (or human) cells that can renew themselves and differentiate into specialised cell types. A major aim of stem-cell biology is <b>regenerative therapy</b>: placing stem cells into the body to replace damaged or defective tissue. Bone-marrow (haematopoietic stem cell) transplants are an established example.</p>\n<p>(A) is grafting and (B) is plant tissue culture: they concern a plant's stem, not stem cells. (D) is false: no cell gives rise to both animal and plant cells.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.22": {
+   "html": "<p>Radon (Rn, \\(Z=86\\)) is a <b>noble (inert) gas</b>, the heaviest in Group 18. Friedrich Ernst Dorn found it in 1900 as the radioactive \"emanation\" given off by radium. It forms when radium decays:</p>\n<p>\\[ {}^{226}_{88}\\mathrm{Ra} \\longrightarrow {}^{222}_{86}\\mathrm{Rn} + {}^{4}_{2}\\mathrm{He} \\]</p>\n<p>It is an element produced by radium's decay, not a compound of radium (B). It is also not a beam of radiation (A) or a radio source (C), even though it is itself radioactive.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea:</b> the cell contains <i>one</i> DNA molecule (one circular chromosome). The number of moles is the number of molecules divided by Avogadro's number:</p>\n<p>\\[ n = \\frac{1}{N_A} = \\frac{1}{6.022\\times10^{23}\\ \\text{mol}^{-1}} = 1.66\\times10^{-24}\\ \\text{mol}. \\]</p>\n<p>The genome size (\\(4\\times10^6\\) bp) would matter if the question asked for the mass or for moles of base pairs (\\(4\\times10^6/N_A \\approx 6.6\\times10^{-18}\\) mol of bp). It does not affect the number of DNA molecules.</p>\n<p>(A) and (B) confuse one molecule with one mole, and (C) has no basis.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Idea:</b> DNA replicates <b>semi-conservatively</b> (Meselson&ndash;Stahl). The two original heavy strands are never broken and never rejoin each other; each stays paired with a new strand.</p>\n<p>Starting from one \\(^{15}\\)N/\\(^{15}\\)N duplex, after \\(n\\) generations in \\(^{14}\\)N there are \\(2^n\\) duplexes. Exactly 2 contain an old heavy strand (hybrid), and the rest are light.</p>\n<table>\n<tr><th>Generation</th><th>Heavy</th><th>Hybrid</th><th>Light</th></tr>\n<tr><td>1</td><td>0</td><td>2</td><td>0</td></tr>\n<tr><td>2</td><td>0</td><td>2</td><td>2</td></tr>\n<tr><td>3</td><td>0</td><td>2</td><td>6</td></tr>\n<tr><td>4</td><td>0</td><td>2</td><td>14</td></tr>\n</table>\n<p>After four generations: heavy : intermediate : light \\(=0:2:14=0:1:7\\).</p>\n<p>(A) and (B) keep heavy DNA, which semi-conservative replication never produces after the first generation. (D) is the result after one generation only.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Darwinian fitness</b> is reproductive success: how many offspring an individual leaves to the next generation, relative to others in the population. It is therefore estimated by counting offspring.</p>\n<p>Survival (A) and large size (C) matter only insofar as they lead to more offspring; a long-lived individual that does not reproduce has zero fitness. How common a phenotype is (D) is the <i>result</i> of past selection and drift, not a measure of individual fitness.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p>An <b>adaptive radiation</b> is the rapid diversification of a <b>single ancestral lineage</b> into many species that occupy different habitats or niches. Darwin's finches in the Galápagos and the cichlid fishes of the African lakes are classic examples.</p>\n<p>(A) is wrong because the descendants spread into many habitats rather than staying confined. (C): disruptive selection may contribute, but it does not define a radiation. (D): radiations often follow mass extinctions, which open up niches, but recovery after an extinction is not itself the definition.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> a non-hibernating mammal is an <b>endotherm</b> that keeps its body temperature constant. Below its thermoneutral zone it loses heat faster as the air gets colder. To replace that heat it must burn more fuel, so its respiration (metabolic) rate goes <i>up</i> as the air temperature goes <i>down</i>.</p>\n<p>Graph (A) shows exactly this: high respiration at \\(-30\\) &deg;C, falling as the air warms and levelling off at a minimum (basal rate) in the thermoneutral zone.</p>\n<ul>\n<li>(B) A constant rate would let body temperature fall in the cold.</li>\n<li>(C), (D) A rate that rises with temperature is the pattern of an <i>ectotherm</i> such as a lizard, whose metabolism follows the temperature of its surroundings.</li>\n</ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> RuBisCO can bind O<sub>2</sub> instead of CO<sub>2</sub>. That reaction (<b>photorespiration</b>) wastes fixed carbon, and its rate depends on the O<sub>2</sub>/CO<sub>2</sub> ratio at the enzyme. Normal air has about 21% O<sub>2</sub>.</p>\n<ul>\n<li><b>C<sub>3</sub> plant:</b> RuBisCO in the mesophyll is exposed to air-level O<sub>2</sub>, and photorespiration can cost a quarter or more of the carbon fixed. At 15% O<sub>2</sub> the oxygenase reaction slows, so net photosynthesis rises.</li>\n<li><b>C<sub>4</sub> plant:</b> PEP carboxylase (which does not react with O<sub>2</sub>) pumps CO<sub>2</sub> into the bundle-sheath cells, where it is so concentrated that photorespiration is already negligible. Lowering O<sub>2</sub> changes little.</li>\n</ul>\n<p>So only the C<sub>3</sub> plant's rate increases. (A) and (D) assume that both respond the same way, and (B) reverses the two plant types.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Idea:</b> Chargaff's rules. In <b>double-stranded</b> DNA every A pairs with T and every G with C, so A = T and G = C.</p>\n<p>Here A = 24.7 but T = 32.7, and G = 24.1 but C = 18.5. The bases are not paired, so the DNA must be <b>single-stranded</b>.</p>\n<p>Single-stranded DNA genomes occur in some viruses (for example the bacteriophage \\(\\phi\\)X174 and parvoviruses). Bacteria, yeast and salmon sperm all have double-stranded genomes, which would give A \\(\\approx\\) T and G \\(\\approx\\) C.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Idea:</b> compare the two molecules. Both are C<sub>3</sub>H<sub>7</sub>O<sub>6</sub>P. Dihydroxyacetone phosphate is a <b>ketose</b> (C=O on C-2), while glyceraldehyde-3-phosphate is an <b>aldose</b> (CHO on C-1). Turning one into the other only rearranges atoms within the molecule. This is an isomerisation, catalysed in glycolysis by <b>triose phosphate isomerase</b>.</p>\n<ul>\n<li>(A) Aldolase splits fructose-1,6-bisphosphate <i>into</i> DHAP and G3P; it does not interconvert them.</li>\n<li>(C) Phosphoglycerate kinase transfers a phosphate from 1,3-bisphosphoglycerate to ADP.</li>\n<li>(D) Phosphoglycerate mutase moves the phosphate of 3-phosphoglycerate to C-2.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea:</b> use the classical count of 38 ATP per glucose and ask <i>where</i> each ATP is made.</p>\n<ul>\n<li><b>Cytosol (glycolysis):</b> 4 ATP made, 2 used, <b>net 2 ATP</b> by substrate-level phosphorylation. The 2 NADH formed here give their ATP only through the mitochondrial electron transport chain.</li>\n<li><b>Mitochondria:</b> 2 GTP/ATP from the Krebs cycle; oxidative phosphorylation of 10 NADH (2 glycolytic, 2 from pyruvate dehydrogenase, 6 from the Krebs cycle) \\(\\times 3 = 30\\) ATP; 2 FADH<sub>2</sub> \\(\\times 2 = 4\\) ATP. Total \\(2+30+4 = 36\\) ATP.</li>\n</ul>\n<p>\\[ \\text{cytosol : mitochondria} = 2 : 36 = 1 : 18 \\]</p>\n<p>(With the glycerol-phosphate shuttle the mitochondrial yield is 34, giving 1:17. Modern P/O ratios give about 2 : 28; neither is offered.) (B) 0:1 ignores glycolysis, and (C) 1:1 counts only substrate-level ATP.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p>Mitochondria are membrane-bound organelles, and only <b>eukaryotic</b> cells have them. They descend from an endosymbiotic bacterium. Prokaryotes, even aerobic ones, have no membrane-bound organelles: their electron transport chain sits in the plasma membrane.</p>\n<ul>\n<li>(A), (B) False: no prokaryote has mitochondria.</li>\n<li>(C) False: bacteria are living cells without mitochondria, and so are mature mammalian red blood cells.</li>\n</ul>\n<p>Option (D) means that mitochondria are <i>restricted</i> to eukaryotes. That is true, even though a few eukaryotic cells (red blood cells, some anaerobic protists) lack them.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Reading the graph:</b> enzyme A has its optimum near 37&ndash;40 &deg;C and is inactive by about 65 &deg;C. Enzyme B has its optimum near 75 &deg;C and is inactive by about 105 &deg;C.</p>\n<ul>\n<li>(A) <b>True.</b> On the rising side, the higher temperature increases the kinetic energy of the molecules, so collisions with the active site become more frequent and more productive. Past the optimum, heat breaks the weak bonds that hold the protein's shape, so the enzyme <b>denatures</b> and activity collapses.</li>\n<li>(B) <b>True.</b> \"Thermolabile\" means destroyed or inactivated by heat. Both enzymes lose all activity when heated far enough; B is simply more heat-tolerant than A.</li>\n<li>(C) <b>False.</b> Energetic reactants do not \"fail to interact\" with the active site; a higher energy of the reactants alone would only speed the reaction. The fall in rate comes from the loss of the enzyme's structure.</li>\n<li>(D) <b>True.</b> An optimum near body temperature (about 37 &deg;C) is typical of a <b>mesophile</b>. An optimum near 75 &deg;C, with activity still present at 100 &deg;C, is typical of a <b>thermophile</b> such as <i>Thermus aquaticus</i>.</li>\n</ul>\n<p>(Some readers take \"thermolabile\" to contrast with a thermostable enzyme like B. As used in the literal sense, both enzymes are heat-inactivated, so (B) is counted true.)</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Logic of the screen</b> (Beadle and Tatum's one-gene&ndash;one-enzyme approach): a mutant grows on any compound that comes <i>after</i> its block in the pathway, but not on one that comes before.</p>\n<ul>\n<li>Mut 2 grows on ornithine, citrulline or arginine, so it is blocked <i>before</i> ornithine.</li>\n<li>Mut 1 grows on citrulline or arginine but not ornithine, so it is blocked between ornithine and citrulline.</li>\n<li>Mut 3 grows only on arginine, so it is blocked between citrulline and arginine.</li>\n</ul>\n<p>\\[ \\text{precursor} \\xrightarrow{\\text{gene 2}} \\text{ornithine} \\xrightarrow{\\text{gene 1}} \\text{citrulline} \\xrightarrow{\\text{gene 3}} \\text{arginine} \\]</p>\n<ul>\n<li>(A) <b>True.</b> Every mutant is rescued by arginine, so each gene encodes an enzyme of the arginine pathway.</li>\n<li>(B) <b>True.</b> Ornithine and citrulline each rescue some mutants, so they are intermediates on the way to arginine.</li>\n<li>(C) <b>True.</b> Mut 3 accumulates citrulline but cannot convert it; gene 3 encodes the citrulline &rarr; arginine step.</li>\n<li>(D) <b>False.</b> Mut 1 is <i>not</i> rescued by ornithine, so gene 1 acts after ornithine (ornithine &rarr; citrulline). Gene 2 makes ornithine.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Reading the graph:</b> at every pO<sub>2</sub> the myoglobin curve lies highest (leftmost), then llama haemoglobin (1), then human haemoglobin (2). A curve further left means a higher affinity for O<sub>2</sub> (a lower \\(P_{50}\\)). Myoglobin's curve is hyperbolic; the haemoglobin curves are sigmoidal (cooperative binding).</p>\n<ul>\n<li>(A) <b>True.</b> Myoglobin stays more saturated than haemoglobin at every oxygen tension, so it holds on to O<sub>2</sub> and releases it only when tissue pO<sub>2</sub> falls very low, as in working muscle. That makes it an oxygen store.</li>\n<li>(B) <b>True.</b> The steep part of haemoglobin's sigmoidal curve lies at the low pO<sub>2</sub> of tissues (about 20&ndash;40 mm Hg). A small drop in pO<sub>2</sub> there releases a large fraction of the bound O<sub>2</sub>. Myoglobin, still nearly saturated at those pressures, would hardly release any.</li>\n<li>(C) <b>False.</b> \"Never\" is too strong. The human curve still approaches 100% saturation at higher pO<sub>2</sub>. At moderate altitude, and with acclimatisation or extra oxygen, human haemoglobin does become close to fully saturated.</li>\n<li>(D) <b>True.</b> Curve 1 (llama) lies to the left of curve 2 (human), so llama haemoglobin loads O<sub>2</sub> at lower pO<sub>2</sub>. This is an adaptation to thin air at high altitude.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Background:</b> the <i>lac</i> repressor blocks transcription. An inducer (allolactose formed from lactose, or IPTG) binds the repressor <b>reversibly</b> and releases it from the operator. Induction lasts only while enough inducer is present.</p>\n<ul>\n<li>(A) <b>False.</b> The graph is explained by what happens to each inducer, not by how much was added. However much lactose is supplied, the enzyme it induces breaks it down, so its induction must eventually stop. IPTG is not degraded, so its induction persists.</li>\n<li>(B) <b>True.</b> Lactose is both inducer and substrate. As \\(\\beta\\)-galactosidase accumulates it hydrolyses the lactose, the inducer level falls, the repressor rebinds the operator, and synthesis stops. The enzyme already made is then diluted by growth and turned over, so the curve falls.</li>\n<li>(C) <b>True.</b> IPTG is a <i>gratuitous inducer</i>: \\(\\beta\\)-galactosidase cannot cleave its thio-glycosidic bond, so its concentration stays constant and the operon stays switched on.</li>\n<li>(D) <b>False.</b> Both inducers bind the repressor non-covalently and reversibly. IPTG is not bound \"permanently\"; it keeps the operon on only because it is never used up.</li>\n</ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

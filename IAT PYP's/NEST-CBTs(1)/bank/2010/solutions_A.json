@@ -1,0 +1,160 @@
+{
+ "paper": "2010",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p>The passage says living systems are <i>open, non-equilibrium</i> systems that keep exchanging energy and matter with their surroundings. At chemical equilibrium every reaction has \\(\\Delta G = 0\\): forward and reverse rates are equal, so there is no net flux through any pathway and no free energy left to drive synthesis, transport or repair.</p>\n<p>A cell in which <i>all</i> reactions are at equilibrium has therefore stopped metabolising: it is dead. A living cell is held in a steady state far from equilibrium by a continuous supply of energy.</p>\n<ul><li>(A) A newborn cell is metabolically very active, the opposite of equilibrium.</li>\n<li>(B) A resting organism still has basal metabolism (respiration, ion pumping, protein turnover).</li>\n<li>(C) It contradicts the passage's first sentence.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p>Lay out the pathway from the data: \\(P \\to Q \\to R \\to T\\), with \\(Q \\to S\\) as a branch and \\(U\\) also derived (ultimately) from \\(P\\). The synthesis of \\(Q\\) is the committed step leading towards \\(T\\).</p>\n<p>Two different end-products, \\(T\\) and \\(U\\), each <i>partially</i> inhibit the same committed step (synthesis of \\(Q\\)). The passage defines exactly this: in cumulative feedback inhibition, multiple end-products partially inhibit a committed step.</p>\n<ul><li>(A) Common feedback inhibition is a single end-product inhibiting the committed step.</li>\n<li>(C) Repression stops synthesis of the enzyme; here the existing enzyme's activity is inhibited.</li>\n<li>(D) Sequential inhibition needs the intermediate before the branch point (here \\(Q\\)) to inhibit the committed step, not the end-products.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>The passage distinguishes two kinds of regulation: feedback inhibition blocks the activity of enzyme molecules already present, while repression stops the <i>synthesis</i> of the enzyme from DNA.</p>\n<p>In <i>E. coli</i>, when lactose is scarce the lac repressor protein binds the operator next to the \\(\\beta\\)-galactosidase gene and blocks its transcription, so no new enzyme molecules are made. That is repression by the passage's definition.</p>\n<p>Options (A), (B) and (D) are all forms of feedback inhibition: an end-product or intermediate acting on an existing enzyme. Nothing of that kind happens here.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>From the passage, \\(\\alpha=\\dfrac{32\\pi^3}{3n\\lambda^4}(\\mu-1)\\), so \\(\\alpha\\propto \\lambda^{-4}\\) (the variation of \\(\\mu\\) with colour is tiny by comparison). Since \\(\\lambda_{\\text{blue}}\\lt\\lambda_{\\text{green}}\\lt\\lambda_{\\text{red}}\\),</p>\n\\[\\alpha_{\\text{blue}}\\gt\\alpha_{\\text{green}}\\gt\\alpha_{\\text{red}}.\\]\n<p>For example \\((700/450)^4\\approx 5.9\\): blue is scattered about six times more strongly than red. Light reaching your eye from a direction away from the sun is light that air molecules have scattered, so it is rich in blue and the sky looks blue.</p>\n<ul><li>(A) \\(\\eta\\) describes light coming straight through, not scattered light, and \\(\\eta_{\\text{blue}}\\) is actually the smallest.</li>\n<li>(B) is false (in normal dispersion \\(\\mu_{\\text{blue}}\\gt\\mu_{\\text{red}}\\)), and it is not the cause anyway.</li>\n<li>(D) reverses the order.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>Looking towards the sun, we see light that has <i>not</i> been scattered out of the beam. Along a path of length \\(L\\), \\(\\eta = I_{\\text{ground}}/I_{\\text{top}} = e^{-\\alpha L}\\).</p>\n<p>At sunrise or sunset the sunlight crosses the atmosphere almost horizontally, so \\(L\\) is many times longer than at noon. Since \\(\\alpha_{\\text{blue}}\\gt\\alpha_{\\text{green}}\\gt\\alpha_{\\text{red}}\\), the transmitted fractions come in the opposite order:</p>\n\\[\\eta_{\\text{red}}=e^{-\\alpha_{\\text{red}}L}\\gt\\eta_{\\text{green}}\\gt\\eta_{\\text{blue}}.\\]\n<p>With a long path the blue and green are strongly depleted, and the sun's disc looks red.</p>\n<ul><li>(A) The \\(\\alpha\\) ordering is backwards.</li>\n<li>(C) The \\(\\eta\\) ordering is backwards.</li>\n<li>(D) Red is also attenuated somewhat, so \\(\\eta_{\\text{red}}\\lt 1\\).</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>In the direction of the sun, over a path \\(L\\):</p>\n\\[\\beta=\\frac{\\eta_{\\text{red}}}{\\eta_{\\text{blue}}}=\\frac{e^{-\\alpha_{\\text{red}}L}}{e^{-\\alpha_{\\text{blue}}L}}=e^{(\\alpha_{\\text{blue}}-\\alpha_{\\text{red}})L}.\\]\n<p>Since \\(\\alpha_{\\text{blue}}\\gt\\alpha_{\\text{red}}\\), the exponent is positive, so \\(\\beta\\gt 1\\) and \\(\\beta\\) grows with \\(L\\). At noon the sun is high and the path is short (about the thickness of the atmosphere). At sunrise or sunset it is many times longer. Hence</p>\n\\[1\\lt\\beta_{\\text{nt}}\\lt\\beta_{\\text{ss}}.\\]\n<p>(C) and (D) would need equal path lengths, and (C) would also need equal attenuation for both colours. (B) reverses the dependence on path length.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>The six listed partitions are <i>unordered</i>. The 216 outcomes of three dice are <i>ordered</i> and equally likely, so count the arrangements of each partition: \\(3!=6\\) if all three numbers differ, 3 if two are equal, 1 if all are equal.</p>\n<table><tr><th>Sum 9</th><th>ways</th><th>Sum 10</th><th>ways</th></tr>\n<tr><td>1+2+6</td><td>6</td><td>1+4+5</td><td>6</td></tr>\n<tr><td>1+3+5</td><td>6</td><td>1+3+6</td><td>6</td></tr>\n<tr><td>1+4+4</td><td>3</td><td>2+4+4</td><td>3</td></tr>\n<tr><td>2+2+5</td><td>3</td><td>2+2+6</td><td>3</td></tr>\n<tr><td>2+3+4</td><td>6</td><td>2+3+5</td><td>6</td></tr>\n<tr><td>3+3+3</td><td>1</td><td>3+3+4</td><td>3</td></tr>\n<tr><td><b>Total</b></td><td>25</td><td><b>Total</b></td><td>27</td></tr></table>\n<p>So \\(p=\\dfrac{25}{216}\\) and \\(q=\\dfrac{27}{216}\\), which gives \\(p\\lt q\\). The difference comes from 3+3+3, which can occur in only one way, while 3+3+4 can occur in three. This is Galileo's classic dice problem. Counting partitions as equally likely (the trap behind (A) and (B)) is wrong, and \\(1/6\\) and \\(1/36\\) do not match either count.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>For a sphere of radius \\(R\\):</p>\n\\[E_{\\text{bulk}}=u\\cdot\\tfrac43\\pi R^3,\\qquad E_{\\text{surf}}=\\sigma\\cdot 4\\pi R^2.\\]\n<p>Neglecting the surface energy is best when the ratio is smallest:</p>\n\\[\\frac{E_{\\text{surf}}}{E_{\\text{bulk}}}=\\frac{3\\sigma}{uR}\\propto\\frac{T^{1/2}}{T\\,R}=\\frac{1}{R\\,T^{1/2}}.\\]\n<p>The ratio falls as \\(R\\) increases and as \\(T\\) increases. So the approximation is best for large \\(R\\) and large \\(T\\).</p>\n<p>(B) is the tempting choice if you think only about size: a large \\(R\\) helps, but at small \\(T\\) the bulk term \\(u\\propto T\\) shrinks faster than \\(\\sigma\\propto T^{1/2}\\), which makes the surface relatively more important.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>By definition, \\(\\log_y N\\) is the power to which \\(y\\) must be raised to give \\(N\\). So for \\(y\\gt0\\), \\(y\\neq1\\) and \\(N\\gt 0\\):</p>\n\\[y^{\\log_y N}=N.\\]\n<p>With \\(N=xw\\), \\(y^{\\log_y(xw)}=xw\\).</p>\n<p>Check with numbers: \\(y=2\\), \\(xw=8\\) gives \\(\\log_2 8=3\\) and \\(2^3=8\\). Options (A), (B) and (D) fail this check: they give 1/8, a sum, and \\(8^2=64\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>The exponent of the prime 2 in \\(50!\\) is found with Legendre's formula: count the multiples of 2, then add one more for each multiple of 4, of 8, and so on.</p>\n\\[n=\\left\\lfloor\\tfrac{50}{2}\\right\\rfloor+\\left\\lfloor\\tfrac{50}{4}\\right\\rfloor+\\left\\lfloor\\tfrac{50}{8}\\right\\rfloor+\\left\\lfloor\\tfrac{50}{16}\\right\\rfloor+\\left\\lfloor\\tfrac{50}{32}\\right\\rfloor=25+12+6+3+1=47.\\]\n<p>So \\(2^{47}\\) divides \\(50!\\) but \\(2^{48}\\) does not.</p>\n<p>(A) 19 and (B) 33 undercount. (D) 50 is just the number of factors. Only 25 of the factors are even, but many of them contribute more than one 2.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p>Read the features off the graph: the curve passes through the origin, it is symmetric about the origin (an odd function), it is gently sloped and nearly straight near \\(x=0\\), and it rises (falls) ever more steeply at the right (left) end, as if heading to vertical asymptotes.</p>\n<ul><li>(A) \\(\\log(1+x)\\) is defined only for \\(x\\gt-1\\), is not odd, and flattens out (concave) for large \\(x\\).</li>\n<li>(B) \\(\\tan x\\) on \\((-\\pi/2,\\pi/2)\\): odd, slope 1 at the origin, and \\(\\tan x\\to\\pm\\infty\\) as \\(x\\to\\pm\\pi/2\\). This matches every feature.</li>\n<li>(C) \\(x^4\\) is even and never negative, but the curve goes below the axis for \\(x\\lt0\\).</li>\n<li>(D) \\(\\tan^{-1}x\\) is odd but bounded by \\(\\pm\\pi/2\\). It flattens at the ends, the opposite curvature to the figure.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>A great circle is the intersection of the sphere with a plane through its centre. Points at longitude 0° and 180° on the equator lie at opposite ends of a diameter: they are <i>antipodal</i>.</p>\n<p>For two non-antipodal points, the two points and the centre fix a unique plane, so exactly one great circle passes through them. For antipodal points the two points and the centre are collinear. Every plane containing that diameter is a valid plane, and there are infinitely many: the equator, the 0°/180° meridian circle, and every tilted circle in between. Each one gives a \"straight line\" between the points.</p>\n<p>So the number is infinite. (A) is the answer for non-antipodal points. (B) and (C) count only a few special circles.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p>Each figure is a 3×3 block with an extra tab on one side and three shaded squares along a diagonal. Call a diagonal <i>falling</i> if it runs top-left to bottom-right and <i>rising</i> if it runs bottom-left to top-right. A rotation moves the tab and the diagonal together. A 90° turn changes a falling diagonal into a rising one. A 180° turn keeps its direction.</p>\n<table><tr><th>Figure</th><th>Tab</th><th>Diagonal</th><th>Relation to P</th></tr>\n<tr><td>P</td><td>right</td><td>falling</td><td>-</td></tr>\n<tr><td>R</td><td>bottom</td><td>rising</td><td>P turned 90° clockwise</td></tr>\n<tr><td>S</td><td>left</td><td>falling</td><td>P turned 180°</td></tr>\n<tr><td>Q</td><td>top</td><td>falling</td><td>P turned 90° anticlockwise gives tab on top with a <i>rising</i> diagonal</td></tr></table>\n<p>Q is the mirror image of the rotated figure. No rotation in the plane can produce it, because that would need a reflection.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p>The fraction repeats itself: the part below the first \"1 +\" is again \\(\\alpha\\). So</p>\n\\[\\alpha=1+\\frac{1}{\\alpha}\\;\\Longrightarrow\\;\\alpha^2-\\alpha-1=0\\;\\Longrightarrow\\;\\alpha=\\frac{1\\pm\\sqrt5}{2}.\\]\n<p>Every term is positive, so \\(\\alpha\\gt 1\\), and we take the positive root:</p>\n\\[\\alpha=\\frac{1+\\sqrt5}{2}\\approx1.618,\\]\n<p>the golden ratio. The truncations \\(1,\\ 2,\\ \\tfrac32,\\ \\tfrac53,\\ \\tfrac85,\\dots\\) (ratios of Fibonacci numbers) approach this value.</p>\n<p>(A) 2 is only the second truncation. (B) \\(\\sqrt5/2\\approx1.118\\) is not a root. (D) \\(\\frac{\\sqrt5-1}{2}\\approx0.618=1/\\alpha\\) is less than 1, which is impossible for \\(1+(\\text{positive})\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p>Each old mark \\(x_i\\) first gets 6 added, and then the paper is rescaled from 50 to 100, a factor of 2. (Consistently, the top score 44 becomes \\(2(44+6)=100\\).) So</p>\n\\[x_i^{\\text{new}}=2(x_i+6)=2x_i+12.\\]\n<p><b>Mean:</b> the mean is linear, so \\(\\overline{x}_{\\text{new}}=\\frac1N\\sum f_i(2x_i+12)=2\\overline{x}_{\\text{old}}+12\\).</p>\n<p><b>Standard deviation:</b> the deviations are \\(x_i^{\\text{new}}-\\overline{x}_{\\text{new}}=2(x_i-\\overline{x}_{\\text{old}})\\). Adding a constant does not change the spread, and multiplying by 2 doubles every deviation:</p>\n\\[\\sigma_{\\text{new}}=\\sqrt{\\tfrac1N\\sum f_i\\,4(x_i-\\overline{x}_{\\text{old}})^2}=2\\sigma_{\\text{old}}.\\]\n<p>(B) forgets to double the mean. (C) ignores the scaling. (D) wrongly keeps \\(\\sigma\\) unchanged: the shift leaves it alone, but the scaling does not.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p><b>Fold the net.</b> Take the 3 as the front. Then 2 (above it) is the top, 1 (below) is the bottom, 4 is the right, 5 is the back and 6 is the left. Opposite pairs: 1–2, 3–5, 4–6.</p>\n<ul><li><b>P</b> shows 3 and 5 on adjacent faces, but they are opposite. Impossible.</li>\n<li><b>R</b> shows 1 (top), 4 (front), 5 (right). These three faces do meet at a corner of the folded cube (bottom–right–back). Going round that corner from outside, the order is 1→5→4, but R shows 1→4→5 (top→front→right). That is the mirror-image arrangement, so R cannot be made.</li>\n<li><b>Q</b> and <b>S</b> both show 3 on top, 2 in front and 6 on the right. That corner (2, 3, 6) is correctly handed, so we must check how the two dots on face 2 lie.</li></ul>\n<p><b>Orientation of face 2.</b> On the net, the dots of 2 lie on a rising diagonal (bottom-left and top-right). Turning the folded cube so that 2 comes to the front and 3 to the top is a half-turn about the axis through the midpoints of the front-top edge. Tracking the two dots: back-right on the top face goes to lower-left on the front, and front-left goes to upper-right. So the front face must still show a rising diagonal (lower-left to upper-right).</p>\n<p>S shows exactly this. Q shows the dots on the falling diagonal (upper-left to lower-right), so Q is wrong. The same half-turn also makes the rows of 6 run vertically on the right face, which both Q and S show. That is why face 2 is the deciding check.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p>When a charged particle moves through a medium of refractive index \\(n\\) faster than light's phase speed there, \\(v\\gt c/n\\), it emits a cone of light (Cherenkov radiation). This is the optical analogue of a sonic boom. The cone half-angle satisfies \\(\\cos\\theta=\\dfrac{c}{nv}\\). It causes the blue glow in the water of nuclear reactors and is used in particle detectors.</p>\n<p>(B) describes gamma decay, (C) is ordinary beta decay, and (D) is bremsstrahlung (braking radiation). None of these is Cherenkov radiation.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p>Rosalind Franklin, working at King's College London (1951–53), took high-quality X-ray diffraction photographs of DNA fibres. Her \"Photo 51\" showed the X-shaped pattern of a helix, and her data gave its dimensions. These were crucial evidence for the double-helix model of Watson and Crick (1953). She also did important X-ray work on coal and on viruses.</p>\n<p>Gene cloning came in the 1970s (Cohen, Boyer and others). Atmospheric electricity and super-heavy elements are unrelated to her work.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.19": {
+   "html": "<p>Each vitamin is matched to one property:</p>\n<ul><li>Vitamin A is fat-soluble: A–4.</li>\n<li>The B vitamins (B-complex) are water-soluble: B–1.</li>\n<li>Vitamin C (ascorbic acid) cures scurvy, the collagen-defect disease of sailors: C–2.</li>\n<li>Vitamin D is needed for calcium absorption, and its deficiency causes rickets: D–3.</li></ul>\n<p>Vitamin C is also water-soluble and D is also fat-soluble, but each property is used once, so the unique match is A–4, B–1, C–2, D–3. Options (A), (C) and (D) all mismatch scurvy, rickets or solubility.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.20": {
+   "html": "<p>1729 is the Hardy–Ramanujan \"taxicab number\". When Hardy remarked that his taxi number 1729 was dull, Ramanujan replied that it is the smallest number expressible as a sum of two cubes in two different ways:</p>\n\\[1729=1^3+12^3=9^3+10^3.\\]\n<p>Why the others fail:</p>\n<ul><li>(A) \\(12^3=1728\\), so 1729 is not a cube. Its factorisation is \\(1729=7\\times13\\times19\\).</li>\n<li>(B) If \\(p^2-q^2=1729\\) with both primes odd, then \\((p-q)(p+q)\\) is divisible by 4, which is impossible for an odd number. So \\(q=2\\), giving \\(p^2=1733\\), which is not a square.</li>\n<li>(C) Much smaller numbers are sums of two cubes, e.g. \\(2=1^3+1^3\\) and \\(9=1^3+2^3\\).</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.21": {
+   "html": "<p>Mendeleev (1871) predicted three missing elements using the prefix <i>eka-</i> (\"one beyond\"):</p>\n<ul><li>eka-aluminium became gallium (1875),</li>\n<li>eka-boron became scandium (1879),</li>\n<li>eka-silicon became germanium (Winkler, 1886).</li></ul>\n<p>Germanium's measured atomic mass (about 72.6) and density (about 5.3 g/cm<sup>3</sup>) closely matched his predictions for eka-silicon, a famous triumph of the periodic law. Titanium was already known in Mendeleev's time.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.22": {
+   "html": "<p>The evidence announced in 2009 came from the Moon Mineralogy Mapper (M<sup>3</sup>), an imaging spectrometer carried on Chandrayaan-1. It measured sunlight reflected from the lunar surface in the near-infrared and found an absorption feature near 2.8–3.0 \\(\\mu\\)m, the signature of O–H bonds in hydroxyl and water. So the clue came from <i>spectroscopic</i> studies: identifying molecules by the wavelengths they absorb.</p>\n<p>No heat-sensing or acoustic instrument made this detection. No surface samples were chemically analysed: Chandrayaan-1 was an orbiter. Its impact probe's mass spectrometer data on water in the lunar exosphere were reported later and are not the clue usually cited.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  }
+ }
+}

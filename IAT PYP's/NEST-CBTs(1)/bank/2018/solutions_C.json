@@ -1,0 +1,116 @@
+{
+ "paper": "2018",
+ "part": "C",
+ "solutions": {
+  "26": {
+   "html": "<p>Count P&ndash;H bonds from the structures. Phosphorus is tetrahedral with one P=O bond in each oxoacid, and only the O&ndash;H hydrogens are acidic.</p>\n<ul><li>\\(\\ce{H3PO2}\\) (hypophosphorous acid) is \\(\\ce{H2P(=O)OH}\\): two H on P, one OH. It is monobasic. <b>2 P&ndash;H bonds</b>.</li>\n<li>\\(\\ce{H3PO3}\\) (phosphorous acid) is \\(\\ce{HP(=O)(OH)2}\\): one H on P, two OH. It is dibasic. <b>1 P&ndash;H bond</b>.</li></ul>\n<p>The basicity (1 and 2) confirms the count: an acid's basicity equals its number of O&ndash;H groups, and the remaining hydrogens sit on P. (D) treats every H as P&ndash;H. (A) and (B) don't fit the known basicities.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "27": {
+   "html": "<p><b>Step 1, X.</b> Iodine oxidises borohydride to diborane:</p>\n\\[\\mathrm{2NaBH_4 + I_2 \\longrightarrow B_2H_6\\!\\uparrow + 2NaI + H_2\\!\\uparrow}\\]\n<p>Free \\(\\ce{BH3}\\) is not isolable. It dimerises at once to colourless gaseous \\(\\ce{B2H6}\\), so X = \\(\\ce{B2H6}\\).</p>\n<p><b>Step 2, Y.</b> Diborane with excess ammonia at low temperature gives the ionic adduct (unsymmetrical cleavage), which loses hydrogen on heating to give borazine, the &lsquo;inorganic benzene&rsquo;:</p>\n\\[\\mathrm{3B_2H_6 + 6NH_3 \\longrightarrow 3[BH_2(NH_3)_2]^+[BH_4]^-}\\]\n\\[\\mathrm{3[BH_2(NH_3)_2]^+[BH_4]^- \\xrightarrow{\\Delta} 2B_3N_3H_6 + 12H_2}\\]\n<p>The 3 : 6 mole ratio in the question matches this equation exactly. So Y = \\(\\ce{B3N3H6}\\).</p>\n<p>(A) and (D) give X as the monomer \\(\\ce{BH3}\\), which isn't the gas evolved. In (B) and (D), the adducts are the intermediate, not the product left after heating and losing \\(\\ce{H2}\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "28": {
+   "html": "<p>Compare approximate aqueous \\(\\mathrm{p}K_a\\) values (lower \\(\\mathrm{p}K_a\\) = stronger acid):</p>\n<table><tr><th>Acid</th><th>\\(\\mathrm{p}K_a\\)</th><th>Reason</th></tr>\n<tr><td>\\(\\ce{HC#CH}\\)</td><td>\\(\\approx 25\\)</td><td>C&ndash;H acid; sp carbanion is only modestly stabilised</td></tr>\n<tr><td>\\(\\ce{H2O2}\\)</td><td>\\(\\approx 11.6\\)</td><td>O&ndash;H acid; the adjacent O stabilises \\(\\ce{HOO-}\\) inductively</td></tr>\n<tr><td>\\(\\ce{HCN}\\)</td><td>\\(\\approx 9.2\\)</td><td>\\(\\ce{CN-}\\) is stabilised by the electronegative N and the sp carbon</td></tr>\n<tr><td>\\(\\ce{HSCN}\\)</td><td>\\(\\approx -1\\) to \\(1\\)</td><td>Strong acid: weak S&ndash;H bond, and the charge of \\(\\ce{SCN-}\\) is delocalised over S, C and N</td></tr></table>\n<p>So \\(\\ce{C2H2} \\lt \\ce{H2O2} \\lt \\ce{HCN} \\lt \\ce{HSCN}\\). Options (B) and (C) wrongly make HCN stronger than HSCN. Options (C) and (D) wrongly make acetylene more acidic than hydrogen peroxide.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "29": {
+   "html": "<p>In electrolytic refining, the impure (blister) copper is the <b>anode</b>, a thin strip of pure copper is the <b>cathode</b>, and the electrolyte is \\(\\ce{CuSO4}\\) acidified with \\(\\ce{H2SO4}\\).</p>\n<ul><li>Anode (oxidation): \\(\\mathrm{Cu \\rightarrow Cu^{2+} + 2e^-}\\). More reactive impurities (Fe, Zn, Ni) also dissolve.</li>\n<li>Cathode (reduction): \\(\\mathrm{Cu^{2+} + 2e^- \\rightarrow Cu}\\). Only pure copper deposits.</li>\n<li>Less reactive noble metals (Ag, Au, Pt) are not oxidised. They fall below the anode as <i>anode mud</i>.</li></ul>\n<p>This is (C). (A) fails: the electrolyte is acidified copper sulfate. An ammine complex would be destroyed by acid anyway. (B) fails: Cu deposits at the cathode, and Ag/Au do not dissolve. (D) reverses the electrodes. Reduction always takes place at the cathode.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "30": {
+   "html": "<p><b>Find the order.</b> While P is being added, [P] stays constant. So P is consumed exactly as fast as it is supplied, 1 mol per second into 1 L:</p>\n\\[-\\frac{d[\\mathrm{P}]}{dt}\\Big|_{\\text{reaction}} = 1\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}\\]\n<p>This holds in X, where [P] = 1 M, and also in Y, where [P] = 2 M. The rate does not depend on [P], so the reaction is <b>zero order</b> with \\(k = 1\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}\\).</p>\n<p><b>Vessel Y.</b></p>\n<ul><li>0&ndash;2 s: [P] stays at 2 M. Q forms at 1 M s<sup>&minus;1</sup>, so at \\(t=2\\) s, [Q] = 2 M.</li>\n<li>2&ndash;3 s: addition stops. Zero-order decay at the same rate: [P] = 2 &minus; 1(1) = 1 M, and [Q] = 2 + 1 = 3 M. (P doesn't run out, so the zero-order law still applies.)</li></ul>\n\\[\\frac{[\\mathrm{P}]}{[\\mathrm{Q}]}\\Big|_{t=3\\,\\mathrm{s}} = \\frac{1}{3}\\]\n<p>Option (B), 1/2, ignores the reaction in the last second. (C) and (D) come from treating the decay as first order.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "31": {
+   "html": "<p>Internal energy = kinetic energy + intermolecular potential energy. The kinetic parts are equal by assumption. Ideal-gas molecules don't interact, so \\(E_{\\text{ideal}}\\) is purely kinetic and depends only on T.</p>\n<p>For a van der Waals gas, the attractive term \\(a\\) gives</p>\n\\[\\left(\\frac{\\partial E}{\\partial V}\\right)_T = T\\left(\\frac{\\partial P}{\\partial T}\\right)_V - P = \\frac{a}{V_m^2}\n\\quad\\Rightarrow\\quad E_{\\text{real}} = E_{\\text{ideal}} - \\frac{a}{V_m}\\]\n<p>At low pressure, molecules are far apart, so repulsion (the \\(b\\) term) is negligible and the net interaction is attractive. The potential energy is negative, so \\(E_{\\text{real}} \\lt E_{\\text{ideal}}\\), which is (A). (B) is therefore false.</p>\n<p>(C) is false. On isothermal expansion, \\(V_m\\) increases, \\(-a/V_m\\) rises towards zero, and \\(E_{\\text{real}}\\) <i>increases</i>: work is needed to pull attracting molecules apart.</p>\n<p>(D) is false: \\(E_{\\text{ideal}}\\) depends only on T and stays constant in an isothermal change.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "32": {
+   "html": "<p>Use the second law. Entropy is a state function, so around any cycle \\(\\Delta S_{\\text{sys}} = 0\\). By the Clausius inequality, \\(dS \\geq dq/T\\), with equality only for reversible steps.</p>\n<ul><li>Adiabatic reversible: \\(dq = 0\\), so \\(\\Delta S = 0\\).</li>\n<li>Adiabatic irreversible: \\(dq = 0\\), so \\(\\Delta S \\gt 0\\) strictly.</li>\n<li>Isothermal step (reversible or not): heat can leave the system, so \\(\\Delta S\\) can be negative.</li></ul>\n<p>(A): \\(\\Delta S_{\\text{cycle}} = (\\gt 0) + 0 + 0 \\gt 0\\). This contradicts \\(\\Delta S_{\\text{cycle}} = 0\\), so the cycle can never close. Equivalently, an entirely adiabatic cycle could never return the entropy gained in the irreversible step, because no heat ever leaves.</p>\n<p>(B) and (C): the entropy gained in the irreversible adiabatic step can be removed in the isothermal step R&rarr;P by giving heat to the surroundings. This works whether that step is reversible or irreversible, so both cycles are possible.</p>\n<p>(D): a cycle of isothermal steps at one temperature is possible. For example, an irreversible compression followed by reversible expansions back. Net work is done on the system and released as heat.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "33": {
+   "html": "<p>This is the acid-catalysed rearrangement of a tertiary hydroperoxide (the <b>Hock rearrangement</b>, as in the cumene&ndash;phenol process). The carbon bearing O&ndash;OH carries methyl, isopropyl and phenyl.</p>\n<ol><li>The terminal OH is protonated, so \\(\\ce{H2O}\\) can leave.</li>\n<li>As water leaves, a group migrates from carbon to the electron-deficient oxygen. Migratory aptitude is phenyl (via a bridged phenonium ion) \\(\\gt\\) secondary alkyl \\(\\gt\\) methyl. So <b>phenyl migrates</b>.</li>\n<li>This gives an oxocarbenium ion, \\(\\ce{(CH3)(iPr)C=O^+-Ph}\\). Water adds to form a hemiketal, \\(\\ce{(CH3)(iPr)C(OH)OPh}\\).</li>\n<li>The hemiketal collapses to a ketone and phenol.</li></ol>\n<p>Products: P = 3-methylbutan-2-one, \\(\\ce{CH3COCH(CH3)2}\\), and Q = phenol. This is (B).</p>\n<p>(A) would need the isopropyl group to migrate, and (C) the methyl group. Both have lower migratory aptitude than phenyl. (D) shows a secondary alcohol, but the rearrangement gives a ketone, and nothing here reduces it.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "34": {
+   "html": "<p>Hyperconjugation means a C&ndash;H \\(\\sigma\\) bond on a carbon <i>adjacent</i> to the positive carbon (an \\(\\alpha\\)-H, on an sp<sup>3</sup> carbon) overlapping with the empty p orbital. So look for an sp<sup>3</sup> C&ndash;H next to a carbon that carries positive charge in any resonance form.</p>\n<ul><li>(A) Cinnamyl cation, \\(\\ce{PhCH=CH-CH2+}\\): stabilised by resonance only. The carbons next to the cationic centres are sp<sup>2</sup> (vinyl, phenyl), so there are no sp<sup>3</sup> \\(\\alpha\\)-H.</li>\n<li>(B) \\(\\ce{CH2=C(CH3)-CH2+}\\): allylic. Positive charge sits only on the two terminal CH<sub>2</sub> carbons, whose neighbour is the central carbon with no H. The CH<sub>3</sub> is never adjacent to a cationic carbon.</li>\n<li>(C) \\(\\mathrm{CH_3{-}CH{=}CH{-}\\overset{+}{C}H_2 \\leftrightarrow CH_3{-}\\overset{+}{C}H{-}CH{=}CH_2}\\): in the second resonance form, the CH<sub>3</sub> is directly attached to the positive carbon. Its three C&ndash;H bonds can hyperconjugate. <b>Yes.</b></li>\n<li>(D) \\(\\ce{Ph2C(CH3)-CH2+}\\): the adjacent carbon is quaternary (two Ph, one CH<sub>3</sub>), so there are no \\(\\alpha\\)-H. (It would rather rearrange by a 1,2-shift.)</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "35": {
+   "html": "<p>Resonance energy is the extra stability of real benzene compared with a hypothetical &lsquo;cyclohexatriene&rsquo; containing three isolated C=C bonds.</p>\n<p>Expected heat of hydrogenation for three isolated double bonds: \\(3 \\times (-x) = -3x\\) kcal mol<sup>&minus;1</sup>. Real benzene is 36 kcal mol<sup>&minus;1</sup> lower in energy, so less heat is released on hydrogenation:</p>\n\\[\\text{Resonance energy} = \\Delta H_{\\text{expected}} - \\Delta H_{\\text{observed}}:\\quad -36 = -3x - (-y)\\]\n\\[\\Rightarrow\\; y = 3x - 36\\]\n<p>Numerically, \\(x \\approx 28.6\\), so \\(3x \\approx 85.8\\) and \\(y \\approx 49.8\\) kcal mol<sup>&minus;1</sup>, matching the experimental value of about 49.8. (B) has the sign backwards: it would make benzene <i>less</i> stable than cyclohexatriene. (A) ignores resonance altogether.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "36": {
+   "html": "<p>The absorbed light corresponds to the d&ndash;d transition, so its energy tracks the crystal-field splitting: \\(\\Delta_o \\propto 1/\\lambda\\).</p>\n\\[\\tilde\\nu = \\frac{1}{\\lambda}:\\quad 700\\ \\text{nm} \\to 14\\,300\\ \\mathrm{cm^{-1}},\\quad 475\\ \\text{nm} \\to 21\\,000\\ \\mathrm{cm^{-1}},\\quad 310\\ \\text{nm} \\to 32\\,300\\ \\mathrm{cm^{-1}}\\]\n<p>So the field strength order is X \\(\\lt\\) Y \\(\\lt\\) Z. The charges also constrain the ligands. With Co(III), \\([\\mathrm{CoX_6}]^{3-}\\) and \\([\\mathrm{CoZ_6}]^{3-}\\) need uninegative ligands, and \\([\\mathrm{CoY_6}]^{3+}\\) needs a neutral one.</p>\n<p>The spectrochemical series: \\(\\mathrm{I^- \\lt Br^- \\lt SCN^- \\lt Cl^- \\lt F^- \\lt OH^- \\lt H_2O \\lt NCS^- \\lt NH_3 \\lt en \\lt NO_2^- \\lt CN^- \\lt CO}\\).</p>\n<ul><li>(A) \\(\\mathrm{F^- \\lt NH_3 \\lt CN^-}\\): correct order and correct charges. True. (\\([\\mathrm{CoF_6}]^{3-}\\), \\([\\mathrm{Co(NH_3)_6}]^{3+}\\) and \\([\\mathrm{Co(CN)_6}]^{3-}\\) do absorb near these wavelengths.)</li>\n<li>(B) puts the strongest ligand, \\(\\mathrm{CN^-}\\), at the longest wavelength, and \\(\\mathrm{Cl^-}\\) is weaker than \\(\\mathrm{H_2O}\\). False.</li>\n<li>(C) \\(\\mathrm{NCS^-}\\) is a weaker field ligand than \\(\\mathrm{NH_3}\\), so it cannot absorb at the shortest wavelength. False.</li>\n<li>(D) \\(\\mathrm{OH^-}\\) is weaker than \\(\\mathrm{H_2O}\\), so the last pair is reversed. False.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "37": {
+   "html": "<p>Arrhenius: \\(\\ln k = \\ln A - \\dfrac{E_a}{R}\\cdot\\dfrac{1}{T}\\). On a plot of \\(\\ln k\\) against \\(1/T\\), the slope is \\(-E_a/R\\), so a steeper line means a larger activation energy. The switch at \\(T = 400\\) K is at \\(1/T = 2.5\\times10^{-3}\\ \\mathrm{K^{-1}}\\).</p>\n<ul><li>\\(1/T \\lt 2.5\\times10^{-3}\\) (\\(T \\gt 400\\) K): catalyst inactive, so \\(k = k_{\\text{uncat}}\\). Larger \\(E_a\\), steeper line.</li>\n<li>\\(1/T \\gt 2.5\\times10^{-3}\\) (\\(T \\lt 400\\) K): catalyst active, so \\(k = k_{\\text{cat}}\\). Smaller \\(E_a\\), shallower line, and \\(k_{\\text{cat}} \\gt k_{\\text{uncat}}\\) at the same T.</li></ul>\n<p>Just below 400 K, the catalysed rate is larger. Just above, the catalyst dies and the smaller uncatalysed rate takes over. So \\(\\ln k\\) must <i>drop suddenly</i> at 400 K: the curve is discontinuous.</p>\n<ul><li>(A) False. Its high-T segment is shallow and its low-T segment steep, which is the reverse. It is also continuous.</li>\n<li>(B) True. The axis runs only to \\(1/T = 2\\times10^{-3}\\) (\\(T \\geq 500\\) K), where the catalyst is always inactive. A single straight Arrhenius line for the uncatalysed reaction is correct.</li>\n<li>(C) False. The slopes are right, but the curve is continuous. That would mean \\(k_{\\text{cat}} = k_{\\text{uncat}}\\) at 400 K, so the catalyst gives no enhancement just before it dies, and there would be no jump.</li>\n<li>(D) True. Steep uncatalysed line at high T, a jump up at \\(1/T = 2.5\\times10^{-3}\\), then a higher, shallower catalysed line.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "38": {
+   "html": "<p>Start from \\(PV = nRT\\) at STP (\\(n = 1\\), \\(T = 273\\) K, \\(V = 22.4\\) L) and find each slope:</p>\n<table><tr><th>X</th><th>Held constant</th><th>Slope \\(dP/dX\\)</th><th>Value</th></tr>\n<tr><td>\\(1/V\\)</td><td>n, T (isothermal)</td><td>\\(nRT\\)</td><td>\\(22.4\\ \\mathrm{atm\\,L}\\)</td></tr>\n<tr><td>n</td><td>V, T</td><td>\\(RT/V\\)</td><td>\\(1.00\\ \\mathrm{atm\\,mol^{-1}}\\)</td></tr>\n<tr><td>T</td><td>n, V (isochoric)</td><td>\\(nR/V\\)</td><td>\\(3.66\\times10^{-3}\\ \\mathrm{atm\\,K^{-1}}\\)</td></tr></table>\n<p>Since \\(m_1 \\gt m_2 \\gt m_3\\): process 1 is the reversible isothermal change of V, process 2 is adding gas at constant V and T, and process 3 is heating at constant volume.</p>\n<ul><li>(A) True. Process 3 is isochoric, so \\(w = -\\int P\\,dV = 0\\).</li>\n<li>(B) True. Process 1 is isothermal for an ideal gas, so \\(\\Delta U = 0\\) and \\(q = -w\\). With V increasing, all the heat absorbed is converted into expansion work.</li>\n<li>(C) False. In process 2 the amount of gas grows at fixed T and V, so the system's entropy \\(S = nS_m\\) increases.</li>\n<li>(D) False. In process 3 T rises, so the average speed \\(\\bar{c} = \\sqrt{8RT/\\pi M}\\) increases.</li></ul>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "39": {
+   "html": "<p>TLC on silica is <b>adsorption</b> chromatography. Silica is polar and acidic (surface Si&ndash;OH groups), and the eluent (diethyl ether) is fairly non-polar. The more strongly a compound adsorbs to silica (through polarity, H-bonding and basicity), the slower it moves and the lower its \\(R_f\\).</p>\n<p>Polarity and binding: P (naphthalene, a hydrocarbon) \\(\\lt\\) Q (ester, polar C=O, no O&ndash;H/N&ndash;H) \\(\\lt\\) R (1-naphthylamine, an N&ndash;H donor and a base that binds acidic silica). So the top spot is P, the middle is Q and the bottom is R.</p>\n<ul><li>(A) True. Separation depends on the different degrees of adsorption on silica, set against solubility in the eluent.</li>\n<li>(B) False. Q is more polar than P, so it moves <i>slower</i>.</li>\n<li>(C) True. The amine R binds most strongly, so it moves slowest.</li>\n<li>(D) True. S has the same amine group plus a polar OCH<sub>3</sub> (an extra H-bond acceptor). The electron-donating para-OMe also makes the NH<sub>2</sub> more basic, so it holds even more strongly to acidic silica. S should have a lower \\(R_f\\) than R.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "40": {
+   "html": "<p>Ethanol is a weak, neutral nucleophile, there is no base, and allyl bromide ionises to the resonance-stabilised allyl cation, \\(\\mathrm{CH_2{=}CH{-}\\overset{+}{C}H_2 \\leftrightarrow \\overset{+}{C}H_2{-}CH{=}CH_2}\\). So the reaction is a solvolysis-type <b>S<sub>N</sub>1</b> substitution:</p>\n\\[\\mathrm{CH_2{=}CHCH_2Br \\xrightarrow{\\text{slow}} CH_2{=}CH\\overset{+}{C}H_2 + Br^-}\\]\n\\[\\mathrm{CH_2{=}CH\\overset{+}{C}H_2 + EtOH \\xrightarrow{\\text{fast}} CH_2{=}CHCH_2OEt + H^+}\\]\n<p>Only the slow ionisation step decides the rate, so</p>\n\\[\\text{rate} = k[\\text{allyl bromide}]\\]\n<p>The rate is first order in the bromide and zero order in ethanol.</p>\n<ul><li>(A) True. Doubling [allyl bromide] doubles the rate.</li>\n<li>(B) False. [EtOH] does not appear in the rate law.</li>\n<li>(C) False. Quadrupling would need second order overall, i.e. S<sub>N</sub>2 with \\(\\text{rate} = k[\\mathrm{RBr}][\\mathrm{EtOH}]\\).</li>\n<li>(D) True. Doubling both just doubles the rate, from the bromide term alone.</li></ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

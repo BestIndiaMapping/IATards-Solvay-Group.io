@@ -1,0 +1,188 @@
+{
+ "paper": "2020-2",
+ "part": "A",
+ "solutions": {
+  "G.1": {
+   "html": "<p>Read the diagram as a 2 × 2 grid: the columns give body-temperature control and the ellipses give the mode of reproduction.</p>\n<table><tr><th></th><th>Homeothermy (warm-blooded)</th><th>Poikilothermy (cold-blooded)</th></tr>\n<tr><td>Viviparity (live birth)</td><td>\\(\\alpha\\)</td><td>\\(\\gamma\\)</td></tr>\n<tr><td>Oviparity (egg laying)</td><td>\\(\\delta\\)</td><td>\\(\\phi\\)</td></tr></table>\n<p>Check each option:</p>\n<ul><li>(A) Monkey is \\(\\alpha\\) and frog is \\(\\phi\\), but a pigeon is a warm-blooded egg-layer, so it is \\(\\delta\\), not \\(\\gamma\\). Wrong.</li>\n<li>(B) Cat: warm-blooded and gives live birth, so \\(\\alpha\\). Shark: cold-blooded fish, and many sharks (blue, bull and hammerhead sharks, for example) give birth to live young, so \\(\\gamma\\). Snail: cold-blooded and lays eggs, so \\(\\phi\\). All three fit.</li>\n<li>(C) A hen lays eggs, so it is \\(\\delta\\), not \\(\\alpha\\). A frog is cold-blooded, so it is \\(\\phi\\), not \\(\\delta\\). Wrong.</li>\n<li>(D) A shark is not warm-blooded, a snake is not warm-blooded, and a pigeon is not cold-blooded. Wrong.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "G.2": {
+   "html": "<p>The rule has the form \"if \\(P\\) then \\(Q\\)\", where \\(P\\) = an aquatic animal on one side and \\(Q\\) = rain or snow on the other. This is the classic Wason selection task. The rule can only be broken by a card that shows \\(P\\) together with not-\\(Q\\). So turn exactly the cards that could hide such a pair:</p>\n<ul><li><b>Card F</b> (fish, so \\(P\\)): turn it. If the back is not rain or snow, the rule is false.</li>\n<li><b>Card S</b> (sunset, so not-\\(Q\\)): turn it. If the back shows an aquatic animal, the rule is false.</li>\n<li>Card L (lion, so not-\\(P\\)): the rule says nothing about non-aquatic animals, so any weather on the back is allowed.</li>\n<li>Card R (rain, so \\(Q\\)): the rule does not say that only aquatic animals go with rain, so any animal on the back is allowed. Turning R tests the converse, which is the usual mistake (option D).</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.3": {
+   "html": "<p><i>Dendro-</i> means tree and <i>chronology</i> means the dating of events. Dendrochronology is tree-ring dating. In seasonal climates a tree adds one growth ring each year, so counting the annual rings gives the tree's age. The ring widths also record past climate. Option (C) describes this.</p>\n<p>The other options are different fields: (A) analysing ice-core layers is glaciology/palaeoclimatology, (B) reading crustal history from rock minerals is petrology/geochronology, and (D) diagnosing disease from hair is hair (trichological) analysis.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "G.4": {
+   "html": "<p>We need the force whose net work over one closed lap is <i>not</i> zero, because that makes the statement incorrect.</p>\n<ul><li>(B) Normal force: it is vertical and the displacement is horizontal, so \\(W=\\int \\vec N\\cdot d\\vec r=0\\) at every instant.</li>\n<li>(C) Gravity: it is conservative, so its work around any closed path is zero: \\(\\oint m\\vec g\\cdot d\\vec r = -mg\\,\\Delta h = 0\\) when the athlete returns to the start. (Here it is also perpendicular to the motion.)</li>\n<li>(D) Centrifugal force: in the athlete's rotating frame it points radially outward, perpendicular to the velocity along the circle, so it does no work.</li>\n<li>(A) Friction: it is non-conservative and its work depends on the path. A dissipative frictional force does not average to zero around a closed loop, because energy goes into heat. So \"no net work is done by friction\" is the incorrect statement.</li></ul>\n<p>(Strictly, static friction at a non-slipping foot does no work in the ground frame. The question treats friction as the generic non-conservative force, which is why it is the only option without a general zero-work argument.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.5": {
+   "html": "<p>Track the marbles step by step.</p>\n<ol><li>Mary snatches Neelam's marbles. Mary: \\(M_i+N_i\\). Neelam: \\(0\\).</li>\n<li>The teacher gives Neelam as many as Mary holds. Neelam: \\(M_i+N_i\\).</li>\n<li>Neelam returns as many as she originally had (\\(N_i\\)): \\(N_f=(M_i+N_i)-N_i=M_i\\).</li>\n<li>Mary returns as many as Neelam still has (\\(N_f=M_i\\)): \\(M_f=(M_i+N_i)-M_i=N_i\\).</li></ol>\n<p>So the two girls have simply swapped counts: \\(N_f=M_i\\) and \\(M_f=N_i\\), always.</p>\n<p>Options (B) and (C) need strict inequalities, but \\(M_f=N_i\\) and \\(N_f=M_i\\) are equalities. (D) holds only in the special case \\(M_i=N_i\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.6": {
+   "html": "<p>In normal (bright) light, vision is photopic: the cones do the work and the rods are saturated. The eye's overall sensitivity is the sum of the cone responses weighted by how many cones of each type there are.</p>\n<ul><li>L cones: 64 % of cones, peak at 564 nm (yellow-green).</li>\n<li>M cones: 32 %, peak at 534 nm (green).</li>\n<li>S cones: only 2 %, peak at 420 nm (blue-violet).</li></ul>\n<p>About 96 % of the cones peak between 534 and 564 nm, so the combined curve peaks in between, near 555 nm. That is the green-yellow part of the spectrum bar in the figure.</p>\n<p>(A) violet-blue relies on the scarce S cones. (B) yellow-red lies beyond the peaks, where the L and M curves are falling. (C) blue-cyan is near the 498 nm peak of the rods, which sets sensitivity in <i>dim</i> (scotopic) light, not normal light.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "G.7": {
+   "html": "<p>The passage says the fovea has \"a higher ratio of ganglion and bipolar cells which makes nearly a 1:1 mapping of photoreceptors to these cells\". Each foveal cone has its own private line to the brain. In the periphery, many rods converge on one ganglion cell. So the claim in (A), that the fovea has more photoreceptors than ganglion and bipolar cells, contradicts the passage. (A) is the INCORRECT statement.</p>\n<p>The others are correct. (B) The fovea is packed with cones, which \"perform mostly in bright light\", so it serves daylight vision. (C) The passage calls it \"the center of the sharpest vision (acuity) and location of color perception\". (D) Only the small foveal region sees sharply, so we keep moving our eyes and head to bring objects of interest onto both foveas.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.8": {
+   "html": "<p>Night blindness (nyctalopia) is poor vision in dim light. According to the passage, the rods form \"an exceedingly sensitive detector, which provides vision in dim light that cones cannot detect\". So a defect in the rods causes night blindness. The commonest cause is vitamin A deficiency: retinal, made from vitamin A, is the light-absorbing part of rhodopsin, the rods' only pigment.</p>\n<p>Cone defects affect colour and daylight vision (for example, colour blindness). Ganglion or bipolar cell damage would affect vision in all light conditions, not specifically at night.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "G.9": {
+   "html": "<p>The y-axis is logarithmic, so the straight best-fit line means a constant doubling time. Read two points far apart on the line:</p>\n<ul><li>1971 (4004): about \\(2\\times10^{3}\\) transistors.</li>\n<li>2013 (Ivy Bridge): about \\(10^{9}\\) transistors.</li></ul>\n<p>Number of doublings in 42 years:</p>\n\\[ n=\\log_2\\!\\frac{10^{9}}{2\\times10^{3}}=\\log_2(5\\times10^{5})\\approx 18.9 \\]\n\\[ \\text{doubling time}\\approx\\frac{42\\ \\text{yr}}{18.9}\\approx 2.2\\ \\text{yr} \\]\n<p>A quick check: the line climbs about one decade (a factor of 10, which is \\(\\approx 3.3\\) doublings) every 7 years, and \\(7/3.3\\approx2.1\\) years. One year would be far too steep: \\(2^{42}\\approx4\\times10^{12}\\). Three or four years would be too shallow: \\(2^{14}\\approx1.6\\times10^{4}\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "G.10": {
+   "html": "<p>On the graph, \\(\\log T\\) is plotted against the year, and the data fall on a straight line:</p>\n\\[ \\log_{10}T = m\\,y + c \\]\n<p>Taking antilogs:</p>\n\\[ T = 10^{c}\\,\\left(10^{m}\\right)^{y} = a\\,b^{y},\\qquad a=10^{c},\\ b=10^{m} \\]\n<p>This is exponential growth, with \\(b\\approx 2^{1/2}\\) per year for a doubling every two years.</p>\n<p>(A) and (B) are logarithmic growth, which slows down and would curve flat on this plot. (C), a power law \\(a\\,y^{b}\\), gives a straight line only on a log-log plot (\\(\\log T\\) against \\(\\log y\\)), not against \\(y\\) itself.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.1": {
+   "html": "<p>The idea is that once production of a molecule stops, cell division dilutes the amount each cell holds.</p>\n<ul><li>P needs lactose for expression and selenium for activity. Once both are removed, no new P is made and existing P is inactive, so no more H<sup>+</sup> is produced by this reaction.</li>\n<li>The H<sup>+</sup> already present is shared between the two daughter cells at every division, so the H<sup>+</sup> per cell halves each generation.</li></ul>\n<p>After 10 generations the dilution factor is</p>\n\\[ 2^{10}=1024\\approx10^{3} \\]\n\\[ \\Delta\\mathrm{pH}=\\log_{10}\\frac{[\\mathrm{H^+}]_{\\text{start}}}{[\\mathrm{H^+}]_{\\text{end}}}=\\log_{10}(1024)\\approx3.0 \\]\n<p>The starting value (printed as \"10<sup>6</sup> M\", evidently \\(10^{-6}\\) M, which is pH 6) does not matter for the <i>change</i>. Only the 1000-fold dilution counts, so pH rises by 3.</p>\n<p>This is an idealised calculation. It counts only the H<sup>+</sup> released by P's reaction and ignores the cell's buffers and the ionisation of water.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "B.2": {
+   "html": "<p>A drug that works by blocking the catalytic site can only inhibit a human enzyme if the human enzyme's catalytic site is built in essentially the same way. DNA polymerases from bacteria to humans share a conserved catalytic core: the \"palm\" domain with two Mg<sup>2+</sup> ions held by conserved aspartates, which attack the incoming dNTP. So a molecule that occupies this site in <i>E. coli</i> polymerase can also occupy it in human replicative polymerases. Rapidly dividing cancer cells depend most on replication, so they are hit hardest.</p>\n<p>(C) explains why cancer cells are more <i>sensitive</i>, but rapid division is useless if the drug cannot bind the human enzyme. (B) and (D) are true facts (both need an RNA primer, and replication is bidirectional), but they have nothing to do with blocking the catalytic site.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.3": {
+   "html": "<p>A lysosome is a simple membrane-bound vesicle with no internal scaffold. A fluid lipid bilayer has a surface (interfacial) free energy, so a free vesicle takes the shape with the least surface area for its volume: a sphere. A soap bubble or an oil droplet rounds up for the same reason, minimising surface tension.</p>\n<p>The ER, the Golgi stacks and mitochondria keep their non-spherical shapes only because specific proteins work against this tendency: curvature-forming proteins such as reticulons shape ER tubules, matrix proteins hold the Golgi cisternae flat, and cristae-shaping proteins and the cytoskeleton shape mitochondria.</p>\n<p>(C) Genes shape the <i>other</i> organelles, but the lysosome's spherical shape is the default that physics gives. (D) The acidic pH inside the lysosome serves its hydrolases and does not set its shape. (B) has no basis.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.4": {
+   "html": "<p>A peptide made entirely of D-amino acids is the exact mirror image (enantiomer) of the same sequence made of L-amino acids. Under identical, achiral conditions the two enantiomers have the same energies, so the D-peptide folds into the mirror image of whatever the L-peptide adopts.</p>\n<ul><li>Reflection keeps the type of secondary structure (a helix stays a helix with the same 3.6 residues per turn) and the sequence order (N-terminus at residue 1, C-terminus at residue 25).</li>\n<li>Reflection reverses handedness, so a right-handed \\(\\alpha\\)-helix becomes a left-handed \\(\\alpha\\)-helix.</li></ul>\n<p>So the D-peptide forms the same single helix from residue 1 to 25 with the opposite twist. That is option (D), drawn with the opposite handedness to (A). (A) is the original right-handed helix. (B) (helix-loop-strand) and (C) (\\(\\beta\\)-hairpin) would need a different fold, which a mirror reflection cannot produce.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.5": {
+   "html": "<p>Each PCR cycle runs: denature (about 94 °C), anneal primers (about 50 to 60 °C), extend. <i>E. coli</i> DNA polymerase (or its Klenow fragment) is heat-labile and is destroyed irreversibly at the denaturation temperature. So fresh enzyme must be supplied in every cycle, at a time when it can work before the next heating step. That time is right after annealing, when primers are bound to the single-stranded templates. Extension is then done at a temperature the <i>E. coli</i> enzyme tolerates, about 37 °C. This is how the first PCRs were done (Saiki and Mullis, 1985), before <i>Taq</i> polymerase came into use.</p>\n<ul><li>(A) Added before denaturation: the enzyme is killed at 94 °C before it extends anything.</li>\n<li>(B) Added after extension: the next step is denaturation, which kills it, so it is never present when primers are annealed.</li>\n<li>(C) Added once in excess: it is all inactivated in the first denaturation, so the amount does not help.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.6": {
+   "html": "<p>Two facts decide this question.</p>\n<ol><li>Conjugation needs direct cell-to-cell contact (through the sex pilus), and it transfers the <i>plasmid</i>. It does not transfer genes on the chromosome.</li>\n<li>An <i>E. coli</i> cell is about 0.5 to 1 µm wide and 2 µm long.</li></ol>\n<p><b>Experiment 1</b> (0.22 µm filter): the medium is pushed back and forth by pressure and suction, but the bacteria cannot pass the pores, which are smaller than a cell. P and Q never touch, so there is no conjugation. Q stays ampicillin-sensitive and P stays tetracycline-sensitive. (This is the Davis U-tube experiment showing that contact is required.)</p>\n<p><b>Experiment 2</b> (30 µm filter): cells pass freely and meet. The ampicillin-resistance <i>plasmid</i> of P is transferred into Q, so Q becomes ampicillin resistant. Q's tetracycline resistance is chromosomal, so it is not transferred by conjugation, and P does not become tetracycline resistant.</p>\n<p>So (A) and (D) fail because there is no contact in experiment 1, and (B) fails because a chromosomal gene is not transferred.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.7": {
+   "html": "<p>The stages of the trace are:</p>\n<ul><li>1: resting potential (about −70 mV).</li>\n<li>2: depolarisation to threshold (−55 mV).</li>\n<li>3: rising phase. Voltage-gated Na<sup>+</sup> channels open and Na<sup>+</sup> flows <i>in</i>, driving the potential to about +30 mV.</li>\n<li>4: falling phase (repolarisation). Na<sup>+</sup> channels inactivate, and voltage-gated K<sup>+</sup> channels, which open more slowly, are now open. K<sup>+</sup> flows <i>out</i> down its concentration gradient, and this makes the inside negative again.</li>\n<li>5: hyperpolarisation (undershoot), because the K<sup>+</sup> channels close slowly.</li></ul>\n<p>So stage 4 is K<sup>+</sup> efflux through open K<sup>+</sup> channels.</p>\n<p>(B) There is no equilibrium during a rapidly changing potential. (C) K<sup>+</sup> moves out, not in. (D) Opening Na<sup>+</sup> channels causes Na<sup>+</sup> <i>influx</i>, and that happens in stage 3.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "B.8": {
+   "html": "<p>The pathway is \\(\\xrightarrow{L} G \\xrightarrow{N} H \\xrightarrow{P} I \\xrightarrow{M} J \\xrightarrow{O} K\\), with I feeding back to inhibit P and J feeding back to inhibit L. The I to J step (enzyme M) is rate-limiting, so M sets the flux to K and therefore the height.</p>\n<ul><li>(A) Silencing M blocks the pathway at I to J, so there is no J and no K, and the plant is short. False.</li>\n<li>(B) Silencing N blocks G to H, so no K is made and the plant is short. False.</li>\n<li>(C) Extra P converts H to I faster, but this step is not the bottleneck. I simply piles up in front of the slow M step, and the accumulated I inhibits P anyway (feedback). The flux to K is still set by M, so height does not change. True.</li>\n<li>(D) Extra O speeds up J to K, a step downstream of the bottleneck. The supply of J is still limited by M, so the flux to K does not increase. Admittedly, extra O would also lower J and relieve its inhibition of L, but the extra upstream intermediate still has to pass through the slow M step. No gain in height. False.</li></ul>\n<p>The general principle is that, in a linear pathway, overexpressing an enzyme other than the rate-limiting one does not raise the final output.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "B.9": {
+   "html": "<p>Deer and rabbit use exactly the same resource at the same rate, so they occupy the same niche. By the competitive exclusion principle, one should drive the other extinct unless something limits each species more than it limits its competitor. Predation is excluded by the question. The remaining mechanism is self-limitation.</p>\n<p>In Lotka–Volterra competition terms, stable coexistence needs each species to depress its own growth more than it depresses the other's. That means the competition coefficients satisfy \\(\\alpha_{12}\\lt K_1/K_2\\) and \\(\\alpha_{21}\\lt K_2/K_1\\), which reduces to \\(\\alpha\\lt1\\) when the carrying capacities are similar. In words: intraspecific competition is stronger than interspecific competition. Then whichever species becomes common holds itself back, and the rarer one can recover.</p>\n<p>(C) is the condition for competitive exclusion, the opposite. (A) and (B) are population statements that do not explain coexistence. A fox population larger than its prey would also be ecologically implausible, and predation has been ruled out anyway.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.10": {
+   "html": "<p>Check each statement against the chemiosmotic picture of the light reactions.</p>\n<ul><li>(i) True. Photolysis of water releases H<sup>+</sup> into the lumen, and the cytochrome b<sub>6</sub>f complex pumps more H<sup>+</sup> from the stroma into the lumen. The lumen reaches about pH 5 and the stroma about pH 8, so [H<sup>+</sup>] in the lumen is roughly \\(10^{3}\\) times higher.</li>\n<li>(ii) True. H<sup>+</sup> flows back down its gradient, from the lumen to the stroma, through CF<sub>0</sub>CF<sub>1</sub> ATP synthase. This drives ADP + P<sub>i</sub> \\(\\to\\) ATP (photophosphorylation).</li>\n<li>(iii) True. The oxygen-evolving (Mn<sub>4</sub>CaO<sub>5</sub>) complex of photosystem II splits water: \\(2\\,\\mathrm{H_2O}\\to\\mathrm{O_2}+4\\,\\mathrm{H^+}+4e^-\\). Its electrons refill the oxidised reaction centre P680<sup>+</sup> of PSII.</li></ul>\n<p>All three statements are correct.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.11": {
+   "html": "<p><b>Set-up.</b> The cross RRGG × rrgg gives F<sub>1</sub> RrGg. The seeds sown are the next generation, segregating 9 : 3 : 3 : 1. For 800 seeds:</p>\n<table><tr><th>Phenotype</th><th>Fraction</th><th>Seeds</th></tr>\n<tr><td>round green (R_G_)</td><td>9/16</td><td>450</td></tr>\n<tr><td>round yellow (R_gg)</td><td>3/16</td><td>150</td></tr>\n<tr><td>wrinkled green (rrG_)</td><td>3/16</td><td>150</td></tr>\n<tr><td>wrinkled yellow (rrgg)</td><td>1/16</td><td>50</td></tr></table>\n<p><b>Match the survivors to these classes</b>, using the plants that reached flowering:</p>\n<ul><li>Temperate: 775 of 800 reach flowering, and the yield is green : yellow = 6.2 : 2.0 \\(\\approx\\) 3 : 1, the normal Mendelian result. Nearly all classes grow.</li>\n<li>Tropical: 350 = 7/16 of 800 = 150 + 150 + 50. Every class except round green survives, and the yield is mixed green (1.5 kg) and yellow (2.1 kg).</li>\n<li>Tropical with microbes: 208 \\(\\approx\\) 200 = 4/16 = 150 + 50. Only the yellow (gg) classes survive, and the yield is almost all yellow (2.05 of 2.1 kg).</li>\n<li>Tropical with microbes and salt: 48 \\(\\approx\\) 50 = 1/16. Only wrinkled yellow (rrgg) survives, and the yield is 0.50 of 0.51 kg yellow.</li></ul>\n<p><b>The options</b></p>\n<ul><li>(A) False. \"Green seeds\" include round green, which all fail in the tropics: 450 of the 600 green seeds, or 75 %, are wasted. The 3 : 4 green : yellow ratio is only the ratio of <i>survivors</i> from a segregating sowing, not a sowing recommendation.</li>\n<li>(B) True. In the tropics all wrinkled seeds survive (200 of 200), but only 150 of 600 round seeds (25 %, the round yellow ones) do.</li>\n<li>(C) False. Round yellow plants (R_gg) grow and set seed in the tropics, and even under microbial infection.</li>\n<li>(D) True. Under microbial infection essentially only gg (yellow-seeded) plants survive, and yellow makes up about 98 % of the yield (2.05 of 2.1 kg). So sowing only yellow seeds is best.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.12": {
+   "html": "<p>First, what each plasma sample contains:</p>\n<ul><li><b>Draw 1</b> (during the illness): high levels of innate cytokines (interferons, IL-1, IL-6, TNF-\\(\\alpha\\)), which are pyrogens and antiviral signals, plus only low, early antibody levels.</li>\n<li><b>Draw 2</b> (7 days after recovery): the virus and the acute cytokines have been cleared, and virus-specific antibodies (IgG) are at high titre. This is convalescent plasma.</li></ul>\n<p>Now each option:</p>\n<ul><li>(A) False. Draw 2 was taken after recovery, so it carries no viral antigen to immunise with. Plasma is also evidently not infectious, since animal M got no disease. Besides, an active humoral response takes one to two weeks to develop, while O was protected immediately on challenge.</li>\n<li>(B) True. M received draw 1 and <i>no</i> virus, yet developed fever. The pyrogenic cytokines in the plasma, interferons among them, reset the hypothalamic set-point and cause fever without infection.</li>\n<li>(C) True. Antibodies in convalescent plasma neutralised the challenge virus at once. This is passive immunity: ready-made antibodies, not ones the recipient produced.</li>\n<li>(D) True. N received the same interferon-rich draw 1. Interferons induce an antiviral state in cells, a general, innate protection that limits viral replication. So disease was mild rather than severe as in the untreated control P, but not absent as in O.</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.13": {
+   "html": "<p>What the table shows: one Q gene is present in Hydra, worms and fishes, so it is ancestral. It is absent in insects. Its copy number rises through the vertebrates (2, 3, 4, 5), and the set of P ligands that elicit a response changes and widens.</p>\n<ul><li>(A) Not supported. Mammals do not respond to P3 at all, and competition requires P3 to bind the same receptors. Nothing in the data shows that P3 binds mammalian Q. The lack of response suggests it does not.</li>\n<li>(B) Likely. A receptor with no ligand is under no selection to stay functional, so it can decay and be lost. If insects stopped making P-type transmitters, losing Q follows naturally. (\"Use it or lose it\".)</li>\n<li>(C) Likely, as intended. Q was present in the common ancestor of the lineages that include Hydra and worms, so its absence in insects is a loss in the insect lineage. In the fossil record insects appear (about 480 to 400 million years ago) after the first fishes (about 530 million years ago). So a loss in insects is placed after fish had evolved. (Caution: the table alone does not date the loss. It rests on that chronology.)</li>\n<li>(D) Likely. The number of Q genes increases along with the diversity of P molecules that the animal responds to. Duplicated receptor copies are kept when they can specialise for new ligands, so ligand diversification and receptor gene multiplication go together (receptor-ligand co-evolution).</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.14": {
+   "html": "<p>All four antibiotics are equally hydrophilic and were used at the same concentration, so they diffuse equally through the agar. The width of the clear zone therefore reflects how potent each one is against this <i>Bacillus</i>. Zone sizes: Q2 (largest, completely clear) \\(\\gt\\) P2 (large, but with colonies inside) \\(\\gt\\) P1 \\(\\gt\\) Q1.</p>\n<ul><li>(A) True. Q2 gives the largest zone with no surviving colonies, so it is the most effective drug.</li>\n<li>(B) False. The colonies growing inside P2's zone are resistant mutants already in the population. Long-term use of P2 selects for them, so its effectiveness will fall. Being a newer derivative of P1 does not prevent this.</li>\n<li>(C) False. P1 and P2 are both cell-wall-synthesis inhibitors (P2 is a derivative of P1), so they probably share a target. A single target mutation can give cross-resistance to both, so combining them does not prevent resistance.</li>\n<li>(D) True. P1 (cell wall) and Q2 (protein synthesis) act on unrelated targets. A cell would need two independent mutations at the same time. If each arises with frequency about \\(10^{-7}\\), both arise together with frequency about \\(10^{-7}\\times10^{-7}=10^{-14}\\), which practically never happens. Of the choices, this combination is the least likely to select resistance.</li></ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "B.15": {
+   "html": "<p>How variegation forms: when a transposon inserts into (or leaves) a chlorophyll gene in one cell, all the cells descended from that cell inherit the change. The result is a clonal patch. The <i>timing</i> sets the patch size: an event early in leaf development gives a large sector, and a late event gives a small spot. The <i>frequency</i> sets how many patches there are.</p>\n<ul><li><b>Leaf P</b>: many small, scattered patches, finely mixed, with green specks inside the pale regions. Frequent, late events in which chlorophyll function is lost and regained in small cell lineages. This is the same pattern as McClintock's spotted kernels, where each spot marks the element jumping <i>out</i> and restoring the gene.</li>\n<li><b>Leaf Q</b>: a few large pale sectors with clean edges. Rare, early events propagated stably through many cell divisions.</li></ul>\n<p><b>The options</b></p>\n<ul><li>(A) False. Both leaves show clonal propagation. Each small spot in P is also a clone, just a smaller one from a later event.</li>\n<li>(B) True. The fine-grained, repeatedly interrupted pattern of P, including green restored within pale areas, mainly shows the transposon leaving and restoring chlorophyll function. Q's large stable sectors show insertion without visible reversion.</li>\n<li>(C) False. Green tissue of Q still carries the active transposon system elsewhere in its genome. Plants regenerated from it can undergo new insertions and become variegated again.</li>\n<li>(D) True. In both leaves the events are random (sporadic) in time and position. They differ only in timing and frequency.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

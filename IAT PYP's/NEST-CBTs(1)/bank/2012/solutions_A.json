@@ -1,0 +1,241 @@
+{
+ "paper": "2012",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p>In graph theory a problem is modelled by <i>vertices</i> (objects) and <i>edges</i> (pairwise connections between them), as the passage explains. The passage also warns not to confuse these with graphs of functions.</p>\n<ul><li>(A) Annual sales against year is a plot of a function (a bar chart or line chart of sales vs time). There are no objects joined in pairs, so it is not a graph-theory problem.</li>\n<li>(B) Computers (and the Internet connection point) are vertices, cables are edges: a network-connection problem (e.g. a minimum spanning tree).</li>\n<li>(C) Web-pages are vertices, hyperlinks are directed edges.</li>\n<li>(D) Households are vertices, roads between them are weighted edges: a shortest-route (travelling-salesman type) problem.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p>A graph in this sense is a set of vertices joined by edges (undirected or directed).</p>\n<ul><li>(A) Triangle PQR: vertices P, Q, R and three undirected edges PQ, QR, RP. A graph.</li>\n<li>(B) Segment QR: two vertices and one undirected edge. A graph.</li>\n<li>(C) Vector from P to Q: two vertices and one <i>directed</i> edge. The passage allows directed edges, so it is a graph.</li>\n<li>(D) A circle centred at P is a continuous curve of points all at a fixed distance from P. P is not on it, and there is no pair of vertices that the circle connects, so it is a geometric figure, not a vertex–edge structure.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>Vertices must be the objects in the study and edges must be the pairwise <i>relations or connections</i> between them.</p>\n<ul><li>(A) Particles are vertices and the mutual force between two particles is a pairwise relation, so forces as edges is valid.</li>\n<li>(B) In a bus network the natural vertices are stops and the edges are bus routes joining them. A zonal boundary does not join two stops; it is a line dividing a region. So this statement is false.</li>\n<li>(C) Receptors, neurons and effectors can be vertices, with nerve connections as edges.</li>\n<li>(D) Aid recipients (and donors or agencies) can be vertices, with the flow of aid as directed edges.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>Equation 1 is a carbon reduction: \\(\\ce{SiO2 + 2C} \\longrightarrow \\ce{Si + 2CO}\\) at very high temperature. An oxide impurity is reduced by carbon in the same furnace only if its metal holds oxygen less strongly than silicon does, i.e. the metal is lower in the reactivity series.</p>\n<ul><li>(A) Iron is far less reactive than silicon. Iron oxide is reduced by carbon routinely (that is how iron is made in a blast furnace): \\(\\ce{Fe2O3 + 3C} \\longrightarrow \\ce{2Fe + 3CO}\\). So iron ends up as metal in metallurgical-grade silicon, which is why the passage says the impurities include metals.</li>\n<li>(B), (C), (D) Aluminium, calcium and sodium are very electropositive. Their oxides are so stable that these metals are produced industrially by electrolysis, not by carbon reduction. They stay behind as oxide (slag) impurities.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>The silicate unit is \\(\\ce{SiO4^{4-}}\\): one Si atom bonded to four O atoms, with no lone pairs on Si. By VSEPR theory, four bonding pairs get as far apart as possible, at about \\(109.5^\\circ\\) (Si is \\(sp^3\\) hybridised). The result is a <b>tetrahedron</b> with Si at the centre and O at the four corners. Silicate minerals such as quartz and mica are built by these tetrahedra sharing corners.</p>\n<p>Square planar or square pyramidal shapes would need extra electron pairs on the central atom (e.g. \\(\\ce{XeF4}\\), \\(\\ce{BrF5}\\)). Octahedral needs six groups around the centre (e.g. \\(\\ce{SiF6^{2-}}\\)).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>The passage says the trichlorosilane is purified by <b>distillation</b>. Distillation separates substances by boiling point. \\(\\ce{SiHCl3}\\) is a volatile liquid that boils at about \\(32^\\circ\\text{C}\\). The impurities (metals, metal oxides and most metal chlorides) are solids that boil only at very high temperatures. Converting Si into \\(\\ce{SiHCl3}\\) therefore turns the silicon into something that can be boiled off and left clean of solid impurities. It is then reduced back to very pure Si (Equation 3).</p>\n<ul><li>(A) Easy oxidation plays no role in the purification.</li>\n<li>(B) The reduction by \\(\\ce{H2}\\) is a separate later step (Equation 3), done after distillation.</li>\n<li>(C) \\(\\ce{SiHCl3}\\) reacts (hydrolyses) violently with water, so it cannot be separated by dissolving it.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>The overall trend: HDI rises steeply with electricity use up to about 5000–8000 kWh/person·year, then levels off at roughly 0.93–0.97. Extra consumption beyond that point gives almost no extra HDI.</p>\n<ul><li>(A) USA is at about 14000 kWh and HDI about 0.93. That is on the flat part of the curve, close to Australia and Canada. It uses a lot of energy, but its point lies near the plateau of the trend, not significantly away from it. This is the statement <b>not consistent</b> with the graph.</li>\n<li>(B) India is at about 1000 kWh and HDI about 0.63: low on both. Consistent.</li>\n<li>(C) The circled cluster (UK, Germany, France, Japan, …) is at about 6000–8500 kWh with HDI about 0.93–0.95. That is where the curve first reaches the plateau, so it roughly marks the optimal consumption for high HDI. Consistent.</li>\n<li>(D) Saudi Arabia is at about 7000 kWh but HDI only about 0.78, while the trend at 7000 kWh gives about 0.93. So it uses more electricity than its HDI would suggest. Consistent.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>Use the factor theorem in \\(m\\): \\((m-k)\\) is a factor if the polynomial vanishes at \\(m=k\\).</p>\n<p>At \\(m=1\\):</p>\n\\[(x-a)(1)^2+(a+x)(1)-2x = x-a+a+x-2x = 0,\\]\n<p>so \\((m-1)\\) is a factor. Dividing gives</p>\n\\[(x-a)m^2+(a+x)m-2x=(m-1)\\big[(x-a)m+2x\\big].\\]\n<p>(Check: \\((m-1)[(x-a)m+2x]=(x-a)m^2+2xm-(x-a)m-2x=(x-a)m^2+(x+a)m-2x\\).)</p>\n<ul><li>(A) At \\(m=-1\\) the value is \\((x-a)-(a+x)-2x=-2x-2a\\neq 0\\) in general.</li>\n<li>(C) At \\(x=a\\) the value is \\(2am-2a=2a(m-1)\\neq0\\) in general, so \\(x-a\\) is not a factor.</li>\n<li>(D) At \\(x=-a\\) the value is \\(-2am^2+2a=-2a(m^2-1)\\neq 0\\) in general.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>Track the X chromosome. A male gets his X from his <b>mother</b> and his Y from his father.</p>\n<ul><li>Mr. A's paternal grandmother is his father's mother. Her X went to Mr. A's father, but Mr. A's father passed his <b>Y</b>, not his X, to Mr. A. So Mr. A's single X came from his own mother, whose line has nothing to do with the affected grandmother. Mr. A therefore cannot carry her X-linked allele.</li>\n<li>Each daughter gets Mr. A's X (normal) and one of Mrs. A's X chromosomes. Mrs. A's lineage has no history of the disorder, so her X chromosomes are taken as normal.</li></ul>\n<p>Neither parent carries the allele, so neither daughter can have the disorder:</p>\n\\[P(\\text{at least one daughter affected}) = 0.\\]\n<p>The values 0.125 and 0.0625 come from wrongly assuming that Mr. A might have inherited the allele through his father.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>The \\(d_{xy}\\) orbital has angular part proportional to \\(xy\\): positive lobes in quadrants I and III, negative lobes in II and IV. The orbital is \"identical\" after an operation only if \\(xy\\) keeps its value, including its sign, at every point. Apply each operation to \\((x,y,z)\\):</p>\n<table><tr><th>Operation</th><th>\\((x,y,z)\\to\\)</th><th>\\(xy\\to\\)</th></tr>\n<tr><td>(A) \\(C_2\\) about Y</td><td>\\((-x,\\,y,\\,-z)\\)</td><td>\\(-xy\\)</td></tr>\n<tr><td>(B) \\(C_2\\) about X</td><td>\\((x,\\,-y,\\,-z)\\)</td><td>\\(-xy\\)</td></tr>\n<tr><td>(C) Reflection in YZ plane</td><td>\\((-x,\\,y,\\,z)\\)</td><td>\\(-xy\\)</td></tr>\n<tr><td>(D) Reflection in XY plane</td><td>\\((x,\\,y,\\,-z)\\)</td><td>\\(xy\\)</td></tr></table>\n<p>In (A)–(C) the shape lands on itself but the + and − lobes swap, so the orbital changes sign and is not identical. Reflection in the XY plane, the plane that contains all four lobes, only flips \\(z\\), on which \\(d_{xy}\\) does not depend. So it leaves the orbital unchanged.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p>Perfect squares can only end in 0, 1, 4, 5, 6 or 9 (since \\(0^2,\\dots,9^2\\) end in 0, 1, 4, 9, 6, 5, 6, 9, 4, 1).</p>\n<ul><li>436928 ends in 8, 469232 ends in 2 and 478637 ends in 7. None can be a square.</li>\n<li>452929 ends in 9, so its root ends in 3 or 7. Since \\(670^2=448900\\) and \\(680^2=462400\\), the root is between 670 and 680, so try 673 and 677: \\(673^2=(670+3)^2=448900+4020+9=452929\\). It works.</li></ul>\n\\[452929 = 673^2.\\]<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>With \\(n=20\\) marks in descending order, the median is the average of the 10th and 11th values:</p>\n\\[\\text{Median}=\\frac{x_{10}+x_{11}}{2}.\\]\n<p>Only positions 1, 2, 19 and 20 were erased, so \\(x_{10}\\) and \\(x_{11}\\) are still on the sheet and the median can still be found exactly.</p>\n<ul><li>(A) The mean needs the sum of all 20 marks, so the four missing values change it.</li>\n<li>(B) The mode could be one of the erased values, for example if the top two students had the same mark and no other mark repeats. So it is not definitely unaffected.</li>\n<li>(D) is wrong because the median is unaffected.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p>Water-borne diseases spread by drinking water contaminated with faeces (faecal–oral route). Infectious jaundice (hepatitis A and E viruses), dysentery (<i>Shigella</i>, <i>Entamoeba</i>) and cholera (<i>Vibrio cholerae</i>) are all of this kind.</p>\n<p>The other options each include a disease spread another way. Malaria (<i>Plasmodium</i>, carried by the <i>Anopheles</i> mosquito) and filaria (worms carried by <i>Culex</i> mosquitoes) are vector-borne. Tetanus comes from <i>Clostridium tetani</i> spores in soil entering wounds.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p><b>Molality</b> is defined as</p>\n\\[m=\\frac{\\text{moles of solute}}{\\text{mass of solvent in kg}},\\]\n<p>so it is exactly the number of moles of solute in 1 kg of solvent. It does not change with temperature because it uses masses.</p>\n<p>The other terms are all per litre of <i>solution</i>. Molarity is moles per litre, normality is gram-equivalents per litre, and formality is formula-weights per litre.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p>Marie Curie won the 1911 Nobel Prize in Chemistry for discovering the elements radium and polonium (and isolating radium). 2011 was the centenary of that prize, and the International Year of Chemistry honoured it. It was her second Nobel Prize, after the 1903 Physics prize.</p>\n<p>The other options do not fit 1911. Hahn's chemistry prize for nuclear fission was the 1944 prize. Arrhenius won in 1903. Mendeleev never received a Nobel Prize.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p>DNA studies, especially of mitochondrial DNA (\"mitochondrial Eve\") and the Y chromosome, show that modern humans have their greatest genetic diversity in sub-Saharan Africa. All non-African populations carry only a subset of African variation. This points to an African origin about 200,000 years ago, followed by migration out of Africa (the \"Out of Africa\" model). Of the options, only Central Africa places the origin in Africa. (Most studies point to East or southern Africa, but Africa is the key point.) The Middle East was an early migration route out of Africa, and East Asia and the Indian subcontinent were settled later.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p>Polio (poliomyelitis) is caused by the <b>poliovirus</b>, a small single-stranded RNA enterovirus. It spreads by the faecal–oral route, multiplies in the gut, and can invade motor neurons of the spinal cord, causing paralysis. Because it is a virus, antibiotics do not work; it is prevented by vaccination (oral polio vaccine and injected inactivated vaccine). In 2012 WHO removed India from the list of polio-endemic countries, and India was certified polio-free in 2014.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p>LAN stands for <b>Local Area Network</b>: computers linked over a small area such as a home, a school or an office building, usually by Ethernet or Wi-Fi. Networks over larger areas are called MAN (Metropolitan Area Network) and WAN (Wide Area Network). The other expansions offered are not standard terms.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.19": {
+   "html": "<p><b>Maitri</b>, India's permanent research station at the Schirmacher Oasis in Antarctica, was set up in 1989 and is still in use. Dakshin Gangotri, the first Indian station (1983–84), was buried in ice and decommissioned around 1990. Rohini is a series of ISRO satellites. Megha (Megha-Tropiques) is an Indo-French weather satellite. India's third station, Bharati, opened in 2012.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.1": {
+   "html": "<p>In the Meselson–Stahl design, cells grown in heavy \\(\\ce{^{15}N}\\) are moved to light \\(\\ce{^{14}N}\\) medium. DNA is then spun in a CsCl density gradient after each generation. The three models predict different band patterns:</p>\n<table><tr><th>Model</th><th>Generation 1</th><th>Generation 2</th></tr>\n<tr><td>Semi-conservative</td><td>one hybrid (intermediate) band</td><td>hybrid + light</td></tr>\n<tr><td>Dispersive</td><td>one intermediate band</td><td>one band, slightly lighter</td></tr>\n<tr><td>Conservative</td><td>one heavy + one light band, no hybrid</td><td>heavy + light (light stronger)</td></tr></table>\n<p>The figure shows only bands at the \\(\\ce{^{15}N}\\) and \\(\\ce{^{14}N}\\) positions from generation 1 onward, with <b>no intermediate band</b>. The heavy band stays the same amount, so it looks relatively fainter as the light band grows darker by generation 3. So the original double helix stays intact and each copy is made of entirely new strands: <b>conservative</b> replication.</p>\n<p>Note: the real Meselson–Stahl experiment gave the hybrid band and proved semi-conservative replication. This question shows hypothetical data, and the answer must follow the figure.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>To save water, a desert animal must make very concentrated urine. Water leaves the collecting duct by osmosis into the kidney medulla, so the saltier the medulla, the more water is taken back. The loop of Henle builds this salt gradient by countercurrent multiplication: the ascending limb pumps out \\(\\ce{NaCl}\\) and the descending limb loses water. A <b>longer loop</b> extends deeper into the medulla and creates a steeper gradient, so the urine can be far more concentrated. Desert rodents such as the kangaroo rat have exceptionally long loops.</p>\n<ul><li>(A) A short collecting duct would give less time for water reabsorption, so more water would be lost.</li>\n<li>(C) The distal tubule mainly fine-tunes salt balance, so shortening it would not help.</li>\n<li>(D) A large Bowman's capsule would increase filtration and so increase water loss.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p>The mRNA is made complementary to the <b>template</b> strand. So it has the same base sequence as the other (coding) strand, with U in place of T. Compare the compositions:</p>\n<table><tr><th></th><th>G</th><th>A</th><th>T/U</th><th>C</th></tr>\n<tr><td>mRNA</td><td>24</td><td>29.6</td><td>25.8 (U)</td><td>20</td></tr>\n<tr><td>Strand 1</td><td>23.8</td><td>30</td><td>26 (T)</td><td>20</td></tr>\n<tr><td>Strand 2</td><td>20</td><td>26.2</td><td>30 (T)</td><td>24.1</td></tr></table>\n<p>Strand 1 matches the mRNA base for base (G≈G, A≈A, T≈U, C≈C), so strand 1 is the coding (sense) strand. Strand 2 has the complementary composition: its T (30) pairs with mRNA A (29.6), its A (26.2) with mRNA U (25.8), its C (24.1) with mRNA G (24) and its G (20) with mRNA C (20). So <b>strand 2</b> is the template.</p>\n<p>Option (A) is the usual mistake: the strand that looks like the mRNA is the coding strand, not the template.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p>The passage says telomeres get shorter with every replication. When they become too short, the cell stops dividing (senescence). Telomerase rebuilds telomeres, so it is needed most in cells that must keep dividing over a lifetime. <b>Stem cells</b> self-renew continually to replace tissue, and they keep high telomerase activity (as do germ cells and most cancer cells).</p>\n<ul><li>(A) Differentiated cells divide little or not at all, and usually switch telomerase off.</li>\n<li>(C) Respiration is about making energy, not about DNA replication, so being \"actively respiring\" does not call for telomere upkeep.</li>\n<li>(D) Aging (senescent) cells are aging precisely because their telomeres are short and telomerase activity is low.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>Primary response: <b>IgM</b> is the first antibody made after first exposure. It appears early, peaks quickly and falls fast. Memory cells are not class-switched to IgM, so a second exposure gives a similar small, short IgM peak again.</p>\n<p>Secondary response: B cells switch to <b>IgG</b>, which rises a little later, lasts longer, and on second exposure rises much faster and higher from memory B cells.</p>\n<p>In the graph, curve <b>A</b> (solid) has a modest primary rise and a much larger, long-lasting secondary rise: IgG. Curve <b>B</b> (dashed) appears first, gives small brief peaks of about the same size after each exposure: IgM. So A, B = IgG, IgM.</p>\n<p>Option (B) reverses the two. IgA is mainly found in secretions on mucous surfaces, and IgE is linked to allergy and parasites; neither is the main serum response to a vaccine.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p>Photosynthesis gives the plant carbon (from \\(\\ce{CO2}\\)), oxygen, and hydrogen (from water). Insectivorous plants such as pitcher plants, sundews and the Venus flytrap typically grow in bogs and acidic, waterlogged soils that are very poor in <b>nitrogen</b>. Digesting insect proteins releases amino acids and ammonium, which make up for the shortage of soil nitrate. That is why these plants evolved to trap insects. Carbon, oxygen and hydrogen are not limiting for a green plant.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p>Mendel's <b>principle of independent assortment</b> says the alleles of different genes are distributed to gametes independently of each other. That holds only for genes on different chromosomes (or very far apart on one). Linked genes sit close together on the same chromosome, so they tend to be inherited together. The result is more parental combinations and fewer recombinants than the expected 9:3:3:1 or 1:1:1:1 ratios; only crossing over separates them.</p>\n<ul><li>(A) Segregation still holds: each gene's two alleles still separate into different gametes.</li>\n<li>(B) and (D) Dominance and incomplete dominance describe how two alleles of <i>one</i> gene interact, which linkage does not affect.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Mitochondria</b> (from an engulfed aerobic α-proteobacterium) and <b>chloroplasts</b> (from an engulfed cyanobacterium) are thought to come from endosymbiosis. The evidence:</p>\n<ul><li>they are enclosed by a double membrane;</li>\n<li>they carry their own circular DNA, like bacteria;</li>\n<li>they have bacteria-like 70S ribosomes;</li>\n<li>they divide by binary fission;</li>\n<li>their DNA sequences are closest to those of these bacterial groups.</li></ul>\n<p>The Golgi body, the endoplasmic reticulum and lysosomes have none of these features. They belong to the endomembrane system, which formed by infolding of the cell's own membrane. So every other option includes at least one organelle of non-endosymbiotic origin.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>Glucose → pyruvate</b> is glycolysis, which makes a net 2 ATP per glucose by substrate-level phosphorylation (plus 2 NADH). So <b>X = ATP</b>.</p>\n<p>Without oxygen, pyruvate is reduced so that NADH is re-oxidised to \\(\\ce{NAD+}\\) and glycolysis can continue. There are two routes:</p>\n<ul><li>Lactic acid fermentation (muscle, lactic bacteria): pyruvate + NADH → <b>lactate</b>, with <b>no</b> \\(\\ce{CO2}\\) released. This is the branch without \\(\\ce{CO2}\\): <b>Y = lactate</b>.</li>\n<li>Alcoholic fermentation (yeast): pyruvate → acetaldehyde + \\(\\ce{CO2}\\), then acetaldehyde + NADH → <b>ethanol</b>. This is the branch that releases \\(\\ce{CO2}\\): <b>Z = ethanol</b>.</li></ul>\n<p>Option (A) swaps Y and Z. Options (B) and (C) put ATP where a fermentation product belongs.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p>Check each statement:</p>\n<ol><li><b>True.</b> Meiosis (crossing over and independent assortment) and the random fusion of gametes make sexually produced offspring genetically different from each other.</li>\n<li><b>False.</b> Asexual offspring come from the parent by mitosis, so they are clones: identical to each other <i>and</i> to the parent.</li>\n<li><b>True.</b> The variation produced by sexual reproduction is the raw material for natural selection, so a population can adapt better.</li>\n<li><b>True.</b> All asexual offspring share one genotype, so a change that harms one (a new pathogen, a change in climate) harms all.</li>\n<li><b>False.</b> A bisexual (hermaphrodite) flower makes both pollen and ovules and can self-pollinate. Gametes still form by meiosis and fuse, so that is sexual reproduction.</li></ol>\n<p>The correct statements are 1, 3 and 4.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p>The lac repressor (LacI) binds the <b>operator</b> and blocks transcription. Allolactose (from lactose) inactivates it. Separately, the CAP–cAMP complex boosts transcription when glucose is low.</p>\n<ul><li>(A) <b>False.</b> The repressor binds the operator DNA next to the promoter, not RNA polymerase. It blocks the polymerase physically but does not bind it.</li>\n<li>(B) <b>False.</b> When glucose is absent, adenylate cyclase is active and cAMP is <i>high</i>. Low glucose → high cAMP → CAP–cAMP binds and switches on transcription. This is catabolite repression working in reverse.</li>\n<li>(C) <b>True.</b> The basic control is by a repressor protein that keeps the operon off until an inducer removes it: negative (inducible) regulation. CAP adds a positive layer on top, but the operon is classically described as negatively regulated.</li>\n<li>(D) <b>True.</b> With lactose present the repressor is inactivated, and with glucose absent cAMP is high so CAP–cAMP activates the promoter. Both conditions favour transcription, giving high levels of lac mRNA.</li></ul><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p>Key facts: XL-1 Blue is resistant to tetracycline on its own, so tetracycline kills none of the cells. Only cells that took up the plasmid are resistant to ampicillin.</p>\n<ul><li>Medium A (tetracycline only): every viable cell grows, transformed or not.</li>\n<li>Medium B (tetracycline + ampicillin): only transformed cells grow.</li></ul>\n<p>Judging each statement:</p>\n<ul><li>(A) <b>True.</b> Only a small fraction of viable cells take up the plasmid. Colonies on A measure viability; colonies on B measure transformation. Fewer on B means transformation efficiency is lower than viability.</li>\n<li>(B) <b>True.</b> The many untransformed cells grow on A but not on B. That is exactly the extra colonies on A.</li>\n<li>(C) <b>False.</b> The strain is tetracycline-resistant, and tetracycline is in both media, so it cannot explain the difference.</li>\n<li>(D) <b>False.</b> Transformed cells carry the ampicillin-resistance gene and do grow on B. The colonies on B are exactly the transformed cells. Ampicillin stops only the untransformed ones.</li></ul><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p>Work out which babies each couple can have. A, B, AB and O are four different babies, one per couple.</p>\n<table><tr><th>Parents</th><th>Possible children</th></tr>\n<tr><td>I: AB × O (\\(I^AI^B \\times ii\\))</td><td>A or B</td></tr>\n<tr><td>II: A × O (\\(I^AI^A\\) or \\(I^Ai\\), \\(\\times\\, ii\\))</td><td>A or O</td></tr>\n<tr><td>III: ? × A</td><td>depends on father</td></tr>\n<tr><td>IV: O × O (\\(ii\\times ii\\))</td><td>O only</td></tr></table>\n<p>IV must have baby O. Then II can only have baby A, and I is left with baby B. Baby III is therefore <b>AB</b>. Its mother (A) gives \\(I^A\\), so the father must give \\(I^B\\): Father III is <b>B</b> or <b>AB</b>.</p>\n<ul><li>(A) <b>False.</b> Baby III is AB, not A, and father A could not supply \\(I^B\\).</li>\n<li>(B) <b>True.</b> Father B (\\(I^BI^B\\) or \\(I^Bi\\)) with mother A can give baby AB.</li>\n<li>(C) <b>True.</b> Either a B or an AB father supplies the \\(I^B\\) allele.</li>\n<li>(D) <b>False.</b> Father II was tested and is A, not O. Baby III is also not A.</li></ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p>Acetylcholine from 1 and 5 produces excitatory postsynaptic potentials (EPSPs: depolarisation). GABA from 2, 3 and 4 produces inhibitory potentials (IPSPs: hyperpolarisation, via \\(\\ce{Cl-}\\) entry). Neuron A sums all inputs at once (spatial summation). It fires only if the net depolarisation at the axon hillock reaches threshold. Assume each synapse has about the same strength, as the question implies.</p>\n<ul><li>(A) <b>True.</b> Two excitatory inputs and no inhibition: the EPSPs add up and drive A to threshold, so it fires.</li>\n<li>(B) <b>False.</b> One excitatory input against three inhibitory inputs: the net effect is hyperpolarisation, moving A away from threshold. No action potential.</li>\n<li>(C) <b>True.</b> For the same reason as in (B), the inhibition outweighs the excitation, so A is inhibited and does not fire.</li>\n<li>(D) <b>False.</b> (B) and (C) contradict each other, so \"all of the above\" cannot be true.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

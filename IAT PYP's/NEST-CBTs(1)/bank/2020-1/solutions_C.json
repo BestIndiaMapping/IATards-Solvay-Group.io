@@ -1,0 +1,122 @@
+{
+ "paper": "2020-1",
+ "part": "C",
+ "solutions": {
+  "C.1": {
+   "html": "<p><b>Idea:</b> an insulated, sealed container is a rigid vessel, so \\(V\\) is fixed. With the ideal gas law \\(PV = nRT\\), constant \\(P\\) and \\(V\\) mean \\(nT\\) must stay constant.</p>\n<p>\\[ n_1T_1 = n_2T_2 \\;\\Rightarrow\\; \\frac{n_2}{n_1} = \\frac{T_1}{T_2} = \\frac{200}{400} = \\frac{1}{2} \\]</p>\n<p>So the reaction must halve the number of moles of gas. Compare \\(\\Delta n_g\\) for each option (reactants taken in stoichiometric amounts and reacting completely):</p>\n<ul>\n<li>(A) 3 mol \\(\\to\\) 2 mol: ratio \\(2/3\\).</li>\n<li>(B) 2 mol \\(\\to\\) 3 mol: ratio \\(3/2\\) (moles increase, so pressure would rise even more).</li>\n<li>(C) 2 mol \\(\\to\\) 1 mol: ratio \\(1/2\\). Matches.</li>\n<li>(D) 2 mol \\(\\to\\) 2 mol: ratio 1, so \\(P\\) would double with \\(T\\).</li>\n</ul>\n<p>The temperature rise comes from the heat released by the (exothermic) reaction, which cannot escape from the insulated vessel; the drop in moles exactly offsets it.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "C.2": {
+   "html": "<p><b>Identify R:</b> the skeletal structure is a six-carbon chain with the triple bond in the middle, \\(\\ce{CH3CH2C#CCH2CH3}\\) (hex-3-yne).</p>\n<ol>\n<li>\\(\\ce{H2}\\)/Lindlar catalyst: partial, syn hydrogenation \\(\\Rightarrow\\) <b>X</b> = <i>cis</i>-hex-3-ene.</li>\n<li>\\(\\ce{Br2}\\): anti addition \\(\\Rightarrow\\) <b>Y</b> = 3,4-dibromohexane (the racemic pair from the <i>cis</i> alkene).</li>\n<li>Alcoholic KOH: one E2 dehydrobromination \\(\\Rightarrow\\) <b>Z</b> = 3-bromohex-3-ene (a vinyl bromide).</li>\n<li>\\(\\ce{NaNH2}\\): the very strong base removes the second HBr from the vinyl bromide \\(\\Rightarrow\\) <b>P</b> = hex-3-yne.</li>\n</ol>\n<p>The sequence is the classic \"reduce, brominate, double dehydrohalogenate\" loop: hydrogen is added and then two HBr are removed, regenerating the triple bond at the same position. So <b>P</b> is \\(\\ce{CH3CH2C#CCH2CH3}\\), identical to <b>R</b>.</p>\n<p>Not geometrical isomers (an alkyne has no <i>cis/trans</i> forms) and not positional isomers (the triple bond is regenerated between C3 and C4, the carbons that carried the two Br atoms).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.3": {
+   "html": "<p><b>Mechanism of base-catalysed cyanohydrin formation:</b></p>\n<ol>\n<li>The base removes a proton from HCN (a weak acid, \\(pK_a \\approx 9.2\\)): \\(\\ce{HCN + B^-} \\rightarrow \\ce{CN^- + BH}\\).</li>\n<li>The conjugate base \\(\\ce{CN^-}\\) is the nucleophile; it attacks the electrophilic carbonyl carbon to give an alkoxide.</li>\n<li>The alkoxide takes a proton from HCN (or BH), giving the cyanohydrin and regenerating \\(\\ce{CN^-}\\), so only a catalytic amount of base is needed.</li>\n</ol>\n<p>So (A) is correct. (B) fails: pure HCN is barely ionised, so there is almost no \\(\\ce{CN^-}\\) and the reaction is very slow; that is exactly why base is added. (C) fails: the base's role is to generate \\(\\ce{CN^-}\\), not to add to the carbonyl itself (that would not give a cyanohydrin). (D) describes acid catalysis; HCN is too weak an acid to protonate a carbonyl significantly, and the question says the reaction is base-catalysed.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.4": {
+   "html": "<p><b>Set up \\(\\kappa(c)\\):</b> from \\(\\Lambda = 1000\\kappa/c\\) and the Kohlrausch law \\(\\Lambda = \\Lambda_\\circ - Ac^{1/2}\\),</p>\n<p>\\[ \\kappa = \\frac{\\Lambda c}{1000} = \\frac{\\Lambda_\\circ c - A c^{3/2}}{1000} \\]</p>\n<p>This rises from zero (initial slope \\(\\Lambda_\\circ/1000\\)), passes through a maximum and then falls, so every option has the right shape. The maximum is where</p>\n<p>\\[ \\frac{d\\kappa}{dc} = 0 \\;\\Rightarrow\\; \\Lambda_\\circ - \\tfrac{3}{2}Ac^{1/2} = 0 \\;\\Rightarrow\\; c_{\\max} = \\left(\\frac{2\\Lambda_\\circ}{3A}\\right)^2, \\qquad \\kappa_{\\max} = \\frac{\\Lambda_\\circ c_{\\max}}{3000} \\propto \\frac{\\Lambda_\\circ^3}{A^2} \\]</p>\n<p><b>Compare the salts:</b> \\(\\ce{K+}\\) is larger than \\(\\ce{Na+}\\) but less hydrated, so its hydrated ion is smaller and more mobile: \\(\\Lambda_\\circ(\\ce{KCl}) \\approx 150\\) vs \\(\\Lambda_\\circ(\\ce{NaCl}) \\approx 126\\ \\mathrm{S\\,cm^2\\,mol^{-1}}\\). With similar \\(A\\) for two 1:1 salts:</p>\n<ul>\n<li>KCl has the steeper initial slope and the higher curve, so KCl lies above NaCl. This rules out (A) and (B).</li>\n<li>\\(c_{\\max} \\propto \\Lambda_\\circ^2\\), so the KCl maximum lies at a <i>larger</i> concentration than the NaCl maximum. (Even with the Onsager value \\(A \\approx 60.2 + 0.229\\Lambda_\\circ\\), \\(\\Lambda_\\circ/A\\) is larger for KCl, 1.59 vs 1.42.)</li>\n</ul>\n<p>In (D) the upper KCl curve peaks to the right of the NaCl peak; in (C) the KCl peak is to the left, which contradicts \\(c_{\\max} \\propto (\\Lambda_\\circ/A)^2\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.5": {
+   "html": "<p><b>Lyman lines:</b> \\(\\nu_n = R\\left(1 - \\dfrac{1}{n^2}\\right)\\) with \\(R\\) in frequency units. As \\(n \\to \\infty\\) the lines converge to \\(\\nu_\\infty = R\\), and \\(h\\nu_\\infty\\) is the ionisation energy (electron removed from \\(n = 1\\)).</p>\n<p><b>Successive differences:</b></p>\n<p>\\[ \\Delta\\nu_n = \\nu_{n+1} - \\nu_n = R\\left(\\frac{1}{n^2} - \\frac{1}{(n+1)^2}\\right) \\]</p>\n<p>As the lines crowd together, \\(\\Delta\\nu \\to 0\\) exactly when \\(\\nu \\to \\nu_\\infty\\). So plotting \\(\\Delta\\nu\\) against \\(\\nu\\) and extrapolating the smooth curve to \\(\\Delta\\nu = 0\\) gives the convergence limit \\(\\nu_\\infty\\) on the frequency axis, and \\(IE = h\\nu_\\infty\\). This needs only the measured line frequencies, which is why it is the standard way to find an ionisation energy from a spectrum (it is used for atoms whose levels are not as simple as hydrogen's).</p>\n<p>(B) \\(\\nu\\) vs \\(n^2\\) approaches \\(R\\) only asymptotically and gives no clean intercept. (D) \\(\\Delta\\nu\\) vs \\(n\\) just tends to zero and does not contain \\(\\nu_\\infty\\).</p>\n<p><b>Note on the official key:</b> option (C) also works if each line's \\(n\\) is known: \\(\\nu = R - R(1/n^2)\\) is a straight line whose intercept at \\(1/n^2 = 0\\) is \\(R = \\nu_\\infty\\). So (C) is also defensible for hydrogen. The intended method is (A), which needs no assignment of \\(n\\), and the official key (A) is used for scoring.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.6": {
+   "html": "<p><b>Read the plot:</b> curve III is the deepest and longest-ranged; II is intermediate; I is shallow and dies off fastest. Match this to how each interaction energy falls with distance for <i>non-rotating</i> (fixed-orientation) species:</p>\n<table>\n<tr><th>Interaction</th><th>\\(V(r)\\)</th><th>Curve</th></tr>\n<tr><td>ion–ion</td><td>\\(\\propto 1/r\\)</td><td>III (strongest, longest range)</td></tr>\n<tr><td>fixed dipole–dipole (incl. C–H\\(\\cdots\\)O)</td><td>\\(\\propto 1/r^3\\)</td><td>II</td></tr>\n<tr><td>dipole–induced dipole, dispersion</td><td>\\(\\propto 1/r^6\\)</td><td>I (weakest, shortest range)</td></tr>\n</table>\n<p><b>Assign the pairs:</b></p>\n<ul>\n<li>\\(\\ce{Na+}\\cdots\\ce{Cl-}\\): ion–ion \\(\\Rightarrow\\) III.</li>\n<li>\\(\\ce{C6H6}\\cdots(\\ce{CH3})_2\\ce{CO}\\): benzene is non-polar, acetone polar \\(\\Rightarrow\\) dipole–induced dipole \\(\\Rightarrow\\) I.</li>\n<li>\\(\\ce{CH4}\\cdots\\ce{C2H6}\\): both non-polar \\(\\Rightarrow\\) dispersion only \\(\\Rightarrow\\) I.</li>\n<li>\\((\\ce{CH3})_2\\ce{CO}\\cdots\\ce{CHCl3}\\): both polar (chloroform's acidic C–H even weakly H-bonds to the carbonyl O) \\(\\Rightarrow\\) dipole–dipole \\(\\Rightarrow\\) II.</li>\n</ul>\n<p>This is exactly option (B). (A) puts two non-polar alkanes on II and a dipole–dipole pair on III, the ion–ion curve. (C) and (D) misplace \\(\\ce{Na+}\\cdots\\ce{Cl-}\\), which must be the strongest, longest-range curve.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.7": {
+   "html": "<p><b>VSEPR:</b> trigonal pyramidal = 3 bond pairs + 1 lone pair on the central atom (steric number 4).</p>\n<ul>\n<li>\\(\\ce{AsF3}\\): As has 5 valence electrons; 3 form As–F bonds, 2 remain as a lone pair \\(\\Rightarrow\\) 3 bp + 1 lp, pyramidal (like \\(\\ce{NH3}\\)).</li>\n<li>\\(\\ce{SO3^{2-}}\\): S has 6 valence electrons plus 2 from the charge; three S–O \\(\\sigma\\) bonds and one lone pair \\(\\Rightarrow\\) pyramidal.</li>\n<li>\\(\\ce{ClF3}\\): Cl has 7 electrons; 3 bp + 2 lp, steric number 5 \\(\\Rightarrow\\) T-shaped.</li>\n<li>\\(\\ce{NO3^-}\\): N has 3 \\(\\sigma\\) bonds and no lone pair \\(\\Rightarrow\\) trigonal planar.</li>\n</ul>\n<p>Only (B) contains two pyramidal species; every other option includes \\(\\ce{ClF3}\\) or \\(\\ce{NO3^-}\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "C.8": {
+   "html": "<p><b>Williamson ether synthesis</b> (\\(\\ce{RO^- + R'X} \\rightarrow \\ce{ROR' + X^-}\\)) is an S<sub>N</sub>2 reaction, so the alkyl halide must be primary (unhindered), and the bulky group should come from the alkoxide.</p>\n<p>(A) \\(\\ce{(CH3)3COH + Na} \\rightarrow \\ce{(CH3)3CO^-Na+}\\), then \\(\\ce{(CH3)3CO^- + CH3CH2CH2Br} \\rightarrow \\ce{(CH3)3C-O-CH2CH2CH3}\\). Primary halide, clean S<sub>N</sub>2: the best route.</p>\n<p>(C) reverses the roles: propoxide with <i>tert</i>-butyl bromide. A tertiary halide cannot undergo S<sub>N</sub>2, and the alkoxide acts as a base, giving mainly 2-methylpropene by E2.</p>\n<p>(B) Acid protonates propene to the more stable secondary (isopropyl) cation (Markovnikov), so any ether formed is isopropyl <i>tert</i>-butyl ether, not the <i>n</i>-propyl ether.</p>\n<p>(D) Heating two alcohols with conc. \\(\\ce{H2SO4}\\) gives a mixture (symmetric and mixed ethers), and <i>tert</i>-butanol readily dehydrates to 2-methylpropene at high temperature, so it is not a clean method.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.9": {
+   "html": "<p><b>Key fact:</b> nitrogen is not inert towards lithium. Lithium is the only alkali metal that reacts directly with \\(\\ce{N2}\\), even at room temperature, forming lithium nitride:</p>\n<p>\\[ \\ce{6Li + N2} \\rightarrow \\ce{2Li3N} \\]</p>\n<p>This is part of lithium's diagonal relationship with magnesium (which forms \\(\\ce{Mg3N2}\\)): the very small \\(\\ce{Li+}\\) ion gives \\(\\ce{Li3N}\\) a high lattice energy that pays for breaking the strong \\(\\ce{N#N}\\) bond. The larger \\(\\ce{Na+}\\), \\(\\ce{K+}\\) and \\(\\ce{Rb+}\\) cannot form stable nitrides this way, so these metals are unaffected by dry \\(\\ce{N2}\\). (Lithium is handled under argon instead.)</p>\n<p>So sodium, potassium and rubidium can be kept in an \\(\\ce{N2}\\) glove box; every other option includes lithium.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.10": {
+   "html": "<p><b>Method:</b> \\(S = \\tfrac{1}{2} \\times\\) (number of unpaired electrons). All four are \\(\\ce{M^{2+}}\\) octahedral hexaammine complexes; count \\(d\\) electrons and decide high or low spin.</p>\n<table>\n<tr><th>Complex</th><th>\\(d^n\\)</th><th>high-spin: unpaired, \\(S\\)</th><th>low-spin: unpaired, \\(S\\)</th></tr>\n<tr><td>\\(\\ce{[Ni(NH3)6]^{2+}}\\)</td><td>\\(d^8\\)</td><td>2, \\(S = 1\\)</td><td>2, \\(S = 1\\) (\\(t_{2g}^6e_g^2\\) either way)</td></tr>\n<tr><td>\\(\\ce{[Co(NH3)6]^{2+}}\\)</td><td>\\(d^7\\)</td><td>3, \\(S = 3/2\\)</td><td>1, \\(S = 1/2\\)</td></tr>\n<tr><td>\\(\\ce{[Fe(NH3)6]^{2+}}\\)</td><td>\\(d^6\\)</td><td>4, \\(S = 2\\)</td><td>0, \\(S = 0\\)</td></tr>\n<tr><td>\\(\\ce{[Cu(NH3)6]^{2+}}\\)</td><td>\\(d^9\\)</td><td>1, \\(S = 1/2\\)</td><td>1, \\(S = 1/2\\)</td></tr>\n</table>\n<p>If NH<sub>3</sub> is treated as a strong-field ligand that pairs electrons in all four complexes, Ni(II) (\\(S = 1\\)) has the largest spin, because \\(d^8\\) and \\(d^9\\) are unaffected by the field strength while Fe(II) and Co(II) collapse to \\(S = 0\\) and \\(S = 1/2\\). That is the reasoning behind the official key.</p>\n<p><b>Note on the official key:</b> for divalent 3d ions, NH<sub>3</sub> does <i>not</i> give a large enough splitting to force pairing. \\(\\ce{[Fe(NH3)6]^{2+}}\\) and \\(\\ce{[Co(NH3)6]^{2+}}\\) are high-spin (measured moments about 5.0 and 4.5–5 BM). Low spin needs a larger splitting, as in Co(III) ammines or Fe(II) with CN<sup>−</sup>. With the real high-spin configurations, \\(\\ce{[Fe(NH3)6]Cl2}\\) has the highest spin, \\(S = 2\\), so the correct answer is (C). The official key (A) is used for scoring.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "C.11": {
+   "html": "<p><b>Read the plots:</b> each curve has a single maximum and no radial node (\\(D = 0\\) only at \\(r = 0\\)). The number of radial nodes is \\(n - l - 1\\), so every curve has \\(l = n - 1\\): the series 1s, 2p, 3d, ... For such nodeless functions \\(D(r) \\propto r^{2n}e^{-2Zr/na_0}\\), which peaks at \\(r_{\\max} = n^2a_0/Z\\). A peak nearer the nucleus therefore means smaller \\(n\\).</p>\n<p>III peaks first, then II, then I \\(\\Rightarrow n_{\\mathrm{III}} \\lt n_{\\mathrm{II}} \\lt n_{\\mathrm{I}}\\), and with \\(l = n - 1\\): \\(l_{\\mathrm{III}} \\lt l_{\\mathrm{II}} \\lt l_{\\mathrm{I}}\\) (most simply 1s, 2p, 3d with \\(l = 0, 1, 2\\)).</p>\n<p>(A) True: \\(l_{\\mathrm{I}} \\gt l_{\\mathrm{II}} \\gt l_{\\mathrm{III}}\\), as just shown.</p>\n<p>(B) For a hydrogenic atom \\(E_n = -\\dfrac{Z^2 R_H}{n^2}\\) depends on \\(n\\) only; states with the same \\(n\\) and different \\(l\\) are degenerate. Here, however, each plot has \\(n = l + 1\\), so its energy can be written as \\(E = -Z^2R_H/(l+1)^2\\): within this set the energy is fixed by the \\(l\\) value. The official key accepts (B) in this sense.</p>\n<p>(C) True: \\(D(r)\\,dr\\) is a probability, and each normalised orbital has \\(\\int_0^\\infty D(r)\\,dr = 1\\), so all three areas equal 1.</p>\n<p>(D) True: the three \\(l\\) values are distinct non-negative integers, so the smallest possible sum is \\(0 + 1 + 2 = 3\\).</p>\n<p><b>Note on the official key:</b> (B) is true only in the narrow sense above. Physically the hydrogenic energy depends on \\(n\\) alone, so read strictly (B) is false and the answer would be (A), (C), (D). The official key (A), (B), (C), (D) is used for scoring.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.12": {
+   "html": "<p><b>Setting:</b> 2-methylcyclohexanone (<b>I</b>) has two kinds of \\(\\alpha\\)-H: the CH<sub>2</sub> at C6 (two H, unhindered) and the CH at C2 (one H, next to the methyl). LDA is a bulky, strong, non-nucleophilic base used at low temperature, so deprotonation is fast and irreversible (kinetic control).</p>\n<p>(A) True. <b>III</b> (from the C2–H) gives the more substituted enolate, whose C=C is tetrasubstituted (as in <b>V</b>). More substituted double bonds are more stable, so <b>III</b> is the thermodynamic enolate. (As anions these are enolates, delocalised onto O, so the alkene substitution decides their stability, not the simple carbanion order.)</p>\n<p>(B) True. Silicon is strongly oxophilic: the Si–O bond (about 450–500 kJ mol<sup>−1</sup>) is much stronger than Si–C, and the negative charge of the enolate is concentrated on oxygen. Me<sub>3</sub>SiCl therefore attacks at O, and the O-silyl enol ether <b>IV</b> forms with a lower activation energy than the C-silyl ketone <b>VI</b>.</p>\n<p>(C) True. \\(\\ce{CH3^-}\\) of CH<sub>3</sub>Li attacks the silicon atom, displacing the enolate oxygen (substitution at Si):</p>\n<p>\\[ \\ce{R-O-Si(CH3)3 + CH3Li} \\rightarrow \\ce{R-OLi + Si(CH3)4} \\]</p>\n<p>so CH<sub>3</sub>Li acts as a nucleophile, regenerating the specific lithium enolate <b>VIII</b>.</p>\n<p>(D) True. LDA removes the less hindered and more numerous C6 protons faster, so the kinetic carbanion <b>II</b> has the lower activation energy (and is the main enolate under LDA conditions, giving mainly <b>IV</b>).</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.13": {
+   "html": "<p><b>Work out Y and Z.</b> Zn in conc. HCl reduces Cr(VI) to Cr(III), giving the green hydrate CrCl<sub>3</sub>·6H<sub>2</sub>O. Octahedral Cr(III) with one ionisable chloride (1 eq AgCl) is</p>\n<p>\\[ \\mathbf{Y} = \\ce{[CrCl2(H2O)4]Cl.2H2O} \\]</p>\n<p>With conc. NH<sub>3</sub> all ligands are replaced by ammonia; three ionisable chlorides (3 eq AgCl) give</p>\n<p>\\[ \\mathbf{Z} = \\ce{[Cr(NH3)6]Cl3} \\] (yellow-orange, unlike green <b>Y</b>).</p>\n<p>(A) True. Zinc dissolves in the acid: \\(\\ce{Zn + 2HCl} \\rightarrow \\ce{ZnCl2 + H2}\\); overall the Zn is oxidised to \\(\\ce{Zn^{2+}}\\) (as ZnCl<sub>2</sub>) while it reduces the dichromate.</p>\n<p>(B) True. \\(\\ce{K2Cr2O7}\\): \\(2(+1) + 2x + 7(-2) = 0 \\Rightarrow x = +6\\). \\(\\ce{FeCr2O4}\\) (\\(\\ce{FeO.Cr2O3}\\)): Fe is +2, so \\(2 + 2x - 8 = 0 \\Rightarrow x = +3\\).</p>\n<p>(C) False. \\(\\ce{[CrCl2(H2O)4]^+}\\) (an MA<sub>4</sub>B<sub>2</sub> type) has <i>cis</i> and <i>trans</i> forms, but \\(\\ce{[Cr(NH3)6]^{3+}}\\) (MA<sub>6</sub>) has six identical ligands and no geometrical isomers. The statement requires both.</p>\n<p>(D) True. NH<sub>3</sub> is a stronger-field ligand than H<sub>2</sub>O and Cl<sup>−</sup> (spectrochemical series), so \\(\\Delta_o\\) is larger for <b>Z</b>. Since \\(\\Delta_o = hc/\\lambda\\), a larger splitting means absorption at shorter wavelength, which matches the colour change from green to yellow-orange.</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.14": {
+   "html": "<p><b>Data:</b> \\(C = 9\\) mg/L at \\(t = 1\\) h and \\(C = 3\\) mg/L at \\(t = 8\\) h, so \\(\\Delta t = 7\\) h.</p>\n<p><b>First order:</b> \\(\\ln(C_1/C_2) = k\\Delta t\\)</p>\n<p>\\[ k = \\frac{\\ln(9/3)}{7} = \\frac{1.0986}{7} = 0.157\\ \\mathrm{h^{-1}}, \\qquad t_{1/2} = \\frac{0.693}{0.157} = 4.4\\ \\mathrm{h} \\]</p>\n<p>(A) True: \\(k = 0.1569\\ \\mathrm{h^{-1}}\\), which matches the quoted 0.156 (the option truncates rather than rounds).</p>\n<p>(D) True: \\(t_{1/2} \\approx 4.4\\) h, which is \"about 4 hours\". (Check: 9 \\(\\to\\) 3 mg/L is a factor 3, about 1.6 half-lives in 7 h.)</p>\n<p>(B) False: time to fall from 9 to 1 mg/L is \\(\\ln 9/k = 2.197/0.157 = 14.0\\) h, counted from \\(t = 1\\) h. So [X] = 1 mg/L at \\(t = 15\\) h, not 14 h. (Equivalently, 3 \\(\\to\\) 1 mg/L takes another 7 h after \\(t = 8\\) h.)</p>\n<p><b>Zeroth order:</b> \\(C = C_0 - k_0t\\), with</p>\n<p>\\[ k_0 = \\frac{9 - 3}{7} = 0.857\\ \\mathrm{mg\\,L^{-1}\\,h^{-1}} \\]</p>\n<p>(C) True as intended: to reach 1 mg/L after 12 h, the starting level must be \\(C_0 = 1 + 12 \\times 0.857 = 11.3\\) mg/L. The option writes the unit as \"mg\", but the number is this initial blood concentration. (For the actual amount you would multiply by the volume of distribution: here \\(C_0 = 9 + 0.857 = 9.86\\) mg/L from 100 mg, so \\(V \\approx 10.1\\) L and the dose would be about 114 mg.)</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "C.15": {
+   "html": "<p><b>Substrate:</b> <b>X</b> is an unbranched primary alkyl bromide (\\(\\ce{RCH2CH2Br}\\)). Primary halides favour S<sub>N</sub>2 unless the base is bulky; the solvent also decides which nucleophile is really present.</p>\n<p>(A) False. In water, methoxide is protonated: \\(\\ce{CH3O^- + H2O} \\rightleftharpoons \\ce{CH3OH + OH^-}\\) (equilibrium far to the right, since water is the stronger acid). The nucleophile present is OH<sup>−</sup>, with water in large excess, so the main substitution product is the alcohol (R = H), not the methyl ether.</p>\n<p>(B) True. Potassium/sodium <i>tert</i>-butoxide is a strong but very bulky base; it cannot easily reach the carbon for S<sub>N</sub>2 and instead removes a \\(\\beta\\)-H. E2 gives the terminal alkene <b>Y</b> as the major product, even from a primary halide.</p>\n<p>(C) True. Acetate is a weak base (\\(pK_a\\) of AcOH 4.76) but a reasonable nucleophile, so elimination is negligible; S<sub>N</sub>2 gives the ester \\(\\ce{RCH2CH2OCOCH3}\\), i.e. <b>Z</b> with R = –COCH<sub>3</sub>.</p>\n<p>(D) False. Methoxide in methanol is a small, strong nucleophile; with an unhindered primary halide S<sub>N</sub>2 dominates (Williamson synthesis), so the methyl ether <b>Z</b> (R = –CH<sub>3</sub>) is major, not the alkene.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

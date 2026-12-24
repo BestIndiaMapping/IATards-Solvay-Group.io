@@ -1,0 +1,258 @@
+{
+ "paper": "2023-1",
+ "part": "A",
+ "solutions": {
+  "1": {
+   "html": "<p>In a cladogram, a feature marked on the main line is shared by every lineage that branches off <i>after</i> that mark. Reading the figure: <b>I</b> is shared by P, Q, R, S; <b>II</b> by Q, R, S (not P); <b>III</b> by R and S; <b>IV</b> by S alone.</p>\n<ul>\n<li>(A) II would be present in Q. A bullfrog has no placenta, so II cannot be the placenta. False.</li>\n<li>(B) If III is mammary glands (R, S) and IV is hair (S only), then R would lack hair. A kangaroo has hair (all mammals do; hair and mammary glands arose together), so R cannot be a kangaroo. False.</li>\n<li>(C) With Q = bullfrog, R = koala, S = human, feature II is shared by all three and absent in P (e.g. a fish). Two pairs of limbs (the tetrapod condition) fits exactly. True.</li>\n<li>(D) If I is lungs, P must have lungs. A shark has no lungs. False.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2": {
+   "html": "<p>For the same sequence, an RNA duplex (A form) is more stable than a DNA duplex (B form), so it melts at a higher temperature. The 2′-OH locks the ribose in the C3′-endo pucker, which pre-organises the strand for the A-form helix (smaller entropy cost of pairing). The A form also has tighter, more overlapping base stacking and the 2′-OH takes part in a hydration network along the minor groove. Together these give a more favourable free energy of duplex formation and a higher \\(T_m\\).</p>\n<p>(B) and (C) get the direction wrong: the enthalpy of RNA duplex formation is in fact more favourable. (D) fails because \\(T_m\\) depends on stacking, conformation and hydration as well as on hydrogen bonds. The number of hydrogen bonds being equal does not make the \\(T_m\\) values equal.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3": {
+   "html": "<p>A protein carries net positive charge at pH below its pI and net negative charge at pH above its pI. A cation exchanger (negative resin) binds positive proteins. An anion exchanger (positive resin) binds negative proteins.</p>\n<table><tr><th>Option</th><th>X (pI 7.5)</th><th>Y (pI 3.5)</th><th>Bound</th></tr>\n<tr><td>(A) cation, pH 7.5</td><td>net 0</td><td>negative</td><td>neither</td></tr>\n<tr><td>(B) anion, pH 2.5</td><td>positive</td><td>positive</td><td>neither</td></tr>\n<tr><td>(C) cation, pH 5.0</td><td>positive</td><td>negative</td><td>X only</td></tr>\n<tr><td>(D) anion, pH 7.5</td><td>net 0</td><td>negative</td><td>Y only</td></tr></table>\n<p>Only (C) keeps X on the column and lets Y flow through. The near-equal molecular weights are a distractor: ion exchange separates by charge, not size.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4": {
+   "html": "<p>The endospore core is strongly dehydrated (often only 10–30% water, helped by calcium dipicolinate). With so little free water, enzymes are essentially inactive and metabolism stops. Water-dependent DNA damage (hydrolytic depurination and deamination, reactive oxygen species) is greatly reduced. Small acid-soluble proteins also coat the DNA and protect it. Low water and low enzyme activity are what keep mutations from building up during dormancy.</p>\n<p>(B) and (D) claim enhanced enzyme activity, the opposite of dormancy. In (C) reduced respiration is true, but reduced supercoiling is not the main protective mechanism.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5": {
+   "html": "<p>Plant cells keep a large membrane potential (here about 130 mV, inside negative) mainly by the plasma-membrane H<sup>+</sup>-ATPase, which pumps protons out using ATP. Cyanide blocks cytochrome c oxidase (complex IV). Oxidative phosphorylation stops, ATP falls, the pump slows, and the potential collapses to about 50 mV within minutes. After the cyanide is washed out, respiration restarts, ATP is regenerated and the potential slowly returns to about 130 mV.</p>\n<ul><li>(B) With electron transport blocked, fewer protons are pumped into the intermembrane space, so its pH would rise, not fall.</li>\n<li>(C) Cyanide binds the haem a<sub>3</sub>–Cu<sub>B</sub> centre. Extra O<sub>2</sub> does not reverse it, and the experiment gives no evidence for this.</li>\n<li>(D) The drop is rapid, but the graph clearly shows recovery after washout, so it is reversible.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "6": {
+   "html": "<p>Test each mode against the pedigree.</p>\n<ul><li>Unaffected parents II-1 and II-2 have affected children III-2, III-3 and III-4. A trait appearing in children of two unaffected parents is <b>recessive</b>. This rules out (A) and (C).</li>\n<li>III-3 is an affected daughter of an unaffected father (II-2). Under X-linked recessive inheritance, an affected daughter must receive an affected X from her father. So (D) is ruled out.</li>\n<li>Autosomal recessive fits everything. II-1 and II-2 are carriers. II-4 (affected, aa) × II-3 (carrier, Aa) gives some affected children (III-5, III-6). III-4 (aa) × III-5 (aa) can only produce aa children, and indeed IV-1, IV-2 and IV-3 are all affected.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "7": {
+   "html": "<p>\\(p+q+r=1\\) only says that the three allele frequencies add up to 1. This is true by definition for <i>any</i> population, in equilibrium or not. Hardy–Weinberg equilibrium is about <b>genotype</b> frequencies. For three alleles it requires\n\\[ (p+q+r)^2 = p^2 + q^2 + r^2 + 2pq + 2pr + 2qr, \\]\ni.e. the six genotype frequencies must equal these products. It also assumes no selection, mutation, migration or drift, and random mating. No genotype data are given, so equilibrium cannot be judged: (C).</p>\n<p>(A) does not follow. (B) is wrong: HWE extends to any number of alleles. (D) is wrong: with two alleles, \\(p+q=1\\) is again automatic and says nothing about genotype frequencies.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "8": {
+   "html": "<p>In Darwin's time inheritance was thought to be <i>blending</i>. Under blending, a new variant would be diluted by half every generation and vanish before selection could act on it. Mendel showed that inheritance is <b>particulate</b>: genes pass on unchanged and recessive alleles can be hidden in heterozygotes and reappear later. So variation, even at low frequency, is preserved in the population (formalised later as Hardy–Weinberg). This gives natural selection the lasting variation it needs.</p>\n<p>(B) describes Lamarckian inheritance of acquired characters. (C) is wrong because Mendelism explains how variation is <i>transmitted</i>, not how it <i>arises</i> (mutation and recombination do that). (D) is wrong: linkage was described later (Morgan) and is not required for selection.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "9": {
+   "html": "<p>Compare pairs of bars, changing one factor at a time (approximate heights from the graph):</p>\n<table><tr><th></th><th>Green algae +</th><th>Green algae −</th></tr>\n<tr><td>Crab +</td><td>low</td><td>medium</td></tr>\n<tr><td>Crab −</td><td>lowest</td><td>highest</td></tr></table>\n<ul><li>(A) No crabs: red algae grow far less with green algae than without them. Green algae act <i>negatively</i>. False.</li>\n<li>(B) With crabs: red algae again grow less when green algae are present. Negative. False.</li>\n<li>(C) No green algae: red algae growth is lower with crabs (medium) than without them (highest). Crabs act <i>negatively</i> (they graze red algae). True.</li>\n<li>(D) With green algae: red algae grow <i>more</i> when crabs are present (low vs lowest), so crabs act positively here, probably by eating the competing green algae. False.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "10": {
+   "html": "<p>ATP made by one synthase in the 30 min of division:</p>\n\\[ 100\\ \\tfrac{\\text{rot}}{\\text{s}} \\times 3\\ \\tfrac{\\text{ATP}}{\\text{rot}} \\times 1800\\ \\text{s} = 5.4\\times10^{5}\\ \\text{ATP at full efficiency}. \\]\n<p>At 50% efficiency each synthase gives \\(2.7\\times10^{5}\\) ATP. Minimum number of synthases:</p>\n\\[ N = \\frac{3\\times10^{10}}{2.7\\times10^{5}} \\approx 1.11\\times10^{5} = 111111. \\]\n<p>222222 (A) and 55555.5 (B) are exactly twice and half the correct value, the result of applying the 50% efficiency factor wrongly (and a fractional number of enzymes is meaningless anyway). 277777 (D) does not follow from the given data.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "11": {
+   "html": "<p>Without transporters, a molecule crosses the bilayer by dissolving in the hydrocarbon core. Small and nonpolar crosses fastest; large, polar or charged crosses slowest.</p>\n<ul><li>O<sub>2</sub>: small and nonpolar, crosses fastest.</li>\n<li>H<sub>2</sub>O: polar but very small (18 Da), crosses fairly well.</li>\n<li>Glycerol (92 Da) is smaller than glucose (180 Da) and has fewer OH groups, so glycerol &gt; glucose.</li>\n<li>K<sup>+</sup>: charged and hydrated. Bilayers are almost impermeable to ions (about 10<sup>9</sup> times slower than water).</li></ul>\n<p>Order: \\(\\mathrm{O_2 \\gt H_2O \\gt}\\) glycerol \\(\\gt\\) glucose \\(\\mathrm{\\gt K^+}\\). (B) puts water above O<sub>2</sub>, (C) swaps glycerol and glucose, and (D) puts the ion first.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "12": {
+   "html": "<p>A monoclonal antibody recognises one epitope, a short stretch of protein P. How well it neutralises a virus reflects how well that epitope is conserved in the virus's version of P. It neutralises V1 fully and V3 almost as well (90%). So the epitope segment is highly conserved between V1 and V3, while V2 (40%) and V4 (32%) carry more changes in that segment. This is (D).</p>\n<ul><li>(A) Identical P would give identical neutralisation.</li>\n<li>(B) Neutralisation tells us about one epitope, not about whole-genome identity. 90% efficiency does not mean 90% genome identity.</li>\n<li>(C) Both V2 and V4 differ from V1 in the epitope, but that says nothing about how similar their P sequences are to each other.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "13": {
+   "html": "<p>The variant's curve (dashed) is hyperbolic and lies far to the left. The normal curve (solid) is sigmoidal. A sigmoid curve is the sign of cooperativity: O<sub>2</sub> binding to one subunit raises the affinity of the others in the \\(\\alpha_2\\beta_2\\) tetramer. An \\(\\alpha\\beta\\) dimer lacks the tetramer's T⇌R switching, so it behaves like myoglobin.</p>\n<ul><li>(A) True. It is half-saturated at about 1–2 mm Hg, against about 25 mm Hg for normal Hb, so its affinity is higher. The hyperbolic shape means non-cooperative binding.</li>\n<li>(B) False. Higher affinity, yes, but the curve is not sigmoidal, so binding is not cooperative.</li>\n<li>(C) True. At 20 mm Hg the variant is about 96% saturated, so only about 4% of its O<sub>2</sub> has dissociated, which is less than 10%.</li>\n<li>(D) False. At 150 mm Hg both forms are nearly fully loaded. What matters is unloading in the tissues (about 20–40 mm Hg). There the variant stays above 95% saturated and releases almost no O<sub>2</sub>, so such animals would do worse, not better.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "14": {
+   "html": "<ul><li>(A) True. Hospital Klebsiella strains readily pick up resistance genes on plasmids and transposons (e.g. carbapenemase or ESBL genes) by horizontal gene transfer from other strains present on the ward.</li>\n<li>(B) False. A silent mutation changes the codon but not the amino acid, so the target protein is unchanged and the antibiotic still binds.</li>\n<li>(C) True. Enzymatic inactivation is a classic mechanism, e.g. \\(\\beta\\)-lactamases hydrolysing penicillins, cephalosporins and carbapenems, or enzymes that modify aminoglycosides.</li>\n<li>(D) True. Reduced uptake through porin loss, a thick capsule or biofilm formation lowers the drug concentration inside the cell.</li></ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "15": {
+   "html": "<p>ABC rules: whorl 1 = A (sepal), whorl 2 = A+B (petal), whorl 3 = B+C (stamen), whorl 4 = C (carpel). A and C repress each other, so losing one lets the other spread into all four whorls.</p>\n<table><tr><th>Mutant</th><th>Genes left, whorls 1→4</th><th>Organs</th><th>Phenotype</th></tr>\n<tr><td>(i) no C</td><td>A, AB, AB, A</td><td>sepal, petal, petal, sepal</td><td>R</td></tr>\n<tr><td>(ii) no A</td><td>C, BC, BC, C</td><td>carpel, stamen, stamen, carpel</td><td>P</td></tr>\n<tr><td>(iii) no B</td><td>A, A, C, C</td><td>sepal, sepal, carpel, carpel</td><td>S</td></tr>\n<tr><td>(iv) no B, C</td><td>A, A, A, A</td><td>sepals only</td><td>Q</td></tr></table>\n<ul><li>(A) (i)→R, (iv)→Q. True.</li>\n<li>(B) (i) is R, not S. False.</li>\n<li>(C) (ii)→P, (iii)→S. True.</li>\n<li>(D) (iii) is S, not P; (iv) is Q, not R. False.</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "16": {
+   "html": "<p>On minimal medium plus one supplement, a strain grows only if it is a prototroph or if that supplement is the one it cannot make.</p>\n<ul><li>W grows on all four plates, so it needs no supplement: prototroph.</li>\n<li>X grows only with P, V only with Q, Z only with R, Y only with S. Each is an auxotroph for that compound.</li>\n<li>U grows on none of the plates. It is an auxotroph for some compound other than P–S (it is <i>not</i> a prototroph).</li></ul>\n<p>(A) True: W prototroph, V needs Q. (B) True: Z needs R, Y needs S. (C) False: U cannot be a prototroph, since a prototroph would grow on every plate, and X needs P, not Q. (D) False: Y needs S, not P.</p><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "17": {
+   "html": "<ul><li>(A) False. Biomass pyramids <i>can</i> be inverted. In the open ocean, the standing crop of phytoplankton is small but turns over very fast, while zooplankton biomass is larger. III B is exactly that inverted pyramid, so it can be an ocean's biomass pyramid. Only energy pyramids can never be inverted.</li>\n<li>(B) False. The reasoning is right: grassland biomass is mostly edible green tissue, so more passes to herbivores. But the assignment is reversed. I B (very thin consumer tiers) fits a forest, and II B (a sizeable herbivore tier) fits a grassland.</li>\n<li>(C) True. III A is an upright energy pyramid. Energy pyramids are always upright, even in the ocean (only the ocean's <i>biomass</i> pyramid is inverted). So III A (energy) with III B (biomass) is consistent with an open ocean.</li>\n<li>(D) True. In a forest most producer energy goes into wood, which herbivores can hardly use. Very little flows to primary consumers, giving the narrow upper tiers of I A.</li></ul><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "18": {
+   "html": "<p>Draw the structures. Each P is tetrahedral with one P=O, and the two P atoms are bridged by P–O–P.</p>\n<ul><li>Pyrophosphoric acid, \\(\\mathrm{H_4P_2O_7}\\): \\(\\mathrm{(HO)_2P(O){-}O{-}P(O)(OH)_2}\\). Phosphorus is +5 and all four H atoms are on oxygen, so there are <b>4</b> P–OH bonds (tetrabasic).</li>\n<li>Pyrophosphorous acid, \\(\\mathrm{H_4P_2O_5}\\): \\(\\mathrm{(HO)HP(O){-}O{-}P(O)H(OH)}\\). Phosphorus is +3. As in \\(\\mathrm{H_3PO_3}\\), each P carries one direct P–H bond, so only <b>2</b> P–OH bonds remain (dibasic).</li></ul>\n<p>Check \\(\\mathrm{H_4P_2O_5}\\): O atoms = 2 (P=O) + 1 (bridge) + 2 (OH) = 5, and H atoms = 2 (OH) + 2 (P–H) = 4. Answer 4, 2. (A) and (B) wrongly put more H atoms on oxygen, and (D) swaps the two acids.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "19": {
+   "html": "<p>Use VSEPR (bonding pairs + lone pairs on the central atom):</p>\n<table><tr><th>Species</th><th>bp, lp</th><th>Shape</th></tr>\n<tr><td>\\(\\mathrm{PF_5}\\) / \\(\\mathrm{BrF_5}\\)</td><td>5,0 / 5,1</td><td>trigonal bipyramidal / square pyramidal</td></tr>\n<tr><td>\\(\\mathrm{O_3}\\) / \\(\\mathrm{I_3^-}\\)</td><td>2,1 / 2,3</td><td>bent / linear</td></tr>\n<tr><td>\\(\\mathrm{BF_3}\\) / \\(\\mathrm{ClF_3}\\)</td><td>3,0 / 3,2</td><td>trigonal planar / T-shaped</td></tr>\n<tr><td>\\(\\mathrm{XeO_3}\\) / \\(\\mathrm{PF_3}\\)</td><td>3,1 / 3,1</td><td>trigonal pyramidal / trigonal pyramidal</td></tr></table>\n<p>In \\(\\mathrm{XeO_3}\\), Xe uses six of its eight valence electrons in bonds to three O atoms (counting the multiple bonds as one domain each), leaving one lone pair. In \\(\\mathrm{PF_3}\\), P has three bond pairs and one lone pair. Both are sp<sup>3</sup> with one lone pair, so both are trigonal pyramidal.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "20": {
+   "html": "<p>Identify the compounds:</p>\n\\[ \\mathrm{2B + 3F_2 \\rightarrow 2BF_3}\\ (\\mathbf{P}) \\qquad \\mathrm{2BF_3 + 6NaH \\xrightarrow{450\\ K} B_2H_6}\\ (\\mathbf{Q}) \\mathrm{{} + 6NaF} \\]\n\\[ \\mathrm{BF_3 + NH_3 \\rightarrow F_3B{\\leftarrow}NH_3}\\ (\\mathbf{R}) \\qquad \\mathrm{3B_2H_6 + 6NH_3 \\xrightarrow{\\Delta} 2B_3N_3H_6}\\ (\\mathbf{S}) \\mathrm{{} + 12H_2} \\]\n<ul><li>(A) The B–N bond in R forms when the N lone pair is donated into the empty p orbital of B, so it is a <i>coordinate (dative)</i> bond. That is the intended answer, not an ordinary covalent bond. (Strictly, a dative bond is a kind of covalent bond, but the question contrasts the two.)</li>\n<li>(B) Diborane has 4 terminal 2c–2e B–H bonds and 2 bridging 3c–2e B–H–B bonds. These differ in length and strength, so not all B–H bonds are equivalent.</li>\n<li>(C) S is borazine, a flat benzene-like ring, so it is not tetrahedral.</li>\n<li>(D) \\(\\mathrm{B_2H_6 + 6H_2O \\rightarrow 2H_3BO_3 + 6H_2}\\). Boric acid is a weak (Lewis) acid, so the solution is acidic. True.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "21": {
+   "html": "<p>The third ionisation removes an electron from \\(\\mathrm{Ln^{2+}}\\), which (except for La and Gd/Lu-type cases) has the configuration [Xe]4f<sup>n</sup>. The energy rises across the series with nuclear charge, but has two special features:</p>\n<ul><li><b>Peaks at Eu (63) and Yb (70).</b> \\(\\mathrm{Eu^{2+}}\\) is 4f<sup>7</sup> (half-filled) and \\(\\mathrm{Yb^{2+}}\\) is 4f<sup>14</sup> (filled). Removing an electron breaks a stable shell, so IE<sub>3</sub> is highest here.</li>\n<li><b>Sharp drops at Gd (64) and Lu (71).</b> \\(\\mathrm{Gd^{2+}}\\) is 4f<sup>7</sup>5d<sup>1</sup> and \\(\\mathrm{Lu^{2+}}\\) is 4f<sup>14</sup>5d<sup>1</sup>. The 5d electron is lost easily and leaves a stable 4f<sup>7</sup> or 4f<sup>14</sup> core.</li>\n<li>La (57) is the lowest: \\(\\mathrm{La^{2+}}\\) loses its 5d electron to reach the noble-gas core.</li></ul>\n<p>Approximate values (kJ/mol): La 1850, Eu 2404, Gd 1990, Yb 2417, Lu 2022, with a slight dip at Ho and Er. Only graph (C) has its maxima at 63 and 70 and its drops at 64 and 71. (A) peaks at 64, (B) rises to its maximum at 71, and (D) puts the peaks at 62 and 69.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "22": {
+   "html": "<p>Ignoring repulsion, each electron of He moves in the field of a \\(Z=2\\) nucleus like a hydrogen-like electron:</p>\n\\[ E_1 = Z^2 E_{\\mathrm{H}} = 4E_{\\mathrm{H}}, \\qquad 2\\ \\text{electrons} \\Rightarrow 8E_{\\mathrm{H}}. \\]\n<p>Electron–electron repulsion is positive (it raises the energy). Since \\(E_{\\mathrm{H}} = -13.6\\) eV is negative, \\(|E_{\\mathrm{H}}| = -E_{\\mathrm{H}}\\), so</p>\n\\[ E_{\\mathrm{ee}} = x|E_{\\mathrm{H}}| = -xE_{\\mathrm{H}}, \\qquad E_{\\mathrm{He}} = 8E_{\\mathrm{H}} - xE_{\\mathrm{H}}. \\]\n<p>Check: the measured \\(E_{\\mathrm{He}} = -79.0\\) eV gives \\(x = (8\\times13.6 - 79.0)/13.6 \\approx 2.2\\). Repulsion is positive, as expected. (D) would make the repulsion lower the energy. (A) and (B) use the wrong one-electron energy.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "23": {
+   "html": "<p>Packing fraction = (volume of atoms in the cell)/(cell volume), with spheres touching along the nearest-neighbour direction:</p>\n<table><tr><th></th><th>Atoms/cell</th><th>Contact</th><th>Packing</th><th>Void</th></tr>\n<tr><td>simple cubic</td><td>\\(8\\times\\tfrac18=1\\)</td><td>\\(a=2r\\)</td><td>\\(\\pi/6 = 52.4\\%\\)</td><td>47.6%</td></tr>\n<tr><td>bcc</td><td>\\(1+1=2\\)</td><td>\\(\\sqrt3 a = 4r\\)</td><td>\\(\\sqrt3\\pi/8 = 68.0\\%\\)</td><td>32.0%</td></tr>\n<tr><td>fcc</td><td>\\(1+6\\times\\tfrac12=4\\)</td><td>\\(\\sqrt2 a=4r\\)</td><td>\\(\\pi/(3\\sqrt2)=74.0\\%\\)</td><td>26.0%</td></tr></table>\n<p>Void order: fcc \\(\\lt\\) bcc \\(\\lt\\) simple cubic, so (A) is true.</p>\n<p>(B) counts lattice points without sharing them between cells (14, 9, 8). The real counts are 4, 2, 1. (C) is wrong: the <i>lowest</i> void is about 26% (fcc); 48% is the <i>highest</i> (sc). (D) is wrong: \\(a\\) is fixed by \\(r\\) through the contact condition, so the fraction is a pure number, independent of the lattice parameter.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "24": {
+   "html": "<p>For an ideal gas, \\(dS = nC_{v,m}\\,dT/T + nR\\,dV/V\\). Integrating between any two states (S is a state function):</p>\n\\[ \\Delta S = nC_{v,m}\\ln\\frac{T_2}{T_1} + nR\\ln\\frac{V_2}{V_1}. \\]\n<p>For a monoatomic gas \\(C_{v,m} = \\tfrac32 R\\), and from \\(PV=nRT\\), \\(nR = P_1V_1/T_1 = P_2V_2/T_2\\). Hence</p>\n\\[ \\Delta S = \\tfrac32\\frac{P_1V_1}{T_1}\\ln\\frac{T_2}{T_1} + \\frac{P_2V_2}{T_2}\\ln\\frac{V_2}{V_1}, \\]\n<p>which is (D).</p>\n<ul><li>(A) \\(\\Delta H = \\Delta U + \\Delta(PV) = \\Delta U + P_2V_2 - P_1V_1\\). This equals \\(\\Delta U + P_2(V_2-V_1)\\) only if \\(P_1=P_2\\).</li>\n<li>(B) \\(P_2V_2 - P_1V_1 = P_2(V_2-V_1) + V_1(P_2-P_1)\\). (B) has \\(V_2\\) instead of \\(V_1\\) in the second term, so it is wrong in general.</li>\n<li>(C) If \\(C_v\\) means the molar heat capacity, the factor \\(n\\) is missing from the first term. (It would be correct only if \\(C_v\\) meant the heat capacity of the whole sample, which is not the usual reading.)</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "25": {
+   "html": "<p>\\(\\Delta T_b = K_b \\times\\) (total molality of dissolved particles). Count the particles in 1 kg water at equilibrium:</p>\n<table><tr><th></th><th>HX (0.1 mol, \\(\\alpha=0.1\\))</th><th>HY (0.2 mol, \\(\\alpha=0.2\\))</th></tr>\n<tr><td>undissociated acid</td><td>0.09</td><td>0.16</td></tr>\n<tr><td>anion</td><td>0.01 (X<sup>−</sup>)</td><td>0.04 (Y<sup>−</sup>)</td></tr>\n<tr><td>H<sup>+</sup></td><td>0.01</td><td>0.04</td></tr></table>\n\\[ m_{\\text{total}} = 0.09+0.01+0.01+0.16+0.04+0.04 = 0.35\\ \\text{mol kg}^{-1} \\]\n\\[ \\Delta T_b = 0.35\\,K_b. \\]\n<p>Equivalently, \\(i_{HX}m_{HX} + i_{HY}m_{HY} = 1.1(0.1) + 1.2(0.2) = 0.11 + 0.24 = 0.35\\). (C) 0.30 ignores ionisation altogether. (A) 0.25 and (D) 0.32 do not match any correct particle count.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "26": {
+   "html": "<p>In 2-methylbutan-1-ol, \\(\\mathrm{HOCH_2{-}C^{*}H(CH_3){-}CH_2CH_3}\\), the stereocentre is C2. The OH is on C1, a primary carbon. With conc. HCl, the OH is protonated and Cl<sup>−</sup> displaces water at C1 by an S<sub>N</sub>2 path. A primary carbocation would be far too unstable, and if one formed it would rearrange to the tertiary 2-methylbut-2-yl cation and give 2-chloro-2-methylbutane, not Q.</p>\n<ul><li>(A) True. No bond to C2 is broken. CIP priorities at C2 also keep the same order (\\(\\mathrm{CH_2OH}\\) or \\(\\mathrm{CH_2Cl}\\) \\(\\gt\\) \\(\\mathrm{C_2H_5}\\) \\(\\gt\\) \\(\\mathrm{CH_3}\\) \\(\\gt\\) H), so (S)-(−)-alcohol gives (S)-(+)-chloride. The sign of rotation changed but the configuration did not. Sign of rotation and R/S are unrelated.</li>\n<li>(B) False. Substitution happens at C1, not at the asymmetric C2.</li>\n<li>(C) False. Retention of configuration and the unrearranged product rule out a carbocation.</li>\n<li>(D) False. S<sub>N</sub>2: rate \\(= k[\\mathrm{ROH_2^+}][\\mathrm{Cl^-}]\\), and \\([\\mathrm{ROH_2^+}]\\propto[\\mathbf{P}]\\). Doubling [P] doubles the rate.</li></ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "27": {
+   "html": "<p>A Grignard reagent is a very strong base: the C–Mg carbon behaves like a carbanion (the conjugate acid, cyclohexane, has \\(\\mathrm{p}K_a \\approx 50\\)). Isopropylamine has acidic N–H protons (\\(\\mathrm{p}K_a \\approx 35\\)). An acid–base reaction is much faster than any substitution:</p>\n\\[ \\mathrm{C_6H_{11}MgX + (CH_3)_2CHNH_2 \\rightarrow C_6H_{12} + (CH_3)_2CHNHMgX} \\]\n<p>The hydrocarbon formed is cyclohexane. Amines (like water and alcohols) simply destroy Grignard reagents. That is why active-hydrogen compounds must be absent in Grignard reactions, and why the Zerewitinoff method counts active H atoms by the alkane they release.</p>\n<p>Isopropylcyclohexane (B) would need C–N bond cleavage and C–C bond formation, which does not happen. Bicyclohexyl (A) is a Wurtz-type coupling product, and cyclohexene (C) an elimination product, and neither is formed here.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "28": {
+   "html": "<p>Resonance structures differ only in where electrons (π bonds, lone pairs, charges) are placed. The positions of all nuclei, and the number of each kind of atom, must be the same.</p>\n<ul><li><b>P</b>: neutral alanine and its zwitterion differ by the <i>position of a proton</i> (moved from COOH to NH<sub>2</sub>). They are acid–base isomers (prototropic forms), not resonance structures.</li>\n<li><b>Q</b>: \\(\\mathrm{H_2C{=}C^{+}{-}OCH_3}\\) (\\(\\mathrm{C_3H_5O^+}\\)) and \\(\\mathrm{{}^{+}CH_2CH_2OCH_3}\\) (\\(\\mathrm{C_3H_7O^+}\\)) do not even have the same number of hydrogens. Different species, not resonance.</li>\n<li><b>R</b>: the acylium ion, \\(\\mathrm{CH_3{-}C{\\equiv}O^+ \\leftrightarrow CH_3{-}C^{+}{=}O}\\). One π pair moves from the C≡O bond onto O. Same atoms in the same places, so these are resonance structures.</li>\n<li><b>S</b>: the amide (lactam) \\(\\mathrm{{-}C({=}O){-}NH{-}}\\) and its charge-separated form \\(\\mathrm{{-}C(O^-){=}N^{+}H{-}}\\). The N lone pair is delocalised into C=O. This is the classic amide resonance.</li></ul>\n<p>Only R and S are resonance pairs.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "29": {
+   "html": "<p>AlCl<sub>3</sub> removes Cl<sup>−</sup> to give a secondary carbocation at C3, next to the tert-butyl group:</p>\n\\[ \\mathrm{Ph{-}CH_2CH_2{-}\\overset{+}{C}H{-}C(CH_3)_3} \\]\n<p><b>1,2-Methyl shift.</b> A methyl moves from the quaternary carbon to C3, turning the secondary cation into a more stable tertiary one:</p>\n\\[ \\mathrm{Ph{-}CH_2CH_2{-}CH(CH_3){-}\\overset{+}{C}(CH_3)_2} \\]\n<p><b>Intramolecular Friedel–Crafts alkylation.</b> The ortho carbon of the ring attacks the cationic carbon. Counting ring atoms: aryl C, CH<sub>2</sub>, CH<sub>2</sub>, CH(CH<sub>3</sub>), C(CH<sub>3</sub>)<sub>2</sub>, aryl C makes a strain-free six-membered ring. Loss of H<sup>+</sup> restores aromaticity.</p>\n<p>The product is a tetralin with C(CH<sub>3</sub>)<sub>2</sub> at the benzylic position and CH(CH<sub>3</sub>) next to it: <b>1,1,2-trimethyl-1,2,3,4-tetrahydronaphthalene</b>, (A).</p>\n<p>(B), 1-tert-butylindane, would come from direct cyclisation of the unrearranged secondary cation into a five-membered ring. The cation rearranges first to the more stable tertiary ion, and six-membered ring closure is preferred. (D) has the gem-dimethyl group away from the ring junction, the reverse of what the shift gives. (C) needs three separate methyl positions, which no shift produces.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "30": {
+   "html": "<ul><li>(A) False. A small cation stabilises a small anion best (high lattice energy). So the monoxides become <i>less</i> stable down the group: \\(\\mathrm{Li_2O \\gt Na_2O \\gt K_2O}\\). Burning in air gives Li<sub>2</sub>O for Li, but peroxide or superoxide for the heavier metals.</li>\n<li>(B) False. Large anions such as \\(\\mathrm{O_2^-}\\) are stabilised by large cations, so superoxide formation <i>increases</i> down the group: K, Rb and Cs form \\(\\mathrm{MO_2}\\).</li>\n<li>(C) True as intended: \\(\\mathrm{2Na_2O_2 + 2CO_2 \\rightarrow 2Na_2CO_3 + O_2}\\). Peroxide oxygen (−1) goes partly to O<sub>2</sub> (0, oxidised) and partly to carbonate (−2). This is a disproportionation, and the O<sub>2</sub> comes from oxidation of the peroxide.</li>\n<li>(D) True. \\(\\mathrm{4KO_2 + 2CO_2 \\rightarrow 2K_2CO_3 + 3O_2}\\). KO<sub>2</sub> absorbs exhaled CO<sub>2</sub> and releases O<sub>2</sub>, which is why it is used in breathing apparatus, space suits and submarines.</li></ul><p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "31": {
+   "html": "<p>In \\(\\mathrm{[MnL_6]^{4-}}\\) with six L<sup>−</sup>: \\(x - 6 = -4\\), so Mn is +2, which is d<sup>5</sup>.</p>\n<ul><li>Strong field X<sup>−</sup> (low spin, \\((\\Delta_o)_1 \\gt P\\)): \\(t_{2g}^5e_g^0\\). CFSE \\(= 5(-0.4\\Delta_o) = -2.0(\\Delta_o)_1\\) (plus 2P for the extra pairing).</li>\n<li>Weak field Y<sup>−</sup> (high spin, \\((\\Delta_o)_2 \\lt P\\)): \\(t_{2g}^3e_g^2\\). CFSE \\(= 3(-0.4) + 2(+0.6) = 0\\).</li></ul>\n<p>(A) True. Low spin happens only when the pairing energy is smaller than the splitting, \\(P \\lt (\\Delta_o)_1\\).</p>\n<p>(B) False. The high-spin d<sup>5</sup> complex has zero CFSE, so the low-spin \\(\\mathrm{[MnX_6]^{4-}}\\) is the more stabilised one.</p>\n<p>(C) True as intended. Each t<sub>2g</sub> level lies \\(0.4\\Delta_o\\) below the barycentre, and the five t<sub>2g</sub> electrons together are stabilised by \\(5\\times0.4(\\Delta_o)_1 = 2(\\Delta_o)_1\\) relative to degenerate d orbitals. (The wording means the t<sub>2g</sub><sup>5</sup> set as a whole.)</p>\n<p>(D) False. High-spin d<sup>5</sup> (one electron in each d orbital) has no spin-allowed d–d transition: any excitation must flip a spin. So \\(\\mathrm{[MnY_6]^{4-}}\\) is very pale (like pale-pink Mn<sup>2+</sup>). The low-spin complex has spin-allowed transitions and is more intensely coloured.</p><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "32": {
+   "html": "<p>Build MOs from He 1s and H 1s as for H<sub>2</sub>: a bonding \\(\\sigma\\) and an antibonding \\(\\sigma^*\\). Bond order = (bonding − antibonding)/2.</p>\n<table><tr><th>Species</th><th>electrons</th><th>configuration</th><th>bond order</th></tr>\n<tr><td>HeH<sup>2+</sup></td><td>1</td><td>\\(\\sigma^1\\)</td><td>0.5</td></tr>\n<tr><td>HeH<sup>+</sup></td><td>2</td><td>\\(\\sigma^2\\)</td><td>1</td></tr>\n<tr><td>HeH</td><td>3</td><td>\\(\\sigma^2\\sigma^{*1}\\)</td><td>0.5</td></tr>\n<tr><td>HeH<sup>−</sup></td><td>4</td><td>\\(\\sigma^2\\sigma^{*2}\\)</td><td>0</td></tr></table>\n<ul><li>(A) True. \\(\\mathrm{H_2^+}\\) is homonuclear and symmetric, so its dipole moment is zero. HeH is heteronuclear (unequal electronegativity), so its dipole is non-zero and therefore larger.</li>\n<li>(B) False. HeH<sup>+</sup> has the highest bond order (1) and is the most stable of the three. HeH<sup>2+</sup> has bond order only 0.5 plus strong He<sup>2+</sup>…H<sup>+</sup> repulsion.</li>\n<li>(C) True. Bond orders: HeH<sup>+</sup> 1, HeH 0.5, HeH<sup>−</sup> 0. The highest bond order gives the shortest bond, so HeH<sup>+</sup> is shortest.</li>\n<li>(D) True. Both electrons of HeH<sup>+</sup> are in a \\(\\sigma\\) orbital, which is cylindrically symmetric about the internuclear axis. (The density is not symmetric between the two ends, but the question asks about symmetry <i>about the axis</i>.)</li></ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "33": {
+   "html": "<p>[Sucrose] \\(\\propto R_t - R_\\infty\\): at \\(t=0\\), \\(25-(-15) = 40^\\circ\\); at 30 min, \\(5-(-15) = 20^\\circ\\). So the concentration halves in 30 min.</p>\n<ul><li>(A) False. \\(t_{1/2} = 30\\) min, not 15 min.</li>\n<li>(B) True. \\(k = \\dfrac{\\ln 2}{t_{1/2}} = \\dfrac{0.693}{1800\\ \\mathrm{s}} = 3.85\\times10^{-4}\\ \\mathrm{s^{-1}}\\).</li>\n<li>(C) True. 60 min = 2 half-lives, so \\(\\tfrac34\\) has reacted: \\(0.75\\times0.1\\ \\mathrm{mol} = 0.075\\) mol, and \\(0.075\\times342.3 = 25.67\\) g. This matches the stated 25.6 g (the option truncates rather than rounds).</li>\n<li>(D) True. At 30 min [sucrose] = 0.05 M. First-order rate: \\(r = k[\\text{sucrose}] = 3.85\\times10^{-4}\\times0.05 = 1.925\\times10^{-5}\\ \\mathrm{M\\,s^{-1}}\\).</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "34": {
+   "html": "<p>This is the Cannizzaro reaction of pivalaldehyde, \\(\\mathrm{(CH_3)_3C{-}CHO}\\), an aldehyde with no \\(\\alpha\\)-hydrogen. OH<sup>−</sup> adds to give the tetrahedral anion Q. Q transfers a hydride to a second molecule of P, giving pivalic acid R and the alkoxide S. Proton transfer then gives the carboxylate T and neopentyl alcohol W.</p>\n<ul><li>(A) False. Removing one methyl gives \\(\\mathrm{(CH_3)_2CH{-}CHO}\\), which has an \\(\\alpha\\)-H. Concentrated base would form an enolate and lead to aldol reactions instead. The Cannizzaro path needs an aldehyde with no \\(\\alpha\\)-H.</li>\n<li>(B) True. It is a disproportionation: one P is oxidised (aldehyde, C +1, to carboxylate, C +3) and another is reduced (aldehyde to primary alcohol, C −1).</li>\n<li>(C) True. \\(\\mathrm{RCOOH}\\) (\\(\\mathrm{p}K_a\\approx5\\)) + \\(\\mathrm{R'CH_2O^-}\\) gives \\(\\mathrm{RCOO^-}\\) + \\(\\mathrm{R'CH_2OH}\\) (\\(\\mathrm{p}K_a\\approx16\\)). Acid–base equilibria favour the weaker acid and weaker base. The carboxylate T is a much weaker base than the alkoxide S, and the alcohol W is a much weaker acid than R, so the equilibrium lies essentially completely to the right. This step drives the reaction.</li>\n<li>(D) True. In the rate-determining step, the C–H bond of Q delivers H<sup>−</sup> to the electrophilic carbonyl carbon of P. The hydride acts as the nucleophile, pushed out by the O<sup>−</sup> of Q as it re-forms C=O.</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

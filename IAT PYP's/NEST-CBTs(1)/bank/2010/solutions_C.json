@@ -1,0 +1,151 @@
+{
+ "paper": "2010",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> count the electrons, then fill the molecular orbitals in order of energy. For B<sub>2</sub>, C<sub>2</sub> and N<sub>2</sub> (and species with the same electron count), s–p mixing pushes \\(\\sigma 2p\\) above the two \\(\\pi 2p\\) orbitals, so the order is \\(\\sigma1s,\\ \\sigma^*1s,\\ \\sigma2s,\\ \\sigma^*2s,\\ \\pi2p\\ (\\times2),\\ \\sigma2p,\\ \\pi^*2p,\\ \\sigma^*2p\\).</p>\n<p><b>Electron count:</b> \\(\\mathrm{C_2^{2-}}\\) has \\(6+6+2=14\\) electrons, the same as N<sub>2</sub>.</p>\n<p><b>Filling:</b> \\(\\sigma1s^2\\,\\sigma^*1s^2\\,\\sigma2s^2\\,\\sigma^*2s^2\\) uses 8; the two degenerate \\(\\pi2p\\) orbitals take 4 (total 12); the last 2 go into \\(\\sigma2p\\). Bond order \\(=\\tfrac{10-4}{2}=3\\), a C≡C triple bond, as in CaC<sub>2</sub>.</p>\n<p><b>Why not the others:</b> (A) has only 12 electrons, which is neutral C<sub>2</sub>. (C) puts electrons in \\(\\pi^*2p\\) while \\(\\pi2p\\) is only half full, which breaks the aufbau order. (D) puts 3 electrons in \\(\\sigma2p\\), but one orbital holds at most 2.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Idea:</b> Arrhenius equation, \\(k=A\\,e^{-E_a/RT}\\). Take the ratio of the two rate constants at the same temperature:</p>\n\\[\\frac{k'}{k}=\\frac{A'}{A}\\,\\exp\\!\\left(\\frac{E_a-E_a'}{RT}\\right).\\]\n<p>Since \\(E_a\\gt E_a'\\), the exponent \\((E_a-E_a')/RT\\) is positive, and it gets <i>smaller</i> as \\(T\\) rises. So the ratio \\(k'/k\\) falls as the temperature goes from \\(T_1\\) to \\(T_2\\):</p>\n\\[\\frac{k_1'}{k_1}\\gt \\frac{k_2'}{k_2}.\\]\n<p><b>Physical picture:</b> the reaction with the larger activation energy is more sensitive to temperature, so heating speeds it up by a larger factor and it \"catches up\" on the faster, low-barrier reaction.</p>\n<p><b>Numbers:</b> with \\(E_a=100\\) kJ/mol, \\(E_a'=50\\) kJ/mol and equal \\(A\\): at 300 K, \\(k'/k=e^{50000/(8.314\\times300)}\\approx5.1\\times10^{8}\\); at 350 K, \\(k'/k\\approx2.9\\times10^{7}\\). The ratio drops, as predicted.</p>\n<p>(A) would need equal activation energies; (B) has no basis; (C) is the reverse of the correct inequality.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Two conditions:</b> (1) to give an aldehyde with acidified dichromate (under controlled conditions, distilling the aldehyde off), the alcohol must be <i>primary</i>, \\(\\ce{RCH2OH}\\); (2) it must be <i>chiral</i>, i.e. have a carbon with four different groups.</p>\n<ul>\n<li>(A) 2-ethyl-1-butanol, \\(\\ce{HOCH2-CH(C2H5)-C2H5}\\): primary, but C-2 carries two identical ethyl groups, so it is achiral.</li>\n<li>(B) 2-pentanol, \\(\\ce{CH3-CH(OH)-C3H7}\\): chiral, but secondary, so it oxidises to a ketone (2-pentanone), not an aldehyde.</li>\n<li>(C) 2-methyl-1-butanol, \\(\\ce{HOCH2-CH(CH3)-C2H5}\\): primary, and C-2 carries H, CH<sub>3</sub>, C<sub>2</sub>H<sub>5</sub> and CH<sub>2</sub>OH, four different groups, so it is chiral. It oxidises to 2-methylbutanal.</li>\n<li>(D) 2,2-dimethyl-1-butanol, \\(\\ce{HOCH2-C(CH3)2-C2H5}\\): primary, but C-2 has two methyls, so it is achiral.</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Idea:</b> first work out what is actually left in solution after mixing, then use \\(\\Delta T_f=i\\,K_f\\,m\\), counting all dissolved particles.</p>\n<p><b>Reaction:</b> \\(\\ce{KCl + AgNO3} \\rightarrow \\ce{AgCl v + KNO3}\\). Mixing volume \\(V\\) of each 1.0 M solution gives \\(1.0V\\) mol of each reactant. They react exactly 1:1, and AgCl precipitates (it is practically insoluble), so it does not count.</p>\n<p><b>What remains:</b> \\(1.0V\\) mol KNO<sub>3</sub> in total volume \\(2V\\), so \\([\\ce{KNO3}]=0.50\\) M \\(\\approx0.50\\) m. KNO<sub>3</sub> gives 2 ions (\\(i=2\\)), so the total particle molality is \\(1.0\\) m.</p>\n\\[\\Delta T_f=i\\,K_f\\,m=2\\times1.86\\times0.50=1.86\\ \\mathrm{K}.\\]\n<p><b>Traps:</b> 3.72 K comes from forgetting the dilution (or the precipitation); 7.44 K counts all four ions at 1 m; 0.93 K forgets that KNO<sub>3</sub> dissociates.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> the strongest Brønsted base is the conjugate base of the weakest acid (highest p\\(K_a\\)).</p>\n<table><tr><th>Base</th><th>Conjugate acid</th><th>approx. p\\(K_a\\)</th></tr>\n<tr><td>F<sup>−</sup></td><td>HF</td><td>3.2</td></tr>\n<tr><td>OH<sup>−</sup></td><td>H<sub>2</sub>O</td><td>15.7</td></tr>\n<tr><td>NH<sub>2</sub><sup>−</sup></td><td>NH<sub>3</sub></td><td>~38</td></tr>\n<tr><td>CH<sub>3</sub><sup>−</sup></td><td>CH<sub>4</sub></td><td>~50</td></tr></table>\n<p>Methane is by far the weakest acid, so CH<sub>3</sub><sup>−</sup> is the strongest base. This also follows from electronegativity across the period, C &lt; N &lt; O &lt; F: the less electronegative the atom carrying the negative charge, the less it holds the lone pair and the more readily it takes a proton. NaNH<sub>2</sub> is a very strong base, but it is still weaker than NaCH<sub>3</sub>.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Idea:</b> electrode potentials are not additive, but Gibbs energies are. Use \\(\\Delta G^\\circ=-nFE^\\circ\\) for each half-reaction and add.</p>\n\\[\\begin{aligned}\n\\ce{Fe^2+ + 2e-} &\\rightarrow \\ce{Fe} &\\quad \\Delta G_1^\\circ&=-2Fx\\\\\n\\ce{Fe^3+ + e-} &\\rightarrow \\ce{Fe^2+} &\\quad \\Delta G_2^\\circ&=-1\\cdot Fy\\\\\n\\ce{Fe^3+ + 3e-} &\\rightarrow \\ce{Fe} &\\quad \\Delta G_3^\\circ&=\\Delta G_1^\\circ+\\Delta G_2^\\circ\n\\end{aligned}\\]\n<p>So \\(-3FE_3^\\circ=-2Fx-Fy\\), which gives</p>\n\\[E^\\circ(\\mathrm{Fe^{3+}/Fe})=\\frac{2x+y}{3}.\\]\n<p><b>Check with real values:</b> \\(x=-0.44\\) V, \\(y=+0.77\\) V gives \\((2(-0.44)+0.77)/3=-0.037\\) V, the tabulated value.</p>\n<p>(B) adds potentials directly, which is wrong because the electron counts differ. (A) is \\(3E^\\circ\\), which corresponds to \\(-\\Delta G^\\circ/F\\), not a potential. (C) weights the potentials the wrong way round.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> electrophilic addition to a conjugated diene goes through an allylic carbocation, so it gives both a 1,2- and a 1,4-addition product.</p>\n<p>2,4-Hexadiene: \\(\\ce{CH3-CH=CH-CH=CH-CH3}\\) (C1–C6). Br<sup>+</sup> adds to C-2, giving an allylic cation delocalised over C-3 and C-5:</p>\n\\[\\ce{CH3-CHBr-\\overset{+}{C}H-CH=CH-CH3} \\leftrightarrow \\ce{CH3-CHBr-CH=CH-\\overset{+}{C}H-CH3}\\]\n<ul>\n<li>Br<sup>−</sup> at C-3 (1,2-addition): \\(\\ce{CH3-CHBr-CHBr-CH=CH-CH3}\\), which is 4,5-dibromo-2-hexene when numbered from the other end. This is X.</li>\n<li>Br<sup>−</sup> at C-5 (1,4-addition): \\(\\ce{CH3-CHBr-CH=CH-CHBr-CH3}\\), which is 2,5-dibromo-3-hexene. This is Y.</li>\n</ul>\n<p>(A) is saturated, so it would need two equivalents of Br<sub>2</sub>, and its bromines are on the wrong carbons. (C), a gem-dibromide, and (D), Br on a terminal CH<sub>3</sub>, cannot come from addition across these double bonds.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>Counting stereocentres:</b> check each sp<sup>3</sup> carbon for four different groups.</p>\n<ul>\n<li>The two ring-fusion carbons each carry CH<sub>3</sub>, the other fusion carbon, a CH<sub>2</sub> of the six-membered ring and a CH<sub>2</sub> of the five-membered ring, so each has four different groups. That makes two stereocentres.</li>\n<li>The CBr<sub>2</sub> carbon has two identical Br atoms, so it is not a stereocentre. The CH<sub>2</sub> carbons and the sp<sup>2</sup> alkene carbons cannot be stereocentres either.</li>\n</ul>\n<p><b>Is it chiral?</b> The skeleton on its own is symmetric: a plane perpendicular to the ring, through the CBr<sub>2</sub> carbon, the middle of the C=C bond and the middle of the fusion bond, swaps the two fusion carbons. That plane would map a wedge onto a wedge. Here one CH<sub>3</sub> is wedged and the other hashed (a <i>trans</i> ring fusion), so the plane does not map the molecule onto itself. The molecule has only a \\(C_2\\) axis (in the ring plane, through CBr<sub>2</sub> and the C=C midpoint), and a \\(C_2\\) axis does not rule out chirality. With no mirror plane and no centre of symmetry, X is chiral and optically active: it is the (R,R) or (S,S) isomer.</p>\n<p>If both methyls were wedged (<i>cis</i>), the mirror plane would exist and the compound would be meso, which is the trap in (B).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Trends:</b> atomic radius increases down a group (more shells) and decreases across a period (higher effective nuclear charge). Alkali metals are the largest atoms in their periods, and halogens are among the smallest.</p>\n<p><b>Values (pm):</b> Cs 265, Rb 248, Na 186 (metallic radii); I 133, Cl 99, F 64 (covalent radii). Even I, a period-5 halogen, is smaller than Na, a period-3 alkali metal.</p>\n\\[\\mathrm{Cs\\gt Rb\\gt Na\\gt I\\gt Cl}\\]\n<p>(A) wrongly puts Rb above Cs and F above Cl. (C) puts I above Rb and Cl above Na. (D) puts the halogens above the alkali metals.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> Bohr model for a hydrogen-like species. For an inverse-square attraction, the virial theorem gives</p>\n\\[E_n=-\\frac{13.6\\,Z^2}{n^2}\\ \\mathrm{eV},\\qquad \\mathrm{KE}=-E_n=+\\frac{13.6\\,Z^2}{n^2},\\qquad \\mathrm{PE}=2E_n=-\\frac{27.2\\,Z^2}{n^2}.\\]\n<p>Going from an excited state to the ground state lowers \\(n\\), so \\(1/n^2\\) grows:</p>\n<ul>\n<li>Total energy \\(E\\) becomes more negative, so it <b>decreases</b> (the difference is emitted as a photon).</li>\n<li>KE \\(=-E\\) <b>increases</b>: the electron moves faster in the smaller orbit.</li>\n<li>PE \\(=2E\\) becomes more negative, so it <b>decreases</b>, by twice the amount that \\(E\\) falls.</li>\n</ul>\n<p>Example for H, \\(n=2\\to1\\): KE goes from 3.4 to 13.6 eV, PE from −6.8 to −27.2 eV, E from −3.4 to −13.6 eV.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Definitions:</b> tautomers are constitutional isomers that interconvert by moving an H atom and a double bond (keto–enol); isomers must have the same molecular formula; resonance structures differ only in where the electrons are, with the atoms (H included) fixed.</p>\n<p><b>Formulas:</b> P (cyclopentane-1,3-dione) is C<sub>5</sub>H<sub>6</sub>O<sub>2</sub>; Q (cyclopent-4-ene-1,3-dione) is C<sub>5</sub>H<sub>4</sub>O<sub>2</sub>; R (3-hydroxycyclopent-2-en-1-one) is C<sub>5</sub>H<sub>6</sub>O<sub>2</sub>; S (succinic anhydride) is C<sub>4</sub>H<sub>4</sub>O<sub>3</sub>.</p>\n<ul>\n<li>(A) P and Q differ by H<sub>2</sub>, so they are not tautomers.</li>\n<li>(B) R is the enol of P: an H moves from the CH<sub>2</sub> between the two C=O groups onto an oxygen, and a C=C forms. They are keto–enol tautomers, and the enol is strongly favoured for this 1,3-dione because it is conjugated. <b>True.</b></li>\n<li>(C) S has a different formula from P, so they are not isomers.</li>\n<li>(D) Q and R have different formulas and different H positions, so they cannot be resonance structures.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>Substrate:</b> X is 2,3-dimethylpentan-3-ol, \\(\\ce{CH3CH2-C(OH)(CH3)-CH(CH3)2}\\), a tertiary alcohol.</p>\n<p><b>Mechanism (E1):</b> conc. H<sub>2</sub>SO<sub>4</sub> protonates the OH, water leaves, and a tertiary carbocation forms at C-3. A β-H is then lost from one of three neighbours:</p>\n<ul>\n<li>from the CH of the isopropyl group: \\(\\ce{CH3CH2-C(CH3)=C(CH3)2}\\), 2,3-dimethylpent-2-ene, <b>tetrasubstituted</b> (option A);</li>\n<li>from the CH<sub>2</sub> of the ethyl group: \\(\\ce{CH3CH=C(CH3)-CH(CH3)2}\\), 3,4-dimethylpent-2-ene, trisubstituted (options B and C, its Z and E forms);</li>\n<li>from the C-3 methyl: \\(\\ce{CH2=C(C2H5)-CH(CH3)2}\\), 2-ethyl-3-methylbut-1-ene, disubstituted (option D).</li>\n</ul>\n<p>Under these thermodynamic E1 conditions the Saytzeff rule applies: the most substituted, most stable alkene is the main product, which is the tetrasubstituted alkene in (A).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p><b>Idea:</b> four-coordinate d<sup>8</sup> complexes are square planar when the ligand field is strong (large splitting) and tetrahedral when it is weak.</p>\n<ul>\n<li>(A) [PdCl<sub>4</sub>]<sup>2−</sup> and (C) [Pd(CN)<sub>4</sub>]<sup>2−</sup>: Pd(II) is 4d<sup>8</sup>. For 4d and 5d metals the splitting is large even with weak ligands, so both are dsp<sup>2</sup> square planar.</li>\n<li>(B) [Ni(CN)<sub>4</sub>]<sup>2−</sup>: Ni(II) is 3d<sup>8</sup>, and CN<sup>−</sup> is a strong-field ligand. The electrons pair up, a 3d orbital is free for dsp<sup>2</sup> bonding, and the complex is square planar and diamagnetic.</li>\n<li>(D) [NiCl<sub>4</sub>]<sup>2−</sup>: Cl<sup>−</sup> is weak-field, so no pairing occurs. Ni uses sp<sup>3</sup> hybrids, the complex is <b>tetrahedral</b>, and it is paramagnetic with 2 unpaired electrons.</li>\n</ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p>This is the standard confirmatory test for Mg<sup>2+</sup> in qualitative analysis. In the presence of NH<sub>4</sub>Cl/NH<sub>4</sub>OH, disodium hydrogen phosphate precipitates white crystalline <b>magnesium ammonium phosphate</b> (struvite, MgNH<sub>4</sub>PO<sub>4</sub>·6H<sub>2</sub>O):</p>\n\\[\\ce{MgSO4 + Na2HPO4 + NH4OH} \\rightarrow \\ce{Mg(NH4)PO4 v + Na2SO4 + H2O}\\]\n<p>The ammonia takes the proton from HPO<sub>4</sub><sup>2−</sup>, supplying both PO<sub>4</sub><sup>3−</sup> and NH<sub>4</sub><sup>+</sup>. The NH<sub>4</sub><sup>+</sup> buffer keeps [OH<sup>−</sup>] low, so Mg(OH)<sub>2</sub> (C) does not precipitate. The ammonium ion ends up in the crystal, so the product is not simple Mg<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> (B) or MgHPO<sub>4</sub> (D).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p><b>Idea:</b> equipartition, \\(\\tfrac12R\\) per mole for each active quadratic degree of freedom, and \\(C_p=C_v+R\\).</p>\n<p>N<sub>2</sub> is a linear diatomic molecule. At ordinary temperatures it has 3 translational and 2 rotational degrees of freedom. Vibration is not excited, because its characteristic temperature is about 3400 K. So</p>\n\\[C_v=\\tfrac52R,\\qquad C_p=\\tfrac52R+R=\\tfrac72R,\\qquad \\gamma=\\frac{C_p}{C_v}=\\frac{7}{5}=1.40.\\]\n<p>5/3 is the value for a monatomic gas (He, Ar). 9/7 would apply only if vibration were fully active (\\(C_v=\\tfrac72R\\)), which happens only at high temperature.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.16": {
+   "html": "<p><b>Idea:</b> O<sub>3</sub> is a powerful oxidant (\\(E^\\circ\\approx+2.07\\) V in acid). A species can be oxidised only if its element can still reach a higher oxidation state.</p>\n<ul>\n<li>(A) KI: <b>True.</b> I<sup>−</sup> (−1) goes to I<sub>2</sub> (0): \\(\\ce{2KI + O3 + H2O} \\rightarrow \\ce{I2 + 2KOH + O2}\\). This is the standard test for ozone, which turns starch-iodide paper blue.</li>\n<li>(B) FeSO<sub>4</sub>: <b>True.</b> Fe<sup>2+</sup> goes to Fe<sup>3+</sup>: \\(\\ce{2FeSO4 + H2SO4 + O3} \\rightarrow \\ce{Fe2(SO4)3 + H2O + O2}\\).</li>\n<li>(C) KMnO<sub>4</sub>: <b>False.</b> Mn is already +7, the group-7 maximum, so it cannot be oxidised further.</li>\n<li>(D) K<sub>2</sub>MnO<sub>4</sub>: <b>True.</b> Manganate, Mn(+6), is oxidised to permanganate, Mn(+7): \\(\\ce{2K2MnO4 + O3 + H2O} \\rightarrow \\ce{2KMnO4 + 2KOH + O2}\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.17": {
+   "html": "<p><b>Ideas:</b> entropy is a state function, defined through a <i>reversible</i> path, \\(\\mathrm{d}S=\\mathrm{d}q_{\\mathrm{rev}}/T\\). The Clausius inequality says that for any path \\(\\mathrm{d}S\\ge\\mathrm{d}q/T\\), with equality only when the path is reversible. So for the irreversible leg 2→1, \\(\\int_2^1\\mathrm{d}q_{\\mathrm{irr}}/T\\lt S_1-S_2\\).</p>\n<ul>\n<li>(A) <b>True.</b> Leg 1→2 is reversible, so \\(S_2-S_1=\\int_1^2\\mathrm{d}q_{\\mathrm{rev}}/T\\). This is the definition of \\(\\Delta S\\).</li>\n<li>(B) <b>False.</b> \\(S_1-S_2\\) equals the integral of \\(\\mathrm{d}q_{\\mathrm{rev}}/T\\) along a reversible path from 2 to 1. Along the irreversible path, \\(\\int_2^1\\mathrm{d}q_{\\mathrm{irr}}/T\\) is strictly <i>smaller</i> than \\(S_1-S_2\\).</li>\n<li>(C) <b>False.</b> \\(\\Delta S_{\\mathrm{cycle}}=0\\) is right, because S is a state function. But the sum of the two integrals is \\(\\oint\\mathrm{d}q/T\\), which is not zero for a cycle that contains an irreversible step.</li>\n<li>(D) <b>True.</b> Add the two results: \\(\\int_1^2\\frac{\\mathrm{d}q_{\\mathrm{rev}}}{T}+\\int_2^1\\frac{\\mathrm{d}q_{\\mathrm{irr}}}{T}\\lt (S_2-S_1)+(S_1-S_2)=0\\). This is the Clausius inequality \\(\\oint\\mathrm{d}q/T\\lt0\\), while \\(\\Delta S_{\\mathrm{cycle}}=0\\).</li>\n</ul>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.18": {
+   "html": "<p><b>Idea:</b> count the valence electrons and fill the MOs (or note an odd electron count).</p>\n<ul>\n<li>(A) BN: \\(3+5=8\\) valence electrons, the same as C<sub>2</sub>. With the B<sub>2</sub>/C<sub>2</sub>/N<sub>2</sub> ordering, the configuration is \\(\\sigma2s^2\\,\\sigma^*2s^2\\,\\pi2p^4\\): all paired, no unpaired electron. <b>Not counted.</b> (Spectroscopy actually finds a low-lying triplet state for BN, but at the level of simple MO theory intended here it is treated like C<sub>2</sub>.)</li>\n<li>(B) \\(\\mathrm{O_2^-}\\) (superoxide): \\(6+6+1=13\\) valence electrons, \\(\\sigma2s^2\\,\\sigma^*2s^2\\,\\sigma2p^2\\,\\pi2p^4\\,\\pi^*2p^3\\). <b>One unpaired electron</b>, bond order 1.5.</li>\n<li>(C) \\(\\mathrm{F_2^-}\\): \\(7+7+1=15\\) valence electrons. \\(\\pi^*2p\\) is full (4) and the extra electron goes into \\(\\sigma^*2p^1\\). <b>One unpaired electron</b>, bond order 0.5.</li>\n<li>(D) XeF: \\(8+7=15\\) valence electrons. An odd count must leave one electron unpaired (it is a radical, like the 3-centre bonding fragment in XeF<sub>2</sub> with one electron removed). <b>One unpaired electron.</b></li>\n</ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.19": {
+   "html": "<p>P is pentaerythritol, Q is 2-ethylhexan-1-ol, R is benzyl alcohol and S is anisole (methoxybenzene).</p>\n<ul>\n<li>(A) <b>True.</b> In alkali, CH<sub>3</sub>CHO undergoes three successive crossed aldol additions with formaldehyde, which has no α-H and acts only as the acceptor: \\(\\ce{CH3CHO + 3HCHO} \\rightarrow \\ce{(HOCH2)3C-CHO}\\). A crossed Cannizzaro reaction with a fourth HCHO then reduces the CHO to CH<sub>2</sub>OH: \\(\\ce{(HOCH2)3C-CHO + HCHO + OH-} \\rightarrow \\ce{C(CH2OH)4 + HCOO-}\\). This is the industrial route.</li>\n<li>(B) <b>True.</b> Aldol of acetaldehyde gives crotonaldehyde, CH<sub>3</sub>CH=CHCHO. Hydrogenation gives butanal. Aldol of butanal with itself gives 2-ethylhex-2-enal, and full hydrogenation gives 2-ethylhexan-1-ol. Every carbon comes from acetaldehyde, so this counts as \"from acetaldehyde alone\" (with H<sub>2</sub> as the reductant). This was the classic route, before butanal from propene hydroformylation took over.</li>\n<li>(C) <b>True.</b> Crossed Cannizzaro: neither aldehyde has an α-H, and formaldehyde is preferentially oxidised to formate, so \\(\\ce{C6H5CHO + HCHO + OH-} \\rightarrow \\ce{C6H5CH2OH + HCOO-}\\).</li>\n<li>(D) <b>False.</b> Phenol with formaldehyde gives o- and p-hydroxymethylphenols and then phenol–formaldehyde resin (Bakelite), C-alkylation of the ring, not O-methylation. Anisole is made from phenol with diazomethane (HBF<sub>4</sub> catalyses this) or by Williamson synthesis with CH<sub>3</sub>I or (CH<sub>3</sub>)<sub>2</sub>SO<sub>4</sub>.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.20": {
+   "html": "<p><b>Starting material:</b> 2,3,5-trimethyltetrahydropyran (C<sub>8</sub>H<sub>16</sub>O). The O sits between C-2 (CHCH<sub>3</sub>) and C-6 (CH<sub>2</sub>).</p>\n<p><b>Step 1, excess HI with heat:</b> HI cleaves both C–O bonds of the cyclic ether. The ring opens to an iodo-alcohol, and the excess HI converts the remaining OH to iodide as well:</p>\n\\[\\ce{X = ICH2-CH(CH3)-CH2-CH(CH3)-CHI-CH3}\\quad\\text{(1,5-diiodo-2,4-dimethylhexane)}\\]\n<ul>\n<li>(A) <b>False:</b> 5-iodo-2,4-dimethylhexan-1-ol is only the intermediate after the first cleavage. With excess HI it goes on to the diiodide.</li>\n<li>(C) <b>True:</b> X is a diiodo compound.</li>\n</ul>\n<p><b>Step 2, alcoholic KOH with heat:</b> double dehydrohalogenation gives Y, C<sub>8</sub>H<sub>14</sub>, a diene (two degrees of unsaturation, both C=C). The likely Saytzeff product is \\(\\ce{CH2=C(CH3)-CH2-C(CH3)=CH-CH3}\\), 2,4-dimethylhexa-1,4-diene.</p>\n<ul><li>(B) <b>True:</b> each C=C adds one Cl<sub>2</sub>, so Y gives a tetrachloro derivative, C<sub>8</sub>H<sub>14</sub>Cl<sub>4</sub>.</li></ul>\n<p><b>Step 3, \"Heat\", Y to Z (still C<sub>8</sub>H<sub>14</sub>):</b> an isomerisation, but the question gives no mechanism. If heating moves the isolated 1,4-diene into conjugation, Z is \\(\\ce{CH2=C(CH3)-CH=C(CH3)-CH2CH3}\\), 2,4-dimethylhexa-1,3-diene, and (D) is true. But a simple thermal (uncatalysed) step has no standard pathway that does this to a 1,4-diene. If instead Y contains the Hofmann-type 1,5-diene, \\(\\ce{CH2=C(CH3)-CH2-CH(CH3)-CH=CH2}\\), heating would give a Cope [3,3] rearrangement to 2-methylhepta-1,5-diene, and (D) is false.</p>\n<p><b>Verdict:</b> (A) is false, and (B) and (C) are true on any reading. (D) depends entirely on how the unexplained \"Heat\" step is read, so both {B, C} and {B, C, D} can be defended. NEST published no key, so this question is not scored.</p>\n<p><b>Answer:</b> Not scored: no defensible answer as printed.</p>",
+   "key_used": [],
+   "disagree": false
+  }
+ }
+}

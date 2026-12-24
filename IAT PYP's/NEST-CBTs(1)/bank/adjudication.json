@@ -1,0 +1,72 @@
+{
+ "2007": {
+  "5.7": {
+   "decision": "hold",
+   "key": [],
+   "reason": "Capture-recapture gives Catla = 100 x 50 / 5 = 1000, so the catch took 5% of the fish and Rohu = 30 / 0.05 = 600. 600 is not an option, and none of 500, 300, 1500 or 30 follows from a sound method, so this question is not scored."
+  }
+ },
+ "2008": {
+  "3.2": {
+   "decision": "key",
+   "key": [
+    "A"
+   ],
+   "reason": "A scale reads the normal reaction, which at latitude L is m(g - w^2 R cos^2 L). Setting it to zero at 60 degrees gives g = w^2 R / 4, so (4/3)pi G rho R = (4 pi^2 / T^2)(R / 4), which gives rho = 3pi / (4 G T^2)."
+  },
+  "5.10": {
+   "decision": "key",
+   "key": [
+    "B"
+   ],
+   "reason": "The permease allows only facilitated diffusion, so glucose moves down its gradient until inside and outside levels meet, smoothly and with no overshoot. B is the only graph that shows this. All four graphs draw the solid line starting at 10 mM, so the solid/dashed legend is swapped throughout, which does not change the choice."
+  },
+  "5.12": {
+   "decision": "key",
+   "key": [
+    "B"
+   ],
+   "reason": "In sprouting seeds, glyoxysomes run the glyoxylate cycle that turns stored fat into sugar, and they are the organelle the question is about. Chloroplasts have not formed yet, lysosomes play no special part, and nuclei are not described as metabolically active organelles."
+  }
+ },
+ "2009": {
+  "3.11": {
+   "decision": "hold",
+   "key": [],
+   "reason": "Both waves travel at 2 pi nu / k = 300 m/s, so C is true. The other options depend on what 'intensity at an instant' means for 100 Hz and 200 Hz waves together. Zeros of the displacement give B and C, a beat envelope gives C only, and time-averaged intensity gives C and D. With no single defensible answer, this question is not scored."
+  },
+  "3.14": {
+   "decision": "hold",
+   "key": [],
+   "reason": "W = R[dT + alpha(T2^2 - T1^2)] = 1.7 R dT gives T2 = 400 K, and Cv dT = 250R. The heat absorbed is then 250R + 170R = 420R, which matches neither C nor D, and 520R only fits the 350R of option B. The gas law also makes U depend on volume, and the stem says work done 'on' the gas. With these contradictions, this question is not scored."
+  },
+  "4.2": {
+   "decision": "key",
+   "key": [
+    "C"
+   ],
+   "reason": "The words 'low temperature' signal the more selective attack at the most stable, tertiary radical, which gives 1-chloro-1-methylcyclopentane. B and D are both secondary products with equal numbers of hydrogens, so neither could be the single intended answer."
+  },
+  "4.6": {
+   "decision": "hold",
+   "key": [],
+   "reason": "Option B is printed as Na2+ in both booklets, and that ion does not exist. If Ni2+ (green) was meant, the answer is Mn2+ (C), the very pale pink, 'almost colourless' d5 ion. If Na+ was meant, B (fully colourless) has an equal claim. The misprint can change the answer, so this question is not scored."
+  },
+  "5.13": {
+   "decision": "key",
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "reason": "The myoglobin curve lies left of both haemoglobins at every pO2, so it holds O2 as a store (A). Haemoglobin's steep part at low pO2 is where it releases O2 to tissues (B). The llama curve (1) lies left of the human curve (2), so llama Hb has the higher affinity (D). C's 'never' is an overstatement, because human Hb reaches full saturation at high enough pO2."
+  }
+ },
+ "2010": {
+  "3.20": {
+   "decision": "hold",
+   "key": [],
+   "reason": "Excess HI opens the ether to 1,5-diiodo-2,4-dimethylhexane, so C is true and A is false. Double elimination gives a diene that adds two Cl2, so B is true. The final 'Heat' step that gives Z has no standard mechanism for this 1,4-diene: shifting to the conjugated diene makes D true, while a Cope-type reading makes D false. B, C and B, C, D are both defensible, so this question is not scored."
+  }
+ }
+}

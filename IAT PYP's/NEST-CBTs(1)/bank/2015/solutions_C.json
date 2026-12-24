@@ -1,0 +1,133 @@
+{
+ "paper": "2015",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p>This is the Langmuir isotherm. To see which plot is a straight line, take reciprocals:</p>\n\\[\\frac{1}{v}=\\frac{1+bP}{v_0bP}=\\frac{1}{v_0}+\\frac{1}{v_0b}\\cdot\\frac{1}{P}\\]\n<p>So \\(1/v\\) is linear in \\(1/P\\). The slope is \\(1/(v_0b)\\gt 0\\) and the intercept is \\(1/v_0\\gt 0\\). That is exactly graph (D).</p>\n<p>Why the others fail:</p>\n<ul><li>(A) \\(1/v\\) <i>falls</i> as \\(P\\) rises, from \\(\\infty\\) at \\(P\\to 0\\) towards \\(1/v_0\\). It does not rise from the origin.</li>\n<li>(B) On a log–log plot, \\(\\log v=\\log(v_0b)+\\log P\\) at low \\(P\\) (slope 1), and the curve flattens to \\(\\log v_0\\) at high \\(P\\). The slope is never greater than 1, so the curve cannot start vertically, and nothing fixes it at the origin.</li>\n<li>(C) \\(v\\) <i>increases</i> with \\(P\\): it is linear at low \\(P\\) and saturates at \\(v_0\\) at high \\(P\\) (monolayer coverage). It does not decay.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p>For a reversible isothermal expansion, \\(|w|=\\int_{V_1}^{V_2}P\\,dV\\). For \\(n\\) mol of a van der Waals gas, \\(P=\\dfrac{nRT}{V-nb}-\\dfrac{an^2}{V^2}\\), so</p>\n\\[|w|_{\\text{real}}=nRT\\ln\\frac{V_2-nb}{V_1-nb}-an^2\\left(\\frac{1}{V_1}-\\frac{1}{V_2}\\right),\\qquad |w|_{\\text{ideal}}=nRT\\ln\\frac{V_2}{V_1}\\]\n<p><b>Interactions neglected (\\(a=0\\)):</b> only the excluded-volume term is left, and</p>\n\\[\\frac{V_2-nb}{V_1-nb}\\gt\\frac{V_2}{V_1}\\iff nbV_2\\gt nbV_1,\\]\n<p>which always holds for an expansion. So the real gas always does more work. For example, with \\(n=1\\), \\(nb=0.04\\) L and expansion from 1 L to 10 L: \\(\\ln(9.96/0.96)=2.339\\), against \\(\\ln 10=2.303\\). Physically, the particles have less free volume, so the pressure is higher at every \\(V\\). Statement (A) is correct.</p>\n<p>(B) With \\(b=0\\), the attraction term \\(-an^2(1/V_1-1/V_2)\\) is negative, so the real gas does <i>less</i> work. (C) Work depends on the path \\(P(V)\\), not only on the end volumes. (D) is not always true: excluded volume raises the work and attraction lowers it, so the comparison depends on \\(a\\), \\(b\\) and the volumes.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p>Use <b>charge balance</b> together with the water equilibrium. HCl is fully dissociated, so \\([\\mathrm{Cl^-}]=C_{\\mathrm{HCl}}\\). Water also ionises, so</p>\n\\[[\\mathrm{H^+}]=[\\mathrm{Cl^-}]+[\\mathrm{OH^-}],\\qquad [\\mathrm{OH^-}]=\\frac{K_w}{[\\mathrm{H^+}]}\\]\n\\[\\Rightarrow\\; C_{\\mathrm{H^+}}=C_{\\mathrm{HCl}}+\\frac{K_w}{C_{\\mathrm{H^+}}}\\]\n<p>This holds at any concentration. It is a quadratic, \\(C_{\\mathrm{H^+}}^2-C_{\\mathrm{HCl}}C_{\\mathrm{H^+}}-K_w=0\\). For \\(C_{\\mathrm{HCl}}=10^{-8}\\) M it gives \\(C_{\\mathrm{H^+}}=1.05\\times10^{-7}\\) M, which is pH 6.98. The approximation (A) would give pH 8, an acid solution that is basic, which is impossible.</p>\n<p>(A) ignores the H<sup>+</sup> from water, so it is good only when \\(C_{\\mathrm{HCl}}\\gg10^{-6}\\) M. (C) has the wrong sign: water <i>adds</i> H<sup>+</sup>. (D) adds \\(\\sqrt{K_w}\\), but the acid suppresses water's ionisation, so water contributes less than \\(10^{-7}\\) M.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p>The normal boiling point is the temperature at which the vapour pressure equals 1 atm \\(=101.3\\) kPa. Reading where each curve crosses about 100 kPa: P at about 37 °C, Q at about 64–65 °C, R at about 100 °C. So (D) is correct.</p>\n<p>(A) The order is reversed. P boils lowest, so the order is R &gt; Q &gt; P. (C) Also reversed. The molecular masses are similar, so the liquid with the highest vapour pressure (P) has the <i>weakest</i> intermolecular forces: R &gt; Q &gt; P. (B) The Clausius–Clapeyron equation is</p>\n\\[\\frac{dP}{dT}=\\frac{\\Delta H_{\\text{vap}}\\,P}{RT^2},\\]\n<p>so the slope is proportional to \\(P/T^2\\), not to \\(1/T^2\\) alone. With a constant \\(K\\), the vapour pressure would barely change with \\(T\\), and it would not grow exponentially as the curves show.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p>Reducing an alkyne to an alkene can give either stereochemistry, depending on the reagent.</p>\n<ul><li><b>Li / liquid NH<sub>3</sub></b> (dissolving-metal reduction). Electrons are added one at a time, giving a radical anion and then a vinyl radical and a vinyl anion. These adopt the less hindered <i>trans</i> geometry before they are protonated. Net <i>anti</i> addition gives the <b>trans-alkene</b>. Cyclooctene is the smallest ring in which a trans double bond can be isolated (strained, but stable), so X = <i>trans</i>-cyclooctene.</li>\n<li><b>H<sub>2</sub> / Lindlar catalyst</b> (Pd poisoned with Pb/quinoline). Both H atoms are delivered from the metal surface to the same face (<i>syn</i> addition), and the poisoned catalyst stops at the alkene. Y = <i>cis</i>-cyclooctene.</li></ul>\n<p>In option (C), the first structure is the twisted trans ring (the chain spans across the double bond) and the second is the ordinary cis ring.</p>\n<p>(A) and (D) show cyclooctane, which is full reduction. Neither reagent goes that far. (B) has the stereochemistry the wrong way round.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p>A C=C double bond is one \\(\\sigma\\) bond plus one \\(\\pi\\) bond. Groups cannot rotate about it because rotation would destroy the sideways overlap of the p orbitals, which is the \\(\\pi\\) bond.</p>\n<p>Irradiation promotes a \\(\\pi\\) electron to the \\(\\pi^*\\) orbital. In the excited state the net \\(\\pi\\) bond order is about zero, so the \\(\\pi\\) bond is effectively broken. The molecule can then twist freely about the remaining C–C \\(\\sigma\\) bond. When it relaxes, the \\(\\pi\\) bond re-forms, and some molecules end up trans. The \\(\\sigma\\) bond stays intact throughout.</p>\n<p>(A) and (C) are wrong: no \\(\\sigma\\) bond (C–C, C–H or C–Cl) is broken, and the atoms do not swap places. (D) is wrong: a \\(\\pi\\) bond cannot \"rotate along with the groups\". Rotation is possible only <i>because</i> the \\(\\pi\\) bond is broken.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p>One equivalent of dilute aqueous HCl in the cold does a simple acid–base reaction: it protonates the <b>most basic nitrogen</b>. Under these conditions it does not add across the vinyl group. Electrophilic addition of HCl to a styrene needs dry HCl and more forcing conditions, and in water the amine is protonated far faster.</p>\n<p>Compare the two N–H nitrogens of the tetrahydroquinazoline:</p>\n<ul><li>N1 is attached to the benzene ring, so it is an aniline-type N. Its lone pair is delocalised into the ring, which lowers its basicity a lot (anilinium p<i>K</i><sub>a</sub> is about 4.6).</li>\n<li>N3 is attached only to sp<sup>3</sup> carbons, so it is an aliphatic secondary amine. Its lone pair is localised, and it is much more basic (p<i>K</i><sub>a</sub> of the conjugate acid is about 10).</li></ul>\n<p>So the proton goes to N3, giving the ammonium chloride drawn in (A).</p>\n<p>(B) protonates the weakly basic aryl N. (C) and (D) are HCl addition products of the vinyl group (anti-Markovnikov and Markovnikov). With 1 eq. of HCl, cold, in water, the acid is used up by the amine first.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p>The formula \\(\\mathrm{C_9H_{12}}\\) with 4 degrees of unsaturation is an alkylbenzene. Oxidation with KMnO<sub>4</sub> turns every alkyl side chain into –COOH. \\(\\mathrm{C_8H_6O_4}\\) is \\(\\mathrm{C_6H_4(COOH)_2}\\), so X has <b>two</b> side chains, a methyl and an ethyl. That rules out (B): a trimethylbenzene would give a tricarboxylic acid, \\(\\mathrm{C_9H_6O_6}\\).</p>\n<p>Count the distinct ring positions in each case:</p>\n<table><tr><th>Diacid</th><th>Mono-nitro isomers</th></tr>\n<tr><td>phthalic (1,2)</td><td>2 (positions 3 and 4)</td></tr>\n<tr><td>isophthalic (1,3)</td><td>3 (positions 2, 4 and 5)</td></tr>\n<tr><td>terephthalic (1,4)</td><td>1</td></tr></table>\n<p>Three nitro derivatives means isophthalic acid, so the two groups are <b>meta</b>. In 1-ethyl-3-methylbenzene, ring positions 2, 4, 5 and 6 are all different because the two groups differ, so it has 4 mono-nitro derivatives. This matches.</p>\n<p>(A) The ortho isomer also has 4 nitro derivatives, but it oxidises to phthalic acid (2). (D) The para isomer has only 2 nitro derivatives and gives terephthalic acid (1). (B) gives a C<sub>9</sub> triacid.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p>Warming an arenediazonium salt with ethanol <b>replaces –N<sub>2</sub><sup>+</sup> by H</b> (reductive deamination). Ethanol is the hydrogen donor and is oxidised to ethanal:</p>\n\\[\\mathrm{ArN_2^+HSO_4^- + CH_3CH_2OH \\longrightarrow ArH + N_2 + CH_3CHO + H_2SO_4}\\]\n<p>The reaction runs by a radical pathway. Electron-withdrawing groups such as the two ortho Br atoms favour this reduction over the competing ethyl ether formation. Removing N<sub>2</sub> from 2,6-dibromo-4-methylbenzenediazonium leaves <b>3,5-dibromotoluene</b>.</p>\n<p>This is the classic route to 3,5-dibromotoluene: the –NH<sub>2</sub> group of p-toluidine directs bromination to its two ortho positions, and is then removed. Bromination of toluene itself cannot put Br at both positions meta to CH<sub>3</sub>.</p>\n<p>(A) The phenol needs warm water with no reducing agent. (B) The ethyl ether is only a minor product here. (D) The sulphonic acid is not formed, because hydrogensulphate is only the counter-ion.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p>At about 300 °C, Pt catalyses <b>dehydrogenation</b>. Cyclohexane loses 3 H<sub>2</sub> and becomes benzene:</p>\n\\[\\mathrm{C_6H_{12}\\xrightarrow{Pt,\\ 300^\\circ C}C_6H_6+3H_2}\\]\n<p>This is driven by aromatic stabilisation. Cyclohexene and cyclohexadiene are only fleeting intermediates on the surface, because each further step is downhill towards the aromatic ring.</p>\n<p>Cyclopentane has no such driving force. Cyclopentene and cyclopentadiene are not aromatic, so dehydrogenating it is unfavourable and it comes through largely unchanged. Opening the ring (hydrogenolysis to n-pentane) needs added H<sub>2</sub> and different conditions.</p>\n<p>So the main products are benzene and cyclopentane. (B) needs ring opening. (C) and (D) are partly dehydrogenated species: they do not survive for C<sub>6</sub>, and they are not favoured for C<sub>5</sub>.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p>N<sub>2</sub>O has 16 valence electrons (5+5+6). It is linear with N in the centre, N–N–O. Central N is less electronegative than O and can form 4 bonds. Judge each structure by formal charges, \\(FC=V-L-\\tfrac{1}{2}B\\):</p>\n<table><tr><th>Structure</th><th>Formal charges</th></tr>\n<tr><td>(A) O=N=N</td><td>O 0, N(central) +1, N(terminal) −1</td></tr>\n<tr><td>(B) N=O=N</td><td>central O with 4 bonds: +2; each N −1</td></tr>\n<tr><td>(C) N–N≡O</td><td>N(terminal) −2, N(central) +1, O +1</td></tr>\n<tr><td>(D) O–N≡N</td><td>O −1, N(central) +1, N(terminal) 0</td></tr></table>\n<p>(B) has the wrong connectivity, with the electronegative O in the centre carrying +2. (C) has large charges and a positive charge on oxygen, so it is the worst. (A) and (D) both keep the charges to ±1. In (D) the negative charge is on the most electronegative atom, oxygen, which makes (D) the most stable contributor.</p>\n<p>The measured bond lengths agree. N–N is 1.13 Å, close to a triple bond, and N–O is 1.19 Å. So (D) is the dominant contributor, with (A) as a smaller one.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p>Strong distortion from a regular octahedron is the <b>Jahn–Teller effect</b>. It is large when the degenerate e<sub>g</sub> orbitals, which point straight at the ligands, are unevenly occupied. It is weak when only the t<sub>2g</sub> set is uneven. H<sub>2</sub>O is a weak-field ligand, so all four ions are high spin:</p>\n<table><tr><th>Ion</th><th>d<sup>n</sup></th><th>Configuration</th><th>Jahn–Teller</th></tr>\n<tr><td>Ti<sup>3+</sup></td><td>d<sup>1</sup></td><td>t<sub>2g</sub><sup>1</sup></td><td>weak</td></tr>\n<tr><td>Cr<sup>2+</sup></td><td>d<sup>4</sup></td><td>t<sub>2g</sub><sup>3</sup>e<sub>g</sub><sup>1</sup></td><td><b>strong</b></td></tr>\n<tr><td>Fe<sup>2+</sup></td><td>d<sup>6</sup></td><td>t<sub>2g</sub><sup>4</sup>e<sub>g</sub><sup>2</sup></td><td>weak</td></tr>\n<tr><td>Co<sup>2+</sup></td><td>d<sup>7</sup></td><td>t<sub>2g</sub><sup>5</sup>e<sub>g</sub><sup>2</sup></td><td>weak</td></tr></table>\n<p>Only Cr<sup>2+</sup> has a single electron in e<sub>g</sub>. Stretching the two axial bonds lowers the d<sub>z²</sub> orbital, where that electron sits, so the complex distorts into a clearly tetragonal shape (axial Cr–O about 2.3 Å, equatorial about 2.1 Å). The other three have only small t<sub>2g</sub> effects.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p>In rock salt (NaCl), the Cl<sup>−</sup> ions form a face-centred cubic lattice, and Na<sup>+</sup> ions fill all the octahedral holes. The octahedral holes of an fcc lattice (the body centre and the edge centres) themselves form an fcc lattice, shifted by half a cell edge. So NaCl is two interpenetrating fcc lattices.</p>\n<p>Remove all the Na<sup>+</sup> and the Cl<sup>−</sup> fcc lattice is left. Remove all the Cl<sup>−</sup> and the Na<sup>+</sup> fcc lattice is left. Either way the result is <b>face-centred cubic</b>, with 4 ions per cell.</p>\n<p>Simple cubic (edge \\(a/2\\)) is what you see only if you ignore the difference between Na<sup>+</sup> and Cl<sup>−</sup> and keep every ion. Body-centred and end-centred cubic do not arise from NaCl this way.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Why it was dropped:</b> the official key says the question has a typographical error. The stem lists neutral \\(\\mathrm{[Ti(CO)_6]}\\), but option (B) prints \\(\\mathrm{[Ti(CO)_6]^{2-}}\\). The answer depends on which species is meant.</p>\n<p><b>Principle:</b> a metal forms a \\(\\sigma\\) bond to CO and also back-donates electron density from its filled d orbitals into the CO \\(\\pi^*\\) orbital. Filling \\(\\pi^*\\) weakens the C–O bond and lowers its bond order and stretching frequency. The more electron-rich the metal (lower oxidation state, more negative charge), the more back-bonding.</p>\n<p><b>If the series is the intended isoelectronic one:</b> \\(\\mathrm{[Mn(CO)_6]^+}\\) (Mn<sup>+1</sup>), \\(\\mathrm{[Cr(CO)_6]}\\) (Cr<sup>0</sup>), \\(\\mathrm{[V(CO)_6]^-}\\) (V<sup>−1</sup>) and \\(\\mathrm{[Ti(CO)_6]^{2-}}\\) (Ti<sup>−2</sup>) are all d<sup>6</sup>, 18-electron species. Back-bonding rises with negative charge, and the measured \\(\\nu_{\\mathrm{CO}}\\) values (about 2090, 2000, 1860 and 1750 cm<sup>−1</sup>) confirm it. The bond order is lowest in \\(\\mathrm{[Ti(CO)_6]^{2-}}\\), option (B).</p>\n<p><b>If neutral \\(\\mathrm{[Ti(CO)_6]}\\) is taken from the stem:</b> it is a d<sup>4</sup>, 16-electron species with fewer d electrons to back-donate, so the lowest bond order would then be in \\(\\mathrm{[V(CO)_6]^-}\\), option (D).</p>\n<p>The stem and the options point to different answers, so the question was not scored.</p>\n<p><b>Answer:</b> Dropped in the official key.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p>Chemical reactivity of these metals means how readily they lose electrons and react, for example with water. Na, a group 1 metal with one valence electron and low ionisation energy, reacts violently with cold water. Ca reacts steadily with cold water. Mg reacts only with hot water or steam. Al hardly reacts, because it has a higher ionisation energy and is protected by an Al<sub>2</sub>O<sub>3</sub> film. Down group 2 the reactivity rises, Ca &gt; Mg, and across period 3 it falls, Na &gt; Mg &gt; Al.</p>\n<p>So the order is <b>Na &gt; Ca &gt; Mg &gt; Al</b>, the usual activity series.</p>\n<p>The standard potential of Ca (−2.87 V) is slightly more negative than that of Na (−2.71 V), because Ca<sup>2+</sup> is very strongly hydrated. In practice, though, sodium reacts much more vigorously because its single electron is so easily lost. (B) puts Mg above Ca, against the group trend. (C) and (D) are clearly wrong.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.16": {
+   "html": "<p>The B–N pair has the same number of electrons as C–C, but the bond is polar: B (electronegativity 2.0) is electron-poor and N (3.0) is electron-rich.</p>\n<p><b>(A) False.</b> Hexagonal BN does have graphite-like layers, but it is an <i>electrical insulator</i>, with a band gap of about 5–6 eV. The \\(\\pi\\) electrons sit mostly on N, so they are not delocalised over the layer as they are in graphite. This is why it is called \"white graphite\" and is used as an insulating lubricant.</p>\n<p><b>(B) True.</b> In borazine, N donates its lone pair into the empty p orbital of B, but only partly. B carries a partial positive charge, so it is the electrophilic site, and nucleophiles (H<sub>2</sub>O, OH<sup>−</sup>, ROH) attack B. This is why borazine is hydrolysed far more easily than benzene.</p>\n<p><b>(C) True.</b> Ethane is non-polar and boils at −89 °C. Ammonia borane, \\(\\mathrm{H_3N^{\\delta+}{-}B^{\\delta-}H_3}\\), is strongly polar and forms N–H···H–B dihydrogen bonds. It is a solid at room temperature that melts at about 104 °C.</p>\n<p><b>(D) False.</b> HCl <i>adds</i> across the three B=N bonds. H goes to N and Cl goes to B, giving the saturated trichloro adduct \\(\\mathrm{B_3N_3H_6+3HCl\\to(ClBH{-}NH_2)_3}\\), that is \\(\\mathrm{B_3N_3H_9Cl_3}\\). A hexachloro derivative is not formed.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.17": {
+   "html": "<p>Original mixture: 5 mol in total, with \\(x_{\\mathrm{N_2}}=0.6\\), \\(x_{\\mathrm{H_2}}=0.2\\) and \\(x_{\\mathrm{NH_3}}=0.2\\). Check:</p>\n\\[K_x=\\frac{0.2^2}{0.6\\times0.2^3}=8.33\\]\n<p>\\(K_x\\) and \\(K_P\\) are related by \\(K_P=K_x\\,P^{\\Delta n}\\) with \\(\\Delta n=-2\\), so \\(K_x=K_PP^{2}\\). At fixed \\(T\\), \\(K_x\\) is constant only if \\(P\\) is also fixed.</p>\n<p>After adding 5 mol N<sub>2</sub>, there are 10 mol in total: \\(x_{\\mathrm{N_2}}=0.8\\), \\(x_{\\mathrm{H_2}}=0.1\\) and \\(x_{\\mathrm{NH_3}}=0.1\\).</p>\n\\[Q_x=\\frac{0.1^2}{0.8\\times0.1^3}=12.5\\]\n<p><b>Constant pressure:</b> \\(K_x\\) stays 8.33, and \\(Q_x=12.5\\gt K_x\\). The reaction runs <i>backwards</i> and produces more N<sub>2</sub>. Adding a reactant has shifted the equilibrium to the left, because the volume grows and dilutes H<sub>2</sub> (which enters cubed) more than it raises N<sub>2</sub>. <b>(A) true, (B) false.</b></p>\n<p><b>Constant volume:</b> the partial pressures of H<sub>2</sub> and NH<sub>3</sub> do not change, and \\(p_{\\mathrm{N_2}}\\) rises. So \\(Q_P=p_{\\mathrm{NH_3}}^2/(p_{\\mathrm{N_2}}p_{\\mathrm{H_2}}^3)\\) falls below \\(K_P\\). Equivalently, the total pressure doubles, so the effective \\(K_x=K_PP^2\\) becomes \\(8.33\\times4=33.3\\gt12.5\\). The reaction runs <i>forwards</i> and produces more NH<sub>3</sub>. <b>(C) false, (D) true.</b></p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.18": {
+   "html": "<p><b>(A) False.</b> \\(\\alpha\\)-Haloketones are very reactive by \\(\\mathrm{S_N2}\\). The C=O \\(\\pi^*\\) orbital overlaps with the transition state and stabilises it. \\(\\mathrm{S_N1}\\) is strongly <i>disfavoured</i>, because a carbocation next to the electron-withdrawing carbonyl group is very unstable.</p>\n<p><b>(B) False.</b> In base, the rate depends on how acidic the \\(\\alpha\\)-H is. Once one Br is on C2, its electron-withdrawing effect makes the remaining C2–H <i>more</i> acidic than the C4 hydrogens. So the second bromination goes to the same carbon, giving 2,2-dibromo-3-pentanone, not the 2,4-isomer. This is also why base-promoted halogenation of methyl ketones runs on to CX<sub>3</sub>.</p>\n<p><b>(C) True.</b> In acid, the reaction goes through the enol, and the more substituted enol \\(\\mathrm{CH_3C(OH){=}CHCH_3}\\) is more stable than \\(\\mathrm{CH_2{=}C(OH)CH_2CH_3}\\). Cl<sub>2</sub> attacks C3, giving \\(\\mathrm{CH_3COCHClCH_3}\\), which is 3-chloro-2-butanone.</p>\n<p><b>(D) True.</b> HO<sup>−</sup> adds to the C=O, and the tetrahedral intermediate then expels a carbanion. In (i) the leaving group is \\(\\mathrm{CCl_3^-}\\), which is stabilised by the inductive pull of three Cl atoms (the p<i>K</i><sub>a</sub> of CHCl<sub>3</sub> is about 15.5). In (ii) it would be \\(\\mathrm{CH_3^-}\\), which is very unstable (the p<i>K</i><sub>a</sub> of CH<sub>4</sub> is about 50). So (i) is the observed haloform cleavage, giving CHCl<sub>3</sub> and acetate.</p>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

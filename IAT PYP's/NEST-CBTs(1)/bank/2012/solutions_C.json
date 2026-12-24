@@ -1,0 +1,118 @@
+{
+ "paper": "2012",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> for oxoacids the acid strength depends on (i) the number of oxygen atoms not bearing H (more terminal O atoms spread the negative charge of the anion over more atoms and stabilise it) and (ii) the electronegativity of the central atom (a more electronegative atom pulls electron density from the O–H bond).</p>\n<p><b>Same central atom (Cl):</b> \\(\\ce{HOCl}\\) has no terminal O, \\(\\ce{HClO2}\\) has one, \\(\\ce{HClO4}\\) has three, and the oxidation state of Cl rises +1 → +3 → +7. Hence \\(\\ce{HOCl} \\lt \\ce{HClO2} \\lt \\ce{HClO4}\\) (pK<sub>a</sub> ≈ 7.5, 2.0, about −10).</p>\n<p><b>Same formula type (\\(\\ce{HXO4}\\)):</b> Cl is far more electronegative and smaller than I, so \\(\\ce{ClO4-}\\) is a better-stabilised anion and \\(\\ce{HClO4}\\) is the stronger acid. Periodic acid is only moderately strong (pK<sub>a</sub> of order 1–3), so \\(\\ce{HIO4} \\lt \\ce{HClO4}\\), not \\(\\approx\\).</p>\n<p>(A) wrongly equates \\(\\ce{HIO4}\\) with \\(\\ce{HClO4}\\); (C) reverses the order; (D) puts \\(\\ce{HIO4}\\) above \\(\\ce{HClO4}\\), ignoring electronegativity.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Results from the Maxwell distribution:</b></p>\n<p>Most probable speed (set \\(df/dv=0\\)): \\(v_{mp}=\\sqrt{2k_BT/m}\\).<br>Average speed: \\(\\bar v=\\sqrt{8k_BT/\\pi m}\\).<br>Average kinetic energy: \\(\\langle \\tfrac12 mv^2\\rangle = \\tfrac32 k_BT\\).</p>\n<ul>\n<li>(A) False: \\(v_{mp}\\propto T^{1/2}\\), not \\(T^{3/2}\\).</li>\n<li>(B) False: \\(\\bar v\\propto 1/\\sqrt m\\), so lighter molecules move faster on average at the same \\(T\\).</li>\n<li>(C) True: \\(\\tfrac32 k_BT\\) contains no mass, so every ideal gas has the same mean kinetic energy per molecule at a given temperature (heavier molecules simply move slower).</li>\n<li>(D) False: \\(v_{mp}/\\bar v=\\sqrt{2}/\\sqrt{8/\\pi}=\\sqrt{\\pi/4}\\approx 0.886\\), so the most probable speed is <i>lower</i> than the average speed (the distribution has a long high-speed tail).</li>\n</ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Idea:</b> electrical energy = charge × voltage, \\(E=QV\\); the charge follows from Faraday's laws.</p>\n<p>Overall reaction: \\(\\ce{H2O} \\rightarrow \\ce{H2 + 1/2 O2}\\). At the cathode \\(\\ce{2H+ + 2e-} \\rightarrow \\ce{H2}\\) (or \\(\\ce{2H2O + 2e-} \\rightarrow \\ce{H2 + 2OH-}\\)), so decomposing 1 mol of water needs 2 mol of electrons, i.e. a charge \\(Q=2F\\).</p>\n<p>\\[E = QV = (2F)(100\\ \\mathrm{V}) = 200F\\ \\mathrm{J}\\]</p>\n<p>(B) uses only one electron per molecule; (C) and (D) divide by the voltage instead of multiplying (\\(Q/V\\) has no meaning as an energy).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Idea:</b> stability tracks bond order from molecular orbital theory, \\(\\text{B.O.}=\\tfrac12(N_b-N_a)\\).</p>\n<p>For \\(\\ce{N2}\\) (10 valence electrons, light-diatomic ordering): \\(\\sigma_{2s}^2\\,\\sigma_{2s}^{*2}\\,\\pi_{2p}^4\\,\\sigma_{2p}^2\\). B.O. \\(=\\tfrac12(8-2)=3\\).</p>\n<ul>\n<li>\\(\\ce{N2+}\\): one electron removed from the bonding \\(\\sigma_{2p}\\): B.O. \\(=\\tfrac12(7-2)=2.5\\).</li>\n<li>\\(\\ce{N2-}\\): one electron added to the antibonding \\(\\pi^*_{2p}\\): B.O. \\(=\\tfrac12(8-3)=2.5\\).</li>\n</ul>\n<p>So \\(\\ce{N2} \\gt \\ce{N2+} \\approx \\ce{N2-}\\). (Finer detail: \\(\\ce{N2+}\\) is slightly more stable than \\(\\ce{N2-}\\) because the extra electron sits in an antibonding orbital with more repulsion, but at the bond-order level they are equal.) Options (B)–(D) all place an ion level with or above neutral \\(\\ce{N2}\\), which has the highest bond order.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> inert pair effect. Down group 15 the \\(ns^2\\) pair becomes less available for bonding (poor shielding by d and f electrons, weaker bonds to the larger atom), so the +5 state becomes less stable and +3 more stable.</p>\n<p>\\(\\ce{PCl5}\\) and \\(\\ce{SbCl5}\\) are well known; \\(\\ce{AsCl5}\\) is unstable but has been made and characterised at low temperature (it decomposes above about −50 °C). For bismuth the +5 state is so strongly oxidising that \\(\\ce{Bi^{5+}}\\) would oxidise \\(\\ce{Cl-}\\) to \\(\\ce{Cl2}\\); only \\(\\ce{BiF5}\\) (with the hard-to-oxidise fluoride) exists. Hence \\(\\ce{BiCl5}\\) does not exist; bismuth forms \\(\\ce{BiCl3}\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Idea:</b> in a close-packed (ccp/fcc or hcp) arrangement of \\(N\\) spheres there are \\(N\\) octahedral voids and \\(2N\\) tetrahedral voids.</p>\n<p>Check with the fcc unit cell: it contains 4 atoms. Octahedral voids sit at the body centre (1) and at the 12 edge centres (\\(12\\times\\tfrac14=3\\)): 4 voids = 1 per atom. Tetrahedral voids lie at the centres of the 8 small cubes (one-eighths of the cell), all inside the cell: 8 voids = 2 per atom.</p>\n<p>So the structure has \\(2N\\) tetrahedral (and \\(N\\) octahedral) interstices. (A) gives too few tetrahedral voids, (C) doubles the octahedral count, (D) doubles the tetrahedral count.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> both an aldopentose and a ketopentose have a carbonyl group, so both form oximes with \\(\\ce{NH2OH}\\). Bromine water is a mild oxidant that oxidises only aldoses (–CHO → –COOH, an aldonic acid); ketoses are not attacked.</p>\n<p>Pentoses are \\(\\ce{C5H10O5}\\): \\(M = 5(12)+10(1)+5(16)=150\\ \\mathrm{g\\,mol^{-1}}\\).</p>\n<p>Total sugar = total oxime = 5 mmol, so total mass \\(=5\\times10^{-3}\\times150=0.75\\ \\mathrm{g}\\).</p>\n<p>The pentose left unchanged by bromine water is the ketose: 0.45 g = \\(0.45/150 = 3\\) mmol. The product that reacts with \\(\\ce{NaHCO3}\\) (liberating \\(\\ce{CO2}\\)) is the aldonic acid from the aldose, so the aldose amounts to \\(5-3=2\\) mmol \\(=2\\times10^{-3}\\times150=0.30\\ \\mathrm{g}\\).</p>\n<p>The mixture is 0.30 g aldose + 0.45 g ketose. (A) and (D) label the unchanged 0.45 g as aldose, which bromine water would have oxidised; (C) gives a total of 0.85 g = 5.67 mmol, inconsistent with 5 mmol of oxime.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p>The compound is \\(\\ce{CH3-C#C-CH(CH3)-CH=CH2}\\).</p>\n<p><b>IUPAC rules used:</b> (1) the parent chain must contain the maximum number of multiple bonds; (2) number so that the multiple bonds together get the lowest locants; (3) name as \"-en-…-yne\", with \"ene\" cited before \"yne\".</p>\n<p>The six-carbon chain contains both the C=C and the C≡C, so the parent is a hexenyne and the CH<sub>3</sub> on the middle carbon is a substituent.</p>\n<ul>\n<li>Numbering from the CH=CH<sub>2</sub> end: C=C at 1, C≡C at 4, methyl at 3 → locant set {1, 4}.</li>\n<li>Numbering from the CH<sub>3</sub>–C≡ end: C≡C at 2, C=C at 5 → {2, 5}.</li>\n</ul>\n<p>{1, 4} is lower, giving <b>3-methylhex-1-en-4-yne</b>.</p>\n<p>(A) uses a vinyl substituent, leaving a double bond out of the parent chain; (B) uses the higher locant set and cites yne before ene; (C) has the right numbers but the wrong order of suffixes (\"en\" must come before \"yne\").</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>What the reagents do:</b> (i) Mg/ether turns Ar–Br into the Grignard reagent Ar–MgBr; (ii) \\(\\ce{CO2}\\) then (iii) \\(\\ce{H3O+}\\) converts it to Ar–COOH; (iv) hot \\(\\ce{KMnO4}\\) oxidises every ring CH<sub>3</sub> to COOH. So each compound ends up as a benzenetricarboxylic acid with COOH groups exactly where the Br and the two CH<sub>3</sub> groups were.</p>\n<table>\n<tr><th>Compound</th><th>Positions of Br, CH<sub>3</sub>, CH<sub>3</sub></th><th>Product</th></tr>\n<tr><td>(a)</td><td>CH<sub>3</sub> at 1, 2; Br at 4 → 1,2,4</td><td>benzene-1,2,4-tricarboxylic acid (trimellitic acid)</td></tr>\n<tr><td>(b)</td><td>three adjacent → 1,2,3</td><td>benzene-1,2,3-tricarboxylic acid (hemimellitic acid)</td></tr>\n<tr><td>(c)</td><td>1,3,5</td><td>benzene-1,3,5-tricarboxylic acid (trimesic acid)</td></tr>\n<tr><td>(d)</td><td>CH<sub>3</sub> at 1, 4; Br at 2 → 1,2,4</td><td>benzene-1,2,4-tricarboxylic acid</td></tr>\n</table>\n<p>Only (a) and (d) share the 1,2,4 pattern, so they give the same product.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> compare the pH with the pK<sub>a</sub> of each ionisable group. Serine, \\(\\ce{HOCH2CH(NH2)COOH}\\), has pK<sub>a</sub>(–COOH) ≈ 2.2 and pK<sub>a</sub>(–NH<sub>3</sub><sup>+</sup>) ≈ 9.2. The side-chain –OH is an alcohol: it is not deprotonated in water, and its protonated form R–OH<sub>2</sub><sup>+</sup> has pK<sub>a</sub> ≈ −2, so it is not protonated at pH 1 either.</p>\n<p>At pH 1, which is below 2.2, the carboxyl group stays mostly as –COOH (ratio [COOH]/[COO<sup>−</sup>] \\(=10^{2.2-1}\\approx 16\\)), and the amino group is fully –NH<sub>3</sub><sup>+</sup>. The main species is the cation \\(\\ce{HOCH2CH(NH3+)COOH}\\), structure (D).</p>\n<p>(A) is the zwitterion, dominant near the isoelectric point (pH ≈ 5.7); (B) and (C) protonate the alcohol oxygen, which needs a far more acidic medium than pH 1, and (B) also leaves the amine free.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p>Naphthalene has two kinds of positions: α (1, 4, 5, 8) and β (2, 3, 6, 7).</p>\n<p><b>(A) True.</b> List the distinct pairs, using the molecule's symmetry: 1,2; 1,3; 1,4; 1,5; 1,6; 1,7; 1,8; 2,3; 2,6; 2,7. Every other pair is equivalent to one of these (e.g. 1,2 ≡ 3,4 ≡ 5,6 ≡ 7,8), so there are 10 dichloronaphthalenes.</p>\n<p><b>(B) True.</b> In oxidation, the more electron-rich ring is the one destroyed. –NO<sub>2</sub> deactivates its own ring, so in 2-nitronaphthalene the <i>other</i> ring is oxidised away, leaving nitrophthalic acid. –NH<sub>2</sub> activates its own ring, so in 2-aminonaphthalene that ring is destroyed, leaving plain phthalic acid. This is Graebe's proof that naphthalene contains two fused benzene rings.</p>\n<p><b>(C) True by the data given.</b> In the three Kekulé structures the C1–C2 bond is double in two and single in one. With equal weights:\n\\[ d_{12}=\\frac{2(1.34)+1(1.48)}{3}=\\frac{4.16}{3}\\approx 1.39\\ \\text{Å} \\]\n(The C2–C3 bond is double in only one structure: \\((1.34+2\\times1.48)/3\\approx 1.43\\) Å.) The measured value, about 1.37 Å, is also close.</p>\n<p><b>(D) True.</b> Adding 5 H<sub>2</sub> to \\(\\ce{C10H8}\\) gives decalin, \\(\\ce{C10H18}\\). The two rings can be fused with the bridgehead H atoms on the same side (cis-decalin) or on opposite sides (trans-decalin). These are two stable stereoisomers that do not interconvert.</p>\n<p><b>Note on the official key:</b> the official key is (A), (B), (D), which treats (C) as false. Using the bond lengths the question itself supplies and its own assumption of three equally contributing structures, the C1–C2 length works out to 1.39 Å, so by the given data I get (A), (B), (C), (D). Scoring uses the official key.</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": true,
+   "my_key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree_why": "With three equally weighted Kekulé structures, C1–C2 is double in two and single in one: (2×1.34+1.48)/3 = 1.387 ≈ 1.39 Å, exactly as option C states, so C is true by the question's own data. Official key ABD kept for scoring."
+  },
+  "3.12": {
+   "html": "<p><b>Idea:</b> rate \\(=k[\\mathrm A][\\mathrm B]\\). B is in huge excess (6.93 M vs 0.10 M): even when all of A has reacted, [B] falls only to 6.83 M (about 1.4%). So [B] stays essentially constant and the reaction is <i>pseudo-first-order</i> in A:</p>\n<p>\\[ \\text{rate}=k'[\\mathrm A],\\qquad k'=k[\\mathrm B]_0=(2.0\\times10^{-3})(6.93)=1.386\\times10^{-2}\\ \\mathrm{s^{-1}} \\]</p>\n<p>\\[ t_{1/2}(\\mathrm A)=\\frac{\\ln 2}{k'}=\\frac{0.693}{1.386\\times10^{-2}}=50\\ \\mathrm s \\]</p>\n<ul>\n<li><b>(A) True.</b> 100 s = 2 half-lives: \\([\\mathrm A]=0.10\\times(\\tfrac12)^2=0.025=2.5\\times10^{-2}\\) M.</li>\n<li><b>(B) False.</b> By then 0.075 M of A has reacted, which uses 0.075 M of B: \\([\\mathrm B]=6.93-0.075\\approx 6.86\\) M, not 1.73 M (1.73 would be \\(6.93/4\\), wrongly treating B as also passing through two half-lives).</li>\n<li><b>(C) True.</b> As calculated, \\(t_{1/2}=50\\) s.</li>\n<li><b>(D) False.</b> B can lose at most 0.10 M (when A runs out), so it never falls to half its initial value. It has no 50 s half-life.</li>\n</ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<ul>\n<li><b>(A) False.</b> Boron is a second-period element. Its valence shell (2s, 2p) has only four orbitals and no accessible d orbitals, so its maximum covalency is 4. It forms \\(\\ce{BF4-}\\) but not \\(\\ce{BF6^{3-}}\\) (compare \\(\\ce{AlF6^{3-}}\\), where Al is larger and can expand its coordination).</li>\n<li><b>(B) False.</b> \\(\\ce{B2O3}\\) is an acidic oxide. It dissolves in water to give boric acid, \\(\\ce{B2O3 + 3H2O} \\rightarrow \\ce{2H3BO3}\\), and reacts with basic metal oxides to form metaborates (the borax bead test).</li>\n<li><b>(C) True.</b> Reducing the oxide with an electropositive metal at high temperature gives impure, amorphous boron: \\(\\ce{B2O3 + 3Mg} \\rightarrow \\ce{2B + 3MgO}\\) (or with Na). The MgO is then leached out with acid.</li>\n<li><b>(D) True.</b> Pure crystalline boron is made by thermal decomposition of boron hydrides such as diborane, \\(\\ce{B2H6} \\rightarrow \\ce{2B + 3H2}\\) (or of \\(\\ce{BI3}\\), or by \\(\\ce{H2}\\) reduction of \\(\\ce{BBr3}\\)), on a hot filament.</li>\n</ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Identify the profiles and substrates.</b> Figure Y (one hump) is a single concerted step: S<sub>N</sub>2. Figure X (two humps with a well between them) is the two-step S<sub>N</sub>1 path: ionisation to a carbocation intermediate, then capture by \\(\\ce{CN-}\\). \\(\\Delta E\\) is the depth of the intermediate's well, i.e. how far the carbocation lies below the barrier around it.</p>\n<p>I = \\(\\ce{CH3Br}\\) (methyl), II = \\(\\ce{CH3CH2CH2Br}\\) (1°), III = \\(\\ce{CH3CH2CH(CH3)Br}\\) (2°), IV = \\(\\ce{CH3CH2C(CH3)2Br}\\) (3°).</p>\n<ul>\n<li><b>(A) True.</b> From I to IV, steric crowding at the carbon blocks backside attack (S<sub>N</sub>2 slows), while the carbocation becomes more stable through hyperconjugation and inductive donation by alkyl groups (S<sub>N</sub>1 becomes easier). The mechanism therefore shifts from Y (S<sub>N</sub>2, methyl and 1°) to X (S<sub>N</sub>1, 3°).</li>\n<li><b>(B) True.</b> Carbocation stability: methyl \\(\\lt\\) 1° \\(\\lt\\) 2° \\(\\lt\\) 3°. The more stable the cation, the lower the intermediate lies and the deeper its well, so \\(\\Delta E_{\\mathrm I}\\lt\\Delta E_{\\mathrm{II}}\\lt\\Delta E_{\\mathrm{III}}\\lt\\Delta E_{\\mathrm{IV}}\\). (A methyl cation sits in a very shallow well, which is why that substrate does not use this path.)</li>\n<li><b>(C) True.</b> S<sub>N</sub>2 for I: rate \\(=k[\\mathrm{RBr}][\\ce{CN-}]\\), second order overall. S<sub>N</sub>1 for IV: the slow step is ionisation, so rate \\(=k[\\mathrm{RBr}]\\), first order.</li>\n<li><b>(D) True.</b> With \\(\\ce{CN-}\\) in large excess, \\([\\ce{CN-}]\\) is effectively constant and the S<sub>N</sub>2 rate becomes \\(k'[\\mathrm{RBr}]\\) with \\(k'=k[\\ce{CN-}]_0\\): pseudo-first-order. Both mechanisms then show first-order kinetics in RBr, so the rate law alone cannot tell them apart.</li>\n</ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

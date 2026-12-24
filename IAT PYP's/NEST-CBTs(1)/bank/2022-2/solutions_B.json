@@ -1,0 +1,255 @@
+{
+ "paper": "2022-2",
+ "part": "B",
+ "solutions": {
+  "35": {
+   "html": "<p><b>Idea:</b> the number of common tangents depends on how the distance \\(d\\) between centres compares with \\(r_1+r_2\\) and \\(|r_1-r_2|\\).</p>\n<ul><li>\\(d \\gt r_1+r_2\\) (separate circles): 4 common tangents.</li>\n<li>\\(d = r_1+r_2\\) (touching externally): 3 common tangents.</li>\n<li>\\(|r_1-r_2| \\lt d \\lt r_1+r_2\\) (intersecting): 2.</li>\n<li>\\(d=|r_1-r_2|\\) (touching internally): 1.</li></ul>\n<p>Here \\(d=r_1+r_2\\), so the circles touch externally at one point. The two direct (outer) tangents survive, and the two transverse tangents merge into the single tangent at the point of contact. Total \\(2+1=3\\). Option (C) is the count for separated circles and (A) for intersecting circles.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "36": {
+   "html": "<p><b>Idea:</b> a constant sum of neighbours forces the sequence to repeat with period 2.</p>\n<p>Subtract the relation for \\(i\\) from the one for \\(i+1\\):</p>\n\\[(a_{i+1}+a_{i+2})-(a_i+a_{i+1}) = (b+1)-(b+1)=0 \\;\\Rightarrow\\; a_{i+2}=a_i.\\]\n<p>So all terms with even index are equal, and all terms with odd index are equal. Both 202 and 22 are even, hence</p>\n\\[a_{22}=a_{202}=2.\\]\n<p>(The odd-indexed terms equal \\(b+1-2=b-1\\), which is the trap in option (C).)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "37": {
+   "html": "<p><b>Idea:</b> the tosses are independent; \"a head and a tail\" means exactly one head, which can happen in two disjoint ways.</p>\n<p>Coin 1: \\(P(H)=\\tfrac14,\\ P(T)=\\tfrac34\\). Coin 2: \\(P(H)=\\tfrac23,\\ P(T)=\\tfrac13\\).</p>\n\\[P = P(H_1)P(T_2)+P(T_1)P(H_2)=\\frac14\\cdot\\frac13+\\frac34\\cdot\\frac23=\\frac{1}{12}+\\frac{6}{12}=\\frac{7}{12}.\\]\n<p>Option (A) counts only the first case (head on coin 1, tail on coin 2); (C) wrongly treats the coins as fair.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "38": {
+   "html": "<p><b>Idea:</b> turn both sides into products with sum-to-product formulas.</p>\n\\[2\\sin\\tfrac{\\alpha+\\beta}{2}\\cos\\tfrac{\\alpha-\\beta}{2} = \\sqrt3\\left(-2\\sin\\tfrac{\\alpha+\\beta}{2}\\sin\\tfrac{\\alpha-\\beta}{2}\\right).\\]\n<p>So either \\(\\sin\\frac{\\alpha+\\beta}{2}=0\\) or \\(\\tan\\frac{\\alpha-\\beta}{2}=-\\frac{1}{\\sqrt3}\\).</p>\n<p><b>Case 1:</b> \\(\\alpha+\\beta=2k\\pi\\), so \\(3\\alpha = 6k\\pi-3\\beta\\) and \\(\\sin3\\alpha=-\\sin3\\beta\\).</p>\n<p><b>Case 2:</b> \\(\\frac{\\alpha-\\beta}{2}=-\\frac{\\pi}{6}+k\\pi\\), so \\(\\alpha-\\beta=-\\frac{\\pi}{3}+2k\\pi\\) and \\(3\\alpha=3\\beta-\\pi+6k\\pi\\). Then \\(\\sin3\\alpha=\\sin(3\\beta-\\pi)=-\\sin3\\beta\\).</p>\n<p>In both cases \\(\\sin3\\alpha+\\sin3\\beta=0\\). The other options fail, e.g. \\(\\alpha=\\beta=0\\) satisfies the equation but gives \\(\\sin3\\alpha+\\sin3\\beta=0\\neq1\\), and \\(\\alpha=\\pi/6,\\ \\beta=-\\pi/6\\) gives \\(\\sin3\\alpha-\\sin3\\beta=2\\), ruling out (C) and (D).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "39": {
+   "html": "<p><b>Idea:</b> \\((n+1)x^n\\) on \\([0,1]\\) has total integral 1 and concentrates all its weight near \\(x=1\\) as \\(n\\to\\infty\\). So \\(\\int_0^1 (n+1)x^n g(x)\\,dx \\to g(1)\\) for any continuous \\(g\\).</p>\n<p>Check: with \\(g(x)=\\sin\\left(x^2+\\frac{\\pi}{2}-1\\right)\\),</p>\n\\[\\left|\\int_0^1 (n+1)x^n g(x)\\,dx - g(1)\\right| \\le \\int_0^1 (n+1)x^n|g(x)-g(1)|\\,dx,\\]\n<p>and since \\(|g(x)-g(1)|\\le 2|x-1|\\) (because \\(|g'|\\le 2x \\le 2\\)),</p>\n\\[\\le 2\\int_0^1 (n+1)x^n(1-x)\\,dx = \\frac{2}{n+2}\\to 0.\\]\n<p>Hence the limit is \\(g(1)=\\sin\\left(1+\\frac{\\pi}{2}-1\\right)=\\sin\\frac{\\pi}{2}=1\\).</p>\n<p>Option (C) is \\(g(0)\\), the wrong end of the interval. (B) and (D) ignore the factor \\(n+1\\), which exactly balances the shrinking \\(x^n\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "40": {
+   "html": "<p><b>Idea:</b> find which of the two functions is smaller on each interval, then check the joining point.</p>\n<p>\\(x^3-x^2=x^2(x-1)\\le 0\\) for \\(x\\le1\\). So</p>\n\\[f(x)=\\begin{cases}x^3, & x\\le 1\\\\ x^2, & x\\ge 1\\end{cases}\\]\n<p>Each piece is a polynomial, and they agree at \\(x=1\\) (both equal 1), so \\(f\\) is continuous everywhere. That rules out (A).</p>\n<p>At \\(x=1\\): left derivative \\(3x^2=3\\), right derivative \\(2x=2\\). These differ, so \\(f\\) is not differentiable at 1.</p>\n<p>At \\(x=0\\) there is no switch: \\(f=x^3\\) on both sides, which is smooth. So (D) is wrong, and (C) fails because of \\(x=1\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "41": {
+   "html": "<p><b>Idea:</b> use Vieta's relation \\(\\alpha+\\beta+\\gamma=-2\\) to rewrite each new root in terms of one old root.</p>\n<p>\\(\\alpha+\\beta=-2-\\gamma\\), and similarly for the others. So the new roots are \\(-2-\\alpha,\\ -2-\\beta,\\ -2-\\gamma\\).</p>\n<p>For the monic cubic \\(x^3+ax^2+bx+c\\), the product of the roots is \\(-c\\). With \\(p(x)=x^3+2x^2+x+1=(x-\\alpha)(x-\\beta)(x-\\gamma)\\),</p>\n\\[(-2-\\alpha)(-2-\\beta)(-2-\\gamma)=p(-2)=-8+8-2+1=-1.\\]\n<p>So \\(-c=-1\\), giving \\(c=1\\).</p>\n<p>A common slip is to take the product of roots as \\(+c\\), which gives (A).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "42": {
+   "html": "<p><b>Idea:</b> compare \\(S=a^2+b^2+c^2\\) with \\(P=ab+bc+ca\\). A solution needs \\(-1\\le S/P\\le 1\\).</p>\n<p>Two standard inequalities:</p>\n<ul><li>\\(S-P=\\tfrac12\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\ge0\\), with equality iff \\(a=b=c\\).</li>\n<li>\\((a+b+c)^2=S+2P\\ge0\\), so \\(S\\ge-2P\\).</li></ul>\n<p>If \\(P\\gt0\\): \\(S/P\\ge1\\), with equality only when \\(a=b=c\\). Then \\(\\sin\\theta=1\\) is solvable.</p>\n<p>If \\(P\\lt0\\): \\(S\\ge-2P\\) gives \\(S/P\\le-2\\), so there is no solution.</p>\n<p>So there is a solution if and only if \\(a=b=c\\) (nonzero, so that \\(P\\neq0\\)).</p>\n<p>(A) is false: \\(a+b+c=0\\) gives \\(S=-2P\\), so \\(S/P=-2\\). (B) and (C) are false: \\(a=b=c=2\\) works although \\(a^2+b^2+c^2=12\\) and the numbers lie outside \\((-1,1)\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "43": {
+   "html": "<p><b>Idea:</b> compare \\(\\log_2\\) of each number.</p>\n\\[\\log_2 a = 202,\\]\n\\[\\log_2 b = 20\\log_2 22 = 20(1+\\log_2 11)\\approx 20(4.459)=89.19,\\]\n\\[\\log_2 c = 22\\log_2 20 = 22(2+\\log_2 5)\\approx 22(4.322)=95.08.\\]\n<p>So \\(\\log_2 b\\lt\\log_2 c\\lt\\log_2 a\\), which means \\(b\\lt c\\lt a\\).</p>\n<p>Without decimals: \\(b=22^{20}\\lt 32^{20}=2^{100}\\lt 2^{202}\\), so \\(b\\) and \\(c\\) are both far below \\(a\\). Also \\(c/b=\\frac{20^{22}}{22^{20}}=400\\left(\\frac{20}{22}\\right)^{20}\\), and \\(\\left(\\frac{11}{10}\\right)^{20}\\approx 6.7\\lt400\\), so \\(c\\gt b\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "44": {
+   "html": "<p><b>Idea:</b> \\(\\left\\{\\frac{a^2}{8}\\right\\}=\\frac{a^2 \\bmod 8}{8}\\). So \\(a\\,\\mathcal{R}\\,b\\) exactly when \\(a^2\\equiv b^2 \\pmod 8\\). This is an equivalence relation, and its classes correspond to the possible values of \\(a^2 \\bmod 8\\).</p>\n<ul><li>\\(a\\) odd: \\(a^2\\equiv1\\pmod 8\\) (since \\((2k+1)^2=4k(k+1)+1\\) and \\(k(k+1)\\) is even).</li>\n<li>\\(a\\equiv2\\pmod4\\): \\(a=4k+2\\), \\(a^2=16k^2+16k+4\\equiv4\\).</li>\n<li>\\(a\\equiv0\\pmod4\\): \\(a^2\\equiv0\\).</li></ul>\n<p>The values 0, 1 and 4 all occur (e.g. \\(a=4,1,2\\)), so there are 3 classes. Option (D) assumes all eight residues occur, but squares mod 8 take only these three values.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "45": {
+   "html": "<p><b>Idea:</b> write the line in normal form and parametrise by the angle of its normal.</p>\n<p>A line at distance 1 from the origin is \\(x\\cos\\theta+y\\sin\\theta=1\\). It meets both axes when \\(\\sin\\theta\\cos\\theta\\ne0\\). The intercepts are \\(\\left(\\frac{1}{\\cos\\theta},0\\right)\\) and \\(\\left(0,\\frac{1}{\\sin\\theta}\\right)\\), so the midpoint is</p>\n\\[x=\\frac{1}{2\\cos\\theta},\\qquad y=\\frac{1}{2\\sin\\theta}.\\]\n<p>Eliminate \\(\\theta\\): \\(\\cos\\theta=\\frac{1}{2x}\\) and \\(\\sin\\theta=\\frac{1}{2y}\\), so</p>\n\\[\\frac{1}{4x^2}+\\frac{1}{4y^2}=1\\;\\Longrightarrow\\;\\frac{1}{x^2}+\\frac{1}{y^2}=4.\\]\n<p>Conversely, every point on this curve gives a valid \\(\\theta\\). Option (C) would need \\(x^2+y^2\\) constant, but e.g. \\(\\theta=\\pi/4\\) gives \\(x=y=\\frac{1}{\\sqrt2}\\), so \\(x^2+y^2=1\\neq4\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "46": {
+   "html": "<p><b>Idea:</b> fill the restricted post first, then the unrestricted ones.</p>\n<ul><li>Principal: only 2 candidates are eligible, so 2 ways.</li>\n<li>Two vice-principals: choose any 2 of the remaining 5 candidates. The two vice-principal posts are identical, so order does not matter: \\(\\binom52=10\\) ways.</li></ul>\n\\[2\\times10=20.\\]\n<p>Treating the two vice-principal posts as different would give \\(2\\times5\\times4=40\\), which is not an option. Choosing 3 of 6 freely, \\(\\binom63=20\\), only gives the same number by coincidence and is not a valid method.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "47": {
+   "html": "<p>For \\(x\\ne0\\), \\(|x|\\) is smooth, so the only point that needs checking is \\(x=0\\). By symmetry, take \\(x\\gt0\\): \\(f(x)=x^a\\sin(x^{-3})\\).</p>\n<p><b>(A) False.</b> Since \\(\\sin(x^{-3})\\) oscillates between \\(-1\\) and \\(1\\), \\(f(x)\\to0\\) as \\(x\\to0\\) only when \\(a\\gt0\\). For \\(a\\le0\\), \\(f\\) is not continuous at 0 (e.g. \\(a=0\\): \\(\\sin(x^{-3})\\) has no limit). The statement is about arbitrary real \\(a\\), so it fails.</p>\n<p><b>(B) True.</b> \\(\\frac{f(h)-f(0)}{h}=\\pm|h|^{a-1}\\sin(|h|^{-3})\\). This tends to 0 when \\(a-1\\gt0\\). For \\(a\\le1\\) the factor \\(|h|^{a-1}\\) does not go to 0 while the sine keeps oscillating, so there is no limit. So \\(f'(0)\\) exists, and equals 0, iff \\(a\\gt1\\).</p>\n<p><b>(C) False.</b> For \\(x\\gt0\\),</p>\n\\[f'(x)=a x^{a-1}\\sin(x^{-3})-3x^{a-4}\\cos(x^{-3}).\\]\n<p>With \\(a=4\\): \\(f'(x)=4x^3\\sin(x^{-3})-3\\cos(x^{-3})\\). The second term oscillates between \\(-3\\) and \\(3\\) as \\(x\\to0\\), so \\(f'(x)\\) does not tend to \\(f'(0)=0\\).</p>\n<p><b>(D) True.</b> \\(f'(x)\\to0\\) as \\(x\\to0\\) iff both exponents are positive: \\(a-1\\gt0\\) and \\(a-4\\gt0\\), i.e. \\(a\\gt4\\). For \\(a\\gt4\\), \\(f'(0)=0\\) exists by (B), so \\(f'\\) is continuous on \\(\\mathbb{R}\\). For \\(a\\le4\\) it is not.</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "48": {
+   "html": "<p><b>Idea:</b> put \\(Q=-P\\). Then \\(Q^2=P^2=-P=Q\\), so \\(Q\\) is idempotent (a projection). Its eigenvalues are 0 or 1, and \\(\\operatorname{tr}Q=\\operatorname{rank}Q\\in\\{0,1,2,3\\}\\).</p>\n<p><b>(A) False.</b> Take \\(Q=\\begin{pmatrix}1&1&0\\\\0&0&0\\\\0&0&0\\end{pmatrix}\\). Then \\(Q^2=Q\\), so \\(P=-Q\\) satisfies \\(P^2=-P\\) but is not diagonal.</p>\n<p><b>(B) False.</b> \\(\\operatorname{tr}P=-\\operatorname{rank}Q\\) can be \\(0,-1,-2\\) or \\(-3\\). E.g. \\(P=\\operatorname{diag}(-1,0,0)\\) has trace \\(-1\\).</p>\n<p><b>(C) True.</b> If \\(P^{-1}\\) exists, multiply \\(P^2=-P\\) by \\(P^{-1}\\): \\(P=-I\\). Then \\(P^{-1}=-I\\), and \\((P^{-1})^2=I=-P^{-1}\\).</p>\n<p><b>(D) False.</b> From \\(P^2=-P\\), induction gives \\(P^k=(-1)^{k-1}P\\). So \\(P^k=0\\) only if \\(P=0\\). The singular matrix \\(P=\\operatorname{diag}(-1,0,0)\\) has \\(P^k=\\pm P\\neq0\\) for every \\(k\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "49": {
+   "html": "<p>Decreasing nested sets \\(A_1\\supset A_2\\supset\\cdots\\). Test each claim against the sets \\(A_j=\\{j,j+1,j+2,\\dots\\}\\subset\\mathbb{N}\\).</p>\n<p><b>(A) False.</b> Each \\(A_j\\) above is nonempty, but no natural number lies in all of them (\\(n\\notin A_{n+1}\\)), so \\(A=\\varnothing\\).</p>\n<p><b>(B) False.</b> The same sets are all infinite, yet \\(A=\\varnothing\\).</p>\n<p><b>(C) True.</b> For \\(j\\ge j_0\\), the sizes \\(|A_j|\\) form a non-increasing sequence of positive integers, so they are eventually constant, say from \\(j_1\\) on. A finite set inside another finite set of the same size equals it, so \\(A_j=A_{j_1}\\) for all \\(j\\ge j_1\\). Hence \\(A=A_{j_1}\\neq\\varnothing\\).</p>\n<p><b>(D) False.</b> Take \\(A_j=\\{0\\}\\cup\\{j,j+1,\\dots\\}\\). Every \\(A_j\\) is infinite, and \\(A=\\{0\\}\\) is nonempty but finite.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "50": {
+   "html": "<p><b>(A) False.</b> From \\(|\\vec P+\\vec Q|^2=1\\): \\(1+1+2\\vec P\\cdot\\vec Q=1\\), so \\(\\vec P\\cdot\\vec Q=-\\tfrac12\\). Then</p>\n\\[|\\vec P-\\vec Q|^2=1+1-2\\left(-\\tfrac12\\right)=3,\\qquad |\\vec P-\\vec Q|=\\sqrt3\\ne\\tfrac{\\sqrt3}{2}.\\]\n<p><b>(B) True.</b> Expand with \\(\\vec a\\times(\\vec b\\times\\vec c)=\\vec b(\\vec a\\cdot\\vec c)-\\vec c(\\vec a\\cdot\\vec b)\\):</p>\n\\[\\vec P\\times(\\vec Q\\times\\vec R)+\\vec Q\\times(\\vec R\\times\\vec P)+\\vec R\\times(\\vec P\\times\\vec Q)=\\vec 0\\]\n<p>(the Jacobi identity: the six terms cancel in pairs). Three vectors with zero sum are linearly dependent, so they are coplanar.</p>\n<p><b>(C) True.</b> \\(\\vec R=\\vec P\\times\\vec Q\\) is perpendicular to \\(\\vec P\\) and \\(\\vec Q\\). \\(\\vec P=\\vec Q\\times\\vec R\\) is perpendicular to \\(\\vec Q\\) and \\(\\vec R\\). So the three vectors are pairwise orthogonal. Then \\(|\\vec R|=|\\vec P||\\vec Q|\\) and \\(|\\vec P|=|\\vec Q||\\vec R|\\), which give \\(|\\vec R|=|\\vec Q|^2|\\vec R|\\). Since \\(\\vec R\\ne\\vec0\\), \\(|\\vec Q|=1\\), and so \\(|\\vec P|=|\\vec R|\\).</p>\n<p><b>(D) False.</b> Counterexample: \\(\\vec P=\\vec Q=\\hat\\imath\\), \\(\\vec R=\\hat\\jmath\\). Then \\(\\vec S=\\vec P+\\vec Q+\\vec R=(2,1,0)\\), \\(\\vec S\\cdot\\vec P=2\\) but \\(\\vec S\\cdot\\vec R=1\\), so the angles differ. Equal angles need \\(\\vec P\\cdot\\vec Q=\\vec Q\\cdot\\vec R=\\vec R\\cdot\\vec P\\).</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "51": {
+   "html": "<p><b>(A) False.</b> The \\(n\\)-th roots of unity are the roots of \\(x^n-1\\). By Vieta, their product is \\((-1)^n\\cdot(-1)=(-1)^{n+1}\\), not \\((-1)^n\\). E.g. \\(n=2\\): \\(1\\cdot(-1)=-1\\neq(-1)^2\\).</p>\n<p><b>Key expansion:</b> \\(|z_1+wz_2|^2=|z_1|^2+|w|^2|z_2|^2+2\\,\\mathrm{Re}(z_1\\bar w\\bar z_2)\\), and \\(|w|=1\\) for a root of unity. Summing over the powers \\(w\\) of a root \\(u\\),</p>\n\\[\\sum |z_1+wz_2|^2 = N(|z_1|^2+|z_2|^2)+2\\,\\mathrm{Re}\\Big(z_1\\bar z_2\\,\\overline{\\textstyle\\sum w}\\Big),\\]\n<p>where \\(N\\) is the number of terms. So the identity holds exactly when \\(\\sum w=0\\).</p>\n<p><b>(B) False.</b> The terms are \\(w=(\\omega^2)^j\\), \\(j=0,\\dots,4\\). If \\(\\omega^2\\ne1\\), \\(\\omega^2\\) is a 5th root of unity other than 1 and the sum is 0. But \\(\\omega=-1\\) is a 10th root of unity different from 1 with \\(\\omega^2=1\\). Then every term is \\(|z_1+z_2|^2\\), and the left side is \\(5|z_1+z_2|^2\\), which is not \\(5(|z_1|^2+|z_2|^2)\\) in general (e.g. \\(z_1=z_2=1\\): 20 vs 10).</p>\n<p><b>(C) True.</b> For \\(\\omega^n=1\\), \\(\\omega\\ne1\\): \\(\\sum_{j=0}^{n-1}\\omega^j=\\frac{\\omega^n-1}{\\omega-1}=0\\). So the cross term vanishes and the identity holds.</p>\n<p><b>(D) True.</b> \\(\\overline{\\omega}^{\\,n}=\\overline{\\omega^n}=\\bar1=1\\). (This holds for every \\(n\\), so in particular for \\(n\\ge5\\).)</p>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "52": {
+   "html": "<p><b>Idea:</b> mass–energy equivalence \\(E=mc^2\\). Dimensionally, \\([E]=[M][L]^2[T]^{-2}=[M]\\,[\\text{velocity}]^2\\).</p>\n<p>Setting \\(c=1\\) makes speed dimensionless, so a metre and a second become interchangeable units (1 s = \\(3\\times10^8\\) m). Then \\(E=mc^2=m\\), and energy has the same unit as mass: kg.</p>\n<p>The other options do not match \\([M]\\) once velocity is dimensionless: m·s<sup>−1</sup> becomes dimensionless, and kg·s<sup>−1</sup> and kg·m<sup>−1</sup> become mass per length.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "53": {
+   "html": "<p><b>Idea:</b> for an ideal lever, moments about the fulcrum balance, \\(F\\,a = W\\,b\\) (\\(a\\) = effort arm, \\(b\\) = load arm). Displacements are proportional to arm lengths, so when the effort point moves by \\(s\\), the load moves by \\(s\\,b/a\\).</p>\n<p><b>(C) Correct.</b> With \\(F\\) applied between the fulcrum and \\(W\\) (a third-class lever, like forearm or tongs), \\(a\\lt b\\). The load moves farther than the effort point, by the factor \\(b/a\\gt1\\). For a given movement of the effort point, this arrangement gives the largest lift, at the cost of needing \\(F\\gt W\\).</p>\n<p><b>(A) Wrong.</b> With \\(W\\) between fulcrum and \\(F\\) (second class, like a wheelbarrow), \\(a\\gt b\\), so \\(F=Wb/a\\lt W\\).</p>\n<p><b>(B) Wrong.</b> With the fulcrum in the middle (first class), \\(a/b\\) can be greater than, equal to or less than 1. There is no \"always\".</p>\n<p><b>(D) Wrong.</b> In a first-class lever (seesaw, crowbar) you push down to lift the load up.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "54": {
+   "html": "<p><b>Idea:</b> the distance \\(r\\) from the launch point keeps increasing iff \\(\\frac{d(r^2)}{dt}\\gt0\\) for all \\(t\\gt0\\).</p>\n<p>With launch speed \\(u\\) at angle \\(\\theta\\): \\(x=ut\\cos\\theta\\) and \\(y=ut\\sin\\theta-\\tfrac12gt^2\\).</p>\n\\[r^2=x^2+y^2=u^2t^2-ug\\sin\\theta\\,t^3+\\tfrac14g^2t^4\\]\n\\[\\frac{d(r^2)}{dt}=t\\left(g^2t^2-3ug\\sin\\theta\\,t+2u^2\\right).\\]\n<p>The bracket is a quadratic in \\(t\\) with positive leading coefficient. It never becomes negative iff its discriminant is \\(\\le0\\):</p>\n\\[9u^2g^2\\sin^2\\theta-8u^2g^2\\le0\\;\\Longrightarrow\\;\\sin\\theta\\le\\frac{2\\sqrt2}{3}.\\]\n<p>So \\(\\theta_{\\max}=\\sin^{-1}\\left(\\frac{2\\sqrt2}{3}\\right)\\approx70.5^\\circ\\). The answer does not depend on \\(u\\) or \\(g\\). Option (A), \\(45^\\circ\\), is the maximum-range angle, which is unrelated to this condition.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "55": {
+   "html": "<p><b>Idea:</b> Newton's second law for the jumper, \\(N-W=ma\\). So \\(N\\) tracks her vertical acceleration.</p>\n<ol><li><b>Crouched at rest:</b> \\(a=0\\), so \\(N=W\\) at \\(t=0\\).</li>\n<li><b>Push-off:</b> to gain upward speed she accelerates upward, so \\(N\\gt W\\) and the graph first rises above \\(W\\). As her legs straighten, the push weakens and \\(N\\) falls.</li>\n<li><b>In the air:</b> no contact, so \\(N=0\\) for a finite time.</li>\n<li><b>Landing:</b> she arrives moving downward and must be decelerated, so the acceleration points up and \\(N\\gt W\\) again. That gives a second peak above \\(W\\).</li>\n<li><b>Standing still:</b> \\(N\\) settles back to \\(W\\).</li></ol>\n<p>Only plot (C) has all five stages. (A) and (B) start by dropping below \\(W\\), but a jump must begin with an upward push, \\(N\\gt W\\). (D) has no landing peak, so it would need her to stop with zero deceleration force.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "56": {
+   "html": "<p><b>Idea:</b> in the frame rotating with the cylinder, each air element feels a centrifugal force \\(\\rho\\omega^2x\\) per unit volume, directed away from the axis. A pressure gradient balances it:</p>\n\\[\\frac{dP}{dx}=\\rho\\,\\omega^2x.\\]\n<p>For an ideal gas at temperature \\(T\\), \\(\\rho=\\frac{P\\mu}{RT}\\). So</p>\n\\[\\frac{dP}{P}=\\frac{\\mu\\omega^2}{RT}\\,x\\,dx.\\]\n<p>Integrate from the open end on the axis (\\(x=0,\\ P=P_0\\)) out to \\(x\\):</p>\n\\[\\ln\\frac{P}{P_0}=\\frac{\\mu\\omega^2x^2}{2RT}\\;\\Longrightarrow\\;P=P_0\\exp\\left(\\frac{\\mu\\omega^2x^2}{2RT}\\right).\\]\n<p>Pressure grows toward the closed end, like an isothermal atmosphere with \\(g\\) replaced by \\(\\omega^2x\\). Option (B) is only the first-order expansion of this result (valid when \\(\\mu\\omega^2x^2\\ll2RT\\)). (A) and (C) do not satisfy the differential equation.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "57": {
+   "html": "<p><b>Idea:</b> a soap film has two surfaces, so the excess pressure across a bubble of radius \\(a\\) is \\(4S/a\\) (\\(S\\) = surface tension). Isothermal ideal gas, no air escapes, so the total \\(PV\\) is conserved.</p>\n<p><b>Before:</b></p>\n<ul><li>Gap between the bubbles: \\(P_1=P+\\frac{4S}{R}\\), volume \\(\\frac43\\pi(R^3-r^3)\\).</li>\n<li>Inside the small bubble: \\(P_2=P+\\frac{4S}{R}+\\frac{4S}{r}\\), volume \\(\\frac43\\pi r^3\\).</li></ul>\n<p><b>After:</b> one bubble of radius \\(Q\\), with \\(P_3=P+\\frac{4S}{Q}\\).</p>\n\\[P_1(R^3-r^3)+P_2r^3=P_3Q^3\\]\n\\[\\left(P+\\tfrac{4S}{R}\\right)R^3+\\tfrac{4S}{r}\\,r^3=PQ^3+4SQ^2\\]\n\\[PR^3+4SR^2+4Sr^2=PQ^3+4SQ^2.\\]\n<p>Solving for \\(S\\):</p>\n\\[S=\\frac{P\\,(Q^3-R^3)}{4\\,(R^2+r^2-Q^2)}.\\]\n<p>(Since \\(S\\gt0\\), this also shows \\(Q\\gt R\\): the outer bubble expands, because the high-pressure inner air is released.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "58": {
+   "html": "<p><b>Idea:</b> at terminal velocity, weight = Stokes drag (buoyancy in air is negligible):</p>\n\\[\\tfrac43\\pi r^3\\rho g=6\\pi\\eta r v\\;\\Longrightarrow\\;v=\\frac{2\\rho g r^2}{9\\eta}\\propto r^2.\\]\n<p>Merging conserves volume: \\(\\frac43\\pi r'^3=2\\cdot\\frac43\\pi r^3\\), so \\(r'=2^{1/3}r\\). Then</p>\n\\[v'=v\\left(\\frac{r'}{r}\\right)^2=2^{2/3}v\\approx1.59\\,v.\\]\n<p>(A) uses \\(v\\propto r\\); (D) assumes velocity scales with mass.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "59": {
+   "html": "<p><b>Idea:</b> the field points down and the droplets are negative, so the electric force \\(|Q|E\\) points up, against gravity.</p>\n<p><b>Suspended drop:</b> \\(Q_1E=mg\\), so \\(Q_1=\\frac{mg}{E}\\).</p>\n<p><b>Falling drop:</b> it starts from rest and covers \\(s=0.125\\) m in \\(t=0.25\\) s with constant acceleration:</p>\n\\[a=\\frac{2s}{t^2}=\\frac{2(0.125)}{(0.25)^2}=4\\ \\mathrm{m/s^2}.\\]\n<p>So \\(mg-Q_2E=ma\\), giving \\(Q_2=\\frac{m(g-a)}{E}\\).</p>\n<p>The mass and field cancel in the ratio:</p>\n\\[\\frac{Q_1}{Q_2}=\\frac{g}{g-a}=\\frac{9.8}{9.8-4}=1.69.\\]\n<p>With \\(g=10\\ \\mathrm{m/s^2}\\) it is exactly \\(10/6=1.67\\). Either way, 1.67 is the closest option. The given mass and field are not needed.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "60": {
+   "html": "<p><b>Idea:</b> use the angles as marked in the figure. Two perpendicular mirrors fix \\(\\Phi\\) in terms of \\(\\alpha\\). The prism, drawn with the ray inside parallel to its base, is at minimum deviation.</p>\n<p><b>Mirrors:</b> the ray reaches the horizontal mirror at angle \\(\\alpha\\) to its (vertical) normal and leaves at \\(\\alpha\\) to the vertical. So it makes angle \\(\\frac{\\pi}{2}-\\alpha\\) with the horizontal normal of the vertical mirror. That is the angle marked \\(\\Phi/2\\):</p>\n\\[\\frac{\\Phi}{2}=\\frac{\\pi}{2}-\\alpha\\;\\Longrightarrow\\;\\Phi=\\pi-2\\alpha,\\qquad \\sin\\Phi=\\sin2\\alpha.\\]\n<p><b>Prism:</b> the ray passes symmetrically (angle \\(\\Phi\\) at both faces, inside ray parallel to the base). So the refraction angle at each face is \\(r=\\beta/2\\), since \\(r_1+r_2=\\beta\\) with \\(r_1=r_2\\). Snell's law at the entry face:</p>\n\\[1\\cdot\\sin\\Phi=n\\sin\\frac{\\beta}{2}\\;\\Longrightarrow\\;n=\\frac{\\sin\\Phi}{\\sin(\\beta/2)}=\\frac{\\sin2\\alpha}{\\sin(\\beta/2)}.\\]\n<p>(The drawing is schematic: the result follows from the angle labels \\(\\Phi\\) and \\(\\Phi/2\\) it defines. Option (D) is the minimum-deviation formula with \\(\\alpha\\) wrongly taken as the deviation.)</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "61": {
+   "html": "<p><b>Idea:</b> in steady state no current flows through the capacitor branch. So the current goes round the outer loop \\(R_1\\to R_2\\to E_3\\to R_3\\to E_1\\), and the capacitor voltage follows from node potentials. (Long plate = positive terminal.)</p>\n<p><b>Loop current:</b> \\(E_1\\) (12 V) drives current clockwise (up the left side, along the top to the right). \\(E_3\\) (4 V, positive at top) opposes it.</p>\n\\[I=\\frac{12-4}{8+3+5}=\\frac{8}{16}=0.5\\ \\mathrm{A}.\\]\n<p><b>Potentials:</b> take the bottom middle node (capacitor's lower plate) as 0 V. Across \\(E_1\\), the bottom-left corner, and so the whole left wire, is at \\(+12\\) V. The top middle node is past \\(R_1\\):</p>\n\\[V_M=12-IR_1=12-0.5\\times8=8\\ \\mathrm{V}.\\]\n<p>Check by the other path: \\(0+IR_3+E_3+IR_2=2.5+4+1.5=8\\) V. ✓</p>\n<p><b>Middle branch:</b> \\(E_2\\) has its positive terminal at the top node, so the capacitor's upper plate is at \\(8-2=6\\) V. Its lower plate is at 0 V.</p>\n\\[q=CV=2\\,\\mu\\mathrm{F}\\times6\\ \\mathrm{V}=12\\ \\mu\\mathrm{C}.\\]\n<p>Forgetting \\(E_2\\) gives 16 μC, and adding it with the wrong sign gives 20 μC. Neither is an option.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "62": {
+   "html": "<p><b>Idea:</b> the fraction decaying per second is the decay constant \\(\\lambda\\), which is linked to the half-life by \\(T_{1/2}=\\frac{\\ln2}{\\lambda}\\).</p>\n\\[\\lambda=\\frac{\\ln 2}{T_{1/2}}=\\frac{0.693}{69\\ \\mathrm{s}}\\approx0.0100\\ \\mathrm{s^{-1}}.\\]\n<p>So about 1 nucleus in 100 decays each second. Equivalently, the mean life is \\(\\tau=1/\\lambda\\approx100\\) s.</p>\n<p>Option (B) comes from wrongly halving: \"half in 69 s, so 1/138 per second\". (A) takes \\(1/T_{1/2}\\) without the factor \\(\\ln2\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "63": {
+   "html": "<p><b>Idea:</b> under Newton's law of cooling, the temperature excess decays exponentially: \\(\\Delta\\theta(t)=\\Delta\\theta_0e^{-kt}\\).</p>\n<p>From the first datum: \\(e^{-22k}=\\frac13\\), so \\(k=\\frac{\\ln3}{22}\\ \\mathrm{min^{-1}}\\).</p>\n<p>For \\(\\Delta\\theta=\\Delta\\theta_0/6\\):</p>\n\\[t=\\frac{\\ln6}{k}=22\\,\\frac{\\ln6}{\\ln3}=22\\times\\frac{1.792}{1.099}\\approx35.9\\ \\mathrm{min}\\approx36\\ \\mathrm{min}.\\]\n<p>Check: going from \\(1/3\\) to \\(1/6\\) is one more halving, which takes \\(22\\ln2/\\ln3\\approx13.9\\) min after the first 22 min. A linear guess (\"twice the reduction, twice the time\", or 33 min) ignores the exponential form.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "64": {
+   "html": "<p><b>Set-up:</b> the layer is thin, so \\(g=\\frac{GM}{R^2}\\) is constant, and \\(\\rho\\) is constant. Hydrostatic equilibrium, \\(\\frac{dP}{dz}=-\\rho g\\), with \\(P=0\\) at the top of the layer (\\(z=H\\)), gives at height \\(h\\) above the surface:</p>\n\\[P=\\rho g(H-h)=\\frac{\\rho GM(H-h)}{R^2}.\\]\n<p>The ideal gas law is \\(P=nk_BT=\\frac{\\rho}{m}k_BT\\), and \\(v_{rms}=\\sqrt{\\frac{3k_BT}{m}}=\\sqrt{\\frac{3P}{\\rho}}\\).</p>\n<p>Write \\(D\\) for the distance below the top of the atmosphere (\\(D=H-h\\) if \\(h\\) is measured up from the surface). Then:</p>\n<p><b>(A)</b> \\(P=\\frac{\\rho GMD}{R^2}\\). This matches the option when \\(h\\) is read as \\(D\\).</p>\n<p><b>(B)</b> \\(T=\\frac{Pm}{\\rho k_B}=\\frac{GMmD}{k_BR^2}\\). Matches with the same reading.</p>\n<p><b>(C) False under any reading.</b> \\(\\frac{3M}{4\\pi R^3}\\) is the mean density of the planet, not of its atmosphere.</p>\n<p><b>(D)</b> \\(v_{rms}=\\sqrt{3P/\\rho}=\\sqrt{3gD}=\\frac1R\\sqrt{3GMD}\\). Matches with the same reading.</p>\n<p>So (A), (B) and (D) are correct, and consistent with each other, when \\(h\\) is the depth below the top of the atmosphere.</p>\n<p><b>Note on the official key:</b> the stem says \\(h\\) is the height from the surface. With that literal reading, pressure must fall as \\(h\\) increases, and the correct expressions contain \\(H-h\\): \\(P=\\rho GM(H-h)/R^2\\), \\(T=GMm(H-h)/(k_BR^2)\\), \\(v_{rms}=\\frac1R\\sqrt{3GM(H-h)}\\). Read literally, none of the four options is true. The key (A), (B), (D) is right only if \\(h\\) is the depth below the top of the layer, which is evidently what the setters meant. The official key is used for scoring.</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "65": {
+   "html": "<p><b>Set-up:</b> ball \\(k\\) is released at \\(t=k-1\\) s. At \\(t=5\\) s, ball 1 has fallen for 5 s and ball \\(k\\) for \\(6-k\\) s. The drop height is \\(H=\\frac g2(5)^2=25\\cdot\\frac g2\\). In units of \\(\\frac g2\\):</p>\n<table><tr><th>Ball</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>\n<tr><th>Fallen</th><td>25</td><td>16</td><td>9</td><td>4</td><td>1</td><td>0</td></tr>\n<tr><th>Height</th><td>0</td><td>9</td><td>16</td><td>21</td><td>24</td><td>25</td></tr></table>\n<p><b>(A) True.</b> \\(y_{cm}=\\frac{0+9+16+21+24+25}{6}=\\frac{95}{6}\\approx15.8\\) units. This lies between ball 2 (9) and ball 3 (16).</p>\n<p><b>(B) True.</b> Velocities are \\(g(t-t_k)\\), and consecutive release times differ by 1 s. So \\(v_k-v_{k+1}=g\\times1\\ \\mathrm{s}=g\\) at every instant, a constant.</p>\n<p><b>(C) False.</b> During the 4th second (\\(3\\le t\\le4\\)), the three lowest balls have fallen \\(\\frac g2t^2,\\ \\frac g2(t-1)^2,\\ \\frac g2(t-2)^2\\). Their separations are \\(\\frac g2(2t-1)\\) and \\(\\frac g2(2t-3)\\), in the ratio \\((2t-1):(2t-3)\\). This changes from \\(5:3\\) at \\(t=3\\) to \\(7:5\\) at \\(t=4\\), so it is not a fixed \\(5:3\\). (At the instant in the stem the lowest three are separated by \\(9:7\\).)</p>\n<p><b>(D) True.</b> The separation between balls released 1 s apart is \\(\\frac g2\\left[(t-t_k)^2-(t-t_k-1)^2\\right]=g(t-t_k)-\\frac g2\\), which grows linearly with time, by \\(g\\) every second.</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "66": {
+   "html": "<p><b>Set-up:</b> with the bead at angle \\(\\theta\\), its distance from \\(+Q\\) is \\(r=\\frac{d}{\\cos\\theta}\\), and its position along the line is \\(x=d\\tan\\theta\\). The force is attractive, of magnitude \\(\\frac{kqQ}{r^2}=\\frac{kqQ\\cos^2\\theta}{d^2}\\). Its component along the line, towards \\(O\\), is</p>\n\\[F_\\parallel=\\frac{kqQ}{d^2}\\cos^2\\theta\\sin\\theta.\\]\n<p><b>(A) False.</b> \\(F_\\parallel\\propto\\sin\\theta\\cos^2\\theta\\), not \\(\\sin\\theta\\).</p>\n<p><b>(B) True.</b> Maximise \\(g(\\theta)=\\sin\\theta\\cos^2\\theta\\):</p>\n\\[g'(\\theta)=\\cos^3\\theta-2\\sin^2\\theta\\cos\\theta=0\\;\\Rightarrow\\;\\tan^2\\theta=\\tfrac12,\\]\n<p>so \\(\\theta=\\tan^{-1}\\frac{1}{\\sqrt2}\\approx35.3^\\circ\\), which lies between \\(30^\\circ\\) and \\(45^\\circ\\). The normal force from the line cancels only the perpendicular part, so the acceleration along the line is \\(F_\\parallel/m\\).</p>\n<p><b>(C) False.</b> The electric force is conservative and nothing dissipates energy. The bead reaches \\(O\\) with maximum speed, overshoots, and oscillates about \\(O\\) indefinitely.</p>\n<p><b>(D) True.</b> Near \\(O\\), \\(\\sin\\theta\\approx x/d\\) and \\(\\cos\\theta\\approx1\\), so</p>\n\\[F_\\parallel\\approx-\\frac{kqQ}{d^3}x,\\]\n<p>a linear restoring force. This is SHM with \\(\\omega=\\sqrt{\\frac{qQ}{4\\pi\\epsilon_0md^3}}\\). (Released from far away, the motion is periodic but not simple harmonic.)</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "67": {
+   "html": "<p><b>Geometry:</b> each half-wire stretches from \\(L\\) to \\(\\sqrt{L^2+l^2}\\). Let \\(\\phi\\) be its angle with the vertical. Then \\(\\cos\\phi=\\frac{l}{\\sqrt{L^2+l^2}}\\) and \\(\\tan\\phi=\\frac Ll\\).</p>\n<p><b>(A) False.</b> \\(\\tan^{-1}(l/L)\\) is the angle with the horizontal. The angle with the vertical is \\(\\tan^{-1}(L/l)\\).</p>\n<p><b>(B) True.</b> Vertical balance at the centre: \\(2T\\cos\\phi=mg\\), so \\(T=\\frac{mg\\sqrt{L^2+l^2}}{2l}\\). Strain of each half is \\(\\frac{\\sqrt{L^2+l^2}-L}{L}\\). Then</p>\n\\[Y=\\frac{T/\\pi r^2}{(\\sqrt{L^2+l^2}-L)/L}=\\frac{mgL\\sqrt{L^2+l^2}}{2\\pi r^2l\\left(\\sqrt{L^2+l^2}-L\\right)}.\\]\n<p><b>(C) False.</b> To cancel the extension of a half of natural length \\(L\\), we need \\(\\alpha L\\,\\Delta T=\\sqrt{L^2+l^2}-L\\), i.e.</p>\n\\[\\Delta T=\\frac{\\sqrt{L^2+l^2}-L}{\\alpha L}.\\]\n<p>The option drops the factor \\(L\\), so it is not even dimensionally a temperature.</p>\n<p><b>(D) True.</b> \\(T=mg\\) in \\(2T\\cos\\phi=mg\\) gives \\(\\cos\\phi=\\frac12\\), so \\(\\phi=\\frac\\pi3\\).</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "68": {
+   "html": "<p><b>Set-up:</b> O is the centre of the hemisphere's base, at \\(x=L\\). The hemisphere lies on the \\(+x\\) side of O, so its field at O, \\(\\frac{\\sigma}{4\\epsilon_0}\\), points along \\(-\\hat\\imath\\). The tube (\\(0\\le x\\le L\\)) lies on the \\(-x\\) side, so its field at O points along \\(+\\hat\\imath\\).</p>\n<p><b>Tube field at O:</b> a ring at distance \\(z\\) carries \\(dq=\\sigma\\,2\\pi R\\,dz\\). Its axial field is \\(\\frac{dq\\,z}{4\\pi\\epsilon_0(z^2+R^2)^{3/2}}\\). Integrating:</p>\n\\[E_{tube}=\\frac{\\sigma R}{2\\epsilon_0}\\int_0^L\\frac{z\\,dz}{(z^2+R^2)^{3/2}}=\\frac{\\sigma}{2\\epsilon_0}\\left(1-\\frac{R}{\\sqrt{L^2+R^2}}\\right).\\]\n<p>So the net field is \\(E_x=\\frac{\\sigma}{2\\epsilon_0}\\left(1-\\frac{R}{\\sqrt{L^2+R^2}}\\right)-\\frac{\\sigma}{4\\epsilon_0}\\).</p>\n<p><b>(A) True.</b> For \\(L=R\\): \\(E_{tube}=\\frac{\\sigma}{2\\epsilon_0}\\left(1-\\frac1{\\sqrt2}\\right)\\approx0.146\\frac{\\sigma}{\\epsilon_0}\\lt0.25\\frac{\\sigma}{\\epsilon_0}\\). The hemisphere wins, so the field is along \\(-\\hat\\imath\\).</p>\n<p><b>(B) False.</b> The surface is an open tube plus a hemisphere: area \\(2\\pi RL+2\\pi R^2=2\\pi R(L+R)\\). So \\(\\sigma=\\frac{Q}{2\\pi R(L+R)}\\). The option's \\(L+2R\\) would count a full sphere.</p>\n<p><b>(C) True.</b> Far away (\\(x\\gg L,R\\)) the finite charge \\(Q\\) looks like a point charge, so \\(E\\approx\\frac{Q}{4\\pi\\epsilon_0x^2}\\propto\\frac1{x^2}\\).</p>\n<p><b>(D) True.</b> \\(E_x=0\\) requires \\(1-\\frac{R}{\\sqrt{L^2+R^2}}=\\frac12\\), so \\(\\sqrt{L^2+R^2}=2R\\), giving \\(L=\\sqrt3R\\).</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

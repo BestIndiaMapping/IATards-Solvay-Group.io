@@ -1,0 +1,259 @@
+{
+ "paper": "2023-2",
+ "part": "A",
+ "solutions": {
+  "1": {
+   "html": "<p><b>Idea:</b> with dominance \\(\\mathrm{M^{R}} \\gt \\mathrm{M} \\gt \\mathrm{m^{d}}\\), a duck is dusky only if it is \\(\\mathrm{m^{d}m^{d}}\\). So \"no dusky in F1\" means the two parents never both pass on \\(\\mathrm{m^{d}}\\), i.e. at most one parent carries \\(\\mathrm{m^{d}}\\). Also, the F1 contained the other phenotypes, so both restricted and mallard offspring appeared.</p>\n<p><b>Check each cross:</b></p>\n<ul>\n<li>\\(\\mathrm{M^{R}M}\\times\\mathrm{Mm^{d}}\\): offspring \\(\\mathrm{M^{R}M},\\ \\mathrm{M^{R}m^{d}}\\) (restricted), \\(\\mathrm{MM},\\ \\mathrm{Mm^{d}}\\) (mallard). No dusky. Fits.</li>\n<li>\\(\\mathrm{M^{R}m^{d}}\\times\\mathrm{MM}\\): offspring \\(\\mathrm{M^{R}M}\\) (restricted), \\(\\mathrm{Mm^{d}}\\) (mallard). No dusky. Fits.</li>\n<li>\\(\\mathrm{M^{R}m^{d}}\\times\\mathrm{Mm^{d}}\\): \\(\\tfrac14\\) of offspring are \\(\\mathrm{m^{d}m^{d}}\\), dusky. Does not fit, which rules out (A) and (B).</li>\n<li>\\(\\mathrm{M^{R}M^{R}}\\times\\mathrm{MM}\\): every offspring is \\(\\mathrm{M^{R}M}\\), restricted. Mallard ducks would be missing too, not only dusky, so (D) does not match \"only dusky were absent\".</li>\n</ul>\n<p>Both crosses in (C) give restricted and mallard offspring and no dusky ones.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2": {
+   "html": "<p><b>Method (as defined in the question):</b> join the closest pair, replace it with a cluster whose distance to any other taxon is the average of its members' distances, and repeat.</p>\n<p><b>Step 1.</b> The smallest distances are \\(d(P,Q)=20\\) and \\(d(S,T)=20\\). Join both pairs at 20.</p>\n<p><b>Step 2.</b> New distances:</p>\n\\[ d(PQ,R)=\\frac{60+50}{2}=55,\\quad d(ST,R)=\\frac{40+50}{2}=45,\\quad d(PQ,ST)=\\frac{100+90+90+80}{4}=90 \\]\n<p>The smallest is 45, so R joins the (S,T) cluster at 45.</p>\n<p><b>Step 3.</b> Distance between (PQ) and (RST), averaging the two entries:</p>\n\\[ d(PQ,RST)=\\frac{d(PQ,R)+d(PQ,ST)}{2}=\\frac{55+90}{2}=72.5 \\]\n<p>So the tree is ((P,Q) at 20) joined at 72.5 to (R joined at 45 to (S,T) at 20), which is tree (A).</p>\n<p>(C) and (D) put R with P and Q, but R is closer to ST (45) than to PQ (55). (B) and (D) use 42.5 and 70, which do not come from the matrix. (A strictly size-weighted UPGMA would give \\((55+2\\times90)/3\\approx78.3\\) for the last node; the question's own averaging rule gives 72.5.)</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3": {
+   "html": "<p><b>Recessive or dominant?</b> III-3 is an affected son of unaffected parents II-4 and II-5, and II-6 is an affected daughter of unaffected parents I-3 and I-4. A trait that appears in a child of two unaffected parents must be recessive, so (A) and (C) are out.</p>\n<p><b>Autosomal or X-linked?</b> If the trait were X-linked recessive, an affected daughter would need an affected father, because she must get an \\(X^a\\) from him. II-6 is affected but her father I-3 is unaffected, so X-linked recessive is impossible and (D) is out.</p>\n<p>Autosomal recessive fits everything. II-4 and II-5 are both carriers (Aa) and III-3 is aa. In generation IV, aa × Aa (with III-2 a carrier) gives affected sons and daughters (IV-3, IV-5, IV-7) and unaffected ones in roughly equal numbers.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4": {
+   "html": "<p><b>Key facts:</b> a facultative aerobe respires glucose when O<sub>2</sub> is present and ferments it when O<sub>2</sub> runs out. Respiration gives far more ATP per glucose (about 38 vs 2), so the cells grow faster and reach a higher final yield.</p>\n<p><b>Jar N (aerobic):</b> normal lag, log and stationary phases, with a high final cell number.</p>\n<p><b>Jar M (airtight):</b> the jar is only half full (250 ml of medium in a 500 ml jar), so 250 ml of air is trapped above the medium. At first the cells respire aerobically just like N, so the two curves overlap through the lag and early log phase. Once the trapped O<sub>2</sub> is used up, the cells switch to fermentation. Growth slows, acidic products build up, and the culture levels off at a much lower cell density.</p>\n<p>This matches plot (A): the curves coincide at first, then M (dotted) bends over early to a lower plateau.</p>\n<p>(B) shows M with a long lag before any growth, but M starts with air, so it should grow like N at first. (C) shows a second burst of growth that ends above N, but fermentation cannot give a higher yield. (D) has M outgrowing N, which is backwards.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5": {
+   "html": "<p><b>The sites:</b> <i>Bam</i>HI cuts G^GATCC and <i>Sau</i>3A cuts ^GATC (N^GATCN). Both leave the same 5'-GATC overhang, so a <i>Bam</i>HI end and a <i>Sau</i>3A end are compatible and can be ligated.</p>\n<p><b>What the junction looks like:</b> the <i>Bam</i>HI side contributes ...G and the <i>Sau</i>3A side contributes N... after GATC. The rejoined sequence is therefore 5'-...G GATC N...-3' (or N GATC C on the other side).</p>\n<ul>\n<li>(A) True. The core GATC is always rebuilt, and GATC is the whole <i>Sau</i>3A site, so <i>Sau</i>3A cuts the hybrid site whatever the neighbouring bases are.</li>\n<li>(B) False. <i>Bam</i>HI needs GGATCC. The hybrid reads G-GATC-N, which is a <i>Bam</i>HI site only if N happens to be C. So it depends on the neighbouring sequence.</li>\n<li>(C) False. GGATCC and GATC are palindromes: their reverse complements are the same sequences, so both enzymes still cut.</li>\n<li>(D) False. Taking the reverse complement does not change the flanking base, so the site is GGATCC only if that base happens to be right.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "6": {
+   "html": "<p><b>Where the 34 comes from:</b> with the classical P/O values (NADH = 3 ATP, FADH<sub>2</sub> = 2 ATP), and since bacteria need no shuttle for glycolytic NADH, oxidative phosphorylation per glucose gives:</p>\n\\[ \\underbrace{2\\times3}_{\\text{glycolytic NADH}}+\\underbrace{2\\times3}_{\\text{pyruvate}\\to\\text{acetyl-CoA}}+\\underbrace{6\\times3+2\\times2}_{\\text{Krebs cycle}}=6+6+22=34\\ \\text{ATP} \\]\n<p>A fall to 28 is a loss of 6 ATP, which is exactly the 2 NADH (\\(2\\times3\\)) made in glycolysis.</p>\n<p><b>Which step makes that NADH?</b> Only glyceraldehyde-3-phosphate dehydrogenase: \\(\\text{G3P}+\\mathrm{NAD^+}+\\mathrm{P_i}\\to\\) 1,3-bisphosphoglycerate + NADH, which runs twice per glucose. Bypassing it removes both NADH and cuts the yield to \\(34-6=28\\).</p>\n<p>(A) and (D) are substrate-level ATP steps (pyruvate kinase, phosphoglycerate kinase). Bypassing either costs 2 ATP and makes no NADH. (C), the PFK step, uses ATP, so bypassing it would raise the net ATP yield.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "7": {
+   "html": "<p><b>Method:</b> the table gives a Lineweaver–Burk plot, \\(\\dfrac{1}{V_0}=\\dfrac{K_m}{V_{max}}\\cdot\\dfrac{1}{[S]}+\\dfrac{1}{V_{max}}\\). Fitting a straight line to each column (least squares):</p>\n<table><tr><th></th><th>slope \\(K_m/V_{max}\\)</th><th>intercept \\(1/V_{max}\\)</th><th>\\(V_{max}\\)</th><th>\\(K_m\\) (mM)</th></tr>\n<tr><td>No inhibitor</td><td>0.240</td><td>0.040</td><td>25</td><td>6.0</td></tr>\n<tr><td>P</td><td>0.250</td><td>0.062</td><td>16</td><td>4.0</td></tr>\n<tr><td>Q</td><td>0.339</td><td>0.051</td><td>19.5</td><td>6.6</td></tr></table>\n<p><b>Inhibitor P:</b> the slope is unchanged (each \\(1/V_0\\) rises by a near-constant 0.02–0.03), so the line shifts up parallel to itself. \\(V_{max}\\) and \\(K_m\\) both fall by the same factor (about 1.5). This is the signature of <i>uncompetitive</i> inhibition, where the inhibitor binds only the ES complex.</p>\n<p><b>Inhibitor Q:</b> both the slope and the y-intercept rise, while the x-intercept \\(-1/K_m\\) stays close to the control (−0.15 vs −0.17 mM<sup>−1</sup>). So \\(V_{max}\\) falls while \\(K_m\\) is essentially unchanged: <i>non-competitive</i> inhibition.</p>\n<p>A competitive inhibitor would keep the y-intercept (\\(V_{max}\\)) fixed and only raise the slope, and neither inhibitor does that. That rules out (A), (B) and (D).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "8": {
+   "html": "<p><b>Principle:</b> the shear force on the cell is the shear stress times the cross-sectional area facing the flow. To stop the cell, the bonds holding it at the same time must together resist at least this force.</p>\n\\[ A=\\pi r^2=\\pi(5\\times10^{-6}\\,\\mathrm{m})^2=7.85\\times10^{-11}\\,\\mathrm{m^2} \\]\n\\[ F_s=\\tau A=(1\\,\\mathrm{N\\,m^{-2}})(7.85\\times10^{-11}\\,\\mathrm{m^2})=7.85\\times10^{-11}\\,\\mathrm{N}=78.5\\,\\mathrm{pN} \\]\n\\[ n\\ge\\frac{F_s}{25\\,\\mathrm{pN}}=\\frac{78.5}{25}=3.14\\ \\Rightarrow\\ n\\ge4 \\]\n<p>So at least 4 bonds are needed. Among the options, 2 bonds (50 pN) is too few. The smallest option that is enough is 5 bonds (125 pN). 10 and 15 also work but are not the minimum. The rolling velocity does not affect the force balance.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "9": {
+   "html": "<p>This is Lack's clutch-size work on the Great tit, which shows a trade-off between the number of offspring and their quality.</p>\n<p><b>Graph I:</b> the y-values (about 17.5–19.5) fall steadily as the number in the brood rises. Parents feeding more chicks can give each one less food, so each nestling is lighter. Average weight of young (in grams) fits both the trend and the scale.</p>\n<p><b>Graph II:</b> a bar chart with a symmetric peak at a clutch size of 8 (about 130). This is a frequency distribution: the number of clutches (nests) observed with each clutch size. Most birds lay the intermediate clutch that maximises the number of surviving young, which is stabilizing selection.</p>\n<p>The other pairings fail. Nest dimension has no reason to fall with brood size or to peak sharply at 8 (A, C). Adult survival would not be about 130, and \"number of clutches\" against brood number makes no sense for Graph I (B).</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "10": {
+   "html": "<p><b>Allele frequencies</b> (N = 1185 + 3045 + 1300 = 5530):</p>\n\\[ p=f(X)=\\frac{2(1185)+3045}{2(5530)}=\\frac{5415}{11060}=0.490,\\qquad q=f(Y)=0.510 \\]\n<p><b>Expected Hardy–Weinberg counts:</b> \\(p^2N=1326\\), \\(2pqN=2764\\), \\(q^2N=1441\\). The observed counts are 1185, 3045 and 1300: too many heterozygotes and too few of each homozygote.</p>\n\\[ \\chi^2=\\frac{(1185-1326)^2}{1326}+\\frac{(3045-2764)^2}{2764}+\\frac{(1300-1441)^2}{1441}\\approx 57 \\gg 3.84\\ (\\text{df}=1) \\]\n<p>So the population is <b>not</b> in equilibrium. For an autosomal locus, one generation of random mating with no other forces gives genotype frequencies \\(p^2:2pq:q^2\\) = 0.240 : 0.500 : 0.260, and the population stays there afterwards. So (B) is correct.</p>\n<p>(A) and (C) wrongly say the population is already in equilibrium. (D) is wrong because selection disturbs Hardy–Weinberg proportions instead of restoring them.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "11": {
+   "html": "<p><i>S. cerevisiae</i> can live as haploid or diploid cells, and both reproduce by budding. Following the cycle:</p>\n<ul>\n<li><b>M</b>: the ascus opens and the four haploid ascospores are released and germinate. M = germination.</li>\n<li><b>N</b>: small haploid cells multiply, and cells of opposite mating type (a and α) fuse, shown as paired cells joined by a bridge. N = vegetative growth of haploid cells (leading to mating).</li>\n<li><b>O</b>: the larger diploid cells bud (the \"Bud\" label). O = vegetative growth of diploid cells.</li>\n<li><b>P</b>: diploid cells are pushed into meiosis and ascus formation (four spores). In yeast, sporulation is triggered by starvation (nitrogen and fermentable-carbon limitation). P = starvation.</li>\n</ul>\n<p>Only (A) gives this order. (C) swaps haploid and diploid growth, and (B) and (D) put germination and starvation in the wrong places.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "12": {
+   "html": "<p><b>Reading the graph:</b> both populations cycle with the same period, and each peak of Q comes shortly after a peak of P. Q also stays lower than P.</p>\n<p>This lagged cycling is the classic consumer–resource (Lotka–Volterra) pattern. When the food species rises, its consumer rises after it. As the consumer peaks, it drives the food species down, and then the consumer crashes for lack of food. So P is the resource (prey) and Q is the consumer (predator). A herbivore eaten by a carnivore is exactly this pair: P = herbivore, Q = carnivore.</p>\n<p>(A) has the roles reversed: a predator's peaks follow its prey's, not the other way round. (B) is reversed in the same way, since the parasite (consumer) should lag behind the host. (D): competitors do not show regular lagged cycles of this kind. Competition tends to lead to exclusion of one species or to steady coexistence.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "13": {
+   "html": "<p>Group 1 was selected only for males with large mandibles. After 50 generations its females were less fertile. We need explanations consistent with the design.</p>\n<ul>\n<li>(A) False. Neither group had selection imposed on female reproduction, so this cannot explain a difference between the groups. Relaxed selection was the same in both.</li>\n<li>(B) True. This is a correlated response (intersexual genetic correlation). Genes for a bigger mandible-bearing prothorax are inherited by daughters too. A larger thorax leaves less abdominal space for eggs, so daughters' fecundity falls. This trade-off has been shown experimentally in mandibled flour beetles (<i>Gnatocerus</i>).</li>\n<li>(C) False. With unlimited food there is no resource to compete for, and nothing in the design lets males choose mates by fecundity. The explanation is not plausible.</li>\n<li>(D) True. When food is limited, a female mated to a high-quality (large-mandible) male can gain fitness by investing more in each offspring and producing fewer of them. This is a quality–quantity trade-off (differential allocation).</li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "14": {
+   "html": "<p><b>Reading the panels:</b> in both the green squash leaf and the albino (non-photosynthetic) tobacco leaf, the small young leaf is fully labelled, so it imports <sup>14</sup>C. As the leaf enlarges, labelling withdraws towards the base, and the mature leaf is almost unlabelled, so it no longer imports.</p>\n<ul>\n<li>(A) False. The young leaf imports carbon, so it is a sink, not a source.</li>\n<li>(B) True. The green mature leaf stops importing because it now makes and exports its own photosynthate. It has gained the ability to load sugar into the phloem and export it. This is the sink-to-source transition.</li>\n<li>(C) True. The albino leaf cannot photosynthesise, yet it stops importing at the same developmental stage. So the transition is set by leaf development (maturation of the minor veins and phloem loading), not by photosynthesis.</li>\n<li>(D) True. The albino leaf stops importing even though it has nothing to export. So stopping import is not just a consequence of starting export, and the two are separate events.</li>\n</ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "15": {
+   "html": "<p><b>Interpreting F1:</b> red × white gives pink, so colour shows incomplete dominance (RR red, Rr pink, rr white). Personate × peloric gives personate, so personate (P) is dominant over peloric (p). The F1 is RrPp. With independent assortment, the F2 has colour 1 red : 2 pink : 1 white and shape 3 personate : 1 peloric.</p>\n<ul>\n<li>(A) True. Parental phenotypes: white personate \\(=\\tfrac14\\times\\tfrac34=\\tfrac{3}{16}\\), and red peloric \\(=\\tfrac14\\times\\tfrac14=\\tfrac{1}{16}\\). Together \\(\\tfrac{4}{16}=\\tfrac14\\).</li>\n<li>(B) True. Pink (Rr) \\(=\\tfrac12\\), i.e. 50%.</li>\n<li>(C) True. Pink peloric \\(=\\tfrac12\\times\\tfrac14=\\tfrac18\\).</li>\n<li>(D) False. Red personate \\(=\\tfrac14\\times\\tfrac34=\\tfrac{3}{16}\\), not \\(\\tfrac14\\).</li>\n</ul><p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "16": {
+   "html": "<p><b>Reading the plot</b> (log–log, each cloud = one group): the healthy young cells lie on a diagonal band where Q rises with P. The healthy aged cells sit on the lower-left part of that same band. Cancer cells spread widely in P but have Q pinned near \\(10^0\\)–\\(10^{0.5}\\). Autoimmune cells lie on a much steeper band, reaching Q up to \\(10^5\\) at modest P.</p>\n<ul>\n<li>(A) False. The aged cloud moves down along the same diagonal, so P and Q fall together and their ratio is unchanged. P is not reduced drastically relative to Q.</li>\n<li>(B) True. In cancer, Q stays at baseline even at high P, so loss of Q is associated (correlated) with cancer.</li>\n<li>(C) True. In autoimmune disease, Q is far higher than in any healthy group for the same P, so high Q is correlated with autoimmunity.</li>\n<li>(D) False. Within the autoimmune cloud, Q rises with P (a positive correlation), and correlational data like this cannot show regulation anyway.</li>\n</ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "17": {
+   "html": "<p><b>Logic:</b> body size is heritable and there is no drift. So the mean can change only under selection that favours one side, and a stable mean means either no net selection or selection favouring the middle.</p>\n<ul>\n<li><b>P</b> (mean falls steadily): directional selection for smaller size. Without drift, \"no selection\" cannot move the mean.</li>\n<li><b>Q</b> (mean constant): consistent with stabilizing selection, and also with no selection, because with no drift and no selection the mean stays put.</li>\n<li><b>R</b> (one mean splits into two diverging ones): disruptive selection favours both extremes and drives the population into two groups.</li>\n</ul>\n<p>(A) True: P directional, Q stabilizing. (B) True: Q no selection, R disruptive. (C) False: P cannot be \"no selection\". (D) False for the same reason, and directional selection would change Q's mean.</p><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "18": {
+   "html": "<ul>\n<li>(A) False. Be<sup>2+</sup> is tiny and highly polarising, so BeO and the beryllium halides (e.g. BeCl<sub>2</sub>) are largely covalent.</li>\n<li>(B) False. BeCl<sub>2</sub> is a chain polymer with Cl bridges in the solid, a dimer in the vapour at lower temperature, and a monomer only above about 1200 K.</li>\n<li>(C) False. Hydrated chlorides of Be and Mg hydrolyse on heating instead of simply losing water, e.g. \\(\\ce{MgCl2.6H2O }\\longrightarrow\\ce{ Mg(OH)Cl + HCl + 5H2O}\\) and on to MgO. BeCl<sub>2</sub>·4H<sub>2</sub>O behaves the same way. The heavier ones (Ca, Sr, Ba) can be dehydrated.</li>\n<li>(D) True. BeO and Be(OH)<sub>2</sub> are amphoteric. The hydroxide dissolves in excess alkali to give the beryllate ion: \\(\\ce{Be(OH)2 + 2NaOH }\\longrightarrow\\ce{ Na2[Be(OH)4]}\\). (Strongly calcined BeO reacts with water only slowly, but the amphoteric chemistry described is correct, and D is the only correct statement.)</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "19": {
+   "html": "<p><b>Rochow (direct) process:</b> \\(\\ce{CH3Cl + Si }\\xrightarrow[\\ce{573 K}]{\\ce{Cu}}\\ce{ }\\) a mixture of \\(\\ce{(CH3)2SiCl2}\\) (major), \\(\\ce{CH3SiCl3}\\), \\(\\ce{(CH3)3SiCl}\\) and smaller amounts of others. Hydrolysis replaces Si–Cl by Si–OH, and the silanols condense, losing water, to Si–O–Si chains.</p>\n<ul>\n<li>(A) False. At least three methylchlorosilanes form, not two.</li>\n<li>(B) False. Condensing silanols gives siloxanes (silicones), which carry organic groups on Si. Silicates are built from \\(\\ce{SiO4}\\) tetrahedra with no Si–C bonds.</li>\n<li>(C) True. \\(\\ce{(CH3)3SiCl}\\) hydrolyses to \\(\\ce{(CH3)3SiOH}\\), which has only one OH. Once it condenses onto a chain end, that end cannot grow further. Adding more of it gives shorter chains (end-capping), so it controls chain length.</li>\n<li>(D) False. Trimethylsilanol is monofunctional and condenses only to the dimer, hexamethyldisiloxane \\(\\ce{(CH3)3Si-O-Si(CH3)3}\\). A linear polymer needs the difunctional \\(\\ce{(CH3)2Si(OH)2}\\).</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "20": {
+   "html": "<p><b>Expected trend:</b> atomic radius grows down a group, but group 13 has two irregularities.</p>\n<ul>\n<li>B (about 85 pm) → Al (143 pm): large increase.</li>\n<li>Al → Ga (135 pm): Ga is slightly <i>smaller</i>. Its 10 filled 3d electrons shield poorly, so the extra nuclear charge pulls the outer electrons in.</li>\n<li>Ga → In (167 pm): normal increase.</li>\n<li>In → Tl (170 pm): only a small increase, because poorly shielding 4f and 5d electrons (lanthanoid contraction) cancel most of the expected growth.</li>\n</ul>\n<p>Graph (B) shows exactly this: a rise, a dip at Ga, a rise to In and a slight further rise to Tl. (A) has no dip at Ga, (C) puts the dip at In, and (D) makes Tl smaller than In.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "21": {
+   "html": "<p><b>Principle:</b> H<sub>2</sub>O is a weak-field ligand, so the octahedral complexes are high-spin. CFSE \\(=(-0.4\\,n_{t_{2g}}+0.6\\,n_{e_g})\\Delta_o\\).</p>\n<table><tr><th>Ion</th><th>d<sup>n</sup></th><th>Configuration</th><th>CFSE</th></tr>\n<tr><td>Cr<sup>3+</sup></td><td>d<sup>3</sup></td><td>\\(t_{2g}^3\\)</td><td>\\(-1.2\\,\\Delta_o\\)</td></tr>\n<tr><td>Ti<sup>3+</sup></td><td>d<sup>1</sup></td><td>\\(t_{2g}^1\\)</td><td>\\(-0.4\\,\\Delta_o\\)</td></tr>\n<tr><td>V<sup>3+</sup></td><td>d<sup>2</sup></td><td>\\(t_{2g}^2\\)</td><td>\\(-0.8\\,\\Delta_o\\)</td></tr>\n<tr><td>Fe<sup>3+</sup></td><td>d<sup>5</sup> (high spin)</td><td>\\(t_{2g}^3e_g^2\\)</td><td>\\(0\\)</td></tr></table>\n<p>All four are M<sup>3+</sup> aqua ions with similar \\(\\Delta_o\\) (about 17,000–20,000 cm<sup>−1</sup>). The measured values give about 20,900 cm<sup>−1</sup> for Cr<sup>3+</sup> (1.2 × 17,400), 14,300 for V<sup>3+</sup> and 8,100 for Ti<sup>3+</sup>. So \\(\\ce{[Cr(H2O)6]^{3+}}\\) has the largest CFSE, and high-spin Fe<sup>3+</sup> has none.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "22": {
+   "html": "<p><b>Principle:</b> at very low acid concentration, the H<sup>+</sup> from water's self-ionisation is not negligible, so we use the exact charge balance.</p>\n\\[ [\\mathrm{H^+}]=[\\mathrm{Cl^-}]+[\\mathrm{OH^-}]=c_\\mathrm{HCl}+\\frac{K_w}{[\\mathrm{H^+}]} \\]\n<p>This is option (B). It is a quadratic, \\([\\mathrm{H^+}]^2-c[\\mathrm{H^+}]-K_w=0\\). For \\(c=10^{-6}\\) M:</p>\n\\[ [\\mathrm{H^+}]=\\frac{c+\\sqrt{c^2+4K_w}}{2}=\\frac{10^{-6}+\\sqrt{10^{-12}+4\\times10^{-14}}}{2}=1.0099\\times10^{-6}\\ \\mathrm{M},\\quad \\mathrm{pH}=5.996 \\]\n<p>(A) ignores water entirely; it is fine only when \\(c\\gg10^{-7}\\) M. (C) adds the pure-water value \\(10^{-7}\\), but the acid suppresses water's ionisation (common-ion effect), so this overestimates. (D) replaces \\([\\mathrm{OH^-}]\\) with an approximate expression in \\(c_\\mathrm{HCl}\\), so it is not the exact relation.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "23": {
+   "html": "<p><b>Bohr model with a spring-like force:</b> the attractive force \\(kr\\) provides the centripetal force, and the angular momentum is quantised.</p>\n\\[ \\frac{m_\\mathrm{e}v^2}{r}=kr \\qquad\\text{and}\\qquad m_\\mathrm{e}vr=\\frac{nh}{2\\pi}\\ \\Rightarrow\\ v=\\frac{nh}{2\\pi m_\\mathrm{e} r} \\]\n<p>Substituting \\(v\\):</p>\n\\[ \\frac{m_\\mathrm{e}}{r}\\cdot\\frac{n^2h^2}{4\\pi^2m_\\mathrm{e}^2r^2}=kr\\ \\Rightarrow\\ \\frac{n^2h^2}{4\\pi^2m_\\mathrm{e}r^3}=kr\\ \\Rightarrow\\ r^4=\\frac{n^2h^2}{4\\pi^2km_\\mathrm{e}} \\]\n\\[ r=\\left(\\frac{n^2h^2}{4\\pi^2km_\\mathrm{e}}\\right)^{1/4} \\]\n<p>The other exponents would come from different force laws. For example, the Coulomb force (\\(\\propto1/r^2\\)) gives \\(r\\propto n^2\\), while here \\(r\\propto\\sqrt n\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "24": {
+   "html": "<p><b>Nernst equation</b> for \\(\\mathrm{NAD^+ + H^+ + 2e^-\\to NADH}\\) at 298 K:</p>\n\\[ E=E^0-\\frac{0.0592}{2}\\log\\frac{[\\mathrm{NADH}]}{[\\mathrm{NAD^+}][\\mathrm{H^+}]} \\]\n<p>For the biological standard potential, NAD<sup>+</sup> and NADH are at unit concentration (1.0 M) and only \\([\\mathrm{H^+}]\\) is changed to \\(10^{-7}\\) M:</p>\n\\[ E^*=-0.099-0.0296\\log\\frac{1}{10^{-7}}=-0.099-0.0296\\times7=-0.099-0.207=-0.306\\ \\mathrm{V}\\approx-0.31\\ \\mathrm{V} \\]\n<p>Lowering \\([\\mathrm{H^+}]\\) makes the reduction, which consumes H<sup>+</sup>, less favourable, so \\(E^*\\) is more negative than \\(E^0\\). This matches the textbook value of −0.32 V for NAD<sup>+</sup>/NADH. (B), (C) and (D) do not follow from the data. For example, −0.41 V is the value for the H<sup>+</sup>/H<sub>2</sub> couple at pH 7.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "25": {
+   "html": "<p><b>Arrhenius at two temperatures</b> (same pre-exponential factor):</p>\n\\[ \\ln\\frac{k_{400}}{k_{300}}=\\frac{E_\\mathrm{a}}{R}\\left(\\frac{1}{300}-\\frac{1}{400}\\right)=\\frac{E_\\mathrm{a}}{1200R} \\]\n<p>With \\(E_\\mathrm{a}\\) in kJ mol<sup>−1</sup>: \\(\\dfrac{1000}{1200\\times8.314}=0.1002\\), so \\(\\ln(k_{400}/k_{300})\\approx0.100\\,E_\\mathrm{a}\\). This is a straight line through the origin, since \\(E_\\mathrm{a}=0\\) gives a ratio of 1.</p>\n<p><b>Check option (A)</b> (x-axis \\(E_\\mathrm{a}/\\ln2\\)):</p>\n<ul>\n<li>x = 10 means \\(E_\\mathrm{a}=10\\ln2=6.93\\) kJ mol<sup>−1</sup>, so \\(\\ln\\) ratio \\(=0.100\\times6.93=0.69\\). ✓</li>\n<li>x = 20 means \\(E_\\mathrm{a}=13.86\\), so \\(\\ln\\) ratio \\(=1.39\\). ✓</li>\n</ul>\n<p>(B): x = 20 with \\(\\ln4\\) means \\(E_\\mathrm{a}=27.7\\), so the ratio should be 2.77, not 2.07. (C) and (D) have non-zero intercepts, which is impossible because \\(\\ln(k_{400}/k_{300})\\) must be 0 when \\(E_\\mathrm{a}=0\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "26": {
+   "html": "<p><b>Which C–Br bonds does aqueous KOH at 60 °C hydrolyse?</b> Only those on sp<sup>3</sup> carbons that substitute easily:</p>\n<ul>\n<li><b>Allylic</b> CH<sub>2</sub>Br (CH=CH–CH<sub>2</sub>Br): very reactive, because the allylic carbocation or S<sub>N</sub>2 transition state is resonance-stabilised. It becomes CH<sub>2</sub>OH.</li>\n<li><b>Benzylic</b> CH<sub>2</sub>Br: very reactive for the same reason. It becomes CH<sub>2</sub>OH.</li>\n<li><b>Aryl</b> Br: the C–Br bond has partial double-bond character from resonance, the carbon is sp<sup>2</sup>, and backside attack is blocked. No reaction without strong o/p electron-withdrawing groups or harsh conditions.</li>\n<li><b>Vinylic</b> Br (CH=CHBr): unreactive for the same reasons.</li>\n</ul>\n<p>So X keeps the ring Br and the vinylic Br and has two new OH groups: structure (C).</p>\n<p>(A) replaces the aryl Br. (B) replaces the vinylic Br, and an enol like that would tautomerise anyway. (D) keeps the reactive allylic Br and replaces the unreactive vinylic one.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "27": {
+   "html": "<ul>\n<li>(A) False. The α and β forms differ only in the configuration at C-1 (the hemiacetal carbon). The other stereocentres are the same, so they are diastereomers, not mirror images. Both are D-sugars and both are dextrorotatory (+112° and +19°).</li>\n<li>(B) True. Cyclic sugar stereoisomers that differ only at the anomeric carbon are called anomers. They interconvert through the open-chain form, which causes mutarotation to +52.7°.</li>\n<li>(C) False. Cyclic pyranose forms make up more than 99% of glucose in solution (about 36% α and 64% β). The open-chain aldehyde is under 0.01%. That is why glucose gives a negative Schiff test, as the question says.</li>\n<li>(D) False. For the same reason, there is too little free –CHO for glucose to form a bisulphite addition product. This is one of the classic facts that the open-chain structure alone could not explain.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "28": {
+   "html": "<p><b>Step 1:</b> in light, chlorination is a free-radical substitution on the side chain. With 2 mol Cl<sub>2</sub>: \\(\\ce{C6H5CH3 + 2Cl2 }\\xrightarrow{h\\nu}\\ce{ C6H5CHCl2 + 2HCl}\\). X = benzal chloride.</p>\n<p><b>Step 2:</b> hydrolysis of the gem-dichloride gives a gem-diol, which loses water to give benzaldehyde: \\(\\ce{C6H5CHCl2 }\\xrightarrow[\\ce{373 K}]{\\ce{H2O}}\\ce{ C6H5CH(OH)2 }\\longrightarrow\\ce{ C6H5CHO}\\). Y = benzaldehyde.</p>\n<p><b>Step 3:</b> nitration. –CHO is an electron-withdrawing, deactivating, <i>meta</i>-directing group, so Z = 3-nitrobenzaldehyde, structure (A).</p>\n<p>(D), 3-nitrobenzoic acid, would need 3 mol Cl<sub>2</sub> (to C<sub>6</sub>H<sub>5</sub>CCl<sub>3</sub>). (C), a benzyl alcohol, would come from only 1 mol Cl<sub>2</sub> (benzyl chloride, hydrolysed to C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>OH). (B) needs a ring OH, which none of these steps makes.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "29": {
+   "html": "<p><b>Step 1 (P, Q): Hell–Volhard–Zelinsky α-bromination.</b> Br<sub>2</sub> with red P (which forms PBr<sub>3</sub>) turns the acid into its acyl bromide. The acyl bromide enolises and is brominated at the α-carbon. Water (Q) then hydrolyses \\(\\ce{CH3CHBrCOBr}\\) back to \\(\\ce{CH3CHBrCOOH}\\).</p>\n<p><b>Step 2 (R):</b> \\(\\ce{SOCl2}\\) converts –COOH to –COCl, releasing SO<sub>2</sub> and HCl.</p>\n<p><b>Step 3 (S): Rosenmund reduction.</b> H<sub>2</sub> over Pd poisoned with BaSO<sub>4</sub> reduces the acid chloride only as far as the aldehyde: \\(\\ce{CH3CHBrCOCl }\\xrightarrow{\\ce{H2, Pd-BaSO4}}\\ce{ CH3CHBrCHO}\\).</p>\n<p>All four match option (A).</p>\n<p>(B): LiAlH<sub>4</sub> reduces an acid chloride all the way to the alcohol and can also attack the C–Br bond. (C): Br<sub>2</sub>/NaOH does not α-brominate a carboxylic acid; under base the acid is just the carboxylate. (D): PBr<sub>3</sub> alone gives the acyl bromide with no α-Br, Cl<sub>2</sub>/FeCl<sub>3</sub> is for ring chlorination and does not make an acid chloride, and Pd–BaSO<sub>4</sub> needs H<sub>2</sub>.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "30": {
+   "html": "<p><b>Identify the species:</b></p>\n\\[ \\begin{aligned} &\\ce{(NH4)2SO4 + 2NaOH }\\longrightarrow\\ce{ 2NH3 (Q) + Na2SO4 (R) + 2H2O}\\\\ &\\ce{4NH3 + 5O2 }\\xrightarrow{\\ce{Pt}}\\ce{ 4NO (T) + 6H2O}\\quad\\text{(Ostwald process)}\\\\ &\\ce{2NO + O2 }\\longrightarrow\\ce{ 2NO2 (X)}\\\\ &\\ce{3NO2 + H2O }\\longrightarrow\\ce{ 2HNO3 (Y) + NO (T)} \\end{aligned} \\]\n<ul>\n<li>(A) True. NO<sub>2</sub> has an odd electron on N and is bent (O–N–O ≈ 134°).</li>\n<li>(B) True. NO is the species in the brown-ring test: \\(\\ce{[Fe(H2O)6]^{2+} + NO }\\longrightarrow\\ce{ [Fe(H2O)5(NO)]^{2+} + H2O}\\), which is brown.</li>\n<li>(C) False. N goes from +4 in NO<sub>2</sub> to +5 in HNO<sub>3</sub>, which is oxidation. (The overall reaction is a disproportionation, with part of the nitrogen reduced to NO, but X → Y itself is not a reduction.)</li>\n<li>(D) True. Hot conc. nitric acid oxidises carbon: \\(\\ce{C + 4HNO3 }\\longrightarrow\\ce{ CO2 + 4NO2 + 2H2O}\\).</li>\n</ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "31": {
+   "html": "<p><b>Colligative properties:</b> the solutions have the same molality \\(m\\), but NaCl gives two particles (\\(i=2\\)) and glucose one (\\(i=1\\)). So the vapour-pressure lowering and the boiling-point elevation for NaCl are twice those for glucose.</p>\n<ul>\n<li>(A) True. At any T, water has the highest vapour pressure, then glucose, then NaCl. So the leftmost curve X is water, Y is glucose and Z is NaCl.</li>\n<li>(B) True. The boiling point is where \\(p=p_1=1\\) atm. The dotted lines show X reaching \\(p_1\\) at \\(T_1\\), Y at \\(T_2\\) and Z at \\(T_3\\).</li>\n<li>(C) True. At \\(T_1\\), \\(p_1\\) is pure water, and by Raoult's law the lowering for a dilute solution is \\(\\Delta p=p_1\\,i\\,x_\\mathrm{solute}\\). So \\(p_1-p_3=2(p_1-p_2)\\), which rearranges to \\(2p_2=p_1+p_3\\).</li>\n<li>(D) False. \\(\\Delta T_b=iK_bm\\), so \\(T_2-T_1=K_bm\\) and \\(T_3-T_1=2K_bm\\). That gives \\(2T_2=T_1+T_3\\), not \\(3T_2=2T_1+T_3\\) (which would require \\(T_3-T_2=2(T_2-T_1)\\)).</li>\n</ul><p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "32": {
+   "html": "<p><b>Principle:</b> electrode potentials are not additive, but free energies are. With oxidation potentials, \\(\\Delta G^0=-nFE^0_{ox}\\):</p>\n\\[ \\begin{aligned} \\ce{Fe }\\longrightarrow\\ce{ Fe^{2+} + 2e-}:&\\quad \\Delta G_1=-2FE_1^0\\\\ \\ce{Fe^{2+} }\\longrightarrow\\ce{ Fe^{3+} + e-}:&\\quad \\Delta G_3=-FE_3^0\\\\ \\ce{Fe }\\longrightarrow\\ce{ Fe^{3+} + 3e-}:&\\quad \\Delta G_2=-3FE_2^0=\\Delta G_1+\\Delta G_3 \\end{aligned} \\]\n\\[ -3FE_2^0=-2FE_1^0-FE_3^0\\ \\Rightarrow\\ E_3^0=3E_2^0-2E_1^0 \\]\n<p>So (A) is true and (B) is false, because (B) adds potentials directly.</p>\n<p><b>Cell</b> \\(\\mathrm{Fe|Fe^{2+}||Fe^{3+}|Fe}\\): the anode is \\(\\ce{Fe }\\longrightarrow\\ce{ Fe^{2+}}\\) (oxidation potential \\(E_1^0\\)), and the cathode is \\(\\ce{Fe^{3+} + 3e- }\\longrightarrow\\ce{ Fe}\\) (reduction potential \\(=-E_2^0\\)). A complete cell's EMF is the sum of the two half-cell potentials and does not depend on how many electrons are balanced:</p>\n\\[ E_4^0=E_1^0+(-E_2^0)=E_1^0-E_2^0 \\]\n<p>So (D) is true. (C) wrongly multiplies by electron numbers, which is only needed when combining half-reactions into a new half-reaction, as in (A).</p><p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "33": {
+   "html": "<p>P is methyl vinyl ether, \\(\\ce{CH2=CH-OCH3}\\). Q is propene.</p>\n<ul>\n<li>(A) False. H<sup>+</sup> adds to the CH<sub>2</sub> end, giving \\(\\ce{CH3-CH+-OCH3}\\). This cation is strongly stabilised by the lone pair on O (oxocarbenium resonance, \\(\\ce{CH3CH=O+CH3}\\)), much more than the secondary cation from propene. So P reacts faster than Q.</li>\n<li>(B) True. Markovnikov addition gives \\(\\ce{CH3-CHBr-OCH3}\\). Its C-1 carries H, CH<sub>3</sub>, Br and OCH<sub>3</sub>, so it is a stereocentre. Br<sup>−</sup> attacks the planar cation equally from both faces, giving a racemic (equal) mixture of enantiomers.</li>\n<li>(C) False. Hydroboration–oxidation puts OH on the terminal CH<sub>2</sub>, giving \\(\\ce{CH3OCH2CH2OH}\\) (2-methoxyethanol), which has no stereocentre. Even the minor regio-isomer would be a hemiacetal that falls apart to CH<sub>3</sub>CHO, not a chiral alcohol.</li>\n<li>(D) True. Reductive ozonolysis cleaves the C=C: \\(\\ce{CH2=CH-OCH3 }\\xrightarrow[\\ce{2. Zn/H2O}]{\\ce{1. O3}}\\ce{ HCHO + HCOOCH3}\\), giving formaldehyde and methyl formate.</li>\n</ul><p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "34": {
+   "html": "<p><b>What forms:</b> acid hydrolysis of an enol ester releases acetic acid and the enol, which tautomerises at once to the carbonyl compound.</p>\n\\[ \\begin{aligned} &\\text{I: } \\ce{PhCH=CH-OCOCH3 }\\longrightarrow\\ce{ PhCH=CH-OH }\\longrightarrow\\ce{ PhCH2CHO}\\quad(\\mathbf{X}=\\text{phenylacetaldehyde})\\\\ &\\text{II: } \\ce{PhCH=C(CH3)-OCOCH3 }\\longrightarrow\\ce{ PhCH=C(CH3)OH }\\longrightarrow\\ce{ PhCH2COCH3}\\quad(\\mathbf{Y}=\\text{phenylacetone}) \\end{aligned} \\]\n<ul>\n<li>(A) False. The Lucas test is for alcohols (turbidity from the alkyl chloride). X and Y are carbonyl compounds with no OH, so neither gives turbidity.</li>\n<li>(B) True. Y is a methyl ketone, so the haloform reaction applies: \\(\\ce{PhCH2COCH3 + 3Br2 + 4NaOH }\\longrightarrow\\ce{ PhCH2COONa + CHBr3 + 3NaBr + 3H2O}\\). The product is sodium phenylacetate.</li>\n<li>(C) True. X is an aldehyde and reduces Tollens' reagent to a silver mirror.</li>\n<li>(D) True. Wolff–Kishner reduction (hydrazone, then KOH in ethylene glycol on heating) turns C=O into CH<sub>2</sub>: \\(\\ce{PhCH2COCH3 }\\longrightarrow\\ce{ PhCH2CH2CH3}\\), n-propylbenzene.</li>\n</ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

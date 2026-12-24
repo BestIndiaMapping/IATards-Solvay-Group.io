@@ -1,0 +1,107 @@
+{
+ "paper": "2009",
+ "part": "C",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> assign R/S to each structure. If both have the same configuration they are the same molecule (homomers); if opposite, enantiomers.</p>\n<p>Both drawings are Fischer-type: horizontal bonds are wedges (towards you), vertical bonds are dashes (away). The compound is alanine, \\(\\ce{CH3CH(NH2)COOH}\\). CIP priorities: \\(\\ce{NH2}\\) (1) \\(\\gt\\) \\(\\ce{COOH}\\) (2) \\(\\gt\\) \\(\\ce{CH3}\\) (3) \\(\\gt\\) H (4).</p>\n<ul>\n<li><b>Left:</b> H is on a horizontal (wedged) bond, pointing at you. Tracing 1 → 2 → 3: \\(\\ce{NH2}\\) (bottom) → COOH (top) → \\(\\ce{CH3}\\) (right) runs clockwise. Because H points towards the viewer, reverse it: <b>S</b>.</li>\n<li><b>Right:</b> H is on a vertical (dashed) bond, pointing away, so read directly. \\(\\ce{NH2}\\) (right) → COOH (left) → \\(\\ce{CH3}\\) (bottom) runs anticlockwise: <b>S</b>.</li>\n</ul>\n<p>Check by swaps: the right structure follows from the left by two interchanges of groups (an even number), and an even number of swaps keeps the configuration.</p>\n<p>Both are (S)-alanine: the same compound drawn two ways, i.e. homomers (identical). They are not enantiomers (that needs opposite configuration). They are not diastereomers (that needs two or more stereocentres). They are not geometrical isomers (there is no C=C or ring).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Idea:</b> free-radical chlorination. H abstraction gives a carbon radical, and the order of radical stability is tertiary \\(\\gt\\) secondary \\(\\gt\\) primary. A lower temperature makes Cl· more selective, so attack at the weakest C–H bond (the tertiary one) is favoured more.</p>\n<p>Methylcyclopentane has four kinds of H:</p>\n<table><tr><th>Position</th><th>H count</th><th>Type</th><th>Product</th></tr>\n<tr><td>\\(\\ce{CH3}\\)</td><td>3</td><td>1°</td><td>(A) (chloromethyl)cyclopentane</td></tr>\n<tr><td>C-1 (ring C bearing \\(\\ce{CH3}\\))</td><td>1</td><td>3°</td><td>(C) 1-chloro-1-methylcyclopentane</td></tr>\n<tr><td>C-2/C-5</td><td>4</td><td>2°</td><td>(B) 1-chloro-2-methylcyclopentane</td></tr>\n<tr><td>C-3/C-4</td><td>4</td><td>2°</td><td>(D) 1-chloro-3-methylcyclopentane</td></tr></table>\n<p>The question names conditions (light, <i>low temperature</i>) chosen to point to selectivity for the most stable radical. That is the tertiary radical at C-1, which gives 1-chloro-1-methylcyclopentane (C). (A) comes from the least stable primary radical. (B) and (D) are secondary products with identical H counts and identical radical types, so neither can be singled out over the other.</p>\n<p>A caution for real-world chemistry: Cl· is only weakly selective (roughly 1 : 4 : 5 per H for 1° : 2° : 3° at room temperature). In practice the secondary products, taken together, are also formed in large amounts. The intended answer is the product from the most stable radical.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>IUPAC rules used:</b> the principal chain is the longest chain containing the principal group and the double bond. The principal group (the ketone, suffix -one) gets the lowest locant, and then the double bond (infix -en-).</p>\n<p>The chain \\(\\ce{CH3-CH=CH-C(=O)-CH2-CH3}\\) has 6 carbons (hex-).</p>\n<ul><li>Numbering from the left: C=O at C-4, C=C at C-2.</li>\n<li>Numbering from the right: C=O at C-3, C=C at C-4.</li></ul>\n<p>The ketone must get the lowest number, so number from the right. The name is <b>hex-4-en-3-one</b>, written in the older style as 4-hexen-3-one.</p>\n<p>(B) 2-hexene-4-one numbers to favour the double bond, which is wrong because the ketone has priority. (C) 3-hexenone gives no locant for the C=O and the wrong one for C=C. (D) treats the ketone as a prefix-like infix and the alkene as the suffix, which reverses the priority.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> VSEPR. Count the electron domains on N; lone pairs (or a lone electron) squeeze the bond angle.</p>\n<ul>\n<li>\\(\\ce{NO2^+}\\): 16 valence electrons, O=N=O with no lone pair on N. There are 2 domains, so it is linear: <b>180°</b>.</li>\n<li>\\(\\ce{NO2}\\): 17 electrons, with a single unpaired electron on N. It is bent, about <b>134°</b>, because one electron repels less than a pair.</li>\n<li>\\(\\ce{NO3^-}\\): 3 domains, no lone pair, trigonal planar: <b>120°</b>.</li>\n<li>\\(\\ce{NO2^-}\\): 18 electrons, one lone pair on N. It is bent, about <b>115°</b>.</li>\n</ul>\n<p>The order is \\(\\ce{NO2^+}\\) (180°) \\(\\gt\\) \\(\\ce{NO2}\\) (134°) \\(\\gt\\) \\(\\ce{NO3^-}\\) (120°) \\(\\gt\\) \\(\\ce{NO2^-}\\) (115°).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Background:</b> pure alumina melts at about 2050 °C and is a poor conductor as a solid. In the Hall–Héroult process, purified \\(\\ce{Al2O3}\\) is dissolved in molten cryolite, \\(\\ce{Na3AlF6}\\) (often with some \\(\\ce{CaF2}\\)). This mixture is molten at about 950 °C and conducts well, because the melt is full of mobile ions (\\(\\ce{Na+}\\), \\(\\ce{AlF6^3-}\\), oxyfluoroaluminate ions). Al is then deposited at the graphite-lined cathode:</p>\n<p>\\[\\ce{Al^3+ + 3e-} \\rightarrow \\ce{Al},\\qquad \\ce{2O^2- + C} \\rightarrow \\ce{CO2 + 4e-}\\ \\text{(anode)}\\]</p>\n<p>So cryolite acts as a solvent/flux: it <i>lowers</i> the melting point and <i>raises</i> the electrical conductivity.</p>\n<ul>\n<li>(A) is wrong: it decreases the melting point, it does not increase it.</li>\n<li>(C) is wrong: alumina is not converted to \\(\\ce{AlF3}\\). It dissolves, and \\(\\ce{Al2O3}\\) is what is consumed.</li>\n<li>(D) is wrong: cryolite does not enrich the ore. Purification (Bayer process) is done before electrolysis.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Idea:</b> colour of hydrated transition-metal ions comes from d–d transitions. An ion with no d electrons, or a full d shell, is colourless. A high-spin d<sup>5</sup> ion is only very faintly coloured, because every d–d transition is spin-forbidden.</p>\n<ul>\n<li>\\(\\ce{Cu^2+}\\) (d<sup>9</sup>): \\(\\ce{[Cu(H2O)6]^2+}\\) is distinctly blue.</li>\n<li>\\(\\ce{Co^2+}\\) (d<sup>7</sup>): \\(\\ce{[Co(H2O)6]^2+}\\) is pink/red.</li>\n<li>\\(\\ce{Mn^2+}\\) (d<sup>5</sup>, high spin with H<sub>2</sub>O): \\(\\ce{[Mn(H2O)6]^2+}\\) is very pale pink, i.e. \"almost colourless\", because d–d bands are spin-forbidden and very weak.</li>\n<li>\\(\\ce{Na^2+}\\), as printed in option B, does not exist in aqueous chemistry. Sodium forms only \\(\\ce{Na+}\\), and removing a second electron from the neon core needs about 4560 kJ/mol.</li>\n</ul>\n<p><b>Why it is not scored:</b> option B is a misprint, and its correction changes the answer. If B was meant to be a coloured ion such as \\(\\ce{Ni^2+}\\) (green), the answer is \\(\\ce{Mn^2+}\\) (C). If B was meant to be \\(\\ce{Na+}\\) (d<sup>0</sup>, fully colourless), then B has at least as strong a claim as C. As printed, the option is chemically impossible. There is no official key, so no single option can be defended.</p>\n<p><b>Answer:</b> Not scored: no defensible answer as printed.</p>",
+   "key_used": [],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Principles:</b> the internal energy of an ideal gas depends only on temperature, \\(\\Delta E = nC_V\\Delta T\\). Entropy increases when the volume available to the gas increases.</p>\n<p>Isothermal means \\(\\Delta T = 0\\), so \\(\\Delta E = 0\\). By the first law, \\(q = -w\\): the heat absorbed equals the work done by the gas. For the entropy change, use a reversible isothermal path:</p>\n<p>\\[\\Delta S = \\frac{q_{\\text{rev}}}{T} = nR\\ln\\frac{V_2}{V_1} \\gt 0 \\quad (V_2 \\gt V_1)\\]</p>\n<p>\\(\\Delta S\\) is a state function, so this holds for any isothermal expansion, reversible or not.</p>\n<p>(A) and (D) are wrong because \\(\\Delta E\\) cannot change at constant T for an ideal gas. (C) would need \\(V_2 = V_1\\). It also confuses the gas with the universe: only for a reversible process is \\(\\Delta S_{\\text{universe}} = 0\\), while the gas's own \\(\\Delta S\\) is still positive.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Criterion:</b> a precipitate forms when the ionic product after mixing exceeds \\(K_{sp}\\):</p>\n<p>\\[Q = [\\ce{Ca^2+}][\\ce{F-}]^2 \\gt K_{sp} = 4\\times10^{-11}\\]</p>\n<p>Mixing dilutes each solution: \\(c_{\\text{new}} = c\\,V/V_{\\text{total}}\\).</p>\n<table><tr><th></th><th>\\([\\ce{Ca^2+}]\\) / M</th><th>\\([\\ce{F-}]\\) / M</th><th>\\(Q\\)</th></tr>\n<tr><td>A (200 mL)</td><td>\\(1.0\\times10^{-4}\\)</td><td>\\(1.0\\times10^{-4}\\)</td><td>\\(1.0\\times10^{-12}\\)</td></tr>\n<tr><td>B (150 mL)</td><td>\\(6.7\\times10^{-5}\\)</td><td>\\(1.33\\times10^{-4}\\)</td><td>\\(1.2\\times10^{-12}\\)</td></tr>\n<tr><td>C (150 mL)</td><td>\\(1.33\\times10^{-4}\\)</td><td>\\(3.3\\times10^{-5}\\)</td><td>\\(1.5\\times10^{-13}\\)</td></tr>\n<tr><td>D (200 mL)</td><td>\\(1.0\\times10^{-2}\\)</td><td>\\(3.0\\times10^{-3}\\)</td><td>\\(9.0\\times10^{-8}\\)</td></tr></table>\n<p>For D: \\(Q = (1.0\\times10^{-2})(3.0\\times10^{-3})^2 = 9.0\\times10^{-8} \\gt 4\\times10^{-11}\\), so \\(\\ce{CaF2}\\) precipitates. In A, B and C, Q is below \\(K_{sp}\\) by a factor of 30 or more, so the solutions stay unsaturated. Remember that \\([\\ce{F-}]\\) is squared, and do not forget the dilution on mixing.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Principle:</b> Le Chatelier. Adding a reactant raises Q's denominator, so \\(Q \\lt K_p\\) and the reaction runs forward until \\(Q = K_p\\) again:</p>\n<p>\\[K_p = \\frac{P_{\\ce{HI}}^2}{P_{\\ce{H2}}\\,P_{\\ce{I2}}}\\]</p>\n<p>What each curve must do after time t:</p>\n<ul>\n<li>\\(\\ce{I2}\\): it jumps up at once (the addition), then falls as some is consumed. It does not return to its old value: the system only partly offsets the change, so the new \\(P_{\\ce{I2}}\\) stays above the original.</li>\n<li>\\(\\ce{H2}\\): it is consumed by the forward reaction, so it decreases gradually and levels off.</li>\n<li>\\(\\ce{HI}\\): it is formed, so it rises gradually and levels off. Its rise is twice the fall of \\(P_{\\ce{H2}}\\), since the stoichiometry is 1 : 1 : 2.</li>\n</ul>\n<p>Only (C) shows I<sub>2</sub> spiking then decaying to a higher level, H<sub>2</sub> falling, and HI rising. (A) has H<sub>2</sub> rising, which is impossible since H<sub>2</sub> is consumed. (B) has HI falling, which is the reverse shift. (D) has I<sub>2</sub> continuing to climb, which would mean I<sub>2</sub> was being produced, not consumed.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Idea:</b> convert everything to pH (at 25 °C, \\(\\text{pH} + \\text{pOH} = 14\\)). The higher the pH, the more basic the solution.</p>\n<ul>\n<li>(A) \\([\\ce{H3O+}] = 10^{-6}\\): pH = 6 (acidic).</li>\n<li>(B) pH = 8.</li>\n<li>(C) \\([\\ce{OH-}] = 10^{-4}\\): pOH = 4, so pH = 14 − 4 = <b>10</b>.</li>\n<li>(D) \\([\\ce{H3O+}] = 10^{-9}\\): pH = 9.</li>\n</ul>\n<p>The most basic is (C), with pH 10 (\\([\\ce{H3O+}] = 10^{-10}\\)). The trap is reading the exponent of \\([\\ce{OH-}]\\) as if it were a pH.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p><b>The scheme:</b> Route I reduces 3-nitrotoluene to 3-methylaniline (i). It acetylates the amine (ii), nitrates para to the NHCOCH<sub>3</sub> group (iii), then hydrolyses the amide (iv). Route II nitrates 3-chlorotoluene para to Cl (v), then displaces Cl by NH<sub>3</sub> (vi). The para-NO<sub>2</sub> group makes this nucleophilic aromatic substitution possible.</p>\n<p><b>(A) False.</b> The protection step is (ii), acetylation of \\(\\ce{-NH2}\\) to \\(\\ce{-NHCOCH3}\\). The deprotection step is (iv), basic hydrolysis back to \\(\\ce{-NH2}\\). Step (iii) is the nitration itself, not a protection or deprotection step.</p>\n<p><b>(B) True.</b> Nitrating the free amine A with \\(\\ce{HNO3/H2SO4}\\) fails in two ways. The amine is oxidised (tars) by nitric acid. In strong acid it is also protonated to \\(\\ce{-NH3+}\\), which is deactivating and meta-directing, so the nitro group would not go para to N. Acetylation tames the group to a moderate o/p director, and its bulk favours para attack. So (ii) must come before (iii).</p>\n<p><b>(C) False.</b> N, 3-chlorotoluene, has no electron-withdrawing group ortho or para to Cl. Aryl chlorides like this do not undergo \\(\\ce{S_NAr}\\) with NH<sub>3</sub> under ordinary heating. It works on E only because the para-NO<sub>2</sub> stabilises the Meisenheimer intermediate.</p>\n<p><b>(D) False.</b> In M, \\(\\ce{CH3}\\) (C-1) directs to C-2, C-4 and C-6, while \\(\\ce{NO2}\\) (C-3) directs to C-5. The main products follow the activating methyl group, mostly at C-4 (para to CH<sub>3</sub>), giving 3,4-dinitrotoluene, with 2,3-dinitrotoluene also formed. Attack at C-6 gives 2,5-dinitrotoluene only as a minor product. \"Will give 2,5-dinitrotoluene\" is therefore not a correct description of the outcome.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>The series</b> B, C, N, O are all second-period elements, with electronegativity increasing from left to right.</p>\n<p><b>(A) True.</b> Brønsted acidity of the X–H bond rises with the electronegativity of X across a period, because the conjugate base \\(\\ce{X-}\\) is stabilised by the more electronegative atom. So the acidity order is \\(\\ce{BH3}\\) \\(\\lt\\) \\(\\ce{CH4}\\) \\(\\lt\\) \\(\\ce{NH3}\\) \\(\\lt\\) \\(\\ce{H2O}\\). Water is the only appreciable proton donor of the four.</p>\n<p><b>(B) True.</b> Second-period atoms have only the 2s and 2p orbitals (four orbitals) in the valence shell and no accessible d orbitals. So the maximum is 8 electrons (an octet). B in \\(\\ce{BH3}\\) has only 6, but can reach 8, e.g. in \\(\\ce{BH4-}\\) or \\(\\ce{H3B-NH3}\\).</p>\n<p><b>(C) False.</b> pKa falls as acidity rises, so pKa decreases from <i>left to right</i>: \\(\\ce{CH4}\\) (about 50) \\(\\gt\\) \\(\\ce{NH3}\\) (about 38) \\(\\gt\\) \\(\\ce{H2O}\\) (15.7). From right to left pKa increases.</p>\n<p><b>(D) False.</b> \\(\\ce{BH3}\\) has an empty 2p orbital and is a strong Lewis acid (it dimerises to \\(\\ce{B2H6}\\), and forms adducts with \\(\\ce{NH3}\\) and ethers). \\(\\ce{CH4}\\) is neither a Lewis acid nor a Lewis base. \\(\\ce{NH3}\\) and \\(\\ce{H2O}\\) have lone pairs and act as Lewis bases. So Lewis acidity decreases from left to right.</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Reading the diagram:</b> maxima (Q, S) are transition states and minima between them (R) are intermediates. The energy difference between reactant P and product T is the reaction enthalpy.</p>\n<p><b>(A) True.</b> The overall rate is controlled by the highest-energy transition state relative to the starting level. Q is the highest point on the whole path, well above S, so the barrier P → Q is the largest. The step P → R (through Q) is rate determining. The second step, R → S → T, has a smaller barrier (S − R) and starts from a higher level.</p>\n<p><b>(B) False.</b> S is an energy maximum, i.e. a transition state, which cannot be isolated. The intermediate is R, the local minimum.</p>\n<p><b>(C) False.</b> \\(\\Delta H = E_{\\text{T}} - E_{\\text{P}} = Z\\). The arrow X runs from S down to T, so it is the activation energy of the reverse of step 2. \\(Z + X\\) equals \\(E_{\\text{S}} - E_{\\text{P}}\\), which is not an enthalpy of reaction.</p>\n<p><b>(D) True.</b> T lies above P (\\(Z \\gt 0\\)), so \\(\\Delta H \\gt 0\\): the reaction is endothermic.</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Identify the electrodes</b> (standard potentials): \\(E^\\circ(\\ce{Cr^3+/Cr}) = -0.74\\) V and \\(E^\\circ(\\ce{Ag+/Ag}) = +0.80\\) V. Cr is oxidised (anode, −) and \\(\\ce{Ag+}\\) is reduced (cathode, +):</p>\n<p>\\[\\ce{Cr + 3Ag+} \\rightarrow \\ce{Cr^3+ + 3Ag},\\qquad E^\\circ_{\\text{cell}} = 0.80-(-0.74) = 1.54\\ \\text{V}\\]</p>\n<p><b>(A) True.</b> In a galvanic cell the cathode compartment loses positive charge as \\(\\ce{Ag+}\\) is removed, and the anode compartment gains \\(\\ce{Cr^3+}\\). To keep both neutral, cations in the solution and salt bridge migrate towards the cathode (the Ag half cell), and anions migrate towards the anode.</p>\n<p><b>(B) True.</b> \\(\\ce{Cr} \\rightarrow \\ce{Cr^3+ + 3e-}\\), so 2 mol e<sup>−</sup> dissolve \\(\\tfrac{2}{3}\\) mol Cr:</p>\n<p>\\[m = \\tfrac{2}{3}\\times 52 = 34.7\\ \\text{g} \\approx 35\\ \\text{g lost from the Cr electrode}\\]</p>\n<p><b>(C) True.</b> \\(\\ce{Na2S}\\) precipitates \\(\\ce{Ag2S}\\) (the turbidity), which lowers \\([\\ce{Ag+}]\\) below 1 M. The Nernst equation (n = 3) gives</p>\n<p>\\[E = E^\\circ - \\frac{0.0591}{3}\\log\\frac{[\\ce{Cr^3+}]}{[\\ce{Ag+}]^3}\\]</p>\n<p>A smaller \\([\\ce{Ag+}]\\) makes the log term larger, so E decreases.</p>\n<p><b>(D) True.</b> Silver metal is deposited on the Ag cathode (\\(\\ce{Ag+ + e-} \\rightarrow \\ce{Ag}\\)), so its mass increases. For 2 mol e<sup>−</sup> it gains 216 g.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

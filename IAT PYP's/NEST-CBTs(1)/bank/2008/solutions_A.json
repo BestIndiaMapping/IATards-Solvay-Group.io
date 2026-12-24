@@ -1,0 +1,197 @@
+{
+ "paper": "2008",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p>The passage assumes that light in the ether obeys the same law as mechanical waves, \\(v=\\sqrt{\\varepsilon/\\rho}\\). Two facts from the passage then fix the kind of medium the ether must be.</p>\n<ol><li><b>It must be a solid.</b> Young and Fresnel concluded that light is a transverse wave. Transverse mechanical waves need a shear modulus, and only solids have one.</li>\n<li><b>\\(\\varepsilon/\\rho\\) must be enormous.</b> Light is about \\(10^6\\) times faster than sound in air, so\n\\[\\frac{\\varepsilon_{\\text{ether}}}{\\rho_{\\text{ether}}}\\approx (10^6)^2\\,\\frac{\\varepsilon_{\\text{air}}}{\\rho_{\\text{air}}}=10^{12}\\,\\frac{\\varepsilon_{\\text{air}}}{\\rho_{\\text{air}}}.\\]\nTo get a ratio this large, the elasticity has to be very high and the density very low. A high density would lower the speed.</li></ol>\n<p>So the ether had to be a solid that is far stiffer than any ordinary solid but extremely rarefied. This contradiction is one reason the ether idea was eventually dropped.</p>\n<p>(A) gives \\(v=0\\) and cannot carry transverse waves. (B) is wrong because a high \\(\\rho\\) works against a large speed. (C) is wrong because a gas has no shear modulus, so it cannot carry transverse waves.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p>Polarization is possible only for <i>transverse</i> waves. A longitudinal wave vibrates along the direction of travel, so it has no transverse direction that could be singled out. Polarization therefore forced Young and Fresnel to treat light as a transverse wave in the ether.</p>\n<p>The passage explains that a medium carries transverse waves only through its <i>shear</i> modulus, which is its resistance to a change of shape. In \\(v=\\sqrt{\\varepsilon/\\rho}\\), the \\(\\varepsilon\\) for light must therefore be the shear modulus of the ether. For sound, \\(\\varepsilon\\) is the bulk modulus.</p>\n<p>(B) is the sound-wave case, which applies to longitudinal waves. (C) and (D) contradict the formula, since the speed depends on both an elastic modulus and the density.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>According to the passage, sound is a <i>longitudinal</i> wave and light is a <i>transverse</i> wave. Young and Fresnel drew this conclusion from the polarization of light. A longitudinal wave cannot be polarized, so the difference the passage identifies is that light shows polarization and sound does not.</p>\n<p>The other options contradict the passage.</p>\n<ul><li>(A): The passage treats light as a vibration of the ether, so light does involve vibrations of the medium.</li>\n<li>(B): The whole point of the passage is that light was thought to need a medium, the ether.</li>\n<li>(D): Neither kind of wave carries matter as a whole. Both carry energy.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>In a central projection from O, every point P maps to the point P&prime; where the line OP meets X&prime;. A straight line \\(\\ell\\) in X and the point O together determine a plane. That plane cuts X&prime; in a straight line, so <b>lines map to lines</b>.</p>\n<p><b>Incidence is preserved.</b> If several lines in X pass through one point Q, then each image line passes through Q&prime;, the image of Q. The image lines are therefore concurrent at Q&prime;. This argument works whatever the angle between X and X&prime;, so (A) is true and (B) is false. (In the special case where Q&prime; falls at infinity, the image lines are parallel, which projective geometry counts as meeting at a point at infinity.)</p>\n<p><b>Lengths, angles and circles are not preserved.</b> When the planes are tilted, distances are stretched by different amounts in different directions. An equilateral triangle becomes a general triangle, so (C) is false. A circle becomes an ellipse, a parabola or a hyperbola: the cone of rays from O through the circle is cut by a tilted plane. So (D) is false, because the claim is made for any choice of O.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>Start from the given rate law and take reciprocals. This is the Lineweaver&ndash;Burk form.</p>\n\\[r_i=\\frac{k[E]_{total}[R]}{K_m+[R]}\\quad\\Longrightarrow\\quad \\frac{1}{r_i}=\\frac{K_m}{k[E]_{total}}\\cdot\\frac{1}{[R]}+\\frac{1}{k[E]_{total}}\\]\n<p>This has the form \\(y=mx+c\\) with \\(y=1/r_i\\) and \\(x=1/[R]\\). The slope is \\(K_m/(k[E]_{total})\\) and the intercept is \\(1/(k[E]_{total})\\). So the plot of \\(1/r_i\\) against \\(1/[R]\\) is a <b>straight line</b>, and (C) is true.</p>\n<ul><li>(A) False. As \\([R]\\to\\infty\\), \\(r_i\\to k[E]_{total}\\), which is the saturation rate. \\(K_m\\) is not a rate: it is the substrate concentration at which \\(r_i\\) is half of that limit.</li>\n<li>(B) False. The slope is \\(\\dfrac{dr_i}{d[R]}=\\dfrac{k[E]_{total}K_m}{(K_m+[R])^2}\\), which <i>decreases</i> as \\([R]\\) grows. The graph flattens.</li>\n<li>(D) False. The intercept \\(1/(k[E]_{total})\\) is not zero.</li></ul>\n<p>(The printed line saying &ldquo;[E] denotes&hellip;&rdquo; means \\([E]_{total}\\), the total of free and bound enzyme.)</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>Fermat&rsquo;s Last Theorem states that \\(a^n+b^n=c^n\\) has no solution in positive integers when \\(n\\gt 2\\). Fermat wrote it in a margin around 1637. Andrew Wiles proved it in 1994, building on work by Taylor and Wiles. For \\(n=2\\) there are infinitely many solutions, the Pythagorean triples such as \\(3,4,5\\).</p>\n<p>The other options are different well-known results:</p>\n<ul><li>(A) is the Fundamental Theorem of Algebra.</li>\n<li>(B) is Fermat&rsquo;s <i>Little</i> Theorem, \\(a^{p-1}\\equiv 1 \\pmod p\\).</li>\n<li>(C) is Euler&rsquo;s polyhedron formula.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>In 1916&ndash;17, in &ldquo;On the Quantum Theory of Radiation&rdquo;, Einstein derived Planck&rsquo;s radiation law in a new way. He looked at atoms in equilibrium with radiation and needed three processes: absorption, spontaneous emission, and a new process of <b>stimulated emission</b>, in which a photon causes an excited atom to emit an identical photon. These are described by his A and B coefficients. Without stimulated emission the balance gives Wien&rsquo;s law instead of Planck&rsquo;s. Stimulated emission is the principle behind the laser, which was built decades later in 1960.</p>\n<p>The other papers in the options deal with different topics: light quanta and the photoelectric effect (1905), Bose&ndash;Einstein statistics (1924&ndash;25), and gravity and light, which is unrelated.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>In 1913&ndash;14, Henry Moseley measured the characteristic X-ray lines of many elements. He found that the square root of the frequency rises in equal steps from one element to the next:</p>\n\\[\\sqrt{f}\\propto (Z-1)\\quad(K_\\alpha\\text{ lines}).\\]\n<p>The integer \\(Z\\) in this relation is the nuclear charge, or atomic number, and not the atomic weight. Ordering the elements by \\(Z\\) corrected anomalies of ordering by weight, such as Co/Ni and Ar/K. It also showed exactly where elements were still missing.</p>\n<p>Bragg&rsquo;s work concerned crystal structure. Rutherford&rsquo;s transmutation experiments and Pauli&rsquo;s exclusion principle came from other lines of research.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>Placing each idea at its date:</p>\n<table><tr><th></th><th>Idea</th><th>Date</th></tr>\n<tr><td>a</td><td>Natural selection (Darwin and Wallace&rsquo;s joint paper; <i>Origin of Species</i> 1859)</td><td>1858</td></tr>\n<tr><td>b</td><td>Mendel&rsquo;s laws (paper read 1865, published 1866)</td><td>1865&ndash;66</td></tr>\n<tr><td>c</td><td>de Vries&rsquo;s mutation theory</td><td>1901&ndash;03</td></tr>\n<tr><td>d</td><td>Punctuated equilibrium (Eldredge and Gould)</td><td>1972</td></tr></table>\n<p>The order is a, b, c, d. Options that start with b fail because Darwin and Wallace published a few years before Mendel.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>In 1929, Edwin Hubble found that light from distant galaxies is redshifted. The recession speed worked out from the Doppler shift grows in proportion to distance, \\(v=H_0d\\) (Hubble&rsquo;s law). Galaxies moving away from us at speeds that increase with distance is the direct observational sign of an expanding universe.</p>\n<p>The microwave background, discovered in 1965, and its fluctuations, found by COBE in 1992, are strong evidence for a hot Big Bang and for how structure formed. They came later and are not the basic observation of expansion. Dark matter has nothing to do with expansion.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p>A migrating bird has to carry its fuel, so the best fuel is the one with the most energy per gram of stored mass, and that is <b>fat</b>.</p>\n<ul><li>Fat gives about 37&nbsp;kJ/g. Carbohydrate and protein give about 17&nbsp;kJ/g.</li>\n<li>Fat is stored dry. Glycogen is stored with roughly 3 g of water per gram, so wet glycogen gives only about 4&ndash;5&nbsp;kJ per gram carried.</li></ul>\n<p>Per gram carried, fat therefore holds about eight times as much energy. Before migrating, birds overeat (hyperphagia) and lay down fat under the skin and around the gut. Some small songbirds nearly double their body mass this way.</p>\n<p>Liver glycogen (A) is a small store that lasts only hours. Membrane phospholipids (B) are structural and are not a fuel reserve. Because A and B are wrong, (D) is also wrong.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p>Each numbered box marks a trait that first appears at that point and is shared by every group above it.</p>\n<ul><li><b>Trait 1</b> is shared by fish, amphibians, reptiles, birds and mammals, so it defines vertebrates: the <b>vertebral column</b>, around 500+ million years ago.</li>\n<li><b>Trait 2</b> is shared by amphibians and all later groups but not by fish. These are the tetrapods, defined by <b>four limbs</b> with digits, around 370 million years ago.</li>\n<li><b>Trait 3</b> is shared by mammals, birds and reptiles but not by amphibians. These are the amniotes, defined by the <b>amniotic egg</b> (amnion), which freed reproduction from water, around 310 million years ago.</li></ul>\n<p>(A) is wrong because fish already have jaws, so jaws cannot separate amphibians from fish, and lobed fins are not shared by all vertebrates. (C) is wrong because birds and reptiles lack hair, so hair cannot sit below all three amniote groups. (D) is wrong because fish have jaws and only mammals produce milk.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p>This is the typical course of untreated HIV infection.</p>\n<ul><li><b>Curve I, virus in the blood.</b> Starts at zero, rises to a sharp peak within weeks (acute viraemia), and drops to a low set point when the immune response begins. It stays low through the long latent phase, then rises again late as the immune system fails and AIDS develops.</li>\n<li><b>Curve II, CD4 helper T cells.</b> Starts at a high normal level (about 1000 per \\(\\mu\\)L). It dips during the acute phase, partly recovers, and then falls steadily for years as the virus destroys these cells. It finally crashes, which marks the onset of AIDS.</li>\n<li><b>Curve III, anti-HIV antibodies.</b> Starts at zero and appears a few weeks after infection (seroconversion). It stays high during latency and falls late, when the depleted helper T cells can no longer support B cells.</li></ul>\n<p>(B) and (C) fail because neither the viral load nor the antibodies start out high, which is what curve II does. (D) fails because IgM rises briefly and does not show a second late surge, and helper T cells cannot be curve III, which starts at zero.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p>Lysosomal hydrolases are proteins, so in principle they could digest one another. They survive in the acidic, protease-rich lumen because of their own structure. They fold into stable, compact conformations, often stabilised by disulfide bonds and heavy glycosylation, in which the peptide bonds the proteases could attack are buried or shielded. As a result, the enzymes are poor substrates for one another. (The lysosomal membrane proteins are protected in a similar way, by a thick glycoprotein coat on their lumen side.)</p>\n<ul><li>(A) False: these enzymes are proteins, not RNA.</li>\n<li>(B) False: lysosomal proteases such as the cathepsins work at acidic pH and do not rely on metal ions that a chelator could remove.</li>\n<li>(C) False: the Golgi adds carbohydrate tags such as mannose-6-phosphate, not glycerol.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p>Work through the pedigree one test at a time.</p>\n<ol><li><b>Rule out X-linked inheritance.</b> An affected father has an affected son. A father passes his Y chromosome, not his X, to a son, so an X-linked trait cannot go from father to son. This rules out (B) and (D).</li>\n<li><b>Rule out recessive inheritance.</b> Two affected parents (both half-filled) have an <i>unaffected</i> daughter. If the trait were recessive, both affected parents would be \\(aa\\) and could only have affected children. So the trait is dominant, which rules out (A).</li>\n<li><b>Check against autosomal dominance with a dose effect.</b> Take the affected (half-filled) people as heterozygotes \\(Aa\\). Then \\(Aa\\times Aa\\) gives \\(AA : Aa : aa = 1:2:1\\). The unaffected daughter is \\(aa\\), and the <i>severely affected</i> (solid) daughter is \\(AA\\), with a double dose of the allele. From the first marriage, \\(Aa\\times aa\\) gives affected children of both sexes, as shown.</li></ol>\n<p>Everything fits an autosomal dominant trait in which homozygotes are more severely affected (incomplete dominance), as in familial hypercholesterolaemia.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p>Removing an amino group from an amino acid produces ammonia. Animals either excrete it directly or spend ATP converting it into urea or uric acid.</p>\n<table><tr><th></th><th>Toxicity</th><th>Water needed</th><th>Energy to make</th><th>Typical of</th></tr>\n<tr><td>Ammonia</td><td>highest</td><td>most</td><td>none extra</td><td>aquatic animals (bony fish, larvae)</td></tr>\n<tr><td>Urea</td><td>moderate</td><td>moderate</td><td>4 ATP equivalents per urea (urea cycle)</td><td>mammals, amphibians</td></tr>\n<tr><td>Uric acid</td><td>lowest</td><td>least (nearly insoluble)</td><td>most</td><td>birds, reptiles, insects</td></tr></table>\n<p>Ammonia needs no further synthesis, so its formation is the least energetically demanding, and (D) is correct.</p>\n<ul><li>(A) False: ammonia, not urea, needs the most water.</li>\n<li>(B) False: ammonia is the <i>most</i> toxic product, although it is typical of aquatic animals.</li>\n<li>(C) False: uric acid is the least toxic product and is typical of birds and reptiles, not mammals.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p>The TCA (Krebs) cycle runs in the mitochondrial matrix. Mature human red blood cells lose their nucleus and mitochondria as they develop, so they have no TCA cycle at all. They make ATP only by anaerobic glycolysis, converting glucose to lactate. Their TCA turnover is zero whatever the time since the last meal.</p>\n<p>Liver, brain and muscle cells all have mitochondria and keep running the TCA cycle at rest. The brain oxidises glucose continuously. Muscle at rest oxidises fatty acids and glucose. Two hours after a meal, the liver is actively using TCA intermediates for oxidation and for biosynthesis.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p>When double-stranded DNA is heated, the strands separate (melting), and the absorbance at 260&nbsp;nm rises by about 40% (the hyperchromic effect). The midpoint of the rise is the melting temperature \\(T_m\\). A G&ndash;C pair has three hydrogen bonds and stronger base stacking, while an A&ndash;T pair has two hydrogen bonds. So the higher the GC content, the higher \\(T_m\\). A useful approximation is \\(T_m\\approx 69.3+0.41\\,(\\%GC)\\) &deg;C, which gives:</p>\n\\[\\%GC_I\\approx\\frac{77-69.3}{0.41}\\approx 19\\%,\\qquad \\%GC_{II}\\approx\\frac{83-69.3}{0.41}\\approx 33\\%.\\]\n<p>DNA with more GC is also denser in a CsCl gradient: \\(\\rho\\approx 1.660+0.098\\,(\\text{fraction GC})\\) g/cm<sup>3</sup>. Since \\(T_{m,II}\\gt T_{m,I}\\), DNA II has more GC and the higher buoyant density, so (B) is correct.</p>\n<ul><li>(A): For long DNA, \\(T_m\\) hardly depends on length, so the curves say nothing about the number of base pairs.</li>\n<li>(C): Single-stranded DNA shows no cooperative melting transition, yet both curves show one.</li>\n<li>(D): Being eukaryotic or prokaryotic does not fix GC content or \\(T_m\\). Bacterial GC content ranges from about 25% to 75%.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p>The rule given in the question is that the body oxidises first whatever it <i>cannot store</i>, and saves for last whatever it <i>stores most easily</i>. Rank each food by how well its main nutrient can be stored:</p>\n<ol><li><b>Alcohol (3):</b> cannot be stored at all and is toxic, so the liver oxidises it first.</li>\n<li><b>Fish protein (2):</b> there is no dedicated amino-acid store. Amino acids beyond what is needed for protein synthesis are deaminated and oxidised.</li>\n<li><b>Baked potato (1), mainly starch, absorbed as glucose:</b> can be stored as glycogen, but only in a limited amount (about 400&ndash;500 g in total).</li>\n<li><b>Butter (4), fat:</b> stored with almost no limit in adipose tissue, and stored most efficiently, so it is oxidised last.</li></ol>\n<p>The order is 3, 2, 1, 4. (A) puts fat ahead of carbohydrate, which is backwards because fat is the easiest to store. (C) and (D) do not put alcohol first, or they move fat forward.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p>Glucose permease (GLUT1) is a <b>passive carrier</b>: it allows facilitated diffusion only. It uses no energy and cannot move glucose against its concentration gradient. The liposomes start with no glucose inside and are placed in 10&nbsp;mM glucose, so glucose moves down its gradient into the liposomes.</p>\n<ul><li>Net flux is roughly proportional to the concentration difference \\(\\Delta c\\), so \\(\\Delta c\\) shrinks smoothly, close to exponentially, \\(\\Delta c\\propto e^{-t/\\tau}\\). The curves bend over and level off; they are not straight lines.</li>\n<li>When the two concentrations are equal, net flux stops. Nothing drives the system past equality, so there is no overshoot and no oscillation.</li></ul>\n<p>Graph (B) is the only one in which one curve falls from 10, the other rises from 0, and both level off smoothly at a common value (5&nbsp;mM, which corresponds to equal volumes inside and outside).</p>\n<p>(A) and (D) show oscillations, which a passive carrier cannot produce. (C) shows straight lines that cross and keep going, which would mean transport continuing against the gradient.</p>\n<p>Note: in every option the solid line starts at 10&nbsp;mM, so the solid/dashed legend is swapped (the inside should start at 0). This does not change which graph is correct.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p>The graph shows water uptake dropping to about 20% when the roots are cooled to around 5&nbsp;&deg;C. Judge each option on its own.</p>\n<ul><li><b>(A) True.</b> Water&rsquo;s viscosity roughly doubles between 25&nbsp;&deg;C (0.89 mPa&middot;s) and 0&nbsp;&deg;C (1.79 mPa&middot;s). Higher viscosity slows flow through the cell walls, the membranes and the xylem.</li>\n<li><b>(B) False.</b> Water crosses membranes by diffusion and through aquaporin channels. It is not an enzyme-catalysed reaction, so no &ldquo;catalytic power&rdquo; is involved.</li>\n<li><b>(C) True.</b> Cold makes the lipids of cell membranes less fluid and lowers aquaporin conductance, so root cell membranes become less permeable to water. This is the classic explanation for the sharp drop below about 10&nbsp;&deg;C. (Slower root metabolism and growth also contribute.)</li>\n<li><b>(D) False.</b> The graph varies <i>root</i> temperature. Photosynthesis happens in the leaves and does not directly control water entry at the root.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p>Many seeds store their reserves as fat. A seedling cannot photosynthesise until its leaves open, so it has to turn that fat into sugar to grow.</p>\n<ul><li><b>(A) False.</b> During sprouting, especially in the dark or underground, plastids have not yet become working chloroplasts.</li>\n<li><b>(B) True.</b> <b>Glyoxysomes</b> are specialised peroxisomes that multiply rapidly in germinating seeds. They break down fatty acids by \\(\\beta\\)-oxidation and run the glyoxylate cycle, using the enzymes isocitrate lyase and malate synthase. This turns acetyl-CoA into succinate and then into sugar. Glyoxysomes are the organelles typical of this stage, and they disappear once photosynthesis begins.</li>\n<li><b>(C) False.</b> Lysosomes, or the vacuoles that do their job in plants, play no special part in germination.</li>\n<li><b>(D) False.</b> Nuclei control the cell, but the question asks about metabolic activity, which centres on the glyoxysomes at this stage.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p>Homologous structures have the same underlying anatomy and come from a common ancestor, whatever their function. Analogous structures do the same job but evolved independently.</p>\n<ul><li><b>(A) Not homologous, as wings.</b> Bird wings and bat wings evolved flight separately. A bird wing is formed of fused digits with feathers; a bat wing is skin stretched between long fingers. The bones of the forelimb are homologous, but the wings as wings are analogous.</li>\n<li><b>(B) Homologous.</b> A whale flipper and a bat wing are both mammalian forelimbs with the same humerus, radius, ulna, carpals and phalanges, inherited from a common mammal ancestor. They now do different jobs, which is the classic textbook example of homology.</li>\n<li><b>(C) Not homologous.</b> A duck&rsquo;s bill is a keratinous beak covering bird jaws. A platypus&rsquo;s bill is soft, sensitive skin over mammalian jaw bones. They look alike because both animals feed in a similar way.</li>\n<li><b>(D) Homologous.</b> Hair is a feature unique to mammals and inherited from their common ancestor, so hair in cows and hair in bats is homologous.</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p>Water moves from soil to root to leaf, always toward more negative water potential \\(\\Psi\\). Here is what the graph shows:</p>\n<ul><li>Soil \\(\\Psi\\) falls steadily, from about 0 to below \\(-15\\) bars over three days. The soil is drying out and not being re-watered.</li>\n<li>During each interval <i>a</i>, leaf \\(\\Psi\\) drops well below root \\(\\Psi\\), and root \\(\\Psi\\) drops below soil \\(\\Psi\\). This is transpiration pulling water through the plant. During each interval <i>b</i>, all three come back together at the soil value.</li>\n<li>Each day, both the starting value and the lowest point of leaf \\(\\Psi\\) are lower than the day before. Leaf \\(\\Psi\\) reaches about \\(-25\\) bars by day 3.</li></ul>\n<p>Now each option:</p>\n<ul><li><b>(A) True.</b> Steadily falling soil water and a leaf \\(\\Psi\\) that sinks lower and recovers less each day are the signs of progressive water stress and wilting, ending at the permanent wilting point (about \\(-15\\) bars of soil \\(\\Psi\\)).</li>\n<li><b>(B) False.</b> In well-watered soil, soil \\(\\Psi\\) would stay near 0 and the leaf would recover fully each night.</li>\n<li><b>(C) True.</b> Stomata open in light, transpiration exceeds uptake, and leaf \\(\\Psi\\) drops, which is interval <i>a</i>. In darkness stomata close and the plant rehydrates to match the soil, which is interval <i>b</i>.</li>\n<li><b>(D) False.</b> Succulents with CAM photosynthesis keep their stomata closed during the day and store water, so they would not show deep daytime dips in leaf \\(\\Psi\\) that grow deeper each day.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p>The coefficient of relatedness \\(r\\) is the probability that two individuals share an allele by descent. Along each path through a common ancestor it equals \\((1/2)^n\\), where \\(n\\) is the number of parent&ndash;offspring links. The values for all such paths are added.</p>\n<p>From the pedigree: 1 and 2 are the parents of 5 and 6. Female 2 and a second male, 3, are the parents of 7. 5 and 4 are the parents of 8 and 9. 6 and an unrelated man are the parents of 10 and 11.</p>\n<ul><li><b>(A) True.</b> 8 and 9 are full siblings, sharing both parents 4 and 5. Their relatedness is \\(2\\times(1/2)^2=0.5\\).</li>\n<li><b>(B) True.</b> 9 and 10 are first cousins, because their parents 5 and 6 are full siblings. There are two paths, one through 1 and one through 2: 9&rarr;5&rarr;1&rarr;6&rarr;10 and 9&rarr;5&rarr;2&rarr;6&rarr;10, each with 4 links. Relatedness \\(=2\\times(1/2)^4=0.125\\).</li>\n<li><b>(C) True.</b> 6 and 7 are half siblings who share only their mother, 2. Path 6&rarr;2&rarr;7 has 2 links, so relatedness \\(=(1/2)^2=0.25\\).</li>\n<li><b>(D) True.</b> 1 and 5 are father and son. A parent passes exactly half its genome to a child, so relatedness \\(=0.5\\).</li></ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.16": {
+   "html": "<p>Judge each statement against the basic physiology of the action potential.</p>\n<ul><li><b>(A) True.</b> Hyperpolarization means the inside becomes more negative than the resting potential. Going from \\(-70\\) to \\(-80\\) mV is hyperpolarization. It is caused, for example, by K<sup>+</sup> leaving the cell or Cl<sup>&minus;</sup> entering it.</li>\n<li><b>(B) True.</b> The <i>all-or-none</i> law: once threshold (about \\(-55\\) mV) is reached, voltage-gated Na<sup>+</sup> channels open in a self-reinforcing cycle, and the spike always reaches the same peak. A stronger stimulus changes how <i>often</i> spikes fire, not how big each one is.</li>\n<li><b>(C) True.</b> At the peak, the Na<sup>+</sup> permeability is so high that the membrane potential moves toward \\(E_{Na}\\approx+60\\) mV. It overshoots to about +30 to +40 mV, so the inside briefly becomes positive.</li>\n<li><b>(D) True.</b> After opening, Na<sup>+</sup> channels become <i>inactivated</i> and cannot reopen for a short time, the refractory period. The patch of membrane the impulse has just passed therefore cannot fire again, so the impulse can only travel forward along the axon.</li></ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

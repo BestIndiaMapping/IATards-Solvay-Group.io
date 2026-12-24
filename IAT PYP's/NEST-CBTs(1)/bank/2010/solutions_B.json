@@ -1,0 +1,155 @@
+{
+ "paper": "2010",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p>Group the variables: put \\(s=a+b\\). Since \\(a,b,c,d\\gt 0\\) and \\(a+b+c+d=2\\), we have \\(c+d=2-s\\) with \\(0\\lt s\\lt 2\\).</p>\n<p>Then \\[\\lambda=(1+s)(1+2-s)=(1+s)(3-s)=3+2s-s^2=4-(s-1)^2.\\]</p>\n<p>This is a downward parabola in \\(s\\). Its maximum is \\(4\\), reached at \\(s=1\\) (e.g. \\(a=b=c=d=\\tfrac12\\)). As \\(s\\to0^+\\) or \\(s\\to2^-\\), \\(\\lambda\\to 3\\), but the endpoints are excluded because every variable is strictly positive, so \\(\\lambda=3\\) is never attained.</p>\n<p>Hence \\(3\\lt\\lambda\\le4\\). Option (C) or (D) would need \\(\\lambda\\gt 4\\), impossible since \\(4-(s-1)^2\\le4\\); (A) would allow \\(\\lambda\\le3\\), which never happens.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p>Take the ellipse \\(\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\), \\(a\\gt b\\), with eccentricity \\(e\\) and foci \\((\\pm ae,0)\\). Each latus rectum has end points \\(\\left(\\pm ae,\\ \\pm \\dfrac{b^2}{a}\\right)\\).</p>\n<p>These four points form a rectangle of width \\(2ae\\) and height \\(\\dfrac{2b^2}{a}\\), so its area is \\(4eb^2\\). The ellipse has area \\(\\pi ab\\). The condition gives\n\\[\\frac{4eb^2}{\\pi ab}=\\frac{1}{\\pi}\\ \\Rightarrow\\ 4e\\,\\frac{b}{a}=1\\ \\Rightarrow\\ 4e\\sqrt{1-e^2}=1,\\]\nusing \\(b^2=a^2(1-e^2)\\).</p>\n<p>Squaring: \\(16e^2(1-e^2)=1\\), i.e. \\(16e^4-16e^2+1=0\\), so\n\\[e^2=\\frac{16\\pm\\sqrt{256-64}}{32}=\\frac{2\\pm\\sqrt3}{4}.\\]\nNow \\(2\\pm\\sqrt3=\\dfrac{(\\sqrt3\\pm1)^2}{2}\\), so \\(e=\\dfrac{\\sqrt3\\pm1}{2\\sqrt2}\\approx0.966\\) or \\(0.259\\); both lie in \\((0,1)\\) and both work.</p>\n<p>Option (C) is \\(e^2\\), not \\(e\\) — a common slip. (A) and (B) give \\(4e\\sqrt{1-e^2}=2\\) and \\(\\sqrt3\\), not 1.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p>Let the set have \\(n\\) people. The number of four-member committees is \\(\\binom{n}{4}\\). A committee containing two particular people needs 2 more members from the remaining \\(n-2\\): \\(\\binom{n-2}{2}\\) ways.</p>\n<p>The ratio is\n\\[\\frac{\\binom{n-2}{2}}{\\binom{n}{4}}=\\frac{\\dfrac{(n-2)(n-3)}{2}}{\\dfrac{n(n-1)(n-2)(n-3)}{24}}=\\frac{12}{n(n-1)}.\\]</p>\n<p>Setting this equal to \\(\\dfrac1{20}\\): \\(n(n-1)=240=16\\times15\\), so \\(n=16\\).</p>\n<p>Check: \\(\\binom{14}{2}=91\\), \\(\\binom{16}{4}=1820\\), and \\(91/1820=1/20\\). For 20, 17, 15 people the ratio is \\(12/380\\), \\(12/272\\), \\(12/210\\), none equal to \\(1/20\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p>Use partial fractions. Since \\((x^2+9)-(x^2+4)=5\\),\n\\[\\frac{5}{(x^2+4)(x^2+9)}=\\frac{1}{x^2+4}-\\frac{1}{x^2+9}.\\]</p>\n<p>With \\(\\displaystyle\\int_0^\\infty\\frac{dx}{x^2+k^2}=\\frac1k\\left[\\tan^{-1}\\frac{x}{k}\\right]_0^\\infty=\\frac{\\pi}{2k}\\):\n\\[\\int_0^\\infty\\frac{5\\,dx}{(x^2+4)(x^2+9)}=\\frac{\\pi}{2\\cdot2}-\\frac{\\pi}{2\\cdot3}=\\frac{\\pi}{4}-\\frac{\\pi}{6}=\\frac{\\pi}{12}\\approx0.262.\\]</p>\n<p>A numerical check of the integral gives 0.2618, matching. Options (C) and (D) are the two separate pieces, not their difference.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p>The sum of the coefficients of a polynomial \\(P(s)\\) is \\(P(1)\\). With \\(s=\\sin^2\\alpha\\), the value \\(s=1\\) corresponds to \\(\\alpha=\\pi/2\\).</p>\n<p>First confirm the product really is a polynomial in \\(s\\):</p>\n<ul>\n<li>\\(\\sin\\alpha\\sin3\\alpha=\\sin\\alpha(3\\sin\\alpha-4\\sin^3\\alpha)=s(3-4s)\\).</li>\n<li>\\(\\sin2\\alpha\\sin4\\alpha=\\sin2\\alpha\\cdot2\\sin2\\alpha\\cos2\\alpha=2\\cdot4s(1-s)\\cdot(1-2s)=8s(1-s)(1-2s)\\).</li>\n</ul>\n<p>So \\[\\sin\\alpha\\sin2\\alpha\\sin3\\alpha\\sin4\\alpha=P(s)=8s^2(1-s)(1-2s)(3-4s).\\]</p>\n<p>Then \\(P(1)=8\\cdot1\\cdot0\\cdot(-1)\\cdot(-1)=0\\). Directly: at \\(\\alpha=\\pi/2\\), \\(\\sin2\\alpha=\\sin\\pi=0\\), so the product is 0.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p>Use only the two relations and associativity of matrix multiplication.</p>\n<p>\\[X^2=X\\,X=X(YX)=(XY)X=YX=X,\\]\nusing \\(YX=X\\), then \\(XY=Y\\), then \\(YX=X\\) again. Similarly\n\\[Y^2=Y\\,Y=Y(XY)=(YX)Y=XY=Y.\\]</p>\n<p>So \\(X\\) and \\(Y\\) are both idempotent, and \\(X^2+Y^2=X+Y\\).</p>\n<p>Options (B) and (C) are just \\(Y\\) and \\(X\\) by the given relations, so they would need the other matrix to vanish; (D) would need \\(X+Y=0\\). The word \"singular\" plays no part: the identities above hold for any such pair.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p>Let the semicircle have radius \\(r\\), so \\(AB=CD=2r\\), and let \\(BC=AD=h\\). The boundary of the figure is \\(CD\\), the two sides \\(h\\), and the arc \\(\\pi r\\) (side \\(AB\\) is inside the figure):\n\\[p=2r+2h+\\pi r\\ \\Rightarrow\\ h=\\frac{p-(2+\\pi)r}{2}.\\]</p>\n<p>Area: \\[A=2rh+\\frac{\\pi r^2}{2}=r\\big(p-(2+\\pi)r\\big)+\\frac{\\pi r^2}{2}=pr-\\left(2+\\frac{\\pi}{2}\\right)r^2.\\]</p>\n<p>\\(\\dfrac{dA}{dr}=p-(4+\\pi)r=0\\Rightarrow r=\\dfrac{p}{4+\\pi}\\), a maximum since \\(\\dfrac{d^2A}{dr^2}=-(4+\\pi)\\lt0\\). Then\n\\[h=\\frac{(4+\\pi)r-(2+\\pi)r}{2}=r.\\]</p>\n<p>Rectangle area \\(=2r\\cdot r=2r^2\\); the rest (semicircle) \\(=\\dfrac{\\pi r^2}{2}\\). Ratio \\(=2r^2:\\dfrac{\\pi r^2}{2}=4:\\pi\\).</p>\n<p>Option (A) \\(2:\\pi\\) is what you get if you compare with a full circle; (B), (C) are inverted.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p>Write the GP as \\(10,\\ 10r,\\ 10r^2\\) with \\(r\\gt1\\) (because \\(10\\lt a\\lt b\\)). So \\(a=10r\\), \\(b=10r^2\\).</p>\n<p>Triangle inequality: the only one that can fail is \"the two smaller sides exceed the largest\":\n\\[10+10r\\gt10r^2\\iff r^2-r-1\\lt0\\iff r\\lt\\frac{1+\\sqrt5}{2}=\\varphi.\\]\n(The others, e.g. \\(10+b\\gt a\\), hold automatically.)</p>\n<p>So \\(1\\lt r\\lt\\varphi\\) and \\(b=10r^2\\in(10,\\,10\\varphi^2)\\). Since \\(\\varphi^2=\\varphi+1\\approx2.618\\), \\(10\\varphi^2\\approx26.18\\).</p>\n<p>Every value of \\(b\\) in \\((10,26.18)\\) is achieved (take \\(r=\\sqrt{b/10}\\), \\(a=\\sqrt{10b}\\)), so the integers \\(b=11,12,\\dots,26\\) all work: \\(26-11+1=16\\) values.</p>\n<p>(A) 15 misses an endpoint; (D) 26 counts \\(b\\) from 1.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p>\\(|z+1|\\) is the distance from \\(z\\) to \\(-1\\) and \\(|z-1|\\) the distance to \\(1\\). Points equidistant from two fixed points form the perpendicular bisector of the segment joining them.</p>\n<p>Algebraically, with \\(z=x+iy\\): \\((x+1)^2+y^2=(x-1)^2+y^2\\Rightarrow4x=0\\Rightarrow x=0\\).</p>\n<p>So the set is \\(\\{iy: y\\in\\mathbb R\\}\\), the imaginary axis. It is a line, not a circle or ellipse (an ellipse would need a constant <i>sum</i> of distances), and it is clearly non-empty (it contains 0).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Intersection.</b> Substitute \\(y^2=20x\\) into the ellipse:\n\\[\\frac{x^2}{36}+\\frac{20x}{25}=1\\ \\Rightarrow\\ 5x^2+144x-180=0\\ \\Rightarrow\\ x=\\frac{-144\\pm156}{10}.\\]\nOnly \\(x=\\tfrac{6}{5}=1.2\\) gives real \\(y\\) (the other root is negative). Then \\(y^2=24\\), so \\(A,B=(1.2,\\ \\pm2\\sqrt6)\\) and \\(AB\\) is the line \\(x=1.2\\).</p>\n<p><b>Area.</b> The region between the parabola and the chord \\(x=1.2\\):\n\\[\\text{Area}=2\\int_0^{1.2}\\sqrt{20x}\\,dx=2\\sqrt{20}\\cdot\\frac{2}{3}(1.2)^{3/2}.\\]\nEquivalently, Archimedes' rule: area of a parabolic segment \\(=\\tfrac23\\times\\) base \\(\\times\\) height \\(=\\tfrac23\\cdot4\\sqrt6\\cdot1.2=3.2\\sqrt6\\).</p>\n<p>\\(3.2\\sqrt6\\approx3.2\\times2.449=7.84\\), which lies in \\((7,8)\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p>Let the degrees be \\(p,q,r\\ge1\\). Degree of a composition multiplies, degree of a product adds:\n\\[pq=q+r,\\qquad qr=r+p,\\qquad rp=p+q.\\]</p>\n<p>The system is cyclic, so we may assume \\(p\\) is the largest. From \\(rp=p+q\\le2p\\) we get \\(r\\le2\\). From the first equation, \\(q(p-1)=r\\).</p>\n<ul>\n<li>\\(r=1\\): \\(q(p-1)=1\\Rightarrow q=1,p=2\\); but then \\(qr=1\\ne r+p=3\\). Fails.</li>\n<li>\\(r=2\\): \\(q(p-1)=2\\Rightarrow (q,p)=(1,3)\\) or \\((2,2)\\). \\((1,3)\\) gives \\(qr=2\\ne5\\). \\((2,2)\\) gives \\(qr=4=r+p\\) and \\(rp=4=p+q\\). Works.</li>\n</ul>\n<p>So \\(p=q=r=2\\) and the sum of degrees is \\(6\\). Such polynomials exist: \\(f=g=h=x^2\\) gives \\(f(g(x))=x^4=g(x)h(x)\\), and similarly for the others, so the answer is determinable.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p>The integral can be done exactly: put \\(u=t^2\\), \\(du=2t\\,dt\\):\n\\[\\int_0^x\\frac{t\\,dt}{t^4+1}=\\frac12\\int_0^{x^2}\\frac{du}{u^2+1}=\\frac12\\tan^{-1}(x^2).\\]</p>\n<p>Hence \\[\\lim_{x\\to0}\\frac{\\tan^{-1}(x^2)}{2x^2}=\\frac12\\cdot1=\\frac12,\\] using \\(\\tan^{-1}w/w\\to1\\) as \\(w\\to0\\).</p>\n<p>Alternatively, L'Hôpital (0/0 form) with the fundamental theorem of calculus: \\(\\dfrac{x/(x^4+1)}{2x}=\\dfrac{1}{2(x^4+1)}\\to\\dfrac12\\). The integrand behaves like \\(t\\) near 0, so the integral is about \\(x^2/2\\): the limit is neither 0 nor 1, and it exists.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p>The system is homogeneous, so \\((0,0,0)\\) is always a solution and (D) is impossible. It has non-trivial solutions exactly when the coefficient determinant vanishes, and then it has infinitely many (any multiple of a solution is a solution), so (B) can never be the case.</p>\n<p>\\[\\Delta=\\begin{vmatrix}2&2\\omega&-\\omega^2\\\\1&1&1\\\\1&-1&0\\end{vmatrix}=2(0+1)-2\\omega(0-1)-\\omega^2(-1-1)=2+2\\omega+2\\omega^2=2(1+\\omega+\\omega^2)=0.\\]</p>\n<p>Explicitly: \\(x=y\\) from the third equation and \\(z=-2x\\) from the second; the first becomes \\(2x+2\\omega x+2\\omega^2x=0\\), true for every \\(x\\). So \\((x,y,z)=t(1,1,-2)\\) for any \\(t\\): infinitely many non-trivial solutions.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p>The second factor is a finite geometric series:\n\\[\\frac{1-x^{101}}{1-x}=1+x+x^2+\\cdots+x^{100}.\\]</p>\n<p>So the expression is \\((1+x)^{100}(1+x+\\cdots+x^{100})\\). A term \\(x^{100}\\) arises from \\(\\binom{100}{k}x^k\\) in the first factor times \\(x^{100-k}\\) in the second, for each \\(k=0,1,\\dots,100\\) (each power \\(x^{100-k}\\) is present with coefficient 1). Hence the coefficient is\n\\[\\sum_{k=0}^{100}\\binom{100}{k}=2^{100}.\\]</p>\n<p>(B) 200 or (C) \\(\\binom{100}{2}\\) would come from keeping only a few terms of the series.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p>As \\(x\\) ranges over \\(\\mathbb R\\), \\(2x^2\\) takes every value in \\([0,\\infty)\\): 0 at \\(x=0\\), and arbitrarily large values.</p>\n<p>\\(\\tan^{-1}\\) is increasing and continuous on \\([0,\\infty)\\), with \\(\\tan^{-1}0=0\\) and \\(\\tan^{-1}u\\to\\frac{\\pi}{2}\\) as \\(u\\to\\infty\\) but never equal to \\(\\frac{\\pi}{2}\\). So the image is \\([0,\\frac{\\pi}{2})\\).</p>\n<p>(B) includes negative values, impossible since \\(2x^2\\ge0\\); (C) includes \\(\\pi/2\\), never attained; (D) excludes 0, which is attained at \\(x=0\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.16": {
+   "html": "<p>Compare \\(x\\) and \\(x^2\\): \\(x^2\\le x\\iff x(x-1)\\le0\\iff0\\le x\\le1\\). So\n\\[f(x)=\\begin{cases}x,&x\\lt0\\\\ x^2,&0\\le x\\le1\\\\ x,&x\\gt1.\\end{cases}\\]</p>\n<p><b>(A) True.</b> Each piece is continuous, and the pieces agree at the joins: at 0 both give 0, at 1 both give 1. (Also, the minimum of two continuous functions is continuous.)</p>\n<p><b>(B) False.</b> By (A) it is continuous at 0 and 1 as well.</p>\n<p><b>(C) False.</b> At \\(x=0\\): left derivative \\(=1\\) (from \\(x\\)), right derivative \\(=0\\) (from \\(x^2\\)). At \\(x=1\\): left derivative \\(=2x=2\\), right derivative \\(=1\\). Corners at both points.</p>\n<p><b>(D) True.</b> Away from 0 and 1, \\(f\\) is locally a polynomial, hence differentiable; it fails only at 0 and 1.</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.17": {
+   "html": "<p>Complete the square: \\[f(x,y)=\\left(x-\\frac a2y\\right)^2+\\left(1-\\frac{a^2}{4}\\right)y^2.\\] So \\(f\\ge0\\) for all real \\(x,y\\) iff \\(1-\\frac{a^2}{4}\\ge0\\), i.e. \\(|a|\\le2\\).</p>\n<p><b>(A) True.</b> \\([-1,1]\\subset[-2,2]\\).</p>\n<p><b>(B) True.</b> E.g. \\(a=2\\): \\(f=(x-y)^2\\ge0\\); any \\(1\\lt|a|\\le2\\) works.</p>\n<p><b>(C) True.</b> At \\(a=1\\): \\(f=\\left(x-\\frac y2\\right)^2+\\frac34y^2=0\\) only when \\(y=0\\) and \\(x=0\\). The graph is the single point \\((0,0)\\).</p>\n<p><b>(D) False.</b> At \\(a=2\\), \\(c=1\\): \\((x-y)^2=1\\) is the pair of parallel lines \\(x-y=\\pm1\\). (For \\(|a|\\lt2\\) one gets an ellipse, a circle when \\(a=0\\); for \\(|a|\\gt2\\) a hyperbola; but \\(|a|=2\\) gives lines, so \"never a pair of lines\" fails.)</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.18": {
+   "html": "<p>All four are classical facts; here is why each holds.</p>\n<p><b>(A) True.</b> In an acute triangle, \\(A,N,H,M\\) lie on the circle with diameter \\(AH\\), and \\(C,L,H,M\\) on the circle with diameter \\(CH\\) (right angles at \\(L,M,N\\)). Hence \\(\\angle HMN=\\angle HAN=90^\\circ-B\\), and likewise \\(\\angle HML=\\angle HCL=90^\\circ-B\\). So \\(MH\\) (i.e. \\(MB\\)) bisects \\(\\angle LMN\\); similarly at \\(L\\) and \\(N\\). The orthocentre \\(H\\) is the meeting point of the angle bisectors of \\(LMN\\): its in-centre. (Acuteness puts \\(H\\) inside.)</p>\n<p><b>(B) True.</b> \\(EF\\parallel BC\\) (midpoint theorem). The altitude of \\(DEF\\) from \\(D\\) is the line through \\(D\\) perpendicular to \\(BC\\), which is the perpendicular bisector of \\(BC\\). The three perpendicular bisectors meet at the circum-centre \\(O\\), so \\(O\\) is the ortho-centre of \\(DEF\\).</p>\n<p><b>(C) True.</b> \\(I_1\\) (opposite \\(A\\)) lies on the internal bisector of \\(A\\), and \\(I_2I_3\\) is the external bisector at \\(A\\), which passes through \\(A\\). Internal and external bisectors are perpendicular, so the altitude from \\(I_1\\) in \\(I_1I_2I_3\\) is the line \\(I_1A\\), the internal bisector of \\(A\\). The three internal bisectors meet at the in-centre \\(I\\).</p>\n<p><b>(D) True.</b> Centroid of \\(DEF\\) \\(=\\dfrac{D+E+F}{3}=\\dfrac13\\left(\\dfrac{B+C}{2}+\\dfrac{C+A}{2}+\\dfrac{A+B}{2}\\right)=\\dfrac{A+B+C}{3}\\), the centroid of \\(ABC\\).</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.19": {
+   "html": "<p>The characteristic equation is \\(m^2-1=0\\), \\(m=\\pm1\\), so the general solution is \\(y=ae^x+be^{-x}\\) (a two-dimensional solution space).</p>\n<p><b>(A) False.</b> As \\(x\\to+\\infty\\), \\(ae^x\\) blows up unless \\(a=0\\); as \\(x\\to-\\infty\\), \\(be^{-x}\\) blows up unless \\(b=0\\). So only \\(y\\equiv0\\) is bounded on \\(\\mathbb R\\).</p>\n<p><b>(B) True.</b> \\(e^x\\) and \\(e^{-x}\\) are independent solutions of a second-order linear ODE, so they span all solutions.</p>\n<p><b>(C) True.</b> \\(\\cosh x=\\tfrac12(e^x+e^{-x})\\) is a solution, and \\(\\cosh x\\), \\(e^{-x}\\) are independent. Concretely, \\(Ae^x+Be^{-x}=a\\cosh x+be^{-x}\\) with \\(a=2A\\), \\(b=B-A\\).</p>\n<p><b>(D) True.</b> \\(y(0)=a+b=0\\) gives \\(y=a(e^x-e^{-x})=2a\\sinh x\\), a different curve for each real \\(a\\): infinitely many through the origin. (A second condition such as \\(y'(0)\\) would fix one.)</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.20": {
+   "html": "<p>Unit length: \\(a^2+b^2+c^2=1\\). Orthogonality: \\(\\mathbf v_1\\cdot\\mathbf v_2=ab+bc+ca=0\\) (the other two dot products give the same expression).</p>\n<p>Since \\(a,b,c\\ge0\\), \\(ab+bc+ca=0\\) forces each product to be 0, so at most one of \\(a,b,c\\) is non-zero, and with \\(a^2+b^2+c^2=1\\) that one equals 1. So \\((a,b,c)\\) is a permutation of \\((1,0,0)\\) and \\(\\mathbf v_1,\\mathbf v_2,\\mathbf v_3\\) are \\(\\mathbf i,\\mathbf j,\\mathbf k\\) in some order.</p>\n<p><b>(A) True.</b> Three mutually perpendicular unit vectors span a unit cube: \\([\\mathbf v_1,\\mathbf v_2,\\mathbf v_3]=\\pm1\\). (The determinant equals \\(3abc-(a^3+b^3+c^3)=-1\\) here.)</p>\n<p><b>(B) True.</b> \\((a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca)=1\\), and \\(a+b+c\\ge0\\), so \\(a+b+c=1\\).</p>\n<p><b>(C) False.</b> \\(\\mathbf v_1+\\mathbf v_2+\\mathbf v_3=(a+b+c)(\\mathbf i+\\mathbf j+\\mathbf k)=\\mathbf i+\\mathbf j+\\mathbf k\\ne\\mathbf 0\\).</p>\n<p><b>(D) False.</b> Coplanar would need the box product to be 0, but it is \\(\\pm1\\).</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  }
+ }
+}

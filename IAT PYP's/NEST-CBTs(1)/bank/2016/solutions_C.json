@@ -1,0 +1,121 @@
+{
+ "paper": "2016",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> E2 elimination with a bulky base gives the Hofmann (less substituted) alkene; ozonolysis followed by reductive work-up cuts each C=C into two C=O groups.</p>\n<p><b>Step 1.</b> 2-Bromobutane, \\(\\ce{CH3-CH2-CHBr-CH3}\\), has \\(\\beta\\)-hydrogens on C1 (a \\(\\ce{CH3}\\), unhindered) and on C3 (a \\(\\ce{CH2}\\), more hindered). Potassium <i>tert</i>-butoxide is bulky, so it removes a proton from C1. The major alkene <b>X</b> is but-1-ene:\n\\[\\ce{CH3CH2CHBrCH3} \\xrightarrow{(\\mathrm{CH_3})_3\\mathrm{COK}} \\ce{CH3CH2CH=CH2}\\]\n(A small base such as ethoxide would instead give mainly the Zaitsev product, but-2-ene.)</p>\n<p><b>Step 2.</b> Ozonolysis with reductive work-up (e.g. Zn/H<sub>2</sub>O or Me<sub>2</sub>S) splits the double bond:\n\\[\\ce{CH3CH2CH=CH2} \\xrightarrow{\\text{(i) O}_3\\text{, (ii) red.}} \\ce{CH3CH2CHO} + \\ce{HCHO}\\]\nSo <b>Y</b> and <b>Z</b> are propanal and methanal.</p>\n<p><b>Why not the others:</b> two molecules of ethanal (A) would come from but-2-ene, the product of a small base. Ethanol (B) is never formed by ozonolysis. Propanoic acid and CO<sub>2</sub> (C) would need an oxidative work-up, not reduction.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Idea:</b> Use the formula changes. An acid chloride is hydrolysed by cold water, but an alkyl C–Cl bond is not. Hot aqueous KOH also replaces an alkyl Cl by OH. Then check which product has a stereocentre.</p>\n<p><b>X \\(\\rightarrow\\) Y:</b> \\(\\ce{C4H6OCl2} \\rightarrow \\ce{C4H7O2Cl}\\) means one Cl is replaced by OH (Cl out, OH in). That fast reaction with cold water points to an acyl chloride, \\(\\ce{-COCl} \\rightarrow \\ce{-COOH}\\). The second Cl survives, so it is an alkyl chloride.</p>\n<p><b>X \\(\\rightarrow\\) Z:</b> \\(\\ce{C4H8O3}\\) is a hydroxybutanoic acid: both Cl atoms are replaced by OH, giving a \\(\\ce{-COOH}\\) and a \\(\\ce{C-OH}\\). Z must be chiral.</p>\n<p>For (D), \\(\\ce{CH3CH2CHClCOCl}\\):\n\\[\\ce{CH3CH2CHClCOCl} \\xrightarrow{\\text{cold H}_2\\text{O}} \\ce{CH3CH2CHClCOOH}\\ (\\ce{C4H7O2Cl})\\]\n\\[\\ce{CH3CH2CHClCOCl} \\xrightarrow{\\text{(i) aq. KOH, heat; (ii) H}^+} \\ce{CH3CH2CH(OH)COOH}\\ (\\ce{C4H8O3})\\]\n2-Hydroxybutanoic acid has a stereocentre at C2 (H, OH, COOH, C<sub>2</sub>H<sub>5</sub>), so it can be resolved into enantiomers.</p>\n<p><b>Why not the others:</b> (B) fits Y, but its Z is 4-hydroxybutanoic acid, \\(\\ce{HOCH2CH2CH2COOH}\\), which has no stereocentre. (A) and (C) have no acyl chloride, so neither is hydrolysed by cold water to an acid of formula \\(\\ce{C4H7O2Cl}\\).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Target:</b> 4-aminosalicylic acid is 4-amino-2-hydroxybenzoic acid: COOH at C1, OH at C2 (ortho) and NH<sub>2</sub> at C4 (para to COOH).</p>\n<p><b>Method:</b> the Kolbe–Schmitt reaction. A phenoxide reacts with CO<sub>2</sub> under pressure, and the CO<sub>2</sub> goes on the ring ortho to the O<sup>−</sup>. In 3-aminophenol (OH at C1, NH<sub>2</sub> at C3), C6 is ortho to OH and para to NH<sub>2</sub>. Both groups activate that position, so carboxylation goes there:\n\\[\\text{3-aminophenol} \\xrightarrow[\\text{pressure, then H}^+]{\\text{NaOH / CO}_2} \\text{4-amino-2-hydroxybenzoic acid}\\]\nRenumbering from the new COOH carbon puts OH at C2 and NH<sub>2</sub> at C4. That is PAS.</p>\n<p><b>Why not the others:</b></p>\n<ul>\n<li>(A) CHCl<sub>3</sub>/alkali is the Reimer–Tiemann reaction. It adds a CHO group, giving an aldehyde, not an acid.</li>\n<li>(C) Salicylic acid nitrates mainly para to OH (C5). Reducing that nitro group gives 5-aminosalicylic acid, the wrong isomer.</li>\n<li>(D) Chlorination of 4-aminobenzoic acid goes ortho to NH<sub>2</sub> (C3). Boiling aqueous alkali does not hydrolyse an unactivated aryl C–Cl anyway, so no OH is introduced.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p><b>Idea:</b> EtS<sup>−</sup> (from EtSNa) is a strong, soft, weakly basic nucleophile, so it substitutes a secondary alkyl halide by S<sub>N</sub>2. S<sub>N</sub>2 goes with <i>inversion of configuration</i> (Walden inversion) at the carbon attacked.</p>\n<p><b>Which halogen leaves?</b> The substrate has Br at C3 and F at C5. Bromide is an excellent leaving group (weak C–Br bond, and Br<sup>−</sup> is a very weak base). Fluoride is a very poor one: the C–F bond is very strong and F<sup>−</sup> is a stronger base. So only C3 reacts and the C–F centre is untouched:\n\\[\\ce{R-Br} + \\ce{EtS^-} \\rightarrow \\ce{R-SEt} + \\ce{Br^-}\\]</p>\n<p><b>Stereochemistry:</b> the nucleophile attacks from the side opposite the C–Br bond. In the zig-zag drawing, the Br on a wedge is replaced by SEt on a hashed bond. The F stays on its hashed bond at C5. That is structure (A).</p>\n<p><b>Why not the others:</b> (C) keeps the wedge, i.e. retention, which S<sub>N</sub>2 does not give. (B) substitutes F instead of Br. (D) substitutes both halogens, but C–F does not react under these conditions.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> For an ideal gas mixture \\(PV/RT = n_{\\text{total}}\\). Find how the total moles change with \\(P\\) using Le Chatelier's principle.</p>\n<p>Start with 1 mol \\(\\ce{N2O4}\\) and let a fraction \\(\\alpha\\) dissociate:\n\\[\\ce{N2O4} \\rightleftharpoons \\ce{2NO2}: \\quad n_{\\ce{N2O4}} = 1-\\alpha,\\ \\ n_{\\ce{NO2}} = 2\\alpha,\\ \\ n_{\\text{total}} = 1+\\alpha\\]\n\\[K_p = \\frac{p_{\\ce{NO2}}^2}{p_{\\ce{N2O4}}} = \\frac{\\left(\\frac{2\\alpha}{1+\\alpha}P\\right)^2}{\\frac{1-\\alpha}{1+\\alpha}P} = \\frac{4\\alpha^2 P}{1-\\alpha^2}\\]\nso \\(\\alpha = \\sqrt{\\dfrac{K_p}{K_p + 4P}}\\), and \\(\\dfrac{PV}{RT} = 1+\\alpha\\).</p>\n<ul>\n<li>As \\(P \\to 0\\): \\(\\alpha \\to 1\\), so \\(PV/RT \\to 2\\) (fully dissociated).</li>\n<li>As \\(P\\) increases, the equilibrium shifts towards fewer moles (\\(\\ce{N2O4}\\)), so \\(\\alpha\\) falls continuously.</li>\n<li>As \\(P \\to \\infty\\): \\(\\alpha \\to 0\\), so \\(PV/RT \\to 1\\).</li>\n</ul>\n<p>The curve starts at 2 and decreases towards 1. That is curve <i>c</i>.</p>\n<p><b>Why not the others:</b> (a), constant at 1, ignores dissociation. (b) goes below 1, which would mean fewer moles than the starting 1 mol. (d) rises with pressure, the opposite of Le Chatelier.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p><b>Idea:</b> A liquid boils when its vapour pressure equals the external pressure. A nonvolatile solute raises the boiling point, and the elevation grows with concentration: \\(\\Delta T_b = K_b\\, m\\).</p>\n<p><b>Pressure:</b> the vessel is open, so the external pressure is atmospheric throughout. While the solution is boiling, its vapour pressure equals that pressure. Hence \\(P_5 = P_{10} = P_{15}\\) (= 1 atm).</p>\n<p><b>Temperature:</b> only water leaves as vapour, so the solution gets steadily more concentrated (molality \\(m\\) increases). A larger \\(m\\) means a larger \\(\\Delta T_b\\), so the boiling temperature keeps rising: \\(T_5 \\lt T_{10} \\lt T_{15}\\).</p>\n<p><b>Why not the others:</b> a constant boiling temperature (B, C) holds only for a pure solvent. A rising vapour pressure (C, D) is impossible while the solution boils in an open vessel, because the vapour pressure is fixed by the atmosphere.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p><b>Idea:</b> Read each path on the P–T diagram with \\(PV = nRT\\) (n = 1).</p>\n<p><b>Path LM:</b> the line passes through the origin, so \\(P \\propto T\\), i.e. \\(P/T = R/V\\) is constant. The volume is constant (isochoric), so\n\\[W_{LM} = -\\int P\\,dV = 0\\]\nStatement (C) is true and (A) is false.</p>\n<p><b>Pressures:</b> M is at 600 K and 2 atm. On the same line through the origin, L at 300 K has \\(P = 1\\) atm. N is at 600 K and 1 atm.</p>\n<p><b>Path NL:</b> isobaric at 1 atm, from 600 K to 300 K:\n\\[W_{\\text{by gas}} = P\\Delta V = nR\\Delta T = R(300 - 600) = -300R\\]\nSo the work has magnitude \\(300R\\) (done on the gas), not \\(750R\\). (B) is false.</p>\n<p><b>Path MN:</b> isothermal at 600 K. For an ideal gas \\(H\\) depends only on \\(T\\), so \\(\\Delta H_{MN} = nC_p\\Delta T = 0\\). (D) is false.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>Idea:</b> Use VSEPR theory: lone pairs and electronegativity of the attached atoms change the angle.</p>\n<ul>\n<li>\\(\\ce{O3}\\): the central O has 2 bonding domains and 1 lone pair (sp<sup>2</sup>, trigonal planar electron geometry). There is only one lone pair, so the angle is about 117°.</li>\n<li>\\(\\ce{H2O}\\): 2 bond pairs and 2 lone pairs (sp<sup>3</sup>). Lone-pair repulsion squeezes the angle from 109.5° to 104.5°.</li>\n<li>\\(\\ce{F2O}\\): also 2 bond pairs and 2 lone pairs, but F is more electronegative than O. It pulls the bonding pairs away from O, so they repel each other less and the angle closes further, to about 103°.</li>\n</ul>\n<p>Order: \\(\\ce{O3} \\ (117^\\circ) \\gt \\ce{H2O}\\ (104.5^\\circ) \\gt \\ce{F2O}\\ (103^\\circ)\\).</p>\n<p><b>Why not the others:</b> (A) and (C) ignore that O<sub>3</sub> has only one lone pair on the central atom. (D) reverses H<sub>2</sub>O and F<sub>2</sub>O, missing the electronegativity effect.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Formula:</b> for a cubic unit cell, density \\(\\rho = \\dfrac{Z M}{N_A a^3}\\), so \\(M = \\dfrac{\\rho N_A a^3}{Z}\\). For bcc, \\(Z = 2\\).</p>\n<p><b>Substitute:</b> \\(a = 2.9\\ \\text{Å} = 2.9\\times10^{-8}\\ \\mathrm{cm}\\), so \\(a^3 = 2.4389\\times10^{-23}\\ \\mathrm{cm^3}\\).\n\\[M = \\frac{7.08 \\times 6.022\\times10^{23} \\times 2.4389\\times10^{-23}}{2} = \\frac{103.98}{2} \\approx 52.0\\ \\mathrm{g\\,mol^{-1}}\\]</p>\n<p>This matches chromium (52.0). Chromium does crystallise in a bcc lattice.</p>\n<p><b>Why not the others:</b> Zn (65.4), Sc (45.0) and Rh (102.9) would give densities of about 8.9, 6.1 and 14.0 g cm<sup>−3</sup> with this cell, not 7.08.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> Magnetic separation works when either the ore mineral or the gangue is attracted by a magnet. Compounds with unpaired electrons (paramagnetic) or ferro/ferrimagnetic minerals respond.</p>\n<p><b>Pyrolusite</b>, \\(\\ce{MnO2}\\), contains \\(\\ce{Mn^{4+}}\\) (3d<sup>3</sup>, three unpaired electrons). It is paramagnetic and is separated from non-magnetic gangue magnetically. Magnetite, chromite and wolframite are concentrated the same way.</p>\n<p><b>Why not the others:</b></p>\n<ul>\n<li>Bauxite: \\(\\ce{Al^{3+}}\\) has no unpaired electrons. Bauxite is concentrated by leaching (Bayer process).</li>\n<li>Cuprite, \\(\\ce{Cu2O}\\): \\(\\ce{Cu+}\\) is 3d<sup>10</sup>, diamagnetic.</li>\n<li>Zincite, \\(\\ce{ZnO}\\): \\(\\ce{Zn^{2+}}\\) is 3d<sup>10</sup>, diamagnetic.</li>\n</ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Count the entities</b> \\([\\mathrm{Co(NH_3)}_n\\mathrm{Cl}_{6-n}]^{(n-3)+}\\) for \\(n = 3,4,5,6\\), including geometrical isomers:</p>\n<table>\n<tr><th>n</th><th>Entity</th><th>Isomers</th></tr>\n<tr><td>6</td><td>\\([\\mathrm{Co(NH_3)_6}]^{3+}\\)</td><td>1</td></tr>\n<tr><td>5</td><td>\\([\\mathrm{Co(NH_3)_5Cl}]^{2+}\\)</td><td>1</td></tr>\n<tr><td>4</td><td>\\([\\mathrm{Co(NH_3)_4Cl_2}]^{+}\\)</td><td>2 (cis, trans)</td></tr>\n<tr><td>3</td><td>\\([\\mathrm{Co(NH_3)_3Cl_3}]\\)</td><td>2 (fac, mer)</td></tr>\n</table>\n<p>Total = 6. None of these is chiral, so there are no optical isomers to add.</p>\n<p><b>(A) True.</b> At most six octahedral entities are possible.</p>\n<p><b>(B) True.</b> \\([\\mathrm{Co(NH_3)_6}]^{3+}\\) has only one kind of ligand, so it is homoleptic.</p>\n<p><b>(C) False.</b> \\(\\ce{Co^{3+}}\\) is d<sup>6</sup>. With NH<sub>3</sub> (a fairly strong-field ligand), these Co(III) ammine complexes are low spin, \\(t_{2g}^6 e_g^0\\), with no unpaired electrons. They are diamagnetic.</p>\n<p><b>(D) False.</b> Co(III) ammine complexes are kinetically inert. Their salts ionise only into the complex ion and counter-ions (e.g. \\(\\ce{[Co(NH3)6]Cl3} \\rightarrow [\\mathrm{Co(NH_3)_6}]^{3+} + 3\\ce{Cl-}\\)). The coordinated Cl<sup>−</sup> stays bound and free \\(\\ce{Co^{3+}}\\) is not released.</p>\n<p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>(A) True.</b> Take 1 mol acid, 10 mol alcohol and \\(K = 1\\). If \\(x\\) mol of ester forms:\n\\[K = \\frac{x\\cdot x}{(1-x)(10-x)} = 1 \\ \\Rightarrow\\ x^2 = 10 - 11x + x^2 \\ \\Rightarrow\\ x = \\frac{10}{11} = 0.909\\]\nSo the yield based on the acid is about 91%, close to 90%. (With a 1:1 ratio it would be only 50%. Excess alcohol drives the equilibrium.)</p>\n<p><b>(B) False.</b> \\(\\ce{H2SO4}\\) is a catalyst. It lowers the activation energy and speeds up both directions equally. It does not change \\(\\Delta G^\\circ\\) and so cannot change \\(K\\) (\\(\\Delta G^\\circ = -RT\\ln K\\)). Conc. H<sub>2</sub>SO<sub>4</sub> can raise the yield by absorbing water, but that shifts the position of equilibrium, not \\(K\\).</p>\n<p><b>(C) True.</b> Protonating the acyl (carbonyl) oxygen gives a cation in which the positive charge is delocalised over the carbonyl carbon and both oxygens (resonance-stabilised). Protonating the alkoxy oxygen gives a localised oxonium ion with no such stabilisation. The carbonyl-protonated form also makes the carbonyl carbon more electrophilic for attack by water.</p>\n<p><b>(D) True.</b> This is acid-catalysed transesterification. The same equilibrium mechanism exchanges the alkoxy group, and the large excess of methanol drives it to the right:\n\\[\\ce{C5H11COOC4H9} + \\ce{CH3OH} \\rightleftharpoons \\ce{C5H11COOCH3} + \\ce{C4H9OH}\\]</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p><b>The sequence:</b></p>\n<ul>\n<li><b>X</b>: Friedel–Crafts acylation of 1,2-dimethoxybenzene (veratrole) with \\(\\ce{ClCH2COCl}\\). Acylation goes para to one OMe group (C4): it is activated and unhindered. X = 2-chloro-1-(3,4-dimethoxyphenyl)ethanone, \\(\\ce{Ar-CO-CH2Cl}\\).</li>\n<li><b>Y</b>: \\(\\ce{CH3NH2}\\) displaces the reactive \\(\\alpha\\)-chloride (S<sub>N</sub>2): \\(\\ce{Ar-CO-CH2-NHCH3}\\).</li>\n<li><b>Z</b>: NaBH<sub>4</sub> reduces the ketone: \\(\\ce{Ar-CH(OH)-CH2-NHCH3}\\).</li>\n<li><b>Q</b>: haloform reaction (NaOH/I<sub>2</sub>) on the \\(\\ce{-COCH2Cl}\\) group. The \\(\\alpha\\)-carbon is iodinated to \\(\\ce{-CCl I2}\\) and then cleaved off as \\(\\ce{CHClI2}\\), leaving \\(\\ce{ArCOO^-}\\). Acidification gives \\(\\ce{ArCOOH}\\).</li>\n</ul>\n<p><b>(A) False.</b> The only other kind of free position is C3 (equivalent to C6), which is next to an OMe group and hindered. Substitution at C4 (equivalent to C5) is strongly preferred, so X is essentially a single product, not a 1:1 mixture.</p>\n<p><b>(B) True.</b> Y contains a secondary amine, \\(\\ce{-NHCH3}\\), whose lone pair makes it basic.</p>\n<p><b>(C) True.</b> Reduction creates a new stereocentre at the CH(OH) carbon from an achiral ketone with an achiral reagent. Hydride adds equally to both faces of the planar C=O, so Z is racemic.</p>\n<p><b>(D) True.</b> The aryl group is unchanged, so Q is 3,4-dimethoxybenzoic acid (veratric acid).</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Set up:</b> at constant \\(V\\) and \\(T\\), partial pressure is proportional to moles. If \\(X\\) falls by \\(x\\) atm:\n\\[p_X = 8 - x,\\quad p_Y = 3x,\\quad P = 8 + 2x\\]</p>\n<p>From the data: at 1 min, \\(16 = 8+2x\\) gives \\(x = 4\\) and \\(p_X = 4\\). At 2 min, \\(20 = 8 + 2x\\) gives \\(x = 6\\) and \\(p_X = 2\\). \\(p_X\\) halves every minute: 8 → 4 → 2. So the reaction is first order with \\(t_{1/2} = 1\\) min, and \\(p_X = 8\\cdot 2^{-t}\\) (t in min).</p>\n<p><b>(A) True.</b> At 4 min, \\(p_X = 8/2^4 = 0.5\\) atm. So \\(x = 7.5\\) and \\(P_1 = 8 + 2(7.5) = 23\\) atm.</p>\n<p><b>(B) True.</b> On completion \\(x = 8\\): \\(P = 3 \\times 8 = 24\\) atm.</p>\n<p><b>(C) True.</b> \\(p_Y \\gt p_X\\) when \\(3x \\gt 8 - x\\), i.e. \\(x \\gt 2\\), i.e. \\(p_X \\lt 6\\). Solving \\(8\\cdot2^{-t} = 6\\):\n\\[t = \\log_2\\frac{4}{3} = 0.415\\ \\text{min} \\lt 1\\ \\text{min}\\]\n(Check: at 1 min \\(p_Y = 12 \\gt p_X = 4\\).)</p>\n<p><b>(D) True.</b> \\(p_X = p_Y\\) when \\(8 - x = 3x\\), so \\(x = 2\\) and \\(P = 8 + 4 = 12\\) atm.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p><b>Idea:</b> \\(S\\) is a state function, so \\(\\Delta S_{\\text{sys}}\\) can be found along a reversible path between the same states. The heat actually exchanged in the irreversible process sets \\(\\Delta S_{\\text{surr}}\\).</p>\n<p><b>(B) True.</b> For an isothermal ideal-gas change:\n\\[\\Delta S_{\\text{sys}} = nR\\ln\\frac{P_1}{P_2} = R\\ln\\frac{2}{1} = R\\ln 2\\]\nThis holds whether the actual path is reversible or not.</p>\n<p><b>(A) True.</b> The gas is ideal and \\(T\\) is constant, so \\(\\Delta U = 0\\) and the gas absorbs heat \\(q_{\\text{irr}}\\) equal to the work it does. The surroundings (a reservoir at 300 K that does no work) lose that heat:\n\\[\\Delta S_{\\text{surr}} = -\\frac{q_{\\text{irr}}}{300}\\]</p>\n<p><b>(D) True.</b> The reversible expansion does the maximum work: \\(q_{\\text{rev}} = w_{\\text{rev}} = RT\\ln 2 = 300R\\ln 2\\). Any irreversible expansion does less work, so \\(q_{\\text{irr}} \\lt 300R\\ln 2\\). For example, against a constant 1 atm, \\(w = P_{\\text{ext}}(V_2 - V_1) = RT(1 - \\tfrac12) = 150R\\). (Equivalently, the second law requires \\(\\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} \\gt 0\\).)</p>\n<p><b>(C) False.</b> \\(\\Delta S = q/T\\) applies only to reversible heat. By the Clausius inequality, \\(\\Delta S_{\\text{sys}} \\gt q_{\\text{irr}}/T\\), so \\(R\\ln 2 \\gt q_{\\text{irr}}/300\\).</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

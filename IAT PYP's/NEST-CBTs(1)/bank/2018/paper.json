@@ -1,0 +1,2490 @@
+{
+ "id": "2018",
+ "title": "NEST 2018",
+ "set": null,
+ "mode": "CBT",
+ "duration_min": 180,
+ "total_marks": 230,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>Duration: 180 minutes. Total Marks: 230.</li><li>The paper has five sections: General (30 marks), Biology, Chemistry, Mathematics and Physics (50 marks each); all sections are mandatory.</li><li>Calculator: None.</li><li>In each subject section, single-correct MCQs carry +3 for a correct answer and &minus;1 for a wrong answer; multiple-correct questions (MSQ) carry +4 and no negative marks. General-section questions carry +3 and no negative marks.</li></ol><p>(The master question sheet prints no candidate instructions; these points are transcribed from its header and its section and question marking lines.)</p>",
+ "constants_html": "",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 180,
+  "source": "Not printed on the 2018 CBT master question sheet: the sheet lists all five sections as 'Mandatory' with Total Marks 230 (30 + 4 x 50). The NEST 2018 information brochure could not be found on nestexam.in (searched; only the question/answer sheets https://www.nestexam.in/qnsans/NEST-2018-Session-1.pdf and NEST-18.pdf are listed there). Rule set as General + best three of four subject sections (max 30 + 150 = 180), the NEST convention for papers with a General section; later official brochures confirm the best-three-subject-sections principle (e.g. NEST 2023 brochure, https://nestexam.in/docs/23/NEST2023-Brochure-Syllabus.pdf: 'The merit list of NEST 2023 is prepared using the best three qualifying scores out of four sections'). UNVERIFIED for 2018 - thread should confirm."
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 10,
+   "marks": 30,
+   "instructions_html": "<p>General &ndash; Section type: Online; Mandatory. Number of Questions: 7; Number of Questions to be attempted: 7 (five MCQs and two comprehension items, the comprehensions containing questions 6&ndash;8 and 9&ndash;10, i.e. 10 questions in all); Section Marks: 30.</p><p>Questions 1 to 5 (MCQ) and comprehension questions 6 to 8 and 9 to 10 (MCQ): Correct Marks : 3, Wrong Marks : 0.</p><p>(The CBT master question sheet prints no section instructions; the lines above are the sheet's own section header and per-question marking lines.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Biology &ndash; Section type: Online; Mandatory. Number of Questions: 15; Number of Questions to be attempted: 15; Section Marks: 50.</p><p>Questions 11 to 20 (MCQ, single correct): Correct Marks : 3, Wrong Marks : 1.</p><p>Questions 21 to 25 (MSQ, one or more correct): Correct Marks : 4, Wrong Marks : 0.</p><p>(The CBT master question sheet prints no section instructions; the lines above are the sheet's own section header and per-question marking lines.)</p>",
+   "scale": 1,
+   "scale_note": "Q16 was ignored for all candidates (note printed on the sheet); the sheet does not say whether the section is rescaled. Encoded as dropped with 0 marks to all, scale 1."
+  },
+  {
+   "name": "Chemistry",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Chemistry &ndash; Section type: Online; Mandatory. Number of Questions: 15; Number of Questions to be attempted: 15; Section Marks: 50.</p><p>Questions 26 to 35 (MCQ, single correct): Correct Marks : 3, Wrong Marks : 1.</p><p>Questions 36 to 40 (MSQ, one or more correct): Correct Marks : 4, Wrong Marks : 0.</p><p>(The CBT master question sheet prints no section instructions; the lines above are the sheet's own section header and per-question marking lines.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Mathematics &ndash; Section type: Online; Mandatory. Number of Questions: 15; Number of Questions to be attempted: 15; Section Marks: 50.</p><p>Questions 41 to 50 (MCQ, single correct): Correct Marks : 3, Wrong Marks : 1.</p><p>Questions 51 to 55 (MSQ, one or more correct): Correct Marks : 4, Wrong Marks : 0.</p><p>(The CBT master question sheet prints no section instructions; the lines above are the sheet's own section header and per-question marking lines.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 15,
+   "marks": 50,
+   "instructions_html": "<p>Physics &ndash; Section type: Online; Mandatory. Number of Questions: 15; Number of Questions to be attempted: 15; Section Marks: 50.</p><p>Questions 56 to 65 (MCQ, single correct): Correct Marks : 3, Wrong Marks : 1.</p><p>Questions 66 to 70 (MSQ, one or more correct): Correct Marks : 4, Wrong Marks : 0.</p><p>(The CBT master question sheet prints no section instructions; the lines above are the sheet's own section header and per-question marking lines.)</p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p>Question Numbers: (6 to 8)</p><p>Some chemical companies generate carbon dioxide through combustion processes and release it into the atmosphere. Carbon dioxide is a greenhouse gas. To limit the pollution due to this gas, the pollution controlling agency gives the companies stipulated allowances, called <i>carbon credits</i>, that permits a company to emit an allowed amount of carbon dioxide, expressed as <i>carbon</i>, into the atmosphere. If a company exceeds the given allowance, it must buy a permit from other company that has extra carbon credits, to meet the shortfall. This kind of buying and selling of carbon is called <i>carbon trading</i>.</p><p>In 2015, a company was fined by the Government's Environment Agency for breaches of the prescribed carbon permissions. The company was fined for failing to obtain allowances for almost 2000 tonnes of carbon. According to the Agency, the company produced 4500 tonnes of carbon. The Agency further stated that the company had not submitted the required permissions for the excess emissions within the deadline. The company said in their defense that they had not been discharging excess greenhouse gases into the atmosphere, and in fact the emissions have reduced.</p>",
+  "P2": "<p>Question Numbers: (9 to 10)</p><p>Like the <i>square numbers</i>, one can define <i>triangular numbers</i>, <i>pentagonal numbers</i> and so on, based on placement of the dots to form shapes of regular polygons. A few examples are shown below.</p><p style=\"text-align:center\"><img src=\"img/P2_polygonal_numbers.png\" alt=\"Dot diagrams: triangular numbers 1, 3, 6, 10; square numbers 1, 4, 9, 16; pentagonal numbers 1, 5, 12, 22; hexagonal numbers 1, 6, 15, 28\"></p>"
+ },
+ "questions": [
+  {
+   "num": "1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 2",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of times the minute and hour hands of a clock overlap in 24 hours is</p>",
+   "opts": [
+    [
+     "A",
+     "22"
+    ],
+    [
+     "B",
+     "23"
+    ],
+    [
+     "C",
+     "24"
+    ],
+    [
+     "D",
+     "25"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 2",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Colostrum, the first milk produced by mother during and soon after childbirth, provides the infant with</p>",
+   "opts": [
+    [
+     "A",
+     "Passive immunity"
+    ],
+    [
+     "B",
+     "Active immunity"
+    ],
+    [
+     "C",
+     "Auto immunity"
+    ],
+    [
+     "D",
+     "Innate immunity"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A list of scientific events is given below:</p><p><i>(i)</i> discovery of electrons in cathode rays, <i>(ii)</i> discovery of x-rays, <i>(iii)</i> discovery of radioactivity, <i>(iv)</i> observation of fluorescence.</p><p>The correct chronological order (earliest to latest) is</p>",
+   "opts": [
+    [
+     "A",
+     "<i>(iv)</i>, <i>(ii)</i>, <i>(iii)</i>, <i>(i)</i>"
+    ],
+    [
+     "B",
+     "<i>(i)</i>, <i>(ii)</i>, <i>(iii)</i>, <i>(iv)</i>"
+    ],
+    [
+     "C",
+     "<i>(ii)</i>, <i>(iv)</i>, <i>(i)</i>, <i>(iii)</i>"
+    ],
+    [
+     "D",
+     "<i>(iii)</i>, <i>(ii)</i>, <i>(iv)</i>, <i>(i)</i>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Modern automobiles are equipped with <i>catalytic converters</i> at the exhaust. The exhaust emits carbon monoxide, nitrogen oxides and uncombusted hydrocarbons. The catalytic converter converts these harmful substances into</p>",
+   "opts": [
+    [
+     "A",
+     "Carbon dioxide, Nitrogen, Water"
+    ],
+    [
+     "B",
+     "Carbon, Nitrogen, Carbon dioxide"
+    ],
+    [
+     "C",
+     "Carbon, Ammonia, Carbon dioxide"
+    ],
+    [
+     "D",
+     "Carbon, Nitrous oxide, Alkanes"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In firecrackers, one of the methods to produce colours is to use metal salts. As the crackers burn, different metal ions get heated and produce different colours. To produce yellow colour using metal salts, one should use an appropriate combination of</p>",
+   "opts": [
+    [
+     "A",
+     "Sr + Ba"
+    ],
+    [
+     "B",
+     "Sr + Cu"
+    ],
+    [
+     "C",
+     "Ba + Cu"
+    ],
+    [
+     "D",
+     "Ba + Mg"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 4",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Carbon trading involves</p>",
+   "opts": [
+    [
+     "A",
+     "buying and selling of permissions of quantities of carbon allowed to be emitted."
+    ],
+    [
+     "B",
+     "buying and selling of carbon dioxide generated by the companies."
+    ],
+    [
+     "C",
+     "buying and selling of solid carbon generated by the companies."
+    ],
+    [
+     "D",
+     "exchanging the profit gained by releasing carbon dioxide."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>The company was fined for</p>",
+   "opts": [
+    [
+     "A",
+     "generating 2000 tonnes of carbon dioxide in excess of the allowance."
+    ],
+    [
+     "B",
+     "generating 2500 tonnes of carbon dioxide in excess of the allowance."
+    ],
+    [
+     "C",
+     "generating 2000 tonnes of carbon dioxide."
+    ],
+    [
+     "D",
+     "generating 6500 tonnes of carbon dioxide."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>As per the Agency, the company should have</p>",
+   "opts": [
+    [
+     "A",
+     "procured an allowance for 4500 tonnes of carbon."
+    ],
+    [
+     "B",
+     "reduced carbon dioxide emission by 2500 tonnes."
+    ],
+    [
+     "C",
+     "submitted the permissions within a month from the deadline."
+    ],
+    [
+     "D",
+     "produced gases other than carbon dioxide."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 6",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>According to the illustration above, the fifth hexagonal number is</p>",
+   "opts": [
+    [
+     "A",
+     "45"
+    ],
+    [
+     "B",
+     "46"
+    ],
+    [
+     "C",
+     "47"
+    ],
+    [
+     "D",
+     "48"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 7",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>Among the following, the INCORRECT statement is</p>",
+   "opts": [
+    [
+     "A",
+     "The difference between the fourth pentagonal number and the fourth square number is the fourth triangular number."
+    ],
+    [
+     "B",
+     "Any hexagonal number (except the first) can be expressed as the sum of some triangular number and some pentagonal number."
+    ],
+    [
+     "C",
+     "Any square number (except the first) can be expressed as the sum of two consecutive triangular numbers."
+    ],
+    [
+     "D",
+     "Sum of the fifth pentagonal number and the fifth triangular number is twice the fifth square number."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "11",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 8",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The combination of numbered terms that correctly completes all the following statements is</p><p>i. Transport through the phloem is \\(\\underline{\\quad 1\\quad}\\) while transport through the xylem is \\(\\underline{\\quad 2\\quad}\\) .</p><p>ii. Loading of sugars into the phloem is \\(\\underline{\\quad 3\\quad}\\) at the source.</p><p>iii. Movement of water out of the phloem at the sink is \\(\\underline{\\quad 4\\quad}\\)</p>",
+   "opts": [
+    [
+     "A",
+     "1 - bidirectional, 2 - unidirectional, 3 - by active transport, 4 - by osmosis"
+    ],
+    [
+     "B",
+     "1 - by osmosis, 2 - by turgor pressure, 3 - by passive transport, 4 - bidirectional"
+    ],
+    [
+     "C",
+     "1 - unidirectional, 2 - bidirectional, 3 - by diffusion, 4 - unidirectional"
+    ],
+    [
+     "D",
+     "1 - by diffusion, 2 - unidirectional, 3 - bidirectional, 4 - by osmosis"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "12",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 8",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the ABC model of floral organ determination in <i>Arabidopsis</i>, the expression of class A genes alone determines development of sepals, expression of class A genes along with class B genes determines petal formation, expression of class B genes along with class C genes determines formation of stamens and expression of class C genes alone determines carpel formation. Loss of class B gene function would result in flowers with whorls in the following order (from outer whorl to inner whorl)</p>",
+   "opts": [
+    [
+     "A",
+     "sepal, sepal, carpel, carpel"
+    ],
+    [
+     "B",
+     "sepal, petal, petal, sepal"
+    ],
+    [
+     "C",
+     "carpel, stamen, stamen, carpel"
+    ],
+    [
+     "D",
+     "sepal, petal, stamen, carpel"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "13",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 9",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A cross between two plants with genotypes, PpQq and PpQq was carried out where P and Q are dominant over p and q, respectively. Of the total progeny obtained, the proportion of the offspring that would only express one of the two dominant alleles is</p>",
+   "opts": [
+    [
+     "A",
+     "15/16"
+    ],
+    [
+     "B",
+     "3/16"
+    ],
+    [
+     "C",
+     "3/8"
+    ],
+    [
+     "D",
+     "9/16"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "14",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 9",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Few statements about water reabsorption in kidney are given below:</p><p>i. decreased production of anti-diuretic hormone.<br>ii. increased osmolality of plasma.<br>iii. decreased permeability of kidney tubule epithelium to water.<br>iv. increased reabsorption of water.</p><p>The consequence(s) of dehydration in an otherwise healthy human would be</p>",
+   "opts": [
+    [
+     "A",
+     "(i) and (iii) only"
+    ],
+    [
+     "B",
+     "(iv) only"
+    ],
+    [
+     "C",
+     "(ii) and (iv) only"
+    ],
+    [
+     "D",
+     "(i), (ii) and (iv) only"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "15",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 10",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A deer with energy reserves of 150 kJ spends 54 kJ in respiration, while 84 kJ is excreted as feces and urine. Based on this information, the efficiency of energy transfer from the deer eaten by a lion, will be</p>",
+   "opts": [
+    [
+     "A",
+     "8%"
+    ],
+    [
+     "B",
+     "10%"
+    ],
+    [
+     "C",
+     "92%"
+    ],
+    [
+     "D",
+     "20%"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "16",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 10",
+   "status": "dropped",
+   "status_note": "Sheet prints: \"Note: For this question, discrepancy is found in question/answer. So,this question is ignored for all candidates.\" No option is ticked.",
+   "dropped_award": 0,
+   "stem": "<p>Data on the resting metabolic rates (MR) of a few adult animals are tabulated below.</p><table><thead><tr><th>Animal</th><th>Resting MR<br>\\((\\mathrm{ml\\ O_2\\ g^{-1}\\ h^{-1}})\\)</th><th>Type of animal</th></tr></thead><tbody><tr><td>M</td><td>0.33</td><td>Warm blooded</td></tr><tr><td>N</td><td>0.03</td><td>Cold blooded</td></tr><tr><td>O</td><td>2.30</td><td>Warm blooded</td></tr><tr><td>Q</td><td>0.04</td><td>Warm blooded</td></tr></tbody></table><p>The correct combination of animals in the order from M &ndash; Q is</p>",
+   "opts": [
+    [
+     "A",
+     "Mouse, Fruitfly, Turtle, Dog, Whale"
+    ],
+    [
+     "B",
+     "Dog, Turtle, Fruitfly, Mouse, Whale"
+    ],
+    [
+     "C",
+     "Mouse, Turtle, Fruitfly, Whale, Dog"
+    ],
+    [
+     "D",
+     "Dog, Whale, Fruitfly, Turtle, Mouse"
+    ]
+   ],
+   "flags": [
+    "Table lists four animals (M, N, O, Q) but every option names five animals - the printed discrepancy. Transcribed exactly. 'Ignored for all candidates' encoded as dropped with 0 awarded to all (no positive or negative marks); the sheet does not state whether Biology is rescaled - thread to decide."
+   ]
+  },
+  {
+   "num": "17",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 10",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A person had therapeutic surgery, which removed part of his stomach. Later, he started suffering from pernicious anemia. Biochemical tests showed that he had vitamin B12 deficiency. The most plausible cause for this deficiency is</p>",
+   "opts": [
+    [
+     "A",
+     "Loss of parietal or oxyntic cells."
+    ],
+    [
+     "B",
+     "Lack of vitamin B12 producing intestinal cells."
+    ],
+    [
+     "C",
+     "Loss of peptic or chief cells."
+    ],
+    [
+     "D",
+     "Loss of goblet cells."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "18",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of chromatids present in a human cell in the G2 phase, prophase, post-cytokinesis and G1 phase, respectively are</p>",
+   "opts": [
+    [
+     "A",
+     "92&ndash;92&ndash;46&ndash;46"
+    ],
+    [
+     "B",
+     "46&ndash;92&ndash;92&ndash;46"
+    ],
+    [
+     "C",
+     "92&ndash;46&ndash;46&ndash;92"
+    ],
+    [
+     "D",
+     "46&ndash;46&ndash;23&ndash;23"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "19",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The property that is <b>NOT</b> common to mitochondria and chloroplasts is</p>",
+   "opts": [
+    [
+     "A",
+     "the machinery to generate ATP"
+    ],
+    [
+     "B",
+     "the presence of double membrane"
+    ],
+    [
+     "C",
+     "the presence of same set of electron acceptors"
+    ],
+    [
+     "D",
+     "the non-Mendelian pattern of inheritance"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "20",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The sequence of a double stranded DNA, which produces a pentapeptide is given below:</p><p style='text-align:center'>5&#8217;&ndash; TACATGATCATTTCACGGAATTTCTAGCATGTA &ndash; 3&#8217;<br>3&#8217;&ndash; ATGTACTAGTAAAGTGCCTTAAAGATCGTACAT &ndash; 5&#8217;</p><p>The correct mRNA sequence corresponding to the pentapeptide is</p>",
+   "opts": [
+    [
+     "A",
+     "3&#8217;&ndash;AGU GCC UUA AAG AUC GUA&ndash;5&#8217;"
+    ],
+    [
+     "B",
+     "5&#8217;&ndash;AGU GCC UUA AAG AUC GUA&ndash;3&#8217;"
+    ],
+    [
+     "C",
+     "5&#8217;&ndash;AUG AUC AUU UCA CGG AAU&ndash;3&#8217;"
+    ],
+    [
+     "D",
+     "3&#8217;&ndash;AUG UAC UAG UAA AGU GCC&ndash;5&#8217;"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "21",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 13",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The Russian scientist G. F. Gause carried out experiments on three species of <i>Paramecium</i> by growing each species separately in identical culture conditions (Experiments 1, 2 and 3) as well as in combination of two species grown together (Experiments 4 and 5). The results of the experiments are shown in the below graphs.</p><p style=\"text-align:center\"><img src=\"img/21_graphs.png\" alt=\"Five graphs of population density versus days (4 to 24): Experiment 1 P. aurelia alone, Experiment 2 P. caudatum alone, Experiment 3 P. bursaria alone, Experiment 4 P. aurelia with P. caudatum, Experiment 5 P. caudatum with P. bursaria\"></p><p>Based on the graphs, the correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The carrying capacity of the culture media is identical for all the three species."
+    ],
+    [
+     "B",
+     "<i>P. caudatum</i> and <i>P. aurelia</i> share the same realized niche."
+    ],
+    [
+     "C",
+     "When grown together, <i>P. aurelia</i> utilizes resources more efficiently than <i>P. caudatum</i>."
+    ],
+    [
+     "D",
+     "Competition has a negative effect on the growth of <i>P. bursaria</i> and a positive effect on the growth of <i>P. caudatum</i>."
+    ]
+   ],
+   "flags": [
+    "Figure (five population graphs) cropped from the 94-ppi embedded image; small tick labels are legible but soft."
+   ]
+  },
+  {
+   "num": "22",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 14",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In biological systems, proteins (repressors and activators) control gene expression. Repressors bind to promoters and inhibit gene expression. Some promoters require activators for gene expression. These constitute a genetic circuit and are analogous to logic gates in digital electronics. A schematic diagram of a genetic circuit in a cell is shown below. Binding of IPTG to LacI activates transcription from P<sub><i>lac</i></sub>. Binding of arabinose (Ara) to AraC activates transcription from P<sub><i>ara</i></sub>.</p><p style=\"text-align:center\"><img src=\"img/22_circuit.png\" alt=\"Genetic circuit: IPTG inhibits LacI which represses Plac driving nstP; Ara activates AraC which activates Para driving nstQ; NstP and NstQ proteins together activate Pnst driving gfp, giving GFP. Legend explains the symbols.\"></p><p>The correct statement(s) regarding the given genetic circuit is/are</p>",
+   "opts": [
+    [
+     "A",
+     "GFP is made in the presence of IPTG and arabinose."
+    ],
+    [
+     "B",
+     "GFP is made if either IPTG or Arabinose is present."
+    ],
+    [
+     "C",
+     "This is an example of a genetic &#8216;AND&#8217; gate."
+    ],
+    [
+     "D",
+     "This is an example of a genetic &#8216;NOR&#8217; gate."
+    ]
+   ],
+   "flags": [
+    "Colour schematic kept as a palette PNG."
+   ]
+  },
+  {
+   "num": "23",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 15",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The graph given below shows the Michaelis-Menten kinetics for two reactions (R1 and R2; represented as solid and dotted lines, respectively). Enzymes E1 and E2 have V<sub>max</sub> values, V<sub>max 1</sub> and V<sub>max 2</sub> , respectively. The respective K<sub>M</sub> values for E1 and E2 are K<sub>M1</sub> and K<sub>M2</sub>. (K<sub>M1</sub> = K<sub>M2</sub>).</p><p style=\"text-align:center\"><img src=\"img/23_graph.png\" alt=\"Initial velocity V versus substrate concentration [S]: solid curve E1 saturating at Vmax1, dotted curve E2 saturating at lower Vmax2; both reach half their Vmax at the same substrate concentration KM1 = KM2\"></p><p>The correct statement(s) for reactions R1 and R2 is/are</p>",
+   "opts": [
+    [
+     "A",
+     "E\\(_1\\) and E\\(_2\\) can never be the same enzyme."
+    ],
+    [
+     "B",
+     "E\\(_1\\) and E\\(_2\\) may be the same enzyme, acting on two different substrates with different affinities."
+    ],
+    [
+     "C",
+     "E\\(_1\\) and E\\(_2\\) may represent two different concentrations of the same enzyme, acting on the same substrate."
+    ],
+    [
+     "D",
+     "E\\(_1\\) and E\\(_2\\) may be two different enzymes, with the same affinity for the substrate."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "24",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Khorana performed experiments to decipher the codons that code for a particular amino acid. The results of these experiments using synthetic mRNAs and the corresponding polypeptide repeats that were generated are given in the table below.</p><table><thead><tr><th>Synthetic mRNAs</th><th>Polypeptide(s) synthesized</th></tr></thead><tbody><tr><td>(CAA)<sub>n</sub></td><td>(Thr-Thr)<sub>n</sub> and (Asn-Asn)<sub>n</sub> and (Gln-Gln)<sub>n</sub></td></tr><tr><td>(UUC)<sub>n</sub></td><td>(Ser-Ser)<sub>n</sub> and (Leu-Leu)<sub>n</sub> and (Phe-Phe)<sub>n</sub></td></tr><tr><td>(UAC)<sub>n</sub></td><td>(Thr-Thr)<sub>n</sub> and (Leu-Leu)<sub>n</sub> and (Tyr-Tyr)<sub>n</sub></td></tr><tr><td>(UUAC)<sub>n</sub></td><td>(Leu-Leu-Thr-Tyr)<sub>n</sub></td></tr></tbody></table><p>Based on the results, the correct combination(s) of codons and amino acids is/are</p>",
+   "opts": [
+    [
+     "A",
+     "ACU &ndash; Leu; UUA &ndash; Thr; ACU &ndash; Tyr"
+    ],
+    [
+     "B",
+     "CUU &ndash; Leu; ACA &ndash; Thr; UAC &ndash; Tyr"
+    ],
+    [
+     "C",
+     "UAC &ndash; Leu; CUU &ndash; Thr; ACU &ndash; Tyr"
+    ],
+    [
+     "D",
+     "UUA &ndash; Leu; ACU &ndash; Thr; UAC &ndash; Tyr"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "25",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The condition(s) that allow(s) a population to exist in genetic equilibrium is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "Mutations leading to an increase in fitness should occur."
+    ],
+    [
+     "B",
+     "Migration of individuals should be prevented so that alleles found in one area may not get removed from or introduced into other areas."
+    ],
+    [
+     "C",
+     "All individuals in a population should have an equal chance of survival."
+    ],
+    [
+     "D",
+     "Random changes in allelic combinations occurring during meiosis should get absorbed without any scope for their preferential multiplication."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "26",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In \\(\\ce{H3PO2}\\) and \\(\\ce{H3PO3}\\), the numbers of P&ndash;H bonds are, respectively,</p>",
+   "opts": [
+    [
+     "A",
+     "1, 1"
+    ],
+    [
+     "B",
+     "1, 2"
+    ],
+    [
+     "C",
+     "2, 1"
+    ],
+    [
+     "D",
+     "3, 2"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "27",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Oxidation of \\(\\ce{NaBH4}\\) with iodine results in evolution of a colorless gas, X, along with formation of NaI and hydrogen gas. Three moles of X react with six moles of \\(\\ce{NH3}\\) to give an intermediate which upon heating results in Y accompanied by evolution of hydrogen gas. Compounds X and Y, respectively, are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{BH3}\\), \\(\\mathrm{H_3B\\bullet NH_3}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{B2H6}\\), \\(\\mathrm{H_3B\\bullet NH_3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{B2H6}\\), \\(\\ce{B3N3H6}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{BH3}\\), \\(\\mathrm{[BH_2(NH_3)_2]^+[BH_4]^-}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "28",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct order of acidity is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{C_2H_2 \\lt  H_2O_2 \\lt  HCN \\lt  HSCN}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{C_2H_2 \\lt  H_2O_2 \\lt  HSCN \\lt  HCN}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{H_2O_2 \\lt  C_2H_2 \\lt  HSCN \\lt  HCN}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{H_2O_2 \\lt  C_2H_2 \\lt  HCN \\lt  HSCN}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "29",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In electrolytic refining of blister copper</p>",
+   "opts": [
+    [
+     "A",
+     "acidified \\(\\mathrm{[Cu(NH_3)_4]^{2+}}\\) can be used as electrolyte."
+    ],
+    [
+     "B",
+     "pure Cu deposits at anode and metal impurities Ag and Au go into the solution as ions."
+    ],
+    [
+     "C",
+     "pure Cu deposits at cathode while Ag and Au remain at anode."
+    ],
+    [
+     "D",
+     "\\(\\mathrm{Cu^{2+}}\\) reduces to Cu at anode and Cu oxidizes to \\(\\mathrm{Cu^{2+}}\\) at cathode."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "30",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the chemical reaction \\(\\mathrm{P \\rightarrow Q}\\), being carried out in two different vessels X and Y with 1 litre solution of P in each of them. The reactions are started with 1 mole of P in X and 2 moles of P in Y. Further P is added continuously to both the vessels at the rate of 1 mole/sec during the first two seconds only. It is observed that [P] (concentration of P) remains constant at the initial value in both the vessels during the addition. The volume change due to the addition of P is neglected and instantaneous mixing is assumed. The concentration ratio [P]/[Q] at time, t = 3 sec in vessel Y is</p>",
+   "opts": [
+    [
+     "A",
+     "1/3"
+    ],
+    [
+     "B",
+     "1/2"
+    ],
+    [
+     "C",
+     "2/3"
+    ],
+    [
+     "D",
+     "3/4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "31",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The internal energy per mole of an ideal gas is denoted by \\(\\mathrm{E_{ideal}}\\). The same for a real gas obeying van der Waals equation is \\(\\mathrm{E_{real}}\\). Assuming the average kinetic energy of the molecules of the two gases at the same temperature to be equal, the correct statement for the gas at low pressure is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{E_{real} \\lt  E_{ideal}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{E_{real} = E_{ideal}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{E_{real}}\\) decreases for isothermal expansion"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{E_{ideal}}\\) increases for isothermal expansion"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "32",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a cyclic process \\(\\mathrm{P \\rightarrow Q \\rightarrow R \\rightarrow P}\\) for a system. Among the following, the combination of steps that can <b><i>never</i></b> lead to this cyclic process is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{P \\rightarrow Q}\\): Adiabatic irreversible; \\(\\mathrm{Q \\rightarrow R}\\): Adiabatic reversible; \\(\\mathrm{R \\rightarrow P}\\): Adiabatic reversible"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{P \\rightarrow Q}\\): Adiabatic irreversible; \\(\\mathrm{Q \\rightarrow R}\\): Adiabatic reversible; \\(\\mathrm{R \\rightarrow P}\\): Isothermal reversible"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{P \\rightarrow Q}\\): Adiabatic irreversible; \\(\\mathrm{Q \\rightarrow R}\\): Adiabatic reversible; \\(\\mathrm{R \\rightarrow P}\\): Isothermal irreversible"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{P \\rightarrow Q}\\): Isothermal irreversible; \\(\\mathrm{Q \\rightarrow R}\\): Isothermal reversible; \\(\\mathrm{R \\rightarrow P}\\): Isothermal reversible"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "33",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 20",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reaction.</p><p style=\"text-align:center\"><img src=\"img/33_reaction.png\" alt=\"A tertiary hydroperoxide (carbon bearing O-O-H, a methyl, an isopropyl and a phenyl group) treated with H+ in H2O gives P + Q\"></p><p>The major products P and Q of the reaction are</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/33_optA.png\" alt=\"option A structures\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/33_optB.png\" alt=\"option B structures\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/33_optC.png\" alt=\"option C structures\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/33_optD.png\" alt=\"option D structures\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "34",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Carbocations are important intermediates in organic reactions, they are often stabilized by resonance, inductive effect and hyperconjugation. The cation that can be stabilized by hyperconjugation is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/34_optA.png\" alt=\"option A structure\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/34_optB.png\" alt=\"option B structure\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/34_optC.png\" alt=\"option C structure\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/34_optD.png\" alt=\"option D structure\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "35",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Hydrogenation of cyclohexene and benzene take place as shown below. The resonance energy of benzene is -36 \\(\\mathrm{kcal\\,mol^{-1}}\\)</p><p style=\"text-align:center\"><img src=\"img/35_scheme.png\" alt=\"Cyclohexene + H2 gives cyclohexane, Delta H = - x kcal mol-1; benzene + 3 H2 gives cyclohexane, Delta H = - y kcal mol-1\"></p><p>The relationship between \\(x\\) and \\(y\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(y = 3x\\)"
+    ],
+    [
+     "B",
+     "\\(y = 3x + 36\\)"
+    ],
+    [
+     "C",
+     "\\(y = 3x - 36\\)"
+    ],
+    [
+     "D",
+     "\\(y = 3x + 12\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "36",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 22",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Complexes \\(\\mathrm{[CoX_6]^{3-}}\\), \\(\\mathrm{[CoY_6]^{3+}}\\) and \\(\\mathrm{[CoZ_6]^{3-}}\\) absorb at 700, 475 and 310 nm, respectively. The ligands X, Y and Z most likely are, respectively,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{F^-}\\), \\(\\mathrm{NH_3}\\), \\(\\mathrm{CN^-}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{CN^-}\\), \\(\\mathrm{H_2O}\\), \\(\\mathrm{Cl^-}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Br^-}\\), \\(\\mathrm{NH_3}\\), \\(\\mathrm{NCS^-}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{I^-}\\), \\(\\mathrm{H_2O}\\), \\(\\mathrm{OH^-}\\)"
+    ]
+   ],
+   "flags": [
+    "MSQ (one or more correct) in which only option A is ticked; key is the single letter A."
+   ]
+  },
+  {
+   "num": "37",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider a catalyzed reaction \\(\\mathrm{R \\rightarrow P}\\). \\(\\mathrm{k_{cat}}\\) and \\(\\mathrm{k_{uncat}}\\) are the rate constants for the catalyzed and uncatalyzed reactions, respectively. However, the catalyst becomes inactive at temperature \\(T \\geq 400\\) K. The graph(s) that reasonably depict(s) the temperature dependence of the overall rate constant (\\(k\\)) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/37_optA.png\" alt=\"ln k versus 1/T x 10^3 [K^-1], axis marks 0, 2.5, 5.0: shallow line from left then steeper decline after 2.5\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/37_optB.png\" alt=\"ln k versus 1/T x 10^3 [K^-1], axis marks 0, 1.0, 2.0: single straight decreasing line\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/37_optC.png\" alt=\"ln k versus 1/T x 10^3 [K^-1], axis marks 0, 2.5, 5.0: steep decline until 2.5 then shallow decline\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/37_optD.png\" alt=\"ln k versus 1/T x 10^3 [K^-1], axis marks 0, 2.5, 5.0: decreasing line up to 2.5, vertical dashed jump up at 2.5, then shallow decreasing line\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "38",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 24",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three separate reversible processes (1, 2 and 3) are carried out with 1 mole of an ideal gas initially at STP. In these processes, the pressure (P) is measured while increasing any one of the quantities volume (V), temperature (T) and number of moles (n), keeping the other two constant. Plots of P (atm) versus X are found to be linear, where X = n or T (K) or 1/V (\\(\\mathrm{lit^{-1}}\\)). For the processes 1, 2 and 3, the numerical values of the slopes \\(m_1\\), \\(m_2\\) and \\(m_3\\) of the P versus X plots are found to follow the order \\(m_1 \\gt  m_2 \\gt  m_3\\), respectively. The correct statement(s) about these processes is/are</p>",
+   "opts": [
+    [
+     "A",
+     "work done is zero for process 3"
+    ],
+    [
+     "B",
+     "heat is completely converted into work for process 1"
+    ],
+    [
+     "C",
+     "entropy remains constant in process 2"
+    ],
+    [
+     "D",
+     "the average speed of molecules remains constant for process 3"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "39",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 24",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A homogeneous mixture of compounds P, Q, and R is spotted on a thin layer chromatography (TLC) plate. The TLC plate is made of acidic silica. The spotted TLC plate is placed in a closed jar containing diethyl ether as a mobile phase (eluent). As the eluent rises up the TLC plate, the compounds of the mixture separate and travel to different distances. The developed TLC plate is shown below.</p><p style=\"text-align:center\"><img src=\"img/39_tlc.png\" alt=\"Developed TLC plate with three spots; structures: P naphthalene, Q methyl naphthalene-1-carboxylate (CO2CH3), R 1-naphthylamine (NH2), S 4-methoxy-1-naphthylamine (NH2 and OCH3)\"></p><p>Based on the above information, the correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "the separation of the compounds depends on their degree of adsorption"
+    ],
+    [
+     "B",
+     "the compound Q moves faster than the compound P"
+    ],
+    [
+     "C",
+     "the compound R moves slower than the compounds P and Q"
+    ],
+    [
+     "D",
+     "the compound S (see above figure) is expected to move slower than the compound R"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "40",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Considering the following reaction,</p><p style=\"text-align:center\"><img src=\"img/40_reaction.png\" alt=\"Allyl bromide + ethanol, in diethyl ether, gives allyl ethyl ether + HBr\"></p><p>the correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "if the concentration of allyl bromide is doubled, the rate of the reaction is doubled."
+    ],
+    [
+     "B",
+     "if the concentration of ethanol is doubled, the rate of the reaction is doubled."
+    ],
+    [
+     "C",
+     "if the concentration of allyl bromide and ethanol are doubled, the rate of the reaction is quadrupled."
+    ],
+    [
+     "D",
+     "if the concentration of allyl bromide and ethanol are doubled, the rate of the reaction is doubled."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "41",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(t_1 = 3\\) and define \\(t_n = t_{n-1} + 2n + 1\\) for all integers \\(n \\geq 2\\). Then \\(t_{20}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "436"
+    ],
+    [
+     "B",
+     "440"
+    ],
+    [
+     "C",
+     "446"
+    ],
+    [
+     "D",
+     "450"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "42",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose \\(2+\\sqrt{3}\\) and \\(1-i\\) are roots of the equation \\((x^2+px+1)(x^2-2x+q)=0\\) where \\(p, q\\) are integers and \\(i=\\sqrt{-1}\\). Then \\(p+q\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-6\\)"
+    ],
+    [
+     "B",
+     "\\(-2\\)"
+    ],
+    [
+     "C",
+     "\\(2\\)"
+    ],
+    [
+     "D",
+     "\\(6\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "43",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose the coefficient of \\(x^7\\) in \\(\\left(ax^2+\\dfrac{1}{bx}\\right)^{11}\\) is equal to the coefficient of \\(x^{-1}\\) in \\(\\left(ax-\\dfrac{1}{bx^2}\\right)^{11}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(ab^2=\\dfrac{2}{3}\\)"
+    ],
+    [
+     "B",
+     "\\(a^2=b\\)"
+    ],
+    [
+     "C",
+     "\\(a=b^2\\)"
+    ],
+    [
+     "D",
+     "\\(ab=\\dfrac{7}{5}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "44",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(a, b, c\\) be distinct real numbers such that \\(a^2+b=b^2+c=c^2+a\\). Then \\((a+b)(b+c)(c+a)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-1\\)"
+    ],
+    [
+     "B",
+     "\\(0\\)"
+    ],
+    [
+     "C",
+     "\\(1\\)"
+    ],
+    [
+     "D",
+     "\\(8\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "45",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f, g : \\mathbb{R} \\rightarrow \\mathbb{R}\\) be such that \\(f'(x)=g(x)\\) and \\(g'(x)=-f(x)\\). Let \\(h(x)=f^2(x)+g^2(x)\\). If \\(h(1)=2018\\) then \\(h(2018)\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{2018}\\)"
+    ],
+    [
+     "B",
+     "\\(1\\)"
+    ],
+    [
+     "C",
+     "\\(2018\\)"
+    ],
+    [
+     "D",
+     "\\(2018^2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "46",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A bag contains 10 coins numbered \\(1, 2, 2^2, \\ldots, 2^9\\). Three friends \\(A\\), \\(B\\) and \\(C\\) play a game. First, \\(A\\) picks a coin randomly from the bag, notes down the number and returns it into the bag. Then \\(B\\) does the same, followed by \\(C\\). The probability that the sum of the numbers obtained by \\(A\\) and \\(B\\) is equal to the number obtained by \\(C\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{1000}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{9}{1000}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{100}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "47",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(R_1\\) and \\(R_2\\) be two equivalence relations on a set \\(S\\). Then the relation \\(R_1 \\cup R_2\\) on \\(S\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "an equivalence relation."
+    ],
+    [
+     "B",
+     "symmetric and transitive but not necessarily reflexive."
+    ],
+    [
+     "C",
+     "reflexive and transitive but not necessarily symmetric."
+    ],
+    [
+     "D",
+     "reflexive and symmetric but not necessarily transitive."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "48",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>\\(\\displaystyle\\int_{-1}^{1} \\frac{|x|}{1+e^x}\\,dx\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "C",
+     "\\(1\\)"
+    ],
+    [
+     "D",
+     "\\(e-\\dfrac{1}{e}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "49",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(ABCD\\) be a rectangle and \\(M\\) be the midpoint of \\(CD\\). Suppose \\(AC\\) and \\(BD\\) meet at \\(O\\), \\(AM\\) and \\(BD\\) meet at \\(X\\), \\(BM\\) and \\(AC\\) meet at \\(Y\\). Then</p><p style=\"text-align:center\"><img src=\"img/49_fig.png\" alt=\"Rectangle ABCD (A top left, B top right, C bottom right, D bottom left) with diagonals AC and BD meeting at O, M the midpoint of DC, segments AM and BM; X is where AM meets BD, Y is where BM meets AC\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{Area}(\\triangle AOX) \\gt  \\mathrm{Area}(OXMY)\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{Area}(\\triangle AOX) \\lt  \\mathrm{Area}(OXMY)\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Area}(\\triangle AOX) = \\mathrm{Area}(OXMY) \\iff ABCD\\) is a square"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{Area}(\\triangle AOX) = \\mathrm{Area}(OXMY)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "50",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(S=\\{f\\colon \\mathbb{Q} \\rightarrow \\mathbb{Z} \\mid f(x+y)=f(x)+f(y)\\text{ for all }x, y \\in \\mathbb{Q}\\}\\) where \\(\\mathbb{Q}\\) and \\(\\mathbb{Z}\\) denote the set of rational numbers and integers respectively. The number of elements in \\(S\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\)"
+    ],
+    [
+     "B",
+     "\\(1\\)"
+    ],
+    [
+     "C",
+     "\\(2\\)"
+    ],
+    [
+     "D",
+     "not finite"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "51",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\phi_1, \\phi_2\\colon \\mathbb{R} \\rightarrow \\mathbb{R}\\) be non-constant and differentiable functions. Define \\(\\vec{v}=\\phi_1(t)\\hat{\\imath}+\\phi_2(t)\\hat{\\jmath}\\) and \\(\\dfrac{d\\vec{v}}{dt}=\\dfrac{d\\phi_1(t)}{dt}\\hat{\\imath}+\\dfrac{d\\phi_2(t)}{dt}\\hat{\\jmath}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{d\\vec{v}}{dt}=\\vec{0}\\)"
+    ],
+    [
+     "B",
+     "\\(\\vec{v}\\cdot\\dfrac{d\\vec{v}}{dt}=0 \\implies |\\vec{v}|\\) is constant"
+    ],
+    [
+     "C",
+     "\\(|\\vec{v}|\\) is constant \\(\\implies \\vec{v}\\cdot\\dfrac{d\\vec{v}}{dt}=0\\)"
+    ],
+    [
+     "D",
+     "\\(\\left|\\dfrac{d\\vec{v}}{dt}\\right|\\) is not constant for any choice of \\(\\phi_1\\) and \\(\\phi_2\\)"
+    ]
+   ],
+   "flags": [
+    "Printed hats are on dotless i, j; rendered as \\hat{\\imath}, \\hat{\\jmath}."
+   ]
+  },
+  {
+   "num": "52",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f, g : \\mathbb{R} \\rightarrow \\mathbb{R}\\) be such that \\(f(x)=x^k g(x)\\) where \\(k\\) is a positive integer. Suppose \\(g\\) is continuous at \\(x=0\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f\\) is continuous at \\(x=0\\) but not differentiable at \\(x=0\\)"
+    ],
+    [
+     "B",
+     "\\(f\\) is differentiable at \\(x=0\\)"
+    ],
+    [
+     "C",
+     "\\(f'(0)=0\\) for every positive integer \\(k\\)"
+    ],
+    [
+     "D",
+     "\\(f'(0)=g(0)\\) if \\(k=1\\) and \\(f'(0)=0\\) if \\(k\\geq 2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "53",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(z_1=a+ib\\) and \\(z_2=c+id\\) be complex numbers such that \\(|z_1|=|z_2|=1\\) and \\(\\mathrm{Re}(z_1\\overline{z_2})=0\\). Then the complex numbers \\(w_1=a+ic\\) and \\(w_2=b+id\\) always satisfy</p>",
+   "opts": [
+    [
+     "A",
+     "\\(|w_1|=|w_2|\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{Re}(w_1)=\\mathrm{Im}(w_2)\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{Re}(w_1\\overline{w_2})=0\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{Re}(w_1w_2)=2\\mathrm{Re}(w_1)\\mathrm{Re}(w_2)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "54",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For every \\(a \\in \\mathbb{R}\\), let \\(P_a\\) be the parabola given by \\(y=x^2+2ax+a\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "there is a common point which lies on \\(P_a\\) for each \\(a\\)"
+    ],
+    [
+     "B",
+     "there is no common point which lies on \\(P_a\\) for each \\(a\\)"
+    ],
+    [
+     "C",
+     "the vertex of the parabola \\(P_a\\) lies on the line \\(x=-a\\)"
+    ],
+    [
+     "D",
+     "the locus of the vertex of \\(P_a\\) is a parabola whose vertex is \\(\\left(-\\dfrac{1}{2}, \\dfrac{1}{4}\\right)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "55",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(x_0\\gt 0\\). For every natural number \\(n\\) define</p>\\[s_n=\\sin\\left(\\frac{\\pi x_0^n}{1+x_0^{2n}}\\right) \\text{ and } c_n=\\cos\\left(\\frac{\\pi x_0^n}{1+x_0^{2n}}\\right).\\]<p>Then for all \\(n\\)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(s_n^2+c_n^2=1\\)"
+    ],
+    [
+     "B",
+     "\\(s_n \\geq s_{n+1}\\)"
+    ],
+    [
+     "C",
+     "\\(c_n \\geq c_{n+1}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{s_n}{c_n} \\geq \\dfrac{s_{n+1}}{c_{n+1}}\\)"
+    ]
+   ],
+   "flags": [
+    "Key A, B, D kept as ticked. Note: if x0 = 1 the argument is pi/2 for every n, so c_n = 0 and option D's ratio is undefined; for x0 != 1 the keyed statements hold."
+   ]
+  },
+  {
+   "num": "56",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A carrom coin of radius \\(1.5\\,\\mathrm{cm}\\) and mass \\(5\\,\\mathrm{g}\\) strikes the side of the board at an angle \\(30^\\circ\\) with respect to the normal. The coin stays in contact with the side for \\(10^{-3}\\,\\mathrm{s}\\) and rebounds at an angle of \\(45^\\circ\\) with respect to the normal. The initial speed of the coin is \\(1\\,\\mathrm{m/s}\\) and its final speed is \\(0.7\\,\\mathrm{m/s}\\). The average impulsive force on the coin in the normal direction is about</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2\\,\\mathrm{N}\\)"
+    ],
+    [
+     "B",
+     "\\(4\\,\\mathrm{N}\\)"
+    ],
+    [
+     "C",
+     "\\(7\\,\\mathrm{N}\\)"
+    ],
+    [
+     "D",
+     "\\(14\\,\\mathrm{N}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "57",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 33",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A disc of mass \\(M\\) and radius \\(R\\) rolls without slipping on a horizontal surface (see figure).</p><p style=\"text-align:center\"><img src=\"img/57_fig.png\" alt=\"Disc of radius R rolling clockwise on a horizontal surface with centre velocity v0 to the right; point P fixed at height 5R/2 above the surface, to the left of the disc\"></p><p>If the speed of its centre is \\(v_0\\), then the magnitude of the angular momentum of the disc about a fixed point P at a height \\(5R/2\\) above the horizontal surface</p>",
+   "opts": [
+    [
+     "A",
+     "increases continuously as the disc moves away from P until it attains a constant value \\(\\dfrac{5}{2}Mv_0R\\)."
+    ],
+    [
+     "B",
+     "decreases continuously as the disc moves away from P until it attains a constant value \\(\\dfrac{3}{2}Mv_0R\\)."
+    ],
+    [
+     "C",
+     "is constant and equal to \\(Mv_0R\\)."
+    ],
+    [
+     "D",
+     "is constant and equal to \\(2Mv_0R\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "58",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 34",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The pressure (\\(P\\)) versus temperature (\\(T\\)) plot of a cyclic process for an ideal gas is shown in the figure.</p><p style=\"text-align:center\"><img src=\"img/58_fig.png\" alt=\"P-T plot: I at (T0, P0) to II at (T0, 3P0) vertically; II to III at (2T0, 6P0) along a straight line; III to IV at (2T0, 2P0) vertically down; IV back to I along a straight line\"></p><p>The corresponding density (\\(\\rho\\)) versus temperature (\\(T\\)) plot will be</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/58_optA.png\" alt=\"rho-T plot: rectangle with I top-left, IV top-right, II bottom-left, III bottom-right; arrows I to II down, II to III right, III to IV up, IV to I left\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/58_optB.png\" alt=\"rho-T plot: rectangle with II top-left, III top-right, I bottom-left, IV bottom-right; arrows I to II up, II to III right, III to IV down, IV to I left\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/58_optC.png\" alt=\"rho-T plot: II top-left to III right along a slightly falling curve, III down to IV, IV to I left along a rising curve, I up to II\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/58_optD.png\" alt=\"rho-T plot: all states on one horizontal line, II and I at left, III and IV at right, arrows in both directions\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "59",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 35",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A thick walled, hollow metallic cylinder has height \\(h\\) and inner and outer radii \\(r_1\\) and \\(r_2\\), respectively. It contains water which is heated with a constant power source so that its temperature is maintained at \\(T_1\\). In the steady state, the temperature of the inner and outer isothermal surfaces of the cylinder are \\(T_1\\) and \\(T_2\\), respectively. The temperature difference \\((T_1-T_2)\\) is proportional to</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{r_2-r_1}{h(r_2+r_1)}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{\\ln(r_2/r_1)}{h}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{r_2-r_1}{hr_2}\\ln(r_2/r_1)\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{r_2-r_1}{r_2r_1}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "60",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 36",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A source of sound emitting at a frequency \\(f\\) is moving towards a wall with speed \\(v_\\mathrm{b}\\). If \\(v\\) is the speed of sound then the beat frequency heard by a stationary observer behind the source is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{v_\\mathrm{b}}{v-v_\\mathrm{b}}f\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{v_\\mathrm{b}}{v+v_\\mathrm{b}}f\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{2v_\\mathrm{b}v}{v^2-v_\\mathrm{b}^2}f\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{2v_\\mathrm{b}^2}{v^2-v_\\mathrm{b}^2}f\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "61",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 36",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The distance between an object and a screen is \\(18\\,\\mathrm{cm}\\). A lens of focal length \\(4\\,\\mathrm{cm}\\) is placed between them so that the image of the object is formed on the screen. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the lens is \\(6\\,\\mathrm{cm}\\) from the screen and the image is twice the size of the object."
+    ],
+    [
+     "B",
+     "the lens is \\(12\\,\\mathrm{cm}\\) from the screen and the image is twice the size of the object."
+    ],
+    [
+     "C",
+     "the lens is \\(9\\,\\mathrm{cm}\\) from the screen and the image is the same size as the object."
+    ],
+    [
+     "D",
+     "the lens is \\(15\\,\\mathrm{cm}\\) from the screen and the image is five times the size of the object."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "62",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle performs simple harmonic motion. A large number of snapshots of its position are taken at random. A histogram of these positions will</p>",
+   "opts": [
+    [
+     "A",
+     "have a minimum around the mean position."
+    ],
+    [
+     "B",
+     "have a maximum around the mean position."
+    ],
+    [
+     "C",
+     "resemble a sinusoidal curve."
+    ],
+    [
+     "D",
+     "be almost flat."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "63",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the circuit with an ideal p-n diode as shown. Let \\(V_\\mathrm{P}\\) be the voltage applied at the terminal P. The equivalent resistance between the terminals P and Q is \\(R_1\\) when \\(V_\\mathrm{P}=+5.0\\,\\mathrm{V}\\), and \\(R_2\\) when \\(V_\\mathrm{P}=-5.0\\,\\mathrm{V}\\).</p><p style=\"text-align:center\"><img src=\"img/63_circuit.png\" alt=\"Circuit between terminal P and grounded terminal Q: top branch has R then a diode pointing toward Q; bottom branch has R then R; a vertical R connects the midpoints of the top and bottom branches\"></p><p>Then,</p>",
+   "opts": [
+    [
+     "A",
+     "\\(R_1=\\dfrac{5R}{3}\\) and \\(R_2=\\dfrac{3R}{5}\\)"
+    ],
+    [
+     "B",
+     "\\(R_1=\\dfrac{3R}{5}\\) and \\(R_2=\\dfrac{5R}{3}\\)"
+    ],
+    [
+     "C",
+     "\\(R_1=\\dfrac{2R}{3}\\) and \\(R_2=\\dfrac{5R}{3}\\)"
+    ],
+    [
+     "D",
+     "\\(R_1=\\dfrac{5R}{3}\\) and \\(R_2=\\dfrac{2R}{3}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "64",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 38",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Four infinitely long parallel wires pass through the four corners of a square PQRS of side \\(a\\) that lies in a plane perpendicular to the wires (see figure).</p><p style=\"text-align:center\"><img src=\"img/64_fig.png\" alt=\"Square with Q top-left and P bottom-left (currents out of page), R top-right and S bottom-right (currents into page), side a, centre O\"></p><p>They all carry equal steady currents \\(I\\). Currents in the wires passing through P and Q point out of the page, and the currents in the wires passing through R and S point into the page as shown in the figure. The magnitude of the magnetic field at the centre O of the square is</p>",
+   "opts": [
+    [
+     "A",
+     "zero"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{2\\mu_0I}{\\pi a}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{2\\sqrt{2}\\mu_0I}{\\pi a}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\sqrt{2}\\mu_0I}{\\pi a}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "65",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 39",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider two semi-infinite flat plates lying parallel to the \\(xy\\)-plane at \\(z=+d\\) and \\(z=-d\\), carrying uniform surface charge densities \\(+\\sigma\\) and \\(-\\sigma\\), respectively. The plates extend from \\(x=0\\) to \\(x=-\\infty\\) and from \\(y=-\\infty\\) to \\(y=+\\infty\\). The direction of the electric field at a point whose coordinates are \\((0,0,2d)\\) is along</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\hat{k}\\)"
+    ],
+    [
+     "B",
+     "\\(\\hat{\\imath}\\)"
+    ],
+    [
+     "C",
+     "\\(-\\hat{\\imath}\\)"
+    ],
+    [
+     "D",
+     "\\(\\hat{\\imath}+\\hat{k}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "66",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 39",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A solenoid is constructed by winding a wire of diameter \\(d\\) around a cylinder of a fixed height \\(h\\) and a fixed radius \\(r\\) (\\(h \\gg r \\gg d\\)) such that a magnetic field of a fixed magnitude \\(B\\) is produced along the axis of the cylinder when an appropriate current is passed through the wire. The winding must be tight, with negligible space left between adjacent turns, and there is only one layer of wire on the cylinder. Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The number of turns per unit length is proportional to \\(1/d\\)."
+    ],
+    [
+     "B",
+     "The resistance of the wire is proportional to \\(1/d\\)."
+    ],
+    [
+     "C",
+     "The current required to be passed through the wire is proportional to \\(1/d\\)."
+    ],
+    [
+     "D",
+     "The heat produced in the wire when the requisite current is passed through it is proportional to \\(1/d\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "67",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A tuning fork is used to set up a wave in a pipe of length \\(L\\) closed at one end (see figure).</p><p style=\"text-align:center\"><img src=\"img/67_fig.png\" alt=\"Pipe of length L drawn with a wall at the left end; two standing-wave envelope curves meet at P3 on the left end, spread to touch the top and bottom walls at P2, cross, and spread again to the top and bottom at the right end P1\"></p><p>Then,</p>",
+   "opts": [
+    [
+     "A",
+     "the wavelength is \\(\\lambda=3L/2\\)."
+    ],
+    [
+     "B",
+     "P\\(_3\\) is a displacement node and the displacement is zero at P\\(_3\\)."
+    ],
+    [
+     "C",
+     "P\\(_2\\) is a pressure node and the pressure is zero at P\\(_2\\)."
+    ],
+    [
+     "D",
+     "the arrangement can be used to obtain the speed of sound in air."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "68",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two solid blocks at temperatures \\(T_1\\) and \\(T_2\\) (\\(T_1\\lt T_2\\)) are put in thermal contact for a long time inside an insulated container. Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "Subsequent spontaneous regaining of the initial temperatures by the two blocks does not violate the first law of thermodynamics."
+    ],
+    [
+     "B",
+     "The amount of energy released by the hot block is equal to the amount absorbed by the cold block."
+    ],
+    [
+     "C",
+     "The entropy of the system is maximum when thermal equlibrium is attained."
+    ],
+    [
+     "D",
+     "The decrease in entropy of the hot block is equal in magnitude to the increase in entropy of the cold block."
+    ]
+   ],
+   "flags": [
+    "Option C spelling 'equlibrium' reproduced exactly as printed."
+   ]
+  },
+  {
+   "num": "69",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle executes simple harmonic motion with time period \\(T\\), amplitude \\(A\\) and maximum speed \\(V_\\mathrm{m}\\). The particle is at the mean position when \\(t=0\\). If \\(y\\) is the displacement from the mean position and \\(v\\) is the speed, then choose the correct statement(s) from the following in the time interval \\(0\\leq t\\leq T/4\\).</p>",
+   "opts": [
+    [
+     "A",
+     "For \\(v=V_\\mathrm{m}/2,\\ y\\gt A/2\\)"
+    ],
+    [
+     "B",
+     "At \\(y=A/2\\), the kinetic and potential energies are equal."
+    ],
+    [
+     "C",
+     "The magnitude of the acceleration at \\(y=A/2\\) is twice that at \\(y=A/4\\)."
+    ],
+    [
+     "D",
+     "At \\(t=T/8,\\ y\\gt A/2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "70",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green tick(s) on the official CBT master question sheet (NEST 2018 Session 1), PDF page 41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The force acting on a particle is given by \\(\\alpha\\vec{\\beta}\\times\\vec{p}\\) where \\(\\alpha\\) is a constant, \\(\\vec{\\beta}\\) is a constant vector of magnitude \\(\\beta\\) and \\(\\vec{p}\\) is the linear momentum of the particle. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the dimension of \\(\\alpha\\beta\\) is \\([M\\cdot T^{-1}]\\)."
+    ],
+    [
+     "B",
+     "the component of \\(\\vec{p}\\) along \\(\\vec{\\beta}\\) is a constant."
+    ],
+    [
+     "C",
+     "\\(\\vec{p}\\) is perpendicular to \\(\\mathrm{d}\\vec{p}/\\mathrm{dt}\\)."
+    ],
+    [
+     "D",
+     "the magnitude of \\(\\vec{p}\\) is a constant."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

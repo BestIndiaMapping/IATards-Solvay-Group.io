@@ -1,0 +1,256 @@
+{
+ "paper": "2022-1",
+ "part": "B",
+ "solutions": {
+  "35": {
+   "html": "<p>For every circle, perimeter \\(=2\\pi r\\) and diameter \\(=2r\\), so the ratio is \\(\\dfrac{2\\pi r}{2r}=\\pi\\), independent of the size of the circle. Lambert proved in 1761 that \\(\\pi\\) is irrational: it cannot be written as \\(p/q\\) with integers \\(p,q\\).</p><p>(A) and (B) are therefore false. (D) is the common trap: \\(22/7=3.142857\\ldots\\) is only a rational approximation of \\(\\pi=3.141592\\ldots\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "36": {
+   "html": "<p>Use the sum and product of roots of \\(3x^2+10x+6=0\\):</p>\\[\\alpha+\\beta=-\\frac{10}{3},\\qquad \\alpha\\beta=\\frac{6}{3}=2.\\]<p>Then</p>\\[\\frac{1}{\\alpha^2}+\\frac{1}{\\beta^2}=\\frac{\\alpha^2+\\beta^2}{(\\alpha\\beta)^2}=\\frac{(\\alpha+\\beta)^2-2\\alpha\\beta}{(\\alpha\\beta)^2}=\\frac{\\frac{100}{9}-4}{4}=\\frac{64/9}{4}=\\frac{16}{9}.\\]<p>(B) is the reciprocal. (C) \\(25/9=\\frac{100/9}{4}\\) comes from dropping the \\(-2\\alpha\\beta\\) term.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "37": {
+   "html": "<p>This is Bayes' theorem. Each class is chosen with probability \\(\\tfrac12\\).</p><ul><li>\\(P(\\text{girl}\\mid \\text{XI})=\\dfrac{6}{10}=\\dfrac35\\)</li><li>\\(P(\\text{girl}\\mid \\text{XII})=\\dfrac{3}{7}\\)</li></ul>\\[P(\\text{XI}\\mid \\text{girl})=\\frac{\\tfrac12\\cdot\\tfrac35}{\\tfrac12\\cdot\\tfrac35+\\tfrac12\\cdot\\tfrac37}=\\frac{\\tfrac{3}{10}}{\\tfrac{3}{10}+\\tfrac{3}{14}}=\\frac{\\tfrac{21}{70}}{\\tfrac{21}{70}+\\tfrac{15}{70}}=\\frac{21}{36}=\\frac{7}{12}.\\]<p>(B) \\(3/5\\) is just \\(P(\\text{girl}\\mid\\text{XI})\\), not the reverse conditional. (C) \\(2/3=6/9\\) treats all 17 students as one pool (6 of the 9 girls), which ignores that the class is chosen first with equal probability.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "38": {
+   "html": "<p>Pair the terms from the two ends. Since \\(\\cos(\\pi-\\theta)=-\\cos\\theta\\),</p>\\[\\cos\\frac{k\\pi}{2022}+\\cos\\frac{(2022-k)\\pi}{2022}=\\cos\\frac{k\\pi}{2022}+\\cos\\left(\\pi-\\frac{k\\pi}{2022}\\right)=0.\\]<p>The terms \\(k=1,\\dots,1010\\) pair with \\(k=2021,\\dots,1012\\) and cancel, leaving only the middle term \\(k=1011\\):</p>\\[\\cos\\frac{1011\\pi}{2022}=\\cos\\frac{\\pi}{2}=0.\\]<p>So the whole sum is \\(0\\). Geometrically, the angles are symmetric about \\(\\pi/2\\) on \\((0,\\pi)\\), where cosine is an odd function about \\(\\pi/2\\).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "39": {
+   "html": "<p>Compare the graphs of \\(y=e^{-x}\\) and \\(y=\\sin x\\).</p><ul><li>For \\(x\\le 0\\): \\(e^{-x}\\ge 1\\ge\\sin x\\), with equality impossible at the same point (at \\(x=0\\), \\(1\\ne 0\\)). No solutions.</li><li>For \\(x\\gt 0\\): \\(0\\lt e^{-x}\\lt 1\\). On each interval \\([2n\\pi,(2n+1)\\pi]\\), \\(n=0,1,2,\\dots\\), \\(\\sin x\\) rises from 0 to 1 and falls back to 0. At both ends \\(\\sin x=0\\lt e^{-x}\\), while at the middle \\(\\sin x=1\\gt e^{-x}\\). By the intermediate value theorem the curves cross at least twice on each such interval. On the intervals where \\(\\sin x\\lt 0\\) there is no crossing.</li></ul><p>There are infinitely many positive intervals, so infinitely many solutions (roughly \\(x\\approx n\\pi\\) for large \\(n\\)), certainly more than 1000. (A)–(C) count only the first few crossings.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "40": {
+   "html": "<p>Continuity means \\(f(0)=\\lim_{x\\to0}f(x)\\). Rationalise the numerator:</p>\\[\\sqrt{9-x}-\\sqrt{9+x}=\\frac{(9-x)-(9+x)}{\\sqrt{9-x}+\\sqrt{9+x}}=\\frac{-2x}{\\sqrt{9-x}+\\sqrt{9+x}}.\\]<p>So</p>\\[f(x)=\\frac{x}{\\sin x}\\cdot\\frac{1}{\\cos x}\\cdot\\frac{-2}{\\sqrt{9-x}+\\sqrt{9+x}}\\;\\xrightarrow{x\\to0}\\;1\\cdot1\\cdot\\frac{-2}{3+3}=-\\frac13.\\]<p>Hence \\(f(0)=-\\tfrac13\\). (D) comes from seeing that the numerator vanishes at 0 and forgetting that the denominator does too. (B) \\(-\\tfrac16\\) drops the factor 2 from \\(-2x\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "41": {
+   "html": "<p>Factorise: \\(x^2-y^2=(x-y)(x+y)=2022\\).</p><p>The two factors \\(x-y\\) and \\(x+y\\) differ by \\(2y\\), an even number, so they have the same parity.</p><ul><li>Both odd: their product is odd, but 2022 is even.</li><li>Both even: their product is divisible by 4, but \\(2022=2\\times1011\\) with 1011 odd, so \\(2022\\equiv 2\\pmod 4\\).</li></ul><p>Either way we get a contradiction, so there are no natural-number solutions and \\(|S|=0\\). (A general fact: a number of the form \\(4k+2\\) is never a difference of two squares.)</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "42": {
+   "html": "<p>Write \\(a=\\dfrac{s+u}{2},\\ b=\\dfrac{s-u}{2}\\) with \\(s=a+b\\), \\(u=a-b\\). Then \\(a^2+b^2=\\dfrac{s^2+u^2}{2}=4\\), so \\(s=\\sqrt{8-u^2}\\) with \\(u\\in[-2,2]\\) (the endpoints \\(u=\\pm2\\) give \\(a\\) or \\(b\\) equal to 0). Now</p>\\[4^a+4^b=2^{2a}+2^{2b}=2^{s}\\left(2^{u}+2^{-u}\\right)=2^{\\sqrt{8-u^2}}\\left(2^{u}+2^{-u}\\right).\\]<p>At \\(u=0\\) (\\(a=b=\\sqrt2\\)): \\(2^{2\\sqrt2}\\cdot 2=2^{1+2\\sqrt2}\\approx14.21\\). At the endpoints (\\(a=2,b=0\\)): \\(16+1=17\\). Checking along the arc \\(a=2\\cos t,\\ b=2\\sin t\\):</p><table><tr><th>\\(t\\)</th><td>0°</td><td>18°</td><td>36°</td><td>45°</td><td>54°</td><td>72°</td><td>90°</td></tr><tr><th>\\(4^a+4^b\\)</th><td>17.00</td><td>16.33</td><td>14.53</td><td>14.21</td><td>14.53</td><td>16.33</td><td>17.00</td></tr></table><p>The minimum is at \\(a=b=\\sqrt2\\): \\(2^{1+2\\sqrt2}\\). (Careful: the AM–GM bound \\(4^a+4^b\\ge 2^{1+a+b}\\ge 2^{3}\\) is never attained: equality in AM–GM needs \\(a=b\\), but \\(a+b=2\\) happens only at an endpoint, where \\(a\\ne b\\).) Options (A), (C), (D) are all below 8, smaller than any value the expression actually takes.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "43": {
+   "html": "<p>Factor the cubic: \\(x=2\\) is a root since \\(8-4-2-2=0\\), so</p>\\[x^3-x^2-x-2=(x-2)(x^2+x+1),\\qquad S=\\{2,\\ \\omega,\\ \\omega^2\\},\\]<p>where \\(\\omega=e^{2\\pi i/3}\\), \\(\\omega^3=1\\), \\(1+\\omega+\\omega^2=0\\).</p><ul><li>\\(x=2\\): \\(2^{2020}+2^{202}+1\\gt0\\), not a root.</li><li>\\(x=\\omega\\): \\(2020=3\\cdot673+1\\), \\(202=3\\cdot67+1\\), so \\(\\omega^{2020}+\\omega^{202}+1=2\\omega+1=i\\sqrt3\\ne0\\).</li><li>\\(x=\\omega^2\\): \\(\\omega^{4040}+\\omega^{404}+1\\); \\(4040\\equiv2\\), \\(404\\equiv2\\pmod 3\\), so it equals \\(2\\omega^2+1=-i\\sqrt3\\ne0\\).</li></ul><p>No element of \\(S\\) lies in \\(T\\), so \\(|S\\cap T|=0\\). (Had the exponents been \\(\\equiv1\\) and \\(\\equiv2\\pmod3\\), \\(\\omega\\) would have been a common root, which is the trap behind options (B)/(C).)</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "44": {
+   "html": "<p>Let the full cone have volume \\(V=\\tfrac13\\pi r^2h\\). Similar cones scale as the cube of height.</p><p>Upright (base down, tip up): the empty part above the liquid is a small cone of height \\(h/2\\), volume \\(\\left(\\tfrac12\\right)^3V=\\tfrac{V}{8}\\). So the liquid volume is \\(V-\\tfrac V8=\\tfrac{7V}{8}\\).</p><p>Inverted (tip down): the liquid forms a cone of height \\(H\\) from the tip, volume \\(\\left(\\tfrac Hh\\right)^3V\\). Setting this equal to \\(\\tfrac{7V}{8}\\):</p>\\[\\left(\\frac Hh\\right)^3=\\frac78\\;\\Rightarrow\\;H=\\frac{7^{1/3}}{2}\\,h\\approx0.956\\,h.\\]<p>(A) assumes volume is linear in height. (B) and (D) have the wrong dimensions (length\\(^2\\)).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "45": {
+   "html": "<p>Use \\(X\\setminus Y=X\\cap Y^c\\).</p><ul><li>(A) \\(P\\cup(Q\\setminus P)=P\\cup Q\\), which equals \\(Q\\) only if \\(P\\subseteq Q\\). Counterexample: \\(P=\\{1\\},Q=\\{2\\}\\) gives \\(\\{1,2\\}\\ne\\{2\\}\\). False.</li><li>(B) If \\(R\\subset Q\\), then \\(R\\cup(Q\\setminus R)=Q\\) (the parts of \\(Q\\) inside and outside \\(R\\)). Hence \\(P\\cap(R\\cup(Q\\setminus R))=P\\cap Q\\). True.</li><li>(C) \\(P=\\{1\\},Q=\\{2\\},R=\\{3\\}\\): left side \\(\\{1,2\\}\\); right side \\(\\{1,2\\}\\setminus\\{1,3\\}=\\{2\\}\\). False.</li><li>(D) In general \\(R\\cup(Q\\setminus R)=R\\cup Q\\), so the left side is \\(P\\cap(R\\cup Q)=R\\cup(P\\cap Q)\\) when \\(R\\subset P\\). This equals \\(P\\cap Q\\) only if \\(R\\subseteq Q\\). Counterexample: \\(P=\\{1,2\\},R=\\{1\\},Q=\\{2\\}\\): left \\(\\{1,2\\}\\), right \\(\\{2\\}\\). False.</li></ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "46": {
+   "html": "<p>PARALLEL has 8 letters: P, R, E once each, A twice, L three times.</p><p>Glue P and R into one block. The block can be PR or RP: 2 ways. Now arrange 7 units [PR], A, A, L, L, L, E, with repeats:</p>\\[\\frac{7!}{2!\\,3!}=\\frac{5040}{12}=420.\\]<p>Total \\(=2\\times420=840\\).</p><p>(B) 420 forgets that P and R can swap inside the block. (C) 5040 \\(=7!\\) ignores the repeated letters. (D) \\(2520=7!/2!\\) allows for the repeated A's but not the three L's (and also omits the factor 2).</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "47": {
+   "html": "<p>Divide by \\(|x-y|\\) for \\(x\\ne y\\):</p>\\[\\left|\\frac{f(x)-f(y)}{x-y}\\right|\\le|x-y|^{1/2}\\xrightarrow{y\\to x}0.\\]<p>So \\(f'(x)\\) exists and equals 0 for every \\(x\\); hence \\(f\\) is constant, \\(f\\equiv c\\). Every such \\(f\\) is a constant, and every constant works. Judge each option over all such \\(f\\):</p><ul><li>(A) False. Take \\(f\\equiv1\\): at \\(x=0\\) it needs \\(1\\le0\\).</li><li>(B) True. \\(|f(x)|=|c|\\), so \\(M=|c|\\) works.</li><li>(C) True. A constant is differentiable with \\(f'=0\\); this follows directly from the limit above.</li><li>(D) False. \\(f(1)=f(0)=c\\), not less.</li></ul><p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "48": {
+   "html": "<p>Say \\(m\\gt n\\). Look at eigenvalues: if \\(PX=\\lambda X\\) with \\(X\\ne0\\), then \\(P^kX=\\lambda^kX\\), so \\(P^m=P^n\\) gives \\((\\lambda^m-\\lambda^n)X=0\\), i.e. \\(\\lambda^n(\\lambda^{m-n}-1)=0\\). Thus \\(\\lambda=0\\) or \\(\\lambda^{m-n}=1\\), so \\(|\\lambda|=0\\) or \\(|\\lambda|=1\\).</p><ul><li>(A) False. \\(P=\\mathrm{diag}(1,0,0)\\) satisfies \\(P^2=P\\) but is not \\(I\\).</li><li>(B) False. \\(P=-I\\) satisfies \\(P^2=P^4\\) (both \\(I\\)), yet \\(PX=X\\) forces \\(X=0\\). (Also a nilpotent \\(P\\) with \\(P^2=0\\) has \\(P^2=P^3\\) and no eigenvalue 1.)</li><li>(C) False. \\(P=I\\) satisfies \\(P^2=P\\) and no power is zero.</li><li>(D) True, by the eigenvalue argument above; both values occur (e.g. \\(\\mathrm{diag}(1,0,0)\\)).</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "49": {
+   "html": "<p>\\(f(n)=p^{-\\nu(n)}\\) is the \\(p\\)-adic absolute value: the more factors of \\(p\\), the <i>smaller</i> \\(f(n)\\).</p><ul><li>(A) False. \\(\\nu(p^r)=r\\), so \\(f(p^r)=p^{-r}\\gt p^{-s}=f(p^s)\\) when \\(r\\lt s\\).</li><li>(B) False. If \\(m\\mid n\\) then \\(\\nu(m)\\le\\nu(n)\\), so \\(f(m)\\ge f(n)\\). Example: \\(m=1,n=p\\): \\(f(1)=1\\gt f(p)=1/p\\).</li><li>(C) True. Unique factorisation gives \\(\\nu(nm)=\\nu(n)+\\nu(m)\\), so \\(f(nm)=p^{-\\nu(n)}p^{-\\nu(m)}=f(n)f(m)\\).</li><li>(D) False. The right side is \\(\\max(f(n),f(m))\\); the true rule is only \\(f(n+m)\\le\\max(f(n),f(m))\\). Counterexample: \\(p=2,n=m=1\\): \\(f(2)=\\tfrac12\\), but \\(\\max=2^0=1\\).</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "50": {
+   "html": "<p>\\(V\\) is the plane through the origin spanned by \\(\\vec P,\\vec Q\\). Its normal is \\(\\vec N=\\vec P\\times\\vec Q\\ne\\vec0\\), and \\(V=\\{\\vec S:\\vec S\\cdot\\vec N=0\\}\\).</p><ul><li>(A) True. \\(\\vec R\\times\\vec N\\) is perpendicular to \\(\\vec N\\), so it lies in \\(V\\).</li><li>(B) True. Given \\(\\vec S\\in V\\), try \\(\\vec R=\\dfrac{\\vec N\\times\\vec S}{|\\vec N|^2}\\). Using \\(\\vec a\\times(\\vec b\\times\\vec c)=\\vec b(\\vec a\\cdot\\vec c)-\\vec c(\\vec a\\cdot\\vec b)\\):\\[(\\vec N\\times\\vec S)\\times\\vec N=-\\vec N\\times(\\vec N\\times\\vec S)=-\\left[\\vec N(\\vec N\\cdot\\vec S)-\\vec S|\\vec N|^2\\right]=|\\vec N|^2\\vec S,\\]since \\(\\vec N\\cdot\\vec S=0\\). So \\(\\vec R\\times\\vec N=\\vec S\\).</li><li>(C) False. \\(\\vec S_1\\times\\vec S_2\\) is parallel to \\(\\vec N\\). For \\(\\vec S_1=\\vec P,\\vec S_2=\\vec Q\\) it is \\(\\vec N\\ne\\vec 0\\), which is not in \\(V\\).</li><li>(D) False. \\(\\vec R_2=\\vec R_1+\\vec N\\) gives the same product, since \\(\\vec N\\times\\vec N=\\vec0\\).</li></ul><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "51": {
+   "html": "<p>Let \\(a=z_1-z_2,\\ b=z_2-z_3,\\ c=z_3-z_1\\), all non-zero, with \\(a+b+c=0\\). The given condition is equivalent to</p>\\[a^2+b^2+c^2=2(z_1^2+z_2^2+z_3^2)-2(z_1z_2+z_2z_3+z_3z_1)=0.\\]<p>From \\((a+b+c)^2=0\\) we then get \\(ab+bc+ca=0\\). So \\(a,b,c\\) are the roots of \\(t^3-(a+b+c)t^2+(ab+bc+ca)t-abc=t^3-abc\\).</p><ul><li>(D) True. \\(a,b,c\\) are the three cube roots of the fixed number \\(abc\\).</li><li>(A) True. Cube roots of one number have equal modulus and differ by factors \\(\\omega,\\omega^2\\): \\(b=\\omega a\\) or \\(\\omega^2 a\\). Then \\(|z_1-z_2|=|z_2-z_3|=|z_3-z_1|\\), an equilateral triangle.</li><li>(C) True. Since \\(a+b+c=0\\), \\(a^3+b^3+c^3=3abc\\ne0\\) because the \\(z\\)'s are distinct.</li><li>(B) False. Its points are \\(a,\\ b,\\ a+b=-c\\). With \\(a=1,b=\\omega,c=\\omega^2\\): the points \\(1,\\ \\omega,\\ -\\omega^2=e^{i\\pi/3}\\) have side lengths \\(1,1,\\sqrt3\\). Not equilateral.</li></ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "52": {
+   "html": "<p>Check each property against what we know about charge and mass.</p><ul><li>(A) False. Charge can be positive or negative; only mass is non-negative.</li><li>(B) False. Charge is strictly conserved. Rest mass is not: in nuclear reactions or pair annihilation, mass converts to energy (\\(E=mc^2\\)).</li><li>(C) False. Two equal charges repel electrically. For any real particle (e.g. two electrons) the Coulomb repulsion far exceeds the gravitational attraction.</li><li>(D) True. Both have magnitude only, no direction: both are scalars.</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "53": {
+   "html": "<p>Build each dimension from its definition.</p><ul><li>Pressure \\(=\\dfrac{F}{A}=\\dfrac{\\mathrm{MLT^{-2}}}{\\mathrm{L^2}}=\\mathrm{ML^{-1}T^{-2}}\\). (A) correct.</li><li>Power \\(=\\dfrac{E}{t}=\\dfrac{\\mathrm{ML^2T^{-2}}}{\\mathrm T}=\\mathrm{ML^2T^{-3}}\\). (B) correct.</li><li>Impulse \\(=F\\,\\Delta t=\\Delta p=\\mathrm{MLT^{-1}}\\), not \\(\\mathrm{MLT^{-2}}\\) (that is force). (C) is <b>incorrect</b>.</li><li>Energy flux \\(=\\dfrac{\\text{power}}{\\text{area}}=\\dfrac{\\mathrm{ML^2T^{-3}}}{\\mathrm{L^2}}=\\mathrm{ML^0T^{-3}}\\). (D) correct.</li></ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "54": {
+   "html": "<p>(The stem calls A the \"top\" surface, but the figure shows A as the lower face touching the water and B as the upper face. That is the set-up used here.)</p><p>Use work–energy, ignoring viscous drag. Let the cross-section be \\(S\\) and the depth submerged be \\(y\\). The cylinder's mass is \\(m=\\rho S h\\). The buoyant force \\(\\rho_w S y g\\) grows linearly with \\(y\\), so its work from \\(y=0\\) to \\(y=h\\) is</p>\\[W_b=-\\int_0^h\\rho_w S g\\,y\\,dy=-\\tfrac12\\rho_w S g h^2.\\]<p>Energy balance:</p>\\[\\tfrac12\\rho S h\\,v^2=\\rho S h\\,g h-\\tfrac12\\rho_w S g h^2\\;\\Rightarrow\\;v^2=gh\\left(2-\\frac{\\rho_w}{\\rho}\\right)=gh\\,(2-0.2)=1.8\\,gh.\\]<p>With \\(h=2.0\\) m: \\(v^2=1.8\\times9.8\\times2=35.3\\), \\(v\\approx5.9\\ \\mathrm{m\\,s^{-1}}\\) (exactly \\(6\\) with \\(g=10\\)). Closest option: \\(6\\ \\mathrm{m\\,s^{-1}}\\).</p><p>(A) \\(5.5\\) and (C) \\(5\\) overestimate the buoyancy loss. (D) \\(6.5\\) is impossible: it exceeds even the free-fall speed \\(\\sqrt{2gh}\\approx6.3\\ \\mathrm{m\\,s^{-1}}\\), and buoyancy only slows the cylinder.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "55": {
+   "html": "<p>A pump with constant volumetric speed \\(S\\) removes gas at the current pressure. The number of molecules removed per second is proportional to \\(SP\\), so at fixed \\(V\\) and \\(T\\):</p>\\[V\\frac{dP}{dt}=-SP\\;\\Rightarrow\\;P(t)=P_0\\,e^{-St/V}\\;\\Rightarrow\\;t=\\frac VS\\ln\\frac{P_0}{P}.\\]<p>Substitute \\(V=1000\\ \\mathrm L\\), \\(S=200\\ \\mathrm{L\\,s^{-1}}\\), \\(P_0/P=10^{-3}/10^{-6}=10^3\\):</p>\\[t=\\frac{1000}{200}\\ln(10^3)=5\\times6.908\\approx34.5\\ \\mathrm s.\\]<p>Closest option: 34.0 s. Options (A), (B) and (D) would need the factor \\(\\ln(P_0/P)\\) to be 6.0, 6.4 or 7.2, but \\(\\ln10^3=6.91\\). The whole method is the time constant \\(V/S=5\\) s times \\(\\ln(P_0/P)\\).</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "56": {
+   "html": "<p>Star luminosity: \\(L=4\\pi R_S^2\\,\\sigma T_S^4\\). At distance \\(R_{SE}\\) the flux is \\(\\dfrac{L}{4\\pi R_{SE}^2}\\), and the planet intercepts it over its cross-section \\(\\pi R_E^2\\). The planet radiates from its whole surface \\(4\\pi R_E^2\\). In balance:</p>\\[\\pi R_E^2\\,\\frac{R_S^2}{R_{SE}^2}\\,\\sigma T_S^4=4\\pi R_E^2\\,\\sigma T_E^4\\;\\Rightarrow\\;T_E=T_S\\left(\\frac{R_S}{2R_{SE}}\\right)^{1/2}.\\]<ul><li>(A) False. \\(R_E\\) cancels.</li><li>(B) False. \\(T_E\\propto R_{SE}^{-1/2}\\), not \\(R_{SE}^{-1}\\).</li><li>(C) False. \\(\\sigma\\) cancels.</li><li>(D) True. \\(T_E\\propto R_S^{1/2}\\).</li></ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "57": {
+   "html": "<p>Newton's second law: \\(m\\dfrac{dv}{dt}=F-Cv^2\\). Terminal speed (where acceleration vanishes):</p>\\[v_t=\\sqrt{\\frac FC}=\\sqrt{\\frac{10}{10}}=1\\ \\mathrm{m\\,s^{-1}}.\\]<p>With the numbers, \\(10\\,\\dfrac{dv}{dt}=10-10v^2\\), i.e. \\(\\dfrac{dv}{dt}=1-v^2\\). Separate and integrate from rest:</p>\\[t=\\int_0^{v}\\frac{dv'}{1-v'^2}=\\tanh^{-1}v\\;\\Rightarrow\\;v(t)=\\tanh t.\\]<p>Half the terminal speed, \\(v=0.5\\):</p>\\[t=\\tanh^{-1}(0.5)=\\tfrac12\\ln3\\approx0.55\\ \\mathrm s.\\]<p>Closest option: 0.5 s. (C) 0.8 and (A) 1.3 would correspond to \\(v=0.66\\) and \\(0.86\\ \\mathrm{m\\,s^{-1}}\\). (D) 0.1 s is too short: even with no drag, reaching 0.5 m/s at \\(a=1\\ \\mathrm{m\\,s^{-2}}\\) takes 0.5 s.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "58": {
+   "html": "<p>The readings are spread uniformly over an interval of width \\(w=105.0-95.0=10.0\\) cm. For a uniform distribution of width \\(w\\), the variance is \\(w^2/12\\):</p>\\[\\sigma=\\frac{w}{\\sqrt{12}}=\\frac{10.0}{3.464}\\approx2.9\\ \\mathrm{cm}\\approx3\\ \\mathrm{cm}.\\]<p>(A) 5.0 cm is the half-width, i.e. the maximum deviation, not the standard deviation. (D) 0.1 cm is the least count, which sets the reading resolution and has nothing to do with the spread here. (C) is too small.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "59": {
+   "html": "<p>An electromagnetic wave is transverse: its electric field (the polarisation direction) is perpendicular to the propagation direction. So the dot product is zero:</p>\\[(-2\\hat\\imath+3\\hat\\jmath-\\hat k)\\cdot(5\\hat\\imath+b\\hat\\jmath+2\\hat k)=-10+3b-2=0\\;\\Rightarrow\\;b=4.\\]<p>Check: \\(-10+12-2=0\\). The other values leave a non-zero component of \\(\\vec E\\) along the propagation direction, which a plane EM wave in free space cannot have.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "60": {
+   "html": "<p>The net charge is \\(2q-q-q=0\\), so far away the leading term is the dipole potential. Put the origin at the midpoint of the base. The \\(-q\\) charges are at \\((\\pm a,0)\\). Base angle 45° puts \\(+2q\\) at \\((0,a)\\). Dipole moment:</p>\\[\\vec p=\\sum q_i\\vec r_i=2q(0,a)-q(-a,0)-q(a,0)=2qa\\,\\hat\\jmath.\\]<p>(Equivalently, two dipoles of moment \\(\\sqrt2\\,qa\\) along the sides, whose horizontal parts cancel.) P is at \\(r=5a\\) along a line 30° above the base, i.e. at \\(\\theta=60^\\circ\\) from \\(\\vec p\\):</p>\\[V_P\\approx\\frac{p\\cos\\theta}{4\\pi\\epsilon_0r^2}=\\frac{2qa\\cdot\\frac12}{4\\pi\\epsilon_0(25a^2)}=\\frac{q}{100\\pi\\epsilon_0a}.\\]<p>This matches (A). (B) and (C) come from slips in \\(r^2\\) or \\(\\cos\\theta\\) (e.g. using \\(\\cos30^\\circ\\)).</p><p><b>Note on the official key:</b> the dipole formula is only the first term of the multipole expansion. At \\(r=5a\\), with charges spread over a distance \\(\\sim a\\), the higher terms are not negligible. Adding the three point-charge potentials exactly (P at \\((5a\\cos30^\\circ,5a\\sin30^\\circ)\\)) gives</p>\\[V_P=\\frac{q}{4\\pi\\epsilon_0a}\\left(\\frac{2}{4.583}-\\frac{1}{5.887}-\\frac{1}{4.164}\\right)\\approx\\frac{q}{151\\,\\pi\\epsilon_0a},\\]<p>which is numerically nearer (D). The word \"approximate\" and the clean match show that the dipole approximation is intended, and the official key (A) is used for scoring.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "61": {
+   "html": "<p>Keep the Bohr-model dynamics for a circular orbit, but change the quantisation rule.</p><p>Force balance: \\(\\dfrac{mv^2}{r}=\\dfrac{ke^2}{r^2}\\Rightarrow v\\propto r^{-1/2}\\). Total energy: \\(E=-\\dfrac{ke^2}{2r}\\), so \\(|E|\\propto\\dfrac1r\\). Angular momentum: \\(L=mvr\\propto r\\cdot r^{-1/2}=r^{1/2}\\).</p><p>If \\(|E_n|\\propto n\\), then \\(r\\propto\\dfrac1n\\), and</p>\\[L\\propto r^{1/2}\\propto n^{-1/2}=\\frac{1}{\\sqrt n}.\\]<p>(D) \\(n\\) is the usual Bohr rule, which corresponds to \\(|E|\\propto1/n^2\\). (C) and (A) come from inverting one of the steps.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "62": {
+   "html": "<p>With decay constant \\(\\lambda\\) and \\(N_0\\) nuclei at \\(t=0\\), the counts in successive equal intervals \\(\\tau=10\\) s are</p>\\[N_1=N_0(1-e^{-\\lambda\\tau}),\\qquad N_2=N_0e^{-\\lambda\\tau}(1-e^{-\\lambda\\tau}).\\]<p>Their ratio is \\(\\dfrac{N_2}{N_1}=e^{-\\lambda\\tau}\\) (the detector efficiency cancels too):</p>\\[e^{-10\\lambda}=\\frac{74}{200}=0.37\\;\\Rightarrow\\;\\lambda=\\frac{-\\ln0.37}{10}=\\frac{0.994}{10}\\approx0.0994\\ \\mathrm{s^{-1}}.\\]\\[T_{1/2}=\\frac{\\ln2}{\\lambda}=\\frac{0.693}{0.0994}\\approx7.0\\ \\mathrm s.\\]<p>(A) 10 s would need the count to halve (100). (D) 3 s would give a much smaller second count (\\(\\approx20\\)). (B) 9 s gives a ratio 0.46, not 0.37.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "63": {
+   "html": "<p>Every detected echo passes through two Doppler steps: emission by the moving device (source factor) and reception by the moving device (observer factor). The walls are at rest, so reflection does not change the frequency.</p><ul><li>Emitted towards the left wall (device approaching): frequency in air \\(f_s\\dfrac{C}{C-V}\\). Emitted to the right: \\(f_s\\dfrac{C}{C+V}\\).</li><li>A wave arriving from the left (moving right, against the device): observer factor \\(\\dfrac{C+V}{C}\\). A wave arriving from the right (moving left, same way as the device): \\(\\dfrac{C-V}{C}\\).</li></ul><p>All possible products:</p><ul><li>Left echo: \\(f_s\\dfrac{C+V}{C-V}\\), option (A).</li><li>Right echo: \\(f_s\\dfrac{C-V}{C+V}\\), option (B).</li><li>Wave sent left, reflected by the left wall, then by the right wall, arriving from the right: \\(f_s\\dfrac{C}{C-V}\\cdot\\dfrac{C-V}{C}=f_s\\), option (C). Similarly for the opposite path.</li></ul><p>\\(f_s\\dfrac{C}{C-V}\\) is the frequency travelling in the air. The device can only receive it multiplied by an observer factor \\((C\\pm V)/C\\), so it never records (D) itself.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "64": {
+   "html": "<p>The wheel rolls to the right, so it turns clockwise. A rim point goes bottom → left → top → right → bottom. Measure the angle \\(\\phi\\) turned by a rim point since it last touched the ground. Its path is a cycloid, with arc length from the contact point</p>\\[s(\\phi)=\\int_0^{\\phi}2R\\sin\\frac{\\phi'}{2}\\,d\\phi'=4R\\left(1-\\cos\\frac{\\phi}{2}\\right).\\]<p>(This is because the speed of a rim point is \\(2V_0\\sin(\\phi/2)\\); see (C).)</p><ul><li>(A) True / (D) False. A is at the left end, \\(\\phi=\\pi/2\\), and next touches the ground at \\(\\phi=2\\pi\\):\\[4R\\left[(1-\\cos\\pi)-\\left(1-\\cos\\frac\\pi4\\right)\\right]=4R\\left(1+\\frac{1}{\\sqrt2}\\right)=6.83R=100\\ \\mathrm{cm}\\Rightarrow R=14.6\\ \\mathrm{cm}.\\]Option (D) comes from equating 100 cm to the distance moved by the <i>centre</i>, \\(\\tfrac{3}{2}\\pi R\\), which gives \\(R\\approx21.2\\) cm. That is not the path length of A.</li><li>(B) False. The contact point is the instantaneous centre of rotation. B is at \\((R,R)\\) from it, so its velocity is perpendicular to that line: \\(V_0\\hat\\imath-V_0\\hat\\jmath\\), of size \\(\\sqrt2V_0\\) at 45° below the horizontal, not vertical. (Relative to the centre B moves straight down, but the frame is the ground.)</li><li>(C) True. P is at angle \\(\\theta\\) from the downward vertical, so its distance from the contact point is the chord \\(2R\\sin(\\theta/2)\\), and its speed is \\(\\omega\\cdot2R\\sin(\\theta/2)=2V_0\\sin(\\theta/2)\\), using \\(\\omega=V_0/R\\).</li></ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "65": {
+   "html": "<p>In the depletion region the n side (\\(0\\lt x\\lt x_n\\)) holds ionised donors (\\(+\\)), and the p side (\\(-x_p\\lt x\\lt0\\)) holds ionised acceptors (\\(-\\)).</p><ul><li>(A) True. The field points from positive to negative charge, i.e. from the n side (right) to the p side (left): the \\(-x\\) direction.</li><li>(B) True. Overall neutrality requires \\(N_Ax_p=N_Dx_n\\). With \\(N_A=N_D=10^{22}\\ \\mathrm{m^{-3}}\\), \\(x_p=x_n=3.3\\times10^{-7}\\) m.</li><li>(C) True (approximately). Gauss's law across the n-side layer gives a peak field at the junction:\\[|E(0)|=\\frac{eN_Dx_n}{\\epsilon_0\\epsilon_r}=\\frac{(1.6\\times10^{-19})(10^{22})(3.3\\times10^{-7})}{(8.85\\times10^{-12})(11.7)}\\approx5.1\\times10^{6}\\ \\mathrm{V\\,m^{-1}}.\\]</li><li>(D) False. Uniform charge density makes \\(dE/dx=\\rho/\\epsilon\\) constant, so \\(|E|\\) varies <i>linearly</i>: it rises from 0 at \\(-x_p\\) to a peak at \\(x=0\\) and falls linearly to 0 at \\(x_n\\). It does not decay exponentially.</li></ul><p><b>Note on the official key:</b> the formula gives \\(5.1\\times10^6\\ \\mathrm{V\\,m^{-1}}\\), about 4% above the printed \\(4.9\\times10^6\\). That value would need, for example, \\(\\epsilon_r\\approx12.2\\) or \\(x_n\\approx3.2\\times10^{-7}\\) m. The order of magnitude and the method agree, and the official key counts (C) as correct; it is used for scoring.</p><p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "66": {
+   "html": "<p>For a reversible adiabatic process \\(TV^{\\gamma-1}=\\text{const}\\). For a fixed mass, \\(\\rho\\propto1/V\\), so \\(T\\propto\\rho^{\\gamma-1}\\) and</p>\\[\\frac{T_2}{T_1}=\\alpha^{\\gamma-1}.\\]<ul><li>(A) False. The exponent has the wrong sign. In an expansion \\(\\alpha\\lt1\\) and the gas cools, which requires \\(\\alpha^{\\gamma-1}\\lt1\\).</li><li>(B) True. \\(C=\\sqrt{\\gamma RT/M}\\propto T^{1/2}\\), so \\(C_2/C_1=\\alpha^{(\\gamma-1)/2}\\).</li><li>(C) True. Collision frequency \\(\\nu=\\sqrt2\\,n\\pi d^2\\bar v\\), with \\(n\\propto\\rho\\) and \\(\\bar v\\propto T^{1/2}\\): \\(\\nu_2/\\nu_1=\\alpha\\cdot\\alpha^{(\\gamma-1)/2}=\\alpha^{(\\gamma+1)/2}\\).</li><li>(D) True. Mean free path \\(\\lambda=\\dfrac{1}{\\sqrt2\\,n\\pi d^2}\\propto\\dfrac1\\rho\\), so \\(\\lambda_2/\\lambda_1=\\alpha^{-1}\\).</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "67": {
+   "html": "<p>Inside a uniformly charged sphere (charge \\(-Q\\), radius \\(R\\)), Gauss's law gives a field at distance \\(d\\) from its centre</p>\\[E=\\frac{1}{4\\pi\\epsilon_0}\\frac{Q\\,d}{R^3},\\]<p>directed along the line joining the centres.</p><p>If the cloud's centre is displaced by \\(d\\lt R\\), the nucleus sits at distance \\(d\\) from it and feels a force of size</p>\\[F=\\frac{Q^2}{4\\pi\\epsilon_0R^3}\\,d.\\]<p>By Newton's third law the cloud feels the same force back towards the nucleus: a restoring force \\(F=-kd\\) with \\(k=\\dfrac{Q^2}{4\\pi\\epsilon_0R^3}\\).</p><ul><li>(B) True. For a given displacement, \\(F\\propto R^{-3}\\).</li><li>(A) True / (C) False. \\(\\omega=\\sqrt{k/m}=\\sqrt{\\dfrac{Q^2}{4\\pi\\epsilon_0mR^3}}\\propto R^{-3/2}\\), not \\(R^{-1}\\).</li><li>(D) False. The force is exactly linear in \\(d\\) (for \\(d\\lt R\\)), so the motion is simple harmonic.</li></ul><p><b>Answer:</b> (A), (B)</p>",
+   "key_used": [
+    "A",
+    "B"
+   ],
+   "disagree": false
+  },
+  "68": {
+   "html": "<p>The slope of the surface is \\(\\dfrac{dy}{dx}=\\tan\\theta=\\dfrac{\\omega^2x}{g}\\). Integrating from the lowest point (0,0):</p>\\[y=\\frac{\\omega^2x^2}{2g}.\\]<ul><li>(A) False / (B) True. \\(y\\propto x^2\\): the surface is a paraboloid.</li><li>(C) True. Compare with the standard parabola \\(y=\\dfrac{x^2}{4f}\\): \\(4f=\\dfrac{2g}{\\omega^2}\\Rightarrow f=\\dfrac{g}{2\\omega^2}\\). A paraboloid mirror focuses paraxial rays exactly at this point.</li><li>(D) True. Near the vertex (\\(R\\gg x\\)), the radius of curvature is \\(R=2f=\\dfrac{g}{\\omega^2}\\). This is also \\(1/y''(0)\\). With \\(\\omega=2\\ \\mathrm{rad\\,s^{-1}}\\): \\(R=\\dfrac{9.8}{4}=2.45\\ \\mathrm{m}\\approx2.5\\) m (exactly 2.5 m with \\(g=10\\ \\mathrm{m\\,s^{-2}}\\)).</li></ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "paper": "2017",
+ "part": "C",
+ "solutions": {
+  "3.1": {
+   "html": "<p><b>Idea:</b> for the opposing first-order reactions X \\(\\rightleftharpoons\\) Y, equilibrium is reached when the forward and backward rates are equal, \\(k_1[\\mathrm{X}]_{eq}=k_2[\\mathrm{Y}]_{eq}\\). The total amount of X + Y stays fixed at 1 + 3 = 4 mol (take the volume as 1 L, as the options do).</p>\n\\[K=\\frac{[\\mathrm{Y}]_{eq}}{[\\mathrm{X}]_{eq}}=\\frac{k_1}{k_2}=\\frac{4.0\\times10^{3}}{2.0\\times10^{3}}=2\\]\n\\[[\\mathrm{X}]_{eq}+[\\mathrm{Y}]_{eq}=4\\;\\Rightarrow\\;[\\mathrm{X}]_{eq}=\\frac{4}{3},\\quad [\\mathrm{Y}]_{eq}=\\frac{8}{3}\\]\n<p><b>Which way does it go?</b> At the start \\(Q=[\\mathrm{Y}]/[\\mathrm{X}]=3/1=3\\gt K=2\\), so the net reaction runs backwards (Y \\(\\rightarrow\\) X). [X] rises from 1 to 4/3 and [Y] falls from 3 to 8/3. Both curves level off smoothly, Y always stays above X, and they never cross. That is Fig. 2.</p>\n<p>Fig. 1 shows the net reaction going the wrong way (Y rising). In Fig. 3 the curves cross, which would need [X] \\(\\gt\\) [Y] at equilibrium, impossible with \\(K=2\\); its numbers are also inverted. Fig. 4 has a maximum in [Y], which happens only for a consecutive reaction with an intermediate, and the numbers in (D) add up to 9/4, not 4.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.2": {
+   "html": "<p><b>Idea:</b> entropy is a state function, so the change between two states does not depend on the path. Combine this with the Clausius inequality for adiabatic processes.</p>\n<ul><li>P \\(\\rightarrow\\) R is adiabatic and reversible: \\(dS=\\delta q_{rev}/T=0\\), so \\(\\Delta S_{PR}=0\\).</li>\n<li>P \\(\\rightarrow\\) Q is adiabatic but irreversible: no heat enters, yet entropy is generated inside the system, so \\(\\Delta S_{PQ}\\gt 0\\).</li></ul>\n<p>Going P \\(\\rightarrow\\) Q \\(\\rightarrow\\) R ends in the same state as P \\(\\rightarrow\\) R, so</p>\n\\[\\Delta S_{PQ}+\\Delta S_{QR}=\\Delta S_{PR}=0\\;\\Rightarrow\\;\\Delta S_{QR}=-\\Delta S_{PQ}\\lt 0 .\\]\n<p>So (C) is correct. (A) has the wrong sign, (B) is wrong because a reversible adiabatic path is isentropic, and (D) contradicts the second law for an irreversible adiabatic change.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.3": {
+   "html": "<p><b>Idea:</b> for an ideal solution, Raoult's law gives the partial pressures \\(p_P=x_P\\,p_P^{\\circ}\\) and \\(p_Q=x_Q\\,p_Q^{\\circ}\\). By Dalton's law, the mole ratio in the vapour equals the ratio of partial pressures:</p>\n\\[\\frac{y_P}{y_Q}=\\frac{p_P}{p_Q}=\\frac{p_P^{\\circ}}{p_Q^{\\circ}}\\cdot\\frac{x_P}{x_Q}=p\\cdot\\frac{x_P}{x_Q}.\\]\n<p>So one evaporation-condensation step multiplies the P:Q ratio by \\(p\\). The condensate of each step is the liquid for the next step:</p>\n\\[m\\;\\xrightarrow{\\text{1st}}\\;pm\\;\\xrightarrow{\\text{2nd}}\\;p^2m\\;\\longrightarrow\\cdots\\longrightarrow\\;p^{n}m .\\]\n<p>This repeated enrichment is the principle of fractional distillation. The options with \\(m^n\\) or \\(m^{n/2}\\) are wrong because the starting composition enters only once; only the vapour-pressure factor is applied again at each cycle.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.4": {
+   "html": "<p>Like the alkali metals, the heavier alkaline earth metals (Ca, Sr, Ba) dissolve in liquid ammonia. The metal ionises, and both the cation and the released electrons are surrounded by ammonia molecules:</p>\n\\[\\mathrm{M} + (x+2y)\\,\\mathrm{NH_3} \\rightarrow [\\mathrm{M(NH_3)}_x]^{2+} + 2\\,[\\mathrm{e(NH_3)}_y]^{-}\\]\n<p>The ammoniated (solvated) electrons absorb in the visible/near-IR region, which gives the deep blue colour. They also make the solution conducting and paramagnetic. A divalent metal gives two electrons per atom, hence the coefficient 2.</p>\n<p>(A) is the slow decomposition to the amide and H<sub>2</sub>, which happens on standing or with a catalyst and destroys the blue colour. (B) has no free electrons, so it cannot explain the colour. (C) involves aqueous NH<sub>4</sub>OH, not liquid ammonia.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.5": {
+   "html": "<p><b>Idea:</b> all four species have two electrons, both in 1<i>s</i> (an isoelectronic series), with nuclear charges \\(Z=1,2,3,4\\). The orbital energy is roughly \\(E\\approx-13.6\\,Z_{\\text{eff}}^2\\) eV. A larger nuclear charge holds the electron more tightly and lowers (makes more negative) its energy.</p>\n<p>With Slater's screening constant 0.30 for the other 1<i>s</i> electron, \\(Z_{\\text{eff}}=Z-0.30\\):</p>\n<table><tr><th>Species</th><th>\\(Z\\)</th><th>\\(Z_{\\text{eff}}\\)</th><th>\\(E\\approx-13.6Z_{\\text{eff}}^2\\) (eV)</th></tr>\n<tr><td>H<sup>−</sup></td><td>1</td><td>0.7</td><td>\\(-6.7\\)</td></tr>\n<tr><td>He</td><td>2</td><td>1.7</td><td>\\(-39.3\\)</td></tr>\n<tr><td>Li<sup>+</sup></td><td>3</td><td>2.7</td><td>\\(-99.1\\)</td></tr>\n<tr><td>Be<sup>2+</sup></td><td>4</td><td>3.7</td><td>\\(-186.2\\)</td></tr></table>\n<p>The highest (least negative) energy is in H<sup>−</sup>, and the energy falls steadily as \\(Z\\) rises: H<sup>−</sup> \\(\\gt\\) He \\(\\gt\\) Li<sup>+</sup> \\(\\gt\\) Be<sup>2+</sup>. (B) and (C) reverse or scramble this trend. (D) wrongly places Li<sup>+</sup> above He.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.6": {
+   "html": "<p>Check each statement (the question asks for the one that is <b>not</b> correct):</p>\n<ul><li>(A) Correct. All silicates are built from SiO<sub>4</sub> tetrahedra, \\((\\mathrm{SiO_4})^{4-}\\), linked by shared corner O atoms.</li>\n<li>(B) Correct. Al has one valence electron fewer than Si. An AlO<sub>4</sub> unit in place of SiO<sub>4</sub> therefore carries an extra negative charge, \\([\\mathrm{AlO_{4/2}}]^-\\). This framework charge is balanced by cations such as Na<sup>+</sup> or Ca<sup>2+</sup> in zeolites and clays.</li>\n<li>(C) Correct. SiO<sub>2</sub> is an acidic oxide: \\(\\mathrm{SiO_2 + 2NaOH \\rightarrow Na_2SiO_3 + H_2O}\\). In sodium silicate, Na<sup>+</sup> is held ionically by silicate oxyanions.</li>\n<li>(D) Not correct. Silicones are synthetic organosilicon polymers, \\((\\mathrm{R_2SiO})_n\\), with Si–C bonds to alkyl or aryl groups. They are made from R<sub>2</sub>SiCl<sub>2</sub> by hydrolysis and condensation. They are not silicates, which are metal salts of silicon oxyanions.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.7": {
+   "html": "<p>Vapour-phase refining of nickel is the <b>Mond process</b>. Impure nickel is heated in a stream of CO at about 330–350 K. Only nickel forms the volatile carbonyl, which boils at 43 °C:</p>\n\\[\\mathrm{Ni + 4\\,CO \\xrightarrow{330-350\\,K} Ni(CO)_4\\,(g)}\\]\n<p>The gas is carried away from the impurities and heated to a higher temperature, about 450–470 K, where it decomposes and deposits pure nickel. The CO is recycled:</p>\n\\[\\mathrm{Ni(CO)_4 \\xrightarrow{450-470\\,K} Ni + 4\\,CO}\\]\n<p>(A) and (D) fail because nickel (m.p. about 1455 °C) cannot be sublimed or vaporised conveniently. (C) describes the van Arkel idea, which uses iodides for Ti and Zr. NiCl<sub>2</sub> is neither volatile nor easily decomposed to the metal.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "3.8": {
+   "html": "<p><b>What the structures show:</b> the lone pair on N is delocalised into the ring (+R effect). In structures II, III and IV, N carries a positive charge and the negative charge sits on the ortho (II, IV) and para (III) carbons. Structures I and V are the neutral Kekulé forms.</p>\n<ul><li>(A) False. Resonance structures are not separate molecules in a mixture. Every aniline molecule is the single hybrid, so there are no \"60 % of molecules\" in structures II–IV.</li>\n<li>(B) False. Only some of the contributing structures put a full positive charge on N. In the hybrid, N carries a <i>partial</i> positive charge.</li>\n<li>(C) True. Electron density moves from N into the ring, so N becomes the positive end and the ring the negative end of the dipole. Experiment agrees: aniline has \\(\\mu\\approx1.5\\) D, and in 4-nitroaniline the moments of the NH<sub>2</sub> and NO<sub>2</sub> groups add (about 6.1 D, more than the 4.0 D of nitrobenzene), so NH<sub>2</sub> must be the positive end.</li>\n<li>(D) False. No structure puts a positive charge on the meta carbon. Resonance leaves meta unchanged, and overall NH<sub>2</sub> is still a weak donor at meta (\\(\\sigma_m\\approx-0.16\\)). So meta is not electron deficient compared with benzene.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.9": {
+   "html": "<p><b>Identify X and Y:</b> both are 2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-one, which is carvone. Y is X reflected in a vertical mirror with the wedge unchanged, so they are non-superimposable mirror images: the enantiomers (R)-carvone (spearmint) and (S)-carvone (caraway). Their only stereocentre is C5.</p>\n<ul><li>(A) False. Enantiomers have identical physical properties (m.p., b.p., density) except the sign of optical rotation.</li>\n<li>(B) False. Complete reduction takes C=O to CH<sub>2</sub> and the ring C=C to C–C. Both X and Y then give 1-methyl-4-isopropenylcyclohexane. This molecule has a mirror plane through C1 and C4, so it is achiral. It exists only as cis and trans diastereomers, and X and Y give the same products, not an enantiomeric pair.</li>\n<li>(C) False. An equimolar mixture of enantiomers is racemic, and the rotations cancel.</li>\n<li>(D) True. C=O \\(\\rightarrow\\) CH<sub>2</sub> with the ring C=C kept gives 1-methyl-4-isopropenylcyclohexene, which is <b>limonene</b>. C4 (old C5) is still a stereocentre: its two ring branches differ, one reaching the sp<sup>2</sup> CH in one step, the other through two CH<sub>2</sub> groups. A single enantiomer of X gives a single enantiomer of limonene, which is optically active.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.10": {
+   "html": "<p><b>Idea:</b> AlCl<sub>3</sub> takes Cl<sup>−</sup> from pivaloyl chloride, (CH<sub>3</sub>)<sub>3</sub>C–COCl, and gives the acylium ion. Normally an acylium ion attacks the ring directly. This one is attached to a tertiary carbon, so it can lose CO and form the much more stable tert-butyl cation:</p>\n\\[\\mathrm{(CH_3)_3C{-}COCl + AlCl_3 \\rightarrow (CH_3)_3C{-}C{\\equiv}O^+ \\;[AlCl_4]^- \\rightarrow (CH_3)_3C^+ + CO}\\]\n<p>Loss of CO is favourable for two reasons: CO is a very stable small molecule (entropy gain), and the tertiary carbocation is strongly stabilised by hyperconjugation. The tert-butyl cation then does a Friedel-Crafts <i>alkylation</i>:</p>\n\\[\\mathrm{C_6H_6 + (CH_3)_3C^+ \\rightarrow C_6H_5{-}C(CH_3)_3 + H^+}\\]\n<p>So the major product X is tert-butylbenzene, (A). The \"expected\" acylation product, pivalophenone (B), is only minor. (C) would need the ring to be substituted while keeping a COCl group, which no step here does. (D) would need a second substitution on a crowded ring that the acyl group has deactivated.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "3.11": {
+   "html": "<p><b>Identify M:</b> the pyranose ring is glucose and the furanose ring is fructose. They are joined through C1 of glucose and C2 of fructose, which are both anomeric carbons. This is sucrose, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, with \\(M=342\\). Hydrolysis gives X = glucose and Y = fructose.</p>\n<ul><li>(A) True. Both anomeric carbons are used in the glycosidic bond, so neither ring can open to a free –CHO or –CO– group. M does not reduce Tollens' or Fehling's reagent.</li>\n<li>(B) False. Glucose is an aldohexose, but fructose is a <i>ketohexose</i>, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, not an aldopentose.</li>\n<li>(C) True. One mole of M gives one mole each of X and Y. They have the same molar mass (180), so the mixture contains equal masses of each, and its specific rotation is the average:\n\\[[\\alpha]_{\\text{mix}}=\\tfrac12\\left(+52^\\circ\\right)+\\tfrac12\\left(-74^\\circ\\right)=-11^\\circ .\\]\nThe sign changes from + (for M) to −, so the mixture is laevorotatory. This is why the product is called invert sugar.</li>\n<li>(D) False. Count the OH groups: glucose ring has 4 (C2, C3, C4, C6) and fructose ring has 4 (C1, C3, C4, C6), so 8 in total. Each OH needs one (CH<sub>3</sub>CO)<sub>2</sub>O (\\(M=102\\)):\n\\[n_M=\\frac{0.171}{342}=5.0\\times10^{-4}\\ \\text{mol},\\qquad m_{\\mathrm{Ac_2O}}=8\\times5.0\\times10^{-4}\\times102=0.408\\ \\text{g}.\\]\n0.153 g is only \\(1.5\\times10^{-3}\\) mol, enough for 3 OH groups per molecule.</li></ul>\n<p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.12": {
+   "html": "<p><b>Data:</b> \\(K_1=10^{-4}\\), \\(K_2=10^{-8}\\), \\(K_3=10^{-16}\\), \\(C\\approx1\\) M. Each constant is much smaller than the one before it, so the dissociation steps can be treated separately.</p>\n<ul><li>(A) True. \\(K_3=10^{-16}\\) is far below even \\(K_w=10^{-14}\\). In water, HA<sup>2−</sup> is a weaker acid than water itself, so the third proton is effectively never released by the acid alone (or titrated by a base in water). The acid behaves as dibasic, like H<sub>3</sub>PO<sub>3</sub>.</li>\n<li>(B) True. Only the first step matters for [H<sup>+</sup>], because the second step adds about \\(K_2=10^{-8}\\) M:\n\\[[\\mathrm{H^+}]\\approx\\sqrt{K_1C}=\\sqrt{10^{-4}\\times1}=10^{-2}\\ \\text{M}\\quad(\\alpha=1\\%,\\ \\text{so the approximation holds}).\\]</li>\n<li>(C) False. That expression would give \\((3\\times10^{-28})^{1/4}\\approx1.3\\times10^{-7}\\) M, almost neutral. The three steps do not combine this way, and it contradicts (B).</li>\n<li>(D) True. M<sup>3+</sup> removes A<sup>3−</sup> as the very insoluble MA:\n\\[\\mathrm{M^{3+} + H_3A \\rightleftharpoons MA(s) + 3H^+},\\qquad K=\\frac{K_1K_2K_3}{K_{sp}}=\\frac{10^{-28}}{10^{-30}}=10^{2}.\\]\nPrecipitation keeps pulling A<sup>3−</sup> out of solution, so all three protons are released, and excess M<sup>3+</sup> drives the reaction towards completion (Le Chatelier). The limit is \\([\\mathrm{H^+}]=3C\\). For example, with \\(C=1\\) M and 10 M M<sup>3+</sup>, about 97 % of the acid reacts and \\([\\mathrm{H^+}]\\approx2.9\\) M, approaching 3C as more M<sup>3+</sup> is added.</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.13": {
+   "html": "<p><b>Idea:</b> the molecular dipole is the vector sum of the bond dipoles. Let each Z–X bond have moment \\(\\mu_X\\) and each Z–Y bond \\(\\mu_Y\\), along unit vectors \\(\\hat e_1,\\dots,\\hat e_4\\) pointing to the four corners of a regular tetrahedron. By symmetry \\(\\hat e_1+\\hat e_2+\\hat e_3+\\hat e_4=\\vec 0\\).</p>\n<ul><li>ZXY<sub>3</sub> (I): \\(\\vec\\mu=\\mu_X\\hat e_1+\\mu_Y(\\hat e_2+\\hat e_3+\\hat e_4)=(\\mu_X-\\mu_Y)\\hat e_1\\), so \\(|\\vec\\mu|=|\\mu_X-\\mu_Y|\\).</li>\n<li>ZYX<sub>3</sub> (III): similarly \\(|\\vec\\mu|=|\\mu_Y-\\mu_X|\\), the same magnitude.</li>\n<li>ZX<sub>2</sub>Y<sub>2</sub> (II and V): \\(\\vec\\mu=(\\mu_X-\\mu_Y)(\\hat e_1+\\hat e_2)\\). With \\(\\cos\\theta=-\\tfrac13\\) for the tetrahedral angle,\n\\[|\\hat e_1+\\hat e_2|=\\sqrt{2+2\\cos\\theta}=\\sqrt{\\tfrac43}=\\tfrac{2}{\\sqrt3},\\qquad|\\vec\\mu|=\\tfrac{2}{\\sqrt3}|\\mu_X-\\mu_Y|\\approx1.155\\,|\\mu_X-\\mu_Y| .\\]\nII and V are the same molecule seen from different angles (every pair of corners of a tetrahedron is equivalent).</li>\n<li>ZY<sub>4</sub> (IV) and ZX<sub>4</sub> (VI): \\(|\\vec\\mu|=0\\).</li></ul>\n<p>(A) I and III: same, true. (B) II and V: same, true. (C) IV and VI: both zero, true. (D) I and V: \\(|\\mu_X-\\mu_Y|\\) against \\(1.155|\\mu_X-\\mu_Y|\\), which are unequal because X and Y differ in electronegativity, so false.</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "3.14": {
+   "html": "<p><b>Idea:</b> for \\(\\mathrm{NH_4Cl(s)\\rightleftharpoons NH_3(g)+HCl(g)}\\), \\(K_p=p_{\\mathrm{NH_3}}\\,p_{\\mathrm{HCl}}\\). The solid does not appear in the expression. The partial pressure of each gas is \\(p_i=n_iRT/V\\).</p>\n<ul><li>Adding an inert gas at constant \\(V\\) and \\(T\\) does not change \\(n_{\\mathrm{NH_3}}\\), \\(n_{\\mathrm{HCl}}\\), \\(V\\) or \\(T\\), so the partial pressures and the reaction quotient do not change. The system stays at equilibrium and nothing shifts. Only the <i>total</i> pressure rises.</li>\n<li>(A) and (C) are false, and (B) is true.</li>\n<li>(D) True. The system now contains extra gas molecules. Entropy is extensive, so adding matter (and mixing it with the gases already present) raises the system's total entropy, even though the equilibrium position is unchanged.</li></ul>\n<p>Contrast this with adding the inert gas at constant <i>pressure</i>: the volume grows, the partial pressures drop, and more NH<sub>4</sub>Cl decomposes.</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "3.15": {
+   "html": "<p><b>Idea:</b> separate the compounds by acid–base behaviour. A compound goes into the aqueous filtrate when it is converted to a water-soluble salt.</p>\n<ol><li>Aq. HCl: only the base, 4-methylaniline, forms a soluble salt (\\(\\mathrm{ArNH_3^+Cl^-}\\)). Aq. NaOH frees the amine again, so <b>W = 4-methylaniline</b>.</li>\n<li>Aq. NaHCO<sub>3</sub> is a weak base. It dissolves only the acid strong enough to release CO<sub>2</sub>: 3-chlorobenzoic acid (p<i>K</i><sub>a</sub> about 3.8, below the 6.4 of H<sub>2</sub>CO<sub>3</sub>). HCl then gives <b>X = 3-chlorobenzoic acid</b>.</li>\n<li>Aq. NaOH dissolves the weakly acidic phenol, 2-naphthol (p<i>K</i><sub>a</sub> about 9.5), as sodium 2-naphthoxide. HCl then gives <b>Y = 2-naphthol</b>. The neutral compound is left behind: <b>Z = 1,3-dinitrobenzene</b>.</li></ol>\n<ul><li>(A) False. NaOH in Step 2 would dissolve both the carboxylic acid and the naphthol together, and NaHCO<sub>3</sub> in Step 3 would then have nothing to separate.</li>\n<li>(B) False. Y is 2-naphthol. 3-Chlorobenzoic acid is X.</li>\n<li>(C) True, as worked out above.</li>\n<li>(D) True. 4-Aminobenzoic acid has a basic NH<sub>2</sub> group. In aq. HCl it is protonated to the soluble hydrochloride \\(\\mathrm{HOOC{-}C_6H_4{-}NH_3^+Cl^-}\\), so it goes into the Step 1 filtrate. Because it is amphoteric, it would stay dissolved as the carboxylate when NaOH is added.</li></ul>\n<p><b>Answer:</b> (C), (D)</p>",
+   "key_used": [
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

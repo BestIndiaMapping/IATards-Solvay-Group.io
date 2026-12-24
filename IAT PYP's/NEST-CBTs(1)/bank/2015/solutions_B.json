@@ -1,0 +1,269 @@
+{
+ "paper": "2015",
+ "part": "B",
+ "solutions": {
+  "4.1": {
+   "html": "<p><b>Idea:</b> after painting, the box holds 5 white and 5 black balls. Drawing 5 at random without replacement is a hypergeometric count.</p>\n\\[P(\\text{exactly 3 white})=\\frac{\\binom{5}{3}\\binom{5}{2}}{\\binom{10}{5}}=\\frac{10\\times 10}{252}=\\frac{100}{252}=\\frac{25}{63}.\\]\n<p>(A) \\(25/126\\) is half the correct value and (D) \\(50/63\\) is double it; both come from counting slips. (B) \\(3/10\\) has no counting basis here.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.2": {
+   "html": "<p><b>Idea:</b> if a function \\(g\\) is strictly increasing, it preserves order, so the smallest input gives the smallest output: \\(g(\\min\\{r,s,t\\})=\\min\\{g(r),g(s),g(t)\\}\\).</p>\n<p>\\(g(u)=u^3\\) is strictly increasing on all of \\(\\mathbb{R}\\), so (A) holds for every real \\(r,s,t\\).</p>\n<p>The others use functions that are not monotonic on \\(\\mathbb{R}\\). Take \\(r=-2,\\ s=t=1\\):</p>\n<ul><li>(B) \\((\\min)^2=(-2)^2=4\\) but \\(\\min\\{4,1,1\\}=1\\).</li>\n<li>(C) \\(|\\min|=2\\) but \\(\\min\\{2,1,1\\}=1\\).</li>\n<li>(D) take \\(r=0,\\ s=t=3\\pi/2\\): \\(\\sin(\\min)=\\sin 0=0\\) but \\(\\min\\{0,-1,-1\\}=-1\\).</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.3": {
+   "html": "<p><b>Idea:</b> sine rule, \\(\\dfrac{a}{\\sin A}=2R\\).</p>\n<p>The third angle is \\(180^\\circ-20^\\circ-55^\\circ=105^\\circ\\). The side included between the \\(20^\\circ\\) and \\(55^\\circ\\) angles is the side opposite the \\(105^\\circ\\) angle, so</p>\n\\[2R=\\frac{1+\\sqrt3}{\\sin 105^\\circ},\\qquad \\sin105^\\circ=\\sin(60^\\circ+45^\\circ)=\\frac{\\sqrt6+\\sqrt2}{4}=\\frac{\\sqrt2(\\sqrt3+1)}{4}.\\]\n\\[2R=\\frac{(1+\\sqrt3)\\cdot 4}{\\sqrt2(1+\\sqrt3)}=\\frac{4}{\\sqrt2}=2\\sqrt2\\quad\\Rightarrow\\quad R=\\sqrt2.\\]\n<p>The common mistake is to divide by \\(\\sin20^\\circ\\) or \\(\\sin55^\\circ\\); the given side is opposite the third angle.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.4": {
+   "html": "<p><b>Idea:</b> \\(f(x,\\cdot)\\) is the indicator of membership. \\(f(x,A\\cap B)=1\\) exactly when \\(x\\in A\\) and \\(x\\in B\\). Check each expression for the four cases of \\((f(x,A),f(x,B))\\).</p>\n<ul><li>(A) \\(f(x,A)f(x,B)\\) is 1 only when both are 1. Equal.</li>\n<li>(B) \\(f(x,A\\cup B)-|f(x,A)-f(x,B)|\\): cases (1,1): \\(1-0=1\\); (1,0) or (0,1): \\(1-1=0\\); (0,0): \\(0-0=0\\). Equal.</li>\n<li>(D) \\(f(x,A)+f(x,B)-f(x,A\\cup B)\\) is inclusion–exclusion for indicators. Equal.</li>\n<li>(C) by the same inclusion–exclusion, \\(f(x,A^c)+f(x,B^c)-f(x,A^c\\cup B^c)=f(x,A^c\\cap B^c)=f(x,(A\\cup B)^c)\\). For \\(x\\) in neither \\(A\\) nor \\(B\\) this is 1, while \\(f(x,A\\cap B)=0\\). Not equal.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.5": {
+   "html": "<p><b>Idea:</b> the latus rectum through \\(F_1=(-ae,0)\\) has endpoints \\(L,L'=(-ae,\\pm b^2/a)\\). With \\(F_2=(ae,0)\\), triangle \\(LF_2L'\\) is isosceles, so a right angle at \\(F_2\\) means each half makes \\(45^\\circ\\) with the axis.</p>\n\\[\\tan45^\\circ=\\frac{b^2/a}{2ae}=1\\ \\Rightarrow\\ b^2=2a^2e.\\]\n<p>Using \\(b^2=a^2(1-e^2)\\):</p>\n\\[1-e^2=2e\\ \\Rightarrow\\ e^2+2e-1=0\\ \\Rightarrow\\ e=-1+\\sqrt2\\quad(\\text{taking }0\\lt e\\lt 1).\\]\n<p>(A) \\(3-2\\sqrt2=(\\sqrt2-1)^2\\) is \\(e^2\\), not \\(e\\). (D) \\(1/\\sqrt2\\) is the eccentricity for which the foci subtend \\(90^\\circ\\) at an end of the minor axis (\\(b=ae\\)), a different condition.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.6": {
+   "html": "<p><b>Idea:</b> a function is strictly increasing where its derivative is positive.</p>\n\\[\\frac{d}{dx}\\left(\\sin x+\\cos^2x\\right)=\\cos x-2\\sin x\\cos x=\\cos x\\,(1-2\\sin x).\\]\n<p>The product is positive when both factors have the same sign.</p>\n<ul><li>\\(\\cos x\\gt 0\\) and \\(\\sin x\\lt \\tfrac12\\): \\(\\cos x\\gt0\\) on \\((0,\\pi/2)\\cup(3\\pi/2,2\\pi)\\); with \\(\\sin x\\lt\\tfrac12\\) this leaves \\((0,\\pi/6)\\cup(3\\pi/2,2\\pi)\\).</li>\n<li>\\(\\cos x\\lt 0\\) and \\(\\sin x\\gt \\tfrac12\\): \\(\\cos x\\lt0\\) on \\((\\pi/2,3\\pi/2)\\), \\(\\sin x\\gt\\tfrac12\\) on \\((\\pi/6,5\\pi/6)\\); the overlap is \\((\\pi/2,5\\pi/6)\\).</li></ul>\n<p>Union: \\((0,\\pi/6)\\cup(\\pi/2,5\\pi/6)\\cup(3\\pi/2,2\\pi)\\). Options (B) and (C) each catch only the first case and miss \\((\\pi/2,5\\pi/6)\\); (A) includes \\((\\pi/6,\\pi/2)\\), where the derivative is negative.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.7": {
+   "html": "<p><b>Idea:</b> with one vertex at the origin, the volume of the tetrahedron is \\(\\tfrac16|\\det[\\vec{Q}\\ \\vec{R}\\ \\vec{S}]|\\).</p>\n\\[\\det\\begin{pmatrix}1&0&\\cos\\theta\\\\ \\sin\\theta&-1&a\\\\ \\cos\\theta&0&-\\sin\\theta\\end{pmatrix}.\\]\n<p>Expand along the second column, which has only the entry \\(-1\\) (position (2,2), sign \\(+\\)):</p>\n\\[\\det=(-1)\\left[(1)(-\\sin\\theta)-\\cos\\theta\\cdot\\cos\\theta\\right]=\\sin\\theta+\\cos^2\\theta .\\]\n<p>So \\(V=\\tfrac16(\\sin\\theta+\\cos^2\\theta)\\), independent of \\(a\\). Write \\(u=\\sin\\theta\\in(0,1)\\): \\(\\sin\\theta+\\cos^2\\theta=1+u-u^2\\), a downward parabola with maximum at \\(u=\\tfrac12\\), i.e. \\(\\theta=\\pi/6\\), where \\(V=\\tfrac16\\cdot\\tfrac54=\\tfrac{5}{24}\\).</p>\n<p>At \\(\\pi/4,\\ \\pi/3,\\ 5\\pi/12\\) the value \\(1+u-u^2\\) is smaller (e.g. at \\(\\pi/4\\) it is \\(\\tfrac12+\\tfrac{\\sqrt2}{2}\\approx1.207\\lt1.25\\)).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.8": {
+   "html": "<p><b>Idea:</b> \\(y=ax+b\\) is the oblique asymptote; find it by polynomial division.</p>\n\\[\\frac{x^2+1}{x+1}=x-1+\\frac{2}{x+1}.\\]\n<p>So \\(\\dfrac{x^2+1}{x+1}-ax-b=(1-a)x+(-1-b)+\\dfrac{2}{x+1}\\). For this to tend to 0 we need \\(a=1\\) and \\(b=-1\\). Then</p>\n\\[a^3-b^2=1-1=0.\\]\n<p>The limit fixes \\(a\\) and \\(b\\) uniquely, so (D) is wrong.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.9": {
+   "html": "<p><b>Idea:</b> the perpendicular from the centre \\(O\\) to a chord bisects it. So if \\(M\\) is the midpoint of a chord through \\(P\\), then \\(OM\\perp MP\\), i.e. \\(\\angle OMP=90^\\circ\\).</p>\n<p>Hence \\(M\\) lies on the circle with diameter \\(OP\\) (Thales).</p>\n<p><b>Is every point of that circle reached?</b> Yes. The circle on diameter \\(OP\\) lies inside \\(C\\). For any point \\(M\\) on it, the chord of \\(C\\) through \\(M\\) perpendicular to \\(OM\\) has midpoint \\(M\\) and passes through \\(P\\). The two endpoints of the diameter are reached too: \\(M=O\\) is the midpoint of the diameter of \\(C\\) through \\(P\\), and \\(M=P\\) is the midpoint of the chord perpendicular to \\(OP\\) at \\(P\\). No point is missing, so (C) is wrong, and the locus is a circle, not an ellipse.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.10": {
+   "html": "<p><b>Idea:</b> solve the linear ODE, or use Taylor expansion.</p>\n<p>\\(f'-f=x\\) with integrating factor \\(e^{-x}\\): \\((fe^{-x})'=xe^{-x}\\), so \\(fe^{-x}=-(x+1)e^{-x}+C\\), i.e. \\(f(x)=Ce^{x}-x-1\\). The graph passes through the origin: \\(f(0)=C-1=0\\), so \\(C=1\\) and</p>\n\\[f(x)=e^x-x-1=\\frac{x^2}{2}+\\frac{x^3}{6}+\\cdots\\quad\\Rightarrow\\quad\\lim_{x\\to0}\\frac{f(x)}{x^2}=\\frac12 .\\]\n<p>Quick check without solving: \\(f(0)=0\\), \\(f'(0)=0+0=0\\), \\(f''=1+f'\\) gives \\(f''(0)=1\\), so the limit is \\(f''(0)/2=\\tfrac12\\).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.11": {
+   "html": "<p><b>Idea:</b> clear denominators and look at the discriminant. Multiply both sides by \\((x-a)(x-b)(x-c)\\):</p>\n\\[(x-b)(x-c)+(x-c)(x-a)+(x-a)(x-b)=(x-c)+(x-a)+(x-b).\\]\n<p>With \\(s=a+b+c\\) and \\(p=ab+bc+ca\\): \\(3x^2-2sx+p=3x-s\\), i.e.</p>\n\\[3x^2-(2s+3)x+(p+s)=0.\\]\n\\[\\Delta=(2s+3)^2-12(p+s)=4s^2-12p+9=4(s^2-3p)+9 .\\]\n<p>And \\(s^2-3p=a^2+b^2+c^2-ab-bc-ca=\\tfrac12\\left[(a-b)^2+(b-c)^2+(c-a)^2\\right]\\gt0\\) for distinct \\(a,b,c\\). So \\(\\Delta\\gt0\\): the roots are real and distinct.</p>\n<p>(B) and (C) are ruled out by \\(\\Delta\\gt0\\). (D) is impossible: \\(x=a,b,c\\) make the original equation undefined. (For rare special choices of \\(a,b,c\\) one root of the quadratic can coincide with \\(a\\), \\(b\\) or \\(c\\) and is then extraneous, but the intended and generic answer is real, distinct roots.)</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "4.12": {
+   "html": "<p><b>Idea:</b> square both sides and use the triple-angle identity for \\(\\cos 120^\\circ\\). Let \\(c=\\cos40^\\circ\\). We want \\((a+b/c)^2=9-8c\\), i.e. after multiplying by \\(c^2\\):</p>\n\\[(ac+b)^2=9c^2-8c^3 .\\]\n<p>Since \\(\\cos120^\\circ=4c^3-3c=-\\tfrac12\\), we have \\(8c^3=6c-1\\). So</p>\n\\[9c^2-8c^3=9c^2-6c+1=(3c-1)^2 .\\]\n<p>Hence \\(ac+b=\\pm(3c-1)\\). As \\(c\\) is irrational and \\(a,b\\) rational, matching gives \\(a=3,\\ b=-1\\) (the other sign gives a negative value, which a square root cannot equal). Check: \\(3-\\sec40^\\circ\\approx3-1.3054=1.6946\\) and \\(\\sqrt{9-8(0.7660)}=\\sqrt{2.8716}\\approx1.6946\\). ✓</p>\n\\[|a+b|=|3-1|=2 .\\]\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "4.13": {
+   "html": "<p><b>Idea:</b> for \\(0\\le x\\le1\\), split the integral at \\(t=x\\).</p>\n\\[f(x)=\\int_0^x(x-t)\\,dt+\\int_x^1(t-x)\\,dt=\\frac{x^2}{2}+\\frac{(1-x)^2}{2}=x^2-x+\\tfrac12 .\\]\n<p>So on \\([0,1]\\), \\(g(x)=f(x)-x=x^2-2x+\\tfrac12\\). Its roots are</p>\n\\[x=1\\pm\\frac{1}{\\sqrt2}\\approx 0.293,\\ 1.707 .\\]\n<p>Only \\(x=1-\\tfrac1{\\sqrt2}\\approx0.293\\) lies between 0 and 1. Consistent with signs: \\(g(0)=\\tfrac12\\gt0\\), \\(g(1)=-\\tfrac12\\lt0\\), and \\(g\\) is a parabola with vertex at \\(x=1\\), so it is strictly decreasing on \\([0,1]\\) and crosses exactly once.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "4.14": {
+   "html": "<p><b>Idea:</b> Simon's factoring trick. Let \\(N=pq\\). From \\(\\tfrac1x+\\tfrac1y=\\tfrac1N\\):</p>\n\\[Nx+Ny=xy\\ \\Rightarrow\\ xy-Nx-Ny+N^2=N^2\\ \\Rightarrow\\ (x-N)(y-N)=N^2=p^2q^2 .\\]\n<p>For positive \\(x,y\\) we must have \\(x\\gt N\\) and \\(y\\gt N\\): both factors negative would need \\(|x-N|\\lt N\\) and \\(|y-N|\\lt N\\), whose product is less than \\(N^2\\), a contradiction. So each solution corresponds to an ordered factorisation of \\(p^2q^2\\) into two positive divisors \\(d\\cdot(p^2q^2/d)\\), with \\(x=N+d\\), \\(y=N+p^2q^2/d\\).</p>\n<p>The number of positive divisors of \\(p^2q^2\\) is \\((2+1)(2+1)=9\\), so there are 9 ordered solutions \\((x,y)\\). (C) 8 drops the symmetric solution \\(x=y=2pq\\) (from \\(d=pq\\)); counting unordered pairs would give 5, and (A), (B) undercount.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.15": {
+   "html": "<p><b>Idea:</b> rationals and irrationals are both dense, so \\(f\\) can be continuous at \\(x_0\\) only if the two formulas agree there: \\(\\sin x_0=\\tan x_0\\). (Note \\(\\pm\\pi/2\\) are irrational, so \\(f\\) is defined everywhere on \\((-\\pi,\\pi)\\).)</p>\n\\[\\sin x=\\tan x\\iff \\sin x\\left(1-\\frac1{\\cos x}\\right)=0\\iff \\sin x=0\\ \\text{or}\\ \\cos x=1 .\\]\n<p>In \\((-\\pi,\\pi)\\) this gives only \\(x=0\\). There \\(f(0)=\\tan0=0\\), and both \\(\\sin x\\) and \\(\\tan x\\) tend to 0, so \\(f\\) is continuous at 0 and at no other point.</p>\n<p><b>Differentiability at 0:</b> the difference quotient \\(\\dfrac{f(h)-f(0)}{h}\\) equals \\(\\dfrac{\\sin h}{h}\\) or \\(\\dfrac{\\tan h}{h}\\) depending on \\(h\\); both tend to 1. So \\(f'(0)=1\\) exists.</p>\n<p>Thus \\(f\\) is continuous at exactly one point and differentiable there. (A) is false (continuous at 0); (B) and (C) wrongly deny differentiability at 0.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.16": {
+   "html": "<p>Write \\(A=(a_{ij})\\), \\(B=(b_{ij})\\). Judge each option.</p>\n<ul><li>(A) True. The diagonal of \\(A+B\\) is \\(a_{ii}+b_{ii}\\), so \\(\\mathrm{tr}(A+B)=\\sum(a_{ii}+b_{ii})=\\mathrm{tr}A+\\mathrm{tr}B\\).</li>\n<li>(B) True. \\(\\mathrm{tr}(AB)=\\sum_i\\sum_k a_{ik}b_{ki}\\) and \\(\\mathrm{tr}(BA)=\\sum_k\\sum_i b_{ki}a_{ik}\\): the same double sum in a different order. (This holds even though \\(AB\\ne BA\\) in general.)</li>\n<li>(C) True. The diagonal of \\(kA\\) is \\(ka_{ii}\\), so the sum is \\(k\\,\\mathrm{tr}A\\).</li>\n<li>(D) True. Transposing keeps the diagonal entries \\(a_{ii}\\) in place.</li></ul>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.17": {
+   "html": "<p>On \\((0,1)\\), \\(g(x)=x\\) (fractional part) and \\(f(x)=\\sin\\pi x\\).</p>\n<ul><li>(A) False. Near \\(x=1\\), \\(g\\to1\\) while \\(f\\to0\\). E.g. \\(x=0.9\\): \\(g=0.9\\), \\(f=\\sin(0.9\\pi)\\approx0.309\\).</li>\n<li>(B) True. \\(\\int_0^1 g\\,dx=\\tfrac12\\) and \\(\\int_0^1\\sin\\pi x\\,dx=\\left[-\\tfrac{\\cos\\pi x}{\\pi}\\right]_0^1=\\tfrac2\\pi\\approx0.637\\gt0.5\\).</li>\n<li>(C) False. For \\(x=1+h\\), \\(h\\to0^+\\): \\(g=h\\) and \\(f=\\sin(\\pi+\\pi h)=-\\sin\\pi h\\approx-\\pi h\\). So \\(f/g\\to-\\pi\\), not \\(-1\\).</li>\n<li>(D) True. Let \\(k(x)=\\sin\\pi x-x\\). \\(k(0)=0\\), \\(k'(0)=\\pi-1\\gt0\\) so \\(k\\gt0\\) just right of 0, and \\(k(1)=-1\\lt0\\); so \\(k\\) has a zero in \\((0,1)\\). \\(k''=-\\pi^2\\sin\\pi x\\lt0\\) there, so \\(k\\) is strictly concave and can cross zero only once after \\(x=0\\). The unique root is \\(x_0\\approx0.736\\).</li></ul>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "4.18": {
+   "html": "<p><b>Idea:</b> multiplying by \\(i=e^{i\\pi/2}\\) rotates every point by \\(90^\\circ\\) anticlockwise about the origin: \\(x+iy\\mapsto -y+ix\\).</p>\n<ul><li>(A) True. \\(|iz|=|i||z|=|z|\\), so points with \\(|z|=1\\) go to points with \\(|z|=1\\), and every point of \\(S\\) is hit (\\(z=h(-iz)\\)).</li>\n<li>(B) False. \\(x+iy\\mapsto -y+ix\\), whose imaginary part is \\(x\\). The upper half plane goes to the left half plane \\(\\{\\mathrm{Re}\\,w\\lt0\\}\\). E.g. \\(h(i)=-1\\notin\\mathbb{H}\\).</li>\n<li>(C) True. A square centred at the origin is symmetric under a \\(90^\\circ\\) rotation about its centre, so it maps onto itself (vertices \\(\\pm\\tfrac12\\pm\\tfrac i2\\) are permuted).</li>\n<li>(D) True. \\(h\\circ h(z)=i\\cdot iz=-z\\), the point reflection through the origin. A line through the origin, \\(\\{tz_0: t\\in\\mathbb{R}\\}\\), goes to \\(\\{-tz_0\\}\\), the same line.</li></ul>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.1": {
+   "html": "<p><b>Idea:</b> the sense of rotation you see depends on the side you look from, but the angular velocity vector is a physical vector fixed by the right-hand rule and does not change with the viewer.</p>\n<p>From the front the hand turns clockwise. Curl the right-hand fingers clockwise as seen from the front: the thumb points into the paper, i.e. \\(\\vec\\omega\\) is along \\(-\\mathbf{k}\\).</p>\n<p>From the rear, the same motion is seen mirror-reversed, so it looks <i>anticlockwise</i>. The vector is still \\(-\\mathbf{k}\\), which now points toward the rear viewer, consistent with the right-hand rule for an anticlockwise rotation seen by that viewer.</p>\n<p>(A) and (B) get the apparent sense wrong; (C) wrongly flips the vector with the viewpoint.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Idea:</b> for the same speed, the same range is obtained at complementary angles \\(\\theta\\) and \\(90^\\circ-\\theta\\).</p>\n\\[R=\\frac{u^2\\sin2\\theta}{g}\\ \\Rightarrow\\ \\sin2\\theta=\\frac{Rg}{u^2}=\\frac{216\\times10}{2500}=0.864 .\\]\n<p>Times of flight: \\(T_1=\\dfrac{2u\\sin\\theta}{g}\\), \\(T_2=\\dfrac{2u\\cos\\theta}{g}\\). Then</p>\n\\[(T_2-T_1)^2=\\left(\\frac{2u}{g}\\right)^2(1-\\sin2\\theta)=(10)^2(1-0.864)=13.6\\ \\mathrm{s^2},\\]\n\\[|T_2-T_1|\\approx3.69\\ \\mathrm{s}\\approx3.6\\ \\mathrm{s}.\\]\n<p>(For reference \\(T_1+T_2=10\\sqrt{1.864}\\approx13.7\\) s.) (D) 0 s would require \\(\\theta=45^\\circ\\), i.e. maximum range 250 m, not 216 m.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Idea:</b> energy conservation from release to maximum compression. The mass falls \\(h=2\\) m to the board and then a further \\(x\\) while compressing the spring; at maximum compression it is momentarily at rest.</p>\n\\[mg(h+x)=\\tfrac12kx^2\\ \\Rightarrow\\ 10(2+x)=43.75\\,x^2\\ \\Rightarrow\\ 43.75x^2-10x-20=0 .\\]\n\\[x=\\frac{10+\\sqrt{100+4(43.75)(20)}}{2(43.75)}=\\frac{10+\\sqrt{3600}}{87.5}=\\frac{70}{87.5}=0.8\\ \\mathrm{m}.\\]\n<p>Forgetting the extra drop \\(x\\) (using \\(mgh=\\tfrac12kx^2\\)) gives \\(x=\\sqrt{40/87.5}\\approx0.68\\) m, the trap behind option (B).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Idea:</b> identical bodies reach the mean temperature, \\(T_f=\\tfrac{500+100}{2}=300\\) K. Entropy change of each body heated or cooled reversibly between the same end states is \\(mC\\ln(T_f/T_i)\\).</p>\n\\[\\Delta S=mC\\ln\\frac{300}{500}+mC\\ln\\frac{300}{100}=mC\\ln\\left(\\frac35\\cdot3\\right)=mC\\ln\\frac95 .\\]\n<p>\\(\\ln(9/5)\\gt0\\): total entropy increases, as it must for irreversible heat flow in an isolated system. (A) \\(\\ln5\\) uses only the initial temperature ratio; (C) is the gain of the cold body alone; (D) \\(\\ln(5/3)\\) is the magnitude of the hot body's loss alone.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> minimum work means an ideal (Carnot) refrigerator, with coefficient of performance \\(\\mathrm{COP}=\\dfrac{Q_c}{W}=\\dfrac{T_c}{T_h-T_c}\\).</p>\n<p>Heat to be removed: \\(Q_c=mL=3\\times334\\times10^3=1.002\\times10^6\\) J. Temperatures: \\(T_c=273\\) K, \\(T_h=307\\) K, so \\(T_h-T_c=34\\) K and \\(\\mathrm{COP}=273/34\\approx8.03\\).</p>\n\\[W=\\frac{Q_c}{\\mathrm{COP}}=1.002\\times10^6\\times\\frac{34}{273}\\approx1.25\\times10^5\\ \\mathrm{J}=125\\times10^3\\ \\mathrm{J}.\\]\n<p>Temperatures must be in kelvin, and the cold-reservoir temperature goes in the denominator: dividing by \\(T_h\\) instead gives \\(\\approx111\\times10^3\\) J, a common slip.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Reading the graph:</b></p>\n<ul><li>Young's modulus is the slope of the initial linear part. Curve II is steeper, so \\(Y_{II}\\gt Y_I\\). (A) is false.</li>\n<li>The linear (elastic) part of I ends at a lower stress than that of II (I bends over at a lower height). (B) is false.</li>\n<li>Ductility is measured by how much a material strains (deforms plastically) before fracture; a brittle material fractures soon after its elastic limit. Here both fracture points \\(C_I\\) and \\(C_{II}\\) lie on the same vertical dashed line, i.e. at the same fracture strain. On that measure the two are equally ductile (equally brittle), which is statement (C).</li>\n<li>(D) says I is more ductile. The total strain to fracture is the same, and since I's linear region extends to a slightly larger strain, its plastic range is if anything slightly smaller than II's. The figure gives no basis for (D).</li></ul>\n<p><b>Note on the official key:</b> the official key is (D). From the figure as printed, with both materials fracturing at the same strain, I find (C) the defensible statement and see no support for (D). The official key (D) is used for scoring.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Idea:</b> for two coherent beams, \\(I=I_1+I_2+2\\sqrt{I_1I_2}\\cos\\phi\\).</p>\n<p>With \\(I_1=4I,\\ I_2=9I\\): \\(2\\sqrt{36I^2}=12I\\), so \\(I(\\phi)=13I+12I\\cos\\phi\\).</p>\n\\[I_P=13I+12I\\cos\\frac\\pi2=13I,\\qquad I_Q=13I+12I\\cos\\frac\\pi3=13I+6I=19I .\\]\n\\[\\frac{I_P}{I_Q}=\\frac{13}{19}.\\]\n<p>(B) \\(6/19\\) uses only the interference term; (D) \\(6/13\\) inverts the roles.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Reading the graph:</b> near the centre \\(E\\) falls steeply like \\(1/r^2\\) from a very large value, so there is a point charge at the centre. Then \\(E=0\\) over a finite range of \\(r\\), after which \\(E\\) jumps back and continues to fall like \\(1/r^2\\).</p>\n<p>A field that vanishes over a finite shell of radii is the interior of conducting material in electrostatic equilibrium. A thick conducting shell around a point charge \\(q\\) does exactly this: by Gauss's law \\(E=kq/r^2\\) inside the cavity, \\(E=0\\) in the metal (induced \\(-q\\) on the inner surface), and \\(E=kq/r^2\\) again outside (induced \\(+q\\) on the outer surface). So (A) fits.</p>\n<ul><li>(B) A dielectric shell only reduces the field to \\(E/\\kappa\\); it does not make it zero.</li>\n<li>(C) A charged conducting sphere has \\(E=0\\) from \\(r=0\\) out to its surface, with no point-charge spike at the centre.</li>\n<li>(D) Thin shells have negligible thickness, so there is no finite interval of zero field; neutral thin shells leave \\(E=kq/r^2\\) essentially everywhere.</li></ul>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea:</b> the field of a long straight wire along \\(z\\) is azimuthal: at \\((a,0,0)\\) it is along \\(\\pm\\mathbf{j}\\), with magnitude \\(\\mu_0I/2\\pi a\\), and it has no \\(z\\)-component anywhere and no dependence on \\(z\\).</p>\n<p><b>Torque:</b> \\(\\vec\\tau=\\vec m\\times\\vec B\\). Here \\(\\vec m\\parallel\\mathbf{k}\\) and \\(\\vec B\\parallel\\mathbf{j}\\), perpendicular, so \\(|\\tau|=mB\\ne0\\).</p>\n<p><b>Force:</b> \\(\\vec F=\\nabla(\\vec m\\cdot\\vec B)=\\nabla(mB_z)=0\\), since \\(B_z=0\\) everywhere. Picture it as two poles at \\((a,0,\\pm\\ell)\\): the wire's field is the same at both (it does not depend on \\(z\\)), so the forces on the N and S poles are equal and opposite. They form a couple: zero net force, nonzero torque.</p>\n<p>(C) and (D) would need a field that differs between the two poles, which a uniform-in-\\(z\\) field does not give; (B) ignores the couple.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Idea:</b> fringe width \\(\\beta=\\lambda D/d\\) depends only on wavelength for a given geometry. Same fringe width means electrons with de Broglie wavelength equal to the light's wavelength.</p>\n\\[\\lambda=\\frac{\\beta d}{D}=\\frac{(1\\times10^{-3})(50\\times10^{-6})}{5\\times10^{-2}}=1\\times10^{-6}\\ \\mathrm{m}\\quad(1\\ \\mu\\mathrm{m},\\ \\text{infrared}).\\]\n\\[\\lambda=\\frac{h}{m_ev}\\ \\Rightarrow\\ v=\\frac{h}{m_e\\lambda}=\\frac{6.63\\times10^{-34}}{(9.11\\times10^{-31})(1\\times10^{-6})}\\approx7.3\\times10^{2}\\ \\mathrm{m/s}.\\]\n<p>So \\(v\\approx700\\) m/s. The other options are off by factors of 10, which come from slips in the powers of ten.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Idea:</b> a pendulum with a massive string is a physical pendulum. Let the bob have mass \\(M\\) at distance \\(L\\) from the pivot and the string mass \\(m=M/10\\), spread uniformly along \\(L\\).</p>\n<p><b>Intended (centre-of-mass) estimate:</b> the centre of mass of the system is at</p>\n\\[d=\\frac{ML+m\\,L/2}{M+m}=\\frac{1.05}{1.10}L\\approx0.955L ,\\]\n<p>about 4.5% closer to the pivot than the bob. Using \\(L\\) instead of this length in \\(g=4\\pi^2L/T^2\\) overestimates \\(g\\) by roughly 5%, which is the keyed answer.</p>\n<p><b>Full physical-pendulum treatment:</b> \\(I=ML^2+\\tfrac13mL^2\\) and the restoring torque is \\((M+m)gd\\). So</p>\n\\[T=2\\pi\\sqrt{\\frac{L_{\\rm eq}}{g}},\\qquad L_{\\rm eq}=\\frac{I}{(M+m)d}=\\frac{M+m/3}{M+m/2}L=\\frac{31/30}{21/20}L\\approx0.984L .\\]\n<p>Neglecting the string means using \\(L\\) in place of \\(L_{\\rm eq}\\), so \\(g\\) comes out too large by \\(L/L_{\\rm eq}-1\\approx1.6\\%\\).</p>\n<p><b>Note on the official key:</b> the official key (B) 5% follows from treating the pendulum as a simple pendulum whose length is the distance to the centre of mass. That ignores the string's moment of inertia. The correct physical-pendulum result is about 1.6%, which fits none of the options well. The official key (B) is used for scoring.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Idea:</b> Doppler effect for a moving observer, stationary source. Only the component of the observer's velocity along the line to the source matters:</p>\n\\[f=f_0\\left(1+\\frac{v\\cos\\alpha}{c}\\right),\\]\n<p>where \\(\\alpha\\) is the angle between the observer's velocity and the direction toward the source.</p>\n<ul><li>Long before \\(t_0\\) the observer approaches almost head-on: \\(\\cos\\alpha\\to+1\\), \\(f\\to f_0(1+v/c)\\gt f_0\\).</li>\n<li>At closest approach (\\(t_0\\)) the velocity is perpendicular to the line of sight: \\(\\cos\\alpha=0\\), \\(f=f_0\\).</li>\n<li>Long after, the observer recedes: \\(\\cos\\alpha\\to-1\\), \\(f\\to f_0(1-v/c)\\lt f_0\\).</li></ul>\n<p>So the frequency falls monotonically from above \\(f_0\\) to below it, passing \\(f_0\\) at \\(t_0\\), changing fastest near \\(t_0\\) and levelling off at both ends. That is curve R. P rises (approach and recession swapped), Q is the constant \\(f_0\\) line, and S rises above \\(f_0\\) and returns, which never happens here.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Idea:</b> on a semi-log plot, activity \\(A=A_0e^{-\\lambda t}\\) is a straight line, and a steeper line means a larger \\(\\lambda\\) and a shorter half-life \\(\\tau=\\ln2/\\lambda\\).</p>\n<p>Q: from \\(10^6\\) to \\(10^3\\) in 40 years:</p>\n\\[\\lambda_Q=\\frac{\\ln1000}{40}\\approx0.173\\ \\mathrm{yr^{-1}},\\quad \\tau_Q=\\frac{\\ln2}{\\lambda_Q}\\approx4.0\\ \\mathrm{yr}.\\]\n<p>R: from \\(10^5\\) to \\(10^4\\) in 40 years:</p>\n\\[\\lambda_R=\\frac{\\ln10}{40}\\approx0.058\\ \\mathrm{yr^{-1}},\\quad \\tau_R\\approx12\\ \\mathrm{yr}.\\]\n<p>So \\(\\tau_Q\\lt\\tau_R\\) and \\(\\lambda_Q\\gt\\lambda_R\\). Since \\(\\tau\\lambda=\\ln2\\) always, \\(\\tau\\) and \\(\\lambda\\) must move in opposite directions, which rules out (A) and (C); (B) has both inequalities reversed. The crossing of the lines at 20 years only means equal activities at that moment, not equal half-lives.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Field:</b> for current \\(I\\) upward, the right-hand rule gives \\(\\vec B\\) into the page to the right of the wire, with \\(B=\\mu_0I/2\\pi x\\), stronger closer to the wire.</p>\n<p><b>Induced current:</b> moving the loop toward the wire increases the inward flux. By Lenz's law the induced current makes an outward field inside the loop, so it flows <i>counterclockwise</i>.</p>\n<p><b>Forces</b> (\\(\\vec F=I\\vec L\\times\\vec B\\), \\(\\vec B=-B\\mathbf{k}\\)):</p>\n<ul><li>Left side: counterclockwise current runs downward, \\(-\\mathbf{j}\\). \\((-\\mathbf{j})\\times(-\\mathbf{k})=+\\mathbf{i}\\): to the right. (Antiparallel to the wire current, so it is repelled.)</li>\n<li>Right side: current runs upward, \\(+\\mathbf{j}\\). \\(\\mathbf{j}\\times(-\\mathbf{k})=-\\mathbf{i}\\): to the left. (Parallel currents attract.)</li></ul>\n<p>The left side is in the stronger field, so the net force is to the right, opposing the motion, as Lenz's law requires. That is row (C). (A) and (B) have the forces reversed, which would pull the loop in; (B) and (D) have the wrong current sense.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p><b>Idea:</b> Wien's displacement law gives the peak wavelength; the photon energy at that wavelength is the band gap.</p>\n<p>Body temperature \\(T\\approx37^\\circ\\mathrm{C}=310\\) K:</p>\n\\[\\lambda_{\\max}=\\frac{2.90\\times10^{-3}}{310}\\approx9.35\\times10^{-6}\\ \\mathrm{m}\\approx9.4\\ \\mu\\mathrm{m}.\\]\n\\[E=\\frac{hc}{\\lambda_{\\max}}=\\frac{(6.63\\times10^{-34})(3.00\\times10^{8})}{9.35\\times10^{-6}}\\approx2.13\\times10^{-20}\\ \\mathrm{J}\\approx0.13\\ \\mathrm{eV}.\\]\n<p>So the gap is about 0.1 eV, typical of mid-infrared detector materials. Gaps of 0.5–2 eV correspond to near-infrared and visible light (\\(\\lambda\\approx0.6\\)–\\(2.5\\ \\mu\\)m), far shorter than the body's thermal peak.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.16": {
+   "html": "<p><b>Working:</b> in a completely inelastic collision momentum is conserved and the blocks move together: \\(v=\\dfrac{m_1u}{m_1+m_2}\\). The energy given to \\(m_2\\) is</p>\n\\[K=\\tfrac12m_2v^2=\\frac{m_2m_1^2u^2}{2(m_1+m_2)^2},\\qquad K_1=\\tfrac12m_1u^2 .\\]\n\\[\\frac{K}{K_1}=\\frac{m_1m_2}{(m_1+m_2)^2}=\\frac{r}{(1+r)^2},\\qquad r=\\frac{m_2}{m_1}.\\]\n<p>\\(\\dfrac{d}{dr}\\dfrac{r}{(1+r)^2}=\\dfrac{1-r}{(1+r)^3}\\): positive for \\(r\\lt1\\), zero at \\(r=1\\), negative for \\(r\\gt1\\).</p>\n<ul><li>(A) False: the ratio depends on \\(r\\).</li>\n<li>(B) True: maximum at \\(r=1\\).</li>\n<li>(C) True: the derivative is negative for \\(r\\gt1\\).</li>\n<li>(D) True: the maximum value is \\(\\dfrac{1}{(1+1)^2}=\\dfrac14\\).</li></ul>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.17": {
+   "html": "<p><b>Reading the plots:</b> both runs start as ice at the same low temperature and warm along lines of the same slope; then each has a flat plateau (a phase change). P's plateau is slightly higher in temperature and shorter; Q's is slightly lower and longer, and Q is still on its plateau at \\(t_0\\).</p>\n<ul><li>(A) True. Heat is supplied at the same rate, and in the first stage both are ice with the same specific heat. Equal slopes \\(dT/dt=\\dot Q/(mc)\\) mean equal masses.</li>\n<li>(C) True. The plateaus have different lengths although the masses and heating rates are equal, so the latent heats differ: one run melts (334 kJ/kg) and the other sublimates (2834 kJ/kg). From the phase diagram, sublimation of ice happens only below the triple-point pressure and below the triple-point temperature, while melting happens above the triple-point pressure at about 0 °C. Q has the longer plateau at the lower temperature, so Q sublimates at a lower pressure and P melts at a higher pressure. (Two melting runs would have equal plateau lengths.)</li>\n<li>(B) True. At \\(t_0\\), P has left its plateau and is warming: one pure phase (liquid). Q is still on its plateau: solid and vapour coexist, a mixed phase.</li>\n<li>(D) False. Q is below the triple-point pressure, where no liquid phase exists. After its plateau Q is vapour, not liquid.</li></ul>\n<p>The plot is schematic: the plateau lengths are not drawn in the true ratio 2834:334, but the qualitative reading is clear.</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.18": {
+   "html": "<p><b>Set-up:</b> charges \\(q\\) at \\((\\pm d,0)\\), \\(Q\\) at the origin, all positive, \\(k=1/4\\pi\\epsilon_0\\).</p>\n<p><b>Displacement along \\(x\\) to \\(P_1=(\\delta,0)\\):</b> the near charge pushes harder than the far one, and the net force points back to the origin:</p>\n\\[F_x=kqQ\\left[\\frac{1}{(d+\\delta)^2}-\\frac{1}{(d-\\delta)^2}\\right]\\approx-\\frac{4kqQ}{d^3}\\,\\delta .\\]\n<p><b>Displacement along \\(y\\) to \\(P_2=(0,\\delta)\\):</b> the \\(x\\)-components cancel and the \\(y\\)-components add, pointing away from the origin:</p>\n\\[F_y=\\frac{2kqQ\\,\\delta}{(d^2+\\delta^2)^{3/2}}\\approx+\\frac{2kqQ}{d^3}\\,\\delta .\\]\n<ul><li>(A) True: at \\(P_2\\) the force is proportional to \\(\\delta\\) to lowest order.</li>\n<li>(B) False: at \\(P_1\\) the force is also first order, proportional to \\(\\delta\\), not \\(\\delta^2\\).</li>\n<li>(C) False: the force at \\(P_2\\) pushes \\(Q\\) further away, so the equilibrium is unstable along \\(y\\).</li>\n<li>(D) True: the force at \\(P_1\\) is restoring, so the equilibrium is stable along \\(x\\).</li></ul>\n<p>This matches Earnshaw's theorem: a charge cannot be stable in every direction, and here it is stable along \\(x\\) but unstable along \\(y\\).</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

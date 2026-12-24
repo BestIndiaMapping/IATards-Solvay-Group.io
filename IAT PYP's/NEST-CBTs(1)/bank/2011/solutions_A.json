@@ -1,0 +1,245 @@
+{
+ "paper": "2011",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p>The passage says entropy is proportional to the surface area \\(A\\), so compare the areas of the two black holes at the same mass \\(M\\).</p>\n<p>Non-rotating (\\(L=0\\)): the square root becomes \\(GM/c^2\\), so\n\\[A_1 = 4\\pi\\left[\\frac{2G^2M^2}{c^4}+\\frac{2G^2M^2}{c^4}\\right]=\\frac{16\\pi G^2M^2}{c^4}.\\]\nRotating (\\(L\\gt 0\\)): the term under the root, \\(\\frac{G^2M^2}{c^4}-\\frac{L^2}{M^2c^2}\\), is smaller than \\(\\frac{G^2M^2}{c^4}\\), so the second bracket term is smaller and \\(A_2 \\lt A_1\\).</p>\n<p>Hence \\(S_2 \\lt S_1\\): for a given mass, rotation lowers the area and so the entropy.</p>\n<p>(B) and (C) contradict this comparison. (D) has no basis: the two holes are separate objects, and by the second law entropies can only stay the same or grow, so there is no reason for their sum to be a fixed constant.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p>Maximum efficiency means the entropy, and therefore the area \\(A\\), stays constant (passage). Energy \\(E\\) is removed, so the mass falls by \\(E/c^2\\).</p>\n<p>Look at the area formula. If \\(M\\) falls while \\(L\\) stays fixed, both bracket terms shrink (the first as \\(M^2\\); in the second, \\(M\\) falls and \\(\\frac{G^2M^2}{c^4}-\\frac{L^2}{M^2c^2}\\) also falls), so \\(A\\) would decrease, which is forbidden. To keep \\(A\\) constant while \\(M\\) drops, the subtracted term \\(L^2/(M^2c^2)\\) must drop, i.e. \\(L\\) must decrease too. Physically, the extractable energy is rotational energy: you spin the hole down.</p>\n<ul><li>(A) Mass cannot stay constant if energy is removed.</li>\n<li>(C) Fixed \\(L\\) with decreasing \\(M\\) reduces \\(A\\), violating the area law.</li>\n<li>(D) The area is constant in a maximum-efficiency process, not decreasing.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>Maximum extraction means the area (entropy) is unchanged between the initial rotating hole and the final non-rotating one.</p>\n<p>Initial state: \\(L = GM_0^2/c\\), so \\(\\frac{L^2}{M_0^2c^2}=\\frac{G^2M_0^2}{c^4}\\) and the square root vanishes (an extremal black hole):\n\\[A_0 = 4\\pi\\cdot\\frac{2G^2M_0^2}{c^4}=\\frac{8\\pi G^2M_0^2}{c^4}.\\]\nFinal state, non-rotating with mass \\(M_f\\):\n\\[A_f = \\frac{16\\pi G^2M_f^2}{c^4}.\\]\nSetting \\(A_f = A_0\\): \\(16M_f^2 = 8M_0^2 \\Rightarrow M_f = M_0/\\sqrt2\\).</p>\n<p>Energy extracted:\n\\[E = (M_0 - M_f)c^2 = \\left(1-\\frac{1}{\\sqrt2}\\right)M_0c^2 \\approx 0.29\\,M_0c^2.\\]</p>\n<p>(B) would destroy the hole entirely, and (C) would need a final area smaller than the initial one; both violate the area law. (D) is wrong because the rotational energy can be tapped.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>The passage says there are about 40 twins per 1000 live births, i.e. 40 children who are twins, forming 20 twin pairs.</p>\n<p>For 10,000 births: \\(400\\) twin children, so \\(200\\) twin pairs.</p>\n<p>Number of ways to choose a pair from all the children:\n\\[\\binom{10000}{2}=\\frac{10000\\times9999}{2}\\approx5.0\\times10^{7}.\\]\nOnly the 200 twin pairs are favourable, so\n\\[P=\\frac{200}{5.0\\times10^{7}}\\approx4\\times10^{-6}.\\]</p>\n<p>(A) \\(4\\times10^{-2}\\) is just the fraction of children who are twins, i.e. the chance that one chosen child is a twin, not that the two chosen children are twins of each other. (B) and (C) do not follow from any reasonable reading. (Reading \"40 twins\" as 40 pairs would give \\(8\\times10^{-6}\\), still closest to (D).)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>From the passage: if a disease has a genetic origin, identical twins (same genes) should both have it much more often than fraternal twins or ordinary siblings, which share only about half their genes and are genetically alike to the same degree.</p>\n<table><tr><th>Disease</th><th>X (identical)</th><th>Y (fraternal)</th><th>Z (siblings)</th><th>Verdict</th></tr>\n<tr><td>P</td><td>14</td><td>9</td><td>12</td><td>X barely above Z: weak</td></tr>\n<tr><td>Q</td><td>59</td><td>36</td><td>31</td><td>X far higher: genetic</td></tr>\n<tr><td>R</td><td>7</td><td>11</td><td>8</td><td>X is lowest: not genetic</td></tr>\n<tr><td>S</td><td>23</td><td>12</td><td>7</td><td>X about double or more: genetic</td></tr></table>\n<p>Q and S show the strong concordance in identical twins that points to genes. P and R show no clear excess, so environment is the likelier cause. This removes (A), (B) and (D).</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p>Identical twins come from one fertilised egg, so they carry the same genes. Traits fixed by genes alone must match: eye colour (largely genetic), ABO/Rh blood group (purely genetic) and sex (set by the X/Y chromosomes of the one zygote).</p>\n<p>Fingerprint and palm-ridge patterns are only partly genetic. They form in the womb around weeks 10 to 16 and are shaped by local conditions such as pressure, position, blood flow and contact with the amniotic fluid, which differ between the two foetuses. So identical twins have similar but not identical prints, which is why fingerprints can tell them apart.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p>Volume of one drop: \\(5\\ \\text{mL}/10 = 0.5\\ \\text{mL}\\).</p>\n<p>Mass of one drop: \\(m=\\rho V = 2\\ \\text{g/mL}\\times0.5\\ \\text{mL}=1\\ \\text{g}\\).</p>\n<p>Moles: \\(n=\\dfrac{1}{150}\\ \\text{mol}\\).</p>\n<p>Molecules:\n\\[N = \\frac{1}{150}\\times6.022\\times10^{23}\\approx4.0\\times10^{21}.\\]</p>\n<p>(A) is half the answer, as if density were left out (mass taken as 0.5 g). (C) and (D) come from working with the whole 5 mL or a whole mole.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>The Moon is tidally locked: it rotates on its axis once in the same time it orbits the Earth (about 27.3 days), so it always keeps the same face towards the Earth.</p>\n<p>From any fixed spot on the near side, the direction to the Earth therefore hardly changes. The Earth hangs at an almost fixed altitude and direction in the lunar sky, wobbling only by a few degrees because of libration (the slightly elliptical, tilted orbit). It goes through phases and spins on its own axis, but it does not rise or set. (From the far side it is never seen at all.)</p>\n<p>The Sun and stars do move across the lunar sky, once per lunar day of about a month. That is the motion (B) and (C) wrongly give to the Earth. (D) is wrong because the Pole Star has no special role in the lunar sky and the Earth does not circle anything.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p>With the Sun directly overhead, light rays are vertical, so the shadow is the horizontal projection of the pole. The top of the pole is therefore vertically above a point \\(7.5\\) m from the base, along the shadow.</p>\n<p>The observer is \\(30\\) m from the base in the same direction, so their horizontal distance from the point under the top is \\(30-7.5=22.5\\) m. With elevation \\(30^\\circ\\), the height of the top is\n\\[h = 22.5\\tan30^\\circ = \\frac{22.5}{\\sqrt3}\\approx12.99\\ \\text{m},\\qquad h^2 = 168.75.\\]</p>\n<p>The pole is the hypotenuse of a right triangle with legs \\(7.5\\) m (horizontal) and \\(h\\) (vertical):\n\\[\\ell=\\sqrt{7.5^2+h^2}=\\sqrt{56.25+168.75}=\\sqrt{225}=15\\ \\text{m}.\\]</p>\n<p>(D) 30 m would come from wrongly using the full 30 m as the horizontal distance, and (A) mistakes the shadow for the pole.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>Convert base 4 to decimal, then decimal to base 6.</p>\n<p>\\[213_4 = 2\\cdot4^2+1\\cdot4+3 = 32+4+3 = 39_{10}.\\]</p>\n<p>Now divide repeatedly by 6: \\(39 = 6\\times6+3\\), \\(6=6\\times1+0\\), \\(1=6\\times0+1\\). Reading the remainders from last to first gives \\(103_6\\). Check: \\(1\\cdot36+0\\cdot6+3=39\\).</p>\n<p>(B) 39 is the decimal value, not base 6 (and the digit 9 cannot occur in base 6 anyway). (A) and (D) are wrong conversions.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p>Use values that are easy to check.</p>\n<ul><li>At \\(x=0\\): \\(e^0 = 10^0 = 1\\), so both exponentials start at the same point on the \\(f\\)-axis. That matches P and Q, which meet there.</li>\n<li>For \\(x\\gt0\\), \\(10^x \\gt e^x\\) and it grows much faster (\\(10^1=10\\) against \\(e^1\\approx2.7\\); \\(10^3=1000\\) against \\(e^3\\approx20\\)). So the steepest curve P is \\(10^x\\) and Q is \\(e^x\\).</li>\n<li>\\(x\\log x\\) is zero at \\(x=1\\) (since \\(\\log1=0\\)), negative for \\(0\\lt x\\lt1\\) (so it is absent from the first quadrant there) and then grows slowly, roughly linearly. That is R, which starts on the \\(x\\)-axis at \\(x=1\\).</li></ul>\n<p>So P \\(\\to\\) (ii), Q \\(\\to\\) (i), R \\(\\to\\) (iii). (A) swaps the two exponentials, and (C) and (D) give the slow, \\(x\\)-axis curve to an exponential, which can never be 0.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>Write the rules as logic: \\(S = \\overline{P\\cdot Q}\\) (S is on unless both P and Q are on, a NAND), and \\(T = R\\cdot S\\) (AND).</p>\n<ul><li>(A) S and T on only needs at least one of P, Q off. Q can be off: e.g. the table row P=1, Q=0, R=1 gives S=1, T=1 with Q off. False.</li>\n<li>(B) P, Q on makes S off, so T = R·S is off. False.</li>\n<li>(C) T on requires R on (and S on). So R must be on, not off. False.</li>\n<li>(D) S on means P and Q are not both on. Since P is on, Q must be off. True.</li></ul>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p><i>Homo erectus</i> (about 1.9 million to 100,000 years ago) is linked by evidence to the use of fire (hearths, burnt bone), to hunting and butchery, and to stone tools (Acheulean hand-axes).</p>\n<p>A written script is very recent: the earliest writing systems, Sumerian cuneiform and Egyptian hieroglyphs, date to about 5,000 years ago and were made by modern <i>Homo sapiens</i>. Whether <i>H. erectus</i> had any spoken language is still debated, and it certainly had no writing.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p>Isaac Newton (method of fluxions, from the 1660s) and Gottfried Wilhelm Leibniz (who published his differential calculus in 1684) developed calculus independently. In the early 1700s a bitter dispute followed over who had priority and whether Leibniz had plagiarised Newton. The Royal Society, then headed by Newton, ruled for Newton in 1712. Today both are credited, and Leibniz's notation (\\(dy/dx\\), \\(\\int\\)) is the one in use.</p>\n<p>Fermat came before calculus, though his methods anticipated it, and Gauss came later, so neither took part.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p>In 1998 two teams measuring distant Type Ia supernovae (used as \"standard candles\") found them fainter than expected. This means the expansion of the universe is speeding up. Some form of energy with negative pressure, called dark energy, is needed to drive this acceleration.</p>\n<ul><li>(A) Flat galaxy rotation curves are the evidence for dark matter, not dark energy.</li>\n<li>(C) The cosmic microwave background is the leftover glow of the hot Big Bang. Its fine details are consistent with dark energy, but it is not the observation from which dark energy was inferred.</li>\n<li>(D) Hawking radiation is a predicted quantum effect of black holes, unrelated to dark energy, and it has not been observed.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.16": {
+   "html": "<p>Ants (especially red ants and many stinging ants) inject formic acid, i.e. methanoic acid, \\(\\ce{HCOOH}\\). The name comes from the Latin <i>formica</i>, \"ant\", because the acid was first obtained by distilling ants. It irritates the nerve endings, causing the burning sensation. This is why a mild base such as baking soda is used as first aid.</p>\n<p>Acetic acid is vinegar, carbonic acid is dissolved \\(\\ce{CO2}\\), and ammonium acetate is a neutral salt. None of these is in ant venom.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.17": {
+   "html": "<p>India has only modest uranium reserves but one of the world's largest thorium reserves, in the monazite sands of Kerala, Tamil Nadu and Odisha. This is why Homi Bhabha planned a three-stage programme:</p>\n<ol><li>pressurised heavy-water reactors burn natural uranium (U-235) and produce Pu-239 from U-238;</li>\n<li>fast breeder reactors use that plutonium and breed more fuel;</li>\n<li>reactors convert Th-232 into fissile U-233, \\({}^{232}\\mathrm{Th} + n \\rightarrow {}^{233}\\mathrm{Th} \\xrightarrow{\\beta^-} {}^{233}\\mathrm{Pa} \\xrightarrow{\\beta^-} {}^{233}\\mathrm{U}\\), and run on the thorium–U-233 cycle.</li></ol>\n<p>So the long-term reliance is on thorium-232. U-235 and U-238 are scarce in India, and Pu-239 does not occur naturally: it is only a bred, intermediate fuel.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.18": {
+   "html": "<p>Natural selection needs heritable variation that changes survival or reproduction, so that the favoured variant becomes more common over generations.</p>\n<ul><li>(B) Long necks in giraffes: heritable, and they help reach high foliage (and in male neck contests). This is the classic example.</li>\n<li>(C) Opposable thumbs in great apes: a heritable anatomical trait favoured for grasping branches and handling food.</li>\n<li>(D) Drug-resistant bacteria: resistant mutants survive the drug and multiply. This is selection seen in real time.</li></ul>\n<p>(A) Vegetarianism is a cultural, religious or personal choice passed on by learning, not by genes, and it does not arise because vegetarians leave more offspring. It is cultural change, not natural selection.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.19": {
+   "html": "<p>An operating system is the core software that manages the hardware (processor, memory, files, devices) and runs other programs. Linux, Microsoft Windows and MS-DOS are all operating systems.</p>\n<p>MS Word is an application program, a word processor, that runs on top of an operating system such as Windows or macOS.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.1": {
+   "html": "<p>In flowering plants the pollen tube delivers two haploid (\\(n\\)) male gametes into the embryo sac.</p>\n<ul><li>Syngamy: sperm (\\(n\\)) + egg (\\(n\\)) gives the zygote, \\(2n\\) (diploid), which becomes the embryo.</li>\n<li>Triple fusion: sperm (\\(n\\)) + the two polar nuclei (\\(n+n\\)), or the diploid secondary nucleus they fuse into, gives the primary endosperm nucleus, \\(3n\\) (triploid), which becomes the food-storing endosperm.</li></ul>\n<p>(The stem's \"polar bodies\" should strictly read polar nuclei of the central cell. Polar bodies are by-products of animal oogenesis.)</p>\n<p>(A) forgets that two polar nuclei take part, (C) adds an extra set, and (D) makes the zygote tetraploid, which is impossible from two haploid gametes.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>RNA polymerase reads the template strand and builds mRNA complementary to it. So the mRNA has the same sequence and the same 5′ to 3′ direction as the coding (non-template) strand, with U in place of T.</p>\n<p>Coding strand: 5′-ACGGTTACAAGCT-3′<br>mRNA: 5′-ACGGUUACAAGCU-3′</p>\n<p>The options may be written 3′ to 5′, so write the same molecule backwards: 3′-UCGAACAUUGGCA-5′. This is option (C), the same mRNA read from the other end.</p>\n<ul><li>(A) is roughly the complement of the coding strand (i.e. like the template) with the polarity labels wrong.</li>\n<li>(B) has the right letters but the wrong polarity labels: the 5′ end has been called 3′.</li>\n<li>(D) matches neither strand.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p>In a nucleoside triphosphate (e.g. ATP) the three phosphates are called \\(\\alpha\\), \\(\\beta\\), \\(\\gamma\\), counting out from the sugar.</p>\n<ul><li>Sugar 5′-O to \\(\\alpha\\)-P: a phosphoester bond (phosphate esterified to an alcohol).</li>\n<li>\\(\\alpha\\)–\\(\\beta\\) and \\(\\beta\\)–\\(\\gamma\\): P–O–P links formed by removing water between two phosphoric acid groups. These are phosphoanhydride bonds, the \"high-energy\" bonds whose hydrolysis (\\(\\Delta G^\\circ{}'\\approx-30.5\\ \\text{kJ/mol}\\) for ATP to ADP) powers the cell.</li></ul>\n<p>A phosphodiester bond (one phosphate esterified to two sugars) joins nucleotides in DNA/RNA, and phosphotriesters do not occur in normal nucleotides.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p>The decisive family is the second-generation couple: an affected man and an affected woman have an unaffected daughter.</p>\n<ul><li>If the trait were recessive, both affected parents would be \\(aa\\) and could only have \\(aa\\) (affected) children. An unaffected child is impossible, so the trait is not recessive.</li>\n<li>If the trait is dominant, both parents can be \\(Aa\\) (each has one unaffected parent), and \\(Aa\\times Aa\\) gives \\(\\tfrac14\\) \\(aa\\) unaffected children. This fits.</li></ul>\n<p>The rest fits dominance too: the trait appears in every generation, every affected child has an affected parent, and it passes from father to son as well as through mothers, so it is autosomal, not X-linked.</p>\n<p>(C) Co-dominance means both alleles show in heterozygotes (e.g. AB blood group). A simple affected/unaffected pedigree gives no such evidence. (D) Imprinting would make expression depend on which parent passed the allele, but here it is passed by both an affected father and an affected mother.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p>Carl Woese compared 16S/18S ribosomal RNA sequences and found that the \"prokaryotes\" (Monera) were really two very different groups. In 1990 he proposed three domains:</p>\n<ul><li><b>Bacteria</b>: true bacteria, including cyanobacteria;</li>\n<li><b>Archaea</b>: methanogens, extreme halophiles and thermophiles, which differ from bacteria in membrane lipids, RNA polymerase and rRNA;</li>\n<li><b>Eukarya</b>: all organisms with a nucleus (protists, fungi, plants, animals).</li></ul>\n<p>Monera, Protista, Plantae and Animalia are kingdoms of the older scheme. Protista, Plantae and Animalia now sit inside Eukarya, and Monera is split between Bacteria and Archaea.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p>ACTH is made by the anterior pituitary, and its target is the adrenal cortex, which it stimulates to make glucocorticoids (cortisol). ACTH works only if there is healthy adrenal cortex to respond.</p>\n<ul><li>Individual X: the pituitary is normal, so ACTH is already being made, yet the adrenals are atrophied. The defect is in the adrenal itself. Giving more ACTH has nothing to act on, so it is ineffective.</li>\n<li>Individual Y: on the setters' reading, the adrenals are underdeveloped and unable to respond, so ACTH again has no competent target.</li></ul>\n<p>In both cases the useful remedy is to replace the adrenal hormones (corticosteroids) directly.</p>\n<p><b>Note on the official key:</b> ACTH is also a trophic hormone: it keeps the adrenal cortex grown. If Y's adrenals are underdeveloped because the pituitary made too little ACTH (secondary insufficiency), extra ACTH could stimulate them, which would point to (B). The question gives no cause for Y's adrenal underdevelopment. The official key treats it as an adrenal defect, which gives (D), and that key is used for scoring.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p>Dolly (born 1996, Roslin Institute) was made by somatic cell nuclear transfer:</p>\n<ol><li>a mammary-gland (udder) cell, a somatic cell, was taken from a six-year-old Finn Dorset ewe;</li>\n<li>an unfertilised egg (oocyte) from a Scottish Blackface ewe had its own nucleus removed (enucleated);</li>\n<li>the somatic nucleus was put into the enucleated oocyte (the whole cell was fused with it by an electric pulse). The egg cytoplasm reprogrammed the nucleus, the embryo grew, and it was implanted into a surrogate mother.</li></ol>\n<p>Dolly was genetically identical (in nuclear DNA) to the udder-cell donor.</p>\n<p>(B) reverses the roles: a somatic cell cannot reprogram an oocyte nucleus. (C) is ordinary fertilisation, not cloning. (D) fusing two nuclei would combine two genomes, so the result would not be a clone.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p>Meiosis reduces a diploid cell to four haploid cells. If chromosomes were simply passed on unchanged, sister chromatids would give identical copies. The main reason the products differ genetically is recombination (crossing over): in prophase I, non-sister chromatids of paired homologues swap segments at chiasmata, making new combinations of alleles on each chromatid. Independent assortment of homologues adds further variety.</p>\n<ul><li>(A) Homologous pairing (synapsis) is what makes crossing over possible, but pairing by itself does not change the genetic content.</li>\n<li>(C) Non-disjunction is an occasional error that gives cells with extra or missing chromosomes. It is not why normal meiotic products differ.</li>\n<li>(D) Anaphase separation is the normal mechanical step of pulling chromosomes apart. Without recombination, sister chromatids separated at anaphase II would still be identical.</li></ul>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p>CAM (crassulacean acid metabolism) plants, such as cacti, pineapple and <i>Bryophyllum</i>, separate CO<sub>2</sub> uptake and CO<sub>2</sub> fixation in time to save water.</p>\n<ul><li>Night: stomata open (cool, low water loss). PEP carboxylase fixes CO<sub>2</sub> into oxaloacetate, which is stored as malic acid in the vacuole.</li>\n<li>Day: stomata close. Malate is decarboxylated, releasing CO<sub>2</sub> inside the leaf, and RuBisCO fixes it in the Calvin cycle using ATP and NADPH from the light reactions.</li></ul>\n<p>So (A), (B) and (C) are true. (D) is false: the Calvin cycle does operate in CAM plants, during the day. CAM only changes how CO<sub>2</sub> is supplied to it.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<ul><li>(A) True. In aminoacyl-tRNA, the amino acid is joined by a high-energy ester bond to the 2′/3′-OH of the tRNA's terminal adenosine. The tRNA then pairs its anticodon with the mRNA codon: it is the adaptor (bridge) between genetic information and protein.</li>\n<li>(B) True. The 2′-OH makes RNA chemically reactive, and catalytic RNAs (ribozymes) exist, e.g. RNase P, self-splicing introns and the peptidyl-transferase centre of the ribosome's rRNA.</li>\n<li>(C) Not true. Many viruses use RNA as their genetic material, e.g. tobacco mosaic virus, influenza, polio, HIV and other retroviruses, and SARS-CoV-2. In the \"RNA world\" hypothesis, RNA was the first genetic material.</li>\n<li>(D) True. The 2′-OH can attack the next phosphodiester bond (especially in alkali), so RNA is hydrolysed far more easily than DNA. This is one reason DNA became the stable store of information.</li></ul>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p>The observations show that a growth substance (auxin) is made in the tip, moves down into the shoot, can pass through agar but not a barrier, and can be collected in agar and still act later.</p>\n<ul><li>(A) True. II shows the tip is needed, and V shows that something from the tip, carried in agar, makes a decapitated coleoptile bend. A light-exposed tip placed on a decapitated coleoptile supplies the same substance directly, so it can induce bending (as Went showed).</li>\n<li>(B) True as intended. In IV and V, light exposure is followed by the substance leaving the tip and moving down (into the agar). The setters read this as light inducing its movement. (Strictly, auxin moves down in the dark too, and light mainly redistributes it towards the shaded side, but the experiments as described include no dark control.)</li>\n<li>(C) False. An agar piece that never touched a tip contains no substance. It is the control, and it causes no bending. V works only because the agar had been in contact with a tip.</li>\n<li>(D) True. The substance collected in agar during light exposure was still active afterwards, causing bending in the dark (V). So it is stable and not destroyed by light.</li></ul>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p>Read the gains from the chart:</p>\n<table><tr><th>Group</th><th>Before (mg)</th><th>After (mg)</th><th>Gain (mg)</th><th>% gain</th></tr>\n<tr><td>Male, green</td><td>32</td><td>75</td><td>43</td><td>134.4%</td></tr>\n<tr><td>Male, yellow</td><td>30</td><td>50</td><td>20</td><td>66.7%</td></tr>\n<tr><td>Female, green</td><td>45</td><td>105</td><td>60</td><td>133.3%</td></tr>\n<tr><td>Female, yellow</td><td>43</td><td>92</td><td>49</td><td>114.0%</td></tr></table>\n<ul><li>(A) True. Females are heavier before (45, 43 against 32, 30) and after (105, 92 against 75, 50) feeding.</li>\n<li>(B) True. On green leaves males and females gain about the same proportion (about 134% and 133%), but on yellow leaves the male gain collapses to 67% while females still gain 114%. Something in yellow leaves affects the sexes differently, and a chemical in the leaves is a reasonable hypothesis (\"may have\").</li>\n<li>(C) True. The gain depends on at least two factors: the sex of the larva and the type of food.</li>\n<li>(D) False. On green leaves the male proportionate gain (\\(43/32 = 1.344\\)) is slightly larger than the female (\\(60/45=1.333\\)), so females do not \"always\" gain more.</li></ul>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p>This is a glucose tolerance test. Person 1: fasting level about 80 mg/100 mL, a peak of about 160 after glucose, below the renal threshold (about 180), and back to baseline within about 2.5 h. This is a normal response. Person 2: fasting level about 240, a peak of about 440, well above the renal threshold, and slow to come down. This is the pattern of diabetes mellitus.</p>\n<ul><li>(A) False. Person 1's levels are normal, not low, and the kidney does not set blood glucose levels in this way.</li>\n<li>(B) True. Persistent high glucose and poor clearance after a load mean insulin is lacking (or not acting), most likely low insulin, as in type 1 diabetes.</li>\n<li>(C) True. When blood glucose is above the renal threshold, the kidney tubules cannot reabsorb all the filtered glucose, so glucose spills into the urine (glycosuria). Person 2 is above it the whole time.</li>\n<li>(D) False. Glucagon raises blood glucose (by glycogen breakdown and gluconeogenesis) and would make things worse. Insulin is the treatment.</li></ul>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<ul><li>(A) True. \"Each codon specifies only one amino acid in all organisms\" is exactly the statement that the code is unambiguous and universal. (Minor variants, e.g. in mitochondria, are exceptions the question sets aside.)</li>\n<li>(B) True as intended. Because the code is universal, a bacterial ribosome reads a viral, plant or mammalian coding sequence as the same protein. This is the basis of making human insulin in <i>E. coli</i>.</li>\n<li>(C) True. In eukaryotes translation starts at AUG with a special initiator tRNA carrying methionine (Met-tRNA<sub>i</sub>). Bacteria use formyl-methionine instead.</li>\n<li>(D) True as intended. With three stop codons, a frame reaches a stop more often, and if one stop is lost by mutation or read through (e.g. by a suppressor tRNA), another in-frame stop codon nearby can still end the protein. Many genes in fact carry back-up stop codons downstream.</li></ul>\n<p><b>Note on the official key:</b> (B) and (D) are true only in the setters' broad sense. In practice, eukaryotic mRNA is translated poorly in bacteria without engineering: it lacks a Shine–Dalgarno ribosome-binding site, so recombinant expression uses cDNA placed behind bacterial signals. (D) is a plausible argument rather than an established fact. A strict reader might accept only (A) and (C). The official key (A), (B), (C), (D) is used for scoring.</p>\n<p><b>Answer:</b> (A), (B), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "paper": "2018",
+ "part": "B",
+ "solutions": {
+  "41": {
+   "html": "<p><b>Idea:</b> unroll the recurrence into a sum. Each step adds \\(2n+1\\), so</p>\n\\[t_n=t_1+\\sum_{k=2}^{n}(2k+1)=3+\\Big(2\\cdot\\tfrac{n(n+1)}{2}-2\\Big)+(n-1)=n^2+2n .\\]\n<p>Check: \\(t_1=1+2=3\\) ✓, \\(t_2=3+5=8=4+4\\) ✓. (Equivalently \\(t_n=(n+1)^2-1\\), since \\(2k+1=(k+1)^2-k^2\\) telescopes.)</p>\n\\[t_{20}=20^2+2\\cdot20=400+40=440.\\]\n<p>The other values are not of the form \\(n^2+2n\\) at \\(n=20\\); a quick check of \\(t_2, t_3\\) against the formula guards against off-by-one slips in the limits of the sum.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "42": {
+   "html": "<p><b>Idea:</b> a quadratic with integer (real, rational) coefficients has its irrational root \\(2+\\sqrt3\\) together with \\(2-\\sqrt3\\), and its complex root \\(1-i\\) together with \\(1+i\\).</p>\n<p><b>Which factor holds which root?</b> The roots of \\(x^2+px+1\\) have product 1; \\((2+\\sqrt3)(2-\\sqrt3)=4-3=1\\) ✓, whereas \\((1-i)(1+i)=2\\neq1\\). So \\(2\\pm\\sqrt3\\) belong to the first factor. (Also, \\(2+\\sqrt3\\) cannot satisfy \\(x^2-2x+q=0\\): substituting gives \\(3+2\\sqrt3+q=0\\), impossible for integer \\(q\\).)</p>\n<ul><li>First factor: sum of roots \\(=4=-p\\Rightarrow p=-4\\), i.e. \\(x^2-4x+1\\).</li>\n<li>Second factor: roots \\(1\\pm i\\), sum \\(2\\) ✓, product \\(q=(1-i)(1+i)=2\\).</li></ul>\n\\[p+q=-4+2=-2.\\]\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "43": {
+   "html": "<p><b>Idea:</b> general term of a binomial expansion, \\(T_{r+1}=\\binom{11}{r}X^{11-r}Y^{r}\\).</p>\n<p><b>First expansion</b> \\(\\left(ax^2+\\frac{1}{bx}\\right)^{11}\\): \\(T_{r+1}=\\binom{11}{r}a^{11-r}b^{-r}x^{22-3r}\\). For \\(x^7\\): \\(22-3r=7\\Rightarrow r=5\\), coefficient \\(\\binom{11}{5}\\dfrac{a^6}{b^5}\\).</p>\n<p><b>Second expansion</b> \\(\\left(ax-\\frac{1}{bx^2}\\right)^{11}\\): \\(T_{r+1}=\\binom{11}{r}a^{11-r}(-1)^r b^{-r}x^{11-3r}\\). For \\(x^{-1}\\): \\(11-3r=-1\\Rightarrow r=4\\), coefficient \\(+\\binom{11}{4}\\dfrac{a^7}{b^4}\\).</p>\n<p><b>Equate</b> (with \\(a,b\\neq0\\)):</p>\n\\[\\binom{11}{5}\\frac{a^6}{b^5}=\\binom{11}{4}\\frac{a^7}{b^4}\\;\\Longrightarrow\\;\\frac{462}{b}=330\\,a\\;\\Longrightarrow\\;ab=\\frac{462}{330}=\\frac75 .\\]\n<p>The other options are relations that do not follow from this single condition.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "44": {
+   "html": "<p><b>Idea:</b> turn each equality into a factored difference and multiply.</p>\n\\[a^2+b=b^2+c\\Rightarrow (a-b)(a+b)=c-b,\\]\n\\[b^2+c=c^2+a\\Rightarrow (b-c)(b+c)=a-c,\\]\n\\[c^2+a=a^2+b\\Rightarrow (c-a)(c+a)=b-a.\\]\n<p>Multiply the three lines:</p>\n\\[(a-b)(b-c)(c-a)\\,(a+b)(b+c)(c+a)=(c-b)(a-c)(b-a)=-(a-b)(b-c)(c-a).\\]\n<p>Because \\(a,b,c\\) are distinct, \\((a-b)(b-c)(c-a)\\neq0\\) and we can cancel it:</p>\n\\[(a+b)(b+c)(c+a)=-1.\\]\n<p>(B) 0 would need, say, \\(a=-b\\), which forces \\(c=b\\) from the first line — not allowed. Such distinct triples do exist (they can be found numerically), so the value is always \\(-1\\).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "45": {
+   "html": "<p><b>Idea:</b> differentiate \\(h\\) and use the given relations.</p>\n\\[h'(x)=2f(x)f'(x)+2g(x)g'(x)=2f(x)g(x)+2g(x)\\big(-f(x)\\big)=0 .\\]\n<p>A function on \\(\\mathbb{R}\\) with zero derivative everywhere is constant (mean value theorem), so \\(h(x)=h(1)=2018\\) for every \\(x\\), and \\(h(2018)=2018\\).</p>\n<p>(Example: \\(f=\\sqrt{2018}\\sin x,\\ g=\\sqrt{2018}\\cos x\\).) The other options would need \\(h\\) to change, which it cannot.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "46": {
+   "html": "<p><b>Sample space:</b> each person draws with replacement from 10 coins, so there are \\(10^3=1000\\) equally likely ordered outcomes.</p>\n<p><b>Favourable outcomes:</b> we need \\(2^i+2^j=2^k\\) with \\(0\\le i,j,k\\le9\\).</p>\n<ul><li>If \\(i\\neq j\\), say \\(i\\lt j\\), then \\(2^i+2^j=2^i(1+2^{j-i})\\) has the odd factor \\(1+2^{j-i}\\gt1\\), so it is not a power of 2.</li>\n<li>If \\(i=j\\), then \\(2^i+2^i=2^{i+1}\\), so \\(k=i+1\\). This needs \\(i+1\\le9\\), i.e. \\(i=0,1,\\dots,8\\): 9 cases.</li></ul>\n\\[P=\\frac{9}{1000}.\\]\n<p>(D) \\(1/100\\) comes from wrongly allowing \\(i=9\\) (which would need \\(2^{10}\\), not in the bag); (B) counts only one case.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "47": {
+   "html": "<p><b>Check each property for \\(R_1\\cup R_2\\).</b></p>\n<ul><li><b>Reflexive:</b> \\((x,x)\\in R_1\\subseteq R_1\\cup R_2\\) for every \\(x\\). Yes.</li>\n<li><b>Symmetric:</b> if \\((x,y)\\in R_1\\cup R_2\\), it lies in one of them, say \\(R_1\\); then \\((y,x)\\in R_1\\). Yes.</li>\n<li><b>Transitive:</b> can fail. Take \\(S=\\{1,2,3\\}\\), \\(R_1\\) = identity \\(\\cup\\{(1,2),(2,1)\\}\\), \\(R_2\\) = identity \\(\\cup\\{(2,3),(3,2)\\}\\). Both are equivalence relations. The union contains \\((1,2)\\) and \\((2,3)\\) but not \\((1,3)\\).</li></ul>\n<p>So the union is always reflexive and symmetric, but not necessarily transitive. (A) is wrong because of this counterexample; (B) and (C) wrongly claim transitivity. (The <i>intersection</i> of two equivalence relations, by contrast, is always an equivalence relation.)</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "48": {
+   "html": "<p><b>Idea:</b> use the substitution \\(x\\to-x\\) (the \"King\" property on a symmetric interval).</p>\n<p>Let \\(I=\\displaystyle\\int_{-1}^{1}\\frac{|x|}{1+e^x}\\,dx\\). Replacing \\(x\\) by \\(-x\\):</p>\n\\[I=\\int_{-1}^{1}\\frac{|x|}{1+e^{-x}}\\,dx=\\int_{-1}^{1}\\frac{|x|\\,e^{x}}{1+e^{x}}\\,dx .\\]\n<p>Add the two forms:</p>\n\\[2I=\\int_{-1}^{1}|x|\\,\\frac{1+e^x}{1+e^x}\\,dx=\\int_{-1}^{1}|x|\\,dx=2\\int_0^1x\\,dx=1\\quad\\Rightarrow\\quad I=\\frac12 .\\]\n<p>(A) 0 is wrong: the integrand is positive except at \\(x=0\\). (C) 1 is \\(\\int|x|\\,dx\\) without the halving.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "49": {
+   "html": "<p><b>Idea:</b> spot two centroids. Let the rectangle have area \\(K\\).</p>\n<ul><li>In \\(\\triangle ACD\\): \\(M\\) is the midpoint of \\(CD\\) and \\(O\\) the midpoint of \\(AC\\), so \\(AM\\) and \\(DO\\) (part of \\(BD\\)) are medians. Hence \\(X\\) is the <b>centroid</b> of \\(\\triangle ACD\\).</li>\n<li>In \\(\\triangle BCD\\): \\(M\\) is the midpoint of \\(CD\\), \\(O\\) the midpoint of \\(BD\\), so \\(BM\\) and \\(CO\\) are medians and \\(Y\\) is the centroid of \\(\\triangle BCD\\).</li></ul>\n<p>The three medians cut a triangle into 6 small triangles of equal area (each formed by a vertex, the centroid and an adjacent side's midpoint), each \\(\\tfrac16\\) of the triangle. Since \\([ACD]=[BCD]=\\tfrac K2\\), each small piece is \\(\\tfrac{K}{12}\\).</p>\n<p><b>\\(\\triangle AOX\\)</b> is one such piece of \\(\\triangle ACD\\) (vertex \\(A\\), midpoint \\(O\\), centroid \\(X\\)): \\([AOX]=\\tfrac{K}{12}\\).</p>\n<p><b>Quadrilateral \\(OXMY\\)</b> \\(=\\triangle ODC\\) minus \\(\\triangle DXM\\) minus \\(\\triangle MYC\\). Here \\([ODC]=\\tfrac K4\\), and \\(\\triangle DXM\\), \\(\\triangle CYM\\) are small pieces of \\(\\triangle ACD\\), \\(\\triangle BCD\\) respectively:</p>\n\\[[OXMY]=\\frac K4-\\frac K{12}-\\frac K{12}=\\frac K{12}.\\]\n<p>So the areas are equal for every rectangle (coordinates confirm: both are \\(\\tfrac1{12}\\) of the area for \\(2\\times1\\), \\(1\\times1\\) and other shapes). (A), (B) are false, and (C) is false because equality does not require a square.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "50": {
+   "html": "<p><b>Step 1: additive maps on \\(\\mathbb{Q}\\) are linear.</b> From \\(f(x+y)=f(x)+f(y)\\): \\(f(0)=0\\), \\(f(nx)=nf(x)\\) for integers \\(n\\), and so for \\(x=\\frac pq\\): \\(q\\,f\\!\\left(\\frac pq\\right)=f(p)=p\\,f(1)\\). Hence \\(f(x)=cx\\) with \\(c=f(1)\\in\\mathbb{Z}\\).</p>\n<p><b>Step 2: the values must be integers.</b> \\(f\\!\\left(\\frac1n\\right)=\\frac cn\\) must be an integer for every \\(n\\ge1\\). Taking \\(n=|c|+1\\) gives \\(0\\le\\frac{|c|}{n}\\lt1\\), so \\(\\frac cn\\) is an integer only if \\(c=0\\).</p>\n<p>So the only such function is \\(f\\equiv0\\), and \\(|S|=1\\).</p>\n<p>(A) forgets the zero function; (D) would be right for maps \\(\\mathbb{Q}\\to\\mathbb{Q}\\) (every \\(f(x)=cx\\)), but the integer codomain kills all but \\(c=0\\).</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "51": {
+   "html": "<p><b>Key identity:</b> \\(|\\vec v|^2=\\phi_1^2+\\phi_2^2\\), so</p>\n\\[\\frac{d}{dt}|\\vec v|^2=2\\phi_1\\phi_1'+2\\phi_2\\phi_2'=2\\,\\vec v\\cdot\\frac{d\\vec v}{dt}.\\]\n<p><b>(A) False.</b> If \\(\\frac{d\\vec v}{dt}=\\vec0\\) for all \\(t\\), then \\(\\phi_1'=\\phi_2'=0\\) everywhere and both functions would be constant, contrary to the hypothesis.</p>\n<p><b>(B) True.</b> If \\(\\vec v\\cdot\\frac{d\\vec v}{dt}=0\\) for all \\(t\\), then \\(\\frac{d}{dt}|\\vec v|^2=0\\) on \\(\\mathbb{R}\\), so \\(|\\vec v|^2\\), and hence \\(|\\vec v|\\), is constant.</p>\n<p><b>(C) True.</b> If \\(|\\vec v|\\) is constant, so is \\(|\\vec v|^2\\); its derivative \\(2\\,\\vec v\\cdot\\frac{d\\vec v}{dt}\\) is zero.</p>\n<p><b>(D) False.</b> Counterexample: \\(\\phi_1=\\cos t,\\ \\phi_2=\\sin t\\) (non-constant) give \\(\\frac{d\\vec v}{dt}=-\\sin t\\,\\hat\\imath+\\cos t\\,\\hat\\jmath\\) with magnitude 1, a constant.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "52": {
+   "html": "<p><b>Use the definition of the derivative at 0.</b> Since \\(k\\ge1\\), \\(f(0)=0^k g(0)=0\\), and</p>\n\\[f'(0)=\\lim_{x\\to0}\\frac{f(x)-f(0)}{x}=\\lim_{x\\to0}x^{k-1}g(x).\\]\n<p>Because \\(g\\) is continuous at 0, \\(g(x)\\to g(0)\\). So the limit exists and equals \\(g(0)\\) if \\(k=1\\) (as \\(x^0=1\\)), and \\(0\\cdot g(0)=0\\) if \\(k\\ge2\\).</p>\n<p><b>(A) False.</b> \\(f\\) is always differentiable at 0, as just shown.</p>\n<p><b>(B) True.</b> The limit exists for every positive integer \\(k\\).</p>\n<p><b>(C) False.</b> For \\(k=1\\), \\(f'(0)=g(0)\\), which need not be 0 (e.g. \\(g\\equiv1\\), \\(f(x)=x\\), \\(f'(0)=1\\)).</p>\n<p><b>(D) True.</b> Exactly the computation above.</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "53": {
+   "html": "<p><b>Translate the conditions.</b> \\(|z_1|=|z_2|=1\\) gives \\(a^2+b^2=1,\\ c^2+d^2=1\\). Also \\(z_1\\overline{z_2}=(a+ib)(c-id)\\) has real part \\(ac+bd=0\\).</p>\n<p>So the rows of \\(\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\) are orthonormal: the matrix is orthogonal, and therefore its <b>columns</b> are orthonormal too:</p>\n\\[a^2+c^2=1,\\qquad b^2+d^2=1,\\qquad ab+cd=0.\\]\n<p>(Concretely, either \\(c=-b,\\ d=a\\) — a rotation — or \\(c=b,\\ d=-a\\) — a reflection.)</p>\n<p><b>(A) True.</b> \\(|w_1|^2=a^2+c^2=1=b^2+d^2=|w_2|^2\\).</p>\n<p><b>(B) False.</b> \\(\\mathrm{Re}(w_1)=a,\\ \\mathrm{Im}(w_2)=d\\); in the reflection case \\(d=-a\\). Example: \\(z_1=1,\\ z_2=-i\\) (\\(a=1,b=0,c=0,d=-1\\)) satisfies all conditions but \\(a\\neq d\\).</p>\n<p><b>(C) True.</b> \\(w_1\\overline{w_2}=(a+ic)(b-id)\\) has real part \\(ab+cd=0\\).</p>\n<p><b>(D) True.</b> \\(\\mathrm{Re}(w_1w_2)=ab-cd\\). Since \\(cd=-ab\\), this is \\(ab+ab=2ab=2\\,\\mathrm{Re}(w_1)\\mathrm{Re}(w_2)\\).</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "54": {
+   "html": "<p><b>Rewrite</b> \\(y=x^2+2ax+a=x^2+a(2x+1)\\).</p>\n<p><b>(A) True.</b> At \\(x=-\\tfrac12\\) the \\(a\\)-term vanishes, so \\(y=\\tfrac14\\) for every \\(a\\). The point \\(\\left(-\\tfrac12,\\tfrac14\\right)\\) lies on all \\(P_a\\).</p>\n<p><b>(B) False.</b> It contradicts (A).</p>\n<p><b>(C) True.</b> Completing the square, \\(y=(x+a)^2+a-a^2\\), so the vertex is \\((-a,\\ a-a^2)\\), on the line \\(x=-a\\).</p>\n<p><b>(D) True.</b> Vertex: \\(x=-a,\\ y=a-a^2\\). Eliminate \\(a=-x\\):</p>\n\\[y=-x-x^2=-\\left(x+\\tfrac12\\right)^2+\\tfrac14 ,\\]\n<p>a downward parabola with vertex \\(\\left(-\\tfrac12,\\tfrac14\\right)\\).</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "55": {
+   "html": "<p><b>Simplify the angle.</b> Dividing top and bottom by \\(x_0^n\\):</p>\n\\[\\theta_n=\\frac{\\pi x_0^n}{1+x_0^{2n}}=\\frac{\\pi}{x_0^{n}+x_0^{-n}}=\\frac{\\pi}{2\\cosh(n\\ln x_0)} .\\]\n<p>Since \\(x_0^n+x_0^{-n}\\ge2\\), \\(0\\lt\\theta_n\\le\\frac\\pi2\\). If \\(x_0\\neq1\\), \\(\\cosh(n\\ln x_0)\\) strictly increases with \\(n\\), so \\(\\theta_{n+1}\\lt\\theta_n\\). If \\(x_0=1\\), \\(\\theta_n=\\frac\\pi2\\) for all \\(n\\).</p>\n<p><b>(A) True.</b> \\(\\sin^2\\theta+\\cos^2\\theta=1\\) for any angle.</p>\n<p><b>(B) True.</b> \\(\\sin\\) is increasing on \\(\\left(0,\\frac\\pi2\\right]\\) and \\(\\theta_{n+1}\\le\\theta_n\\), so \\(s_{n+1}\\le s_n\\).</p>\n<p><b>(C) False.</b> \\(\\cos\\) is decreasing there, so \\(c_{n+1}\\ge c_n\\), strictly when \\(x_0\\neq1\\). E.g. \\(x_0=2\\): \\(\\theta_1=\\frac{2\\pi}5,\\ \\theta_2=\\frac{4\\pi}{17}\\), \\(c_1\\approx0.309\\lt c_2\\approx0.739\\).</p>\n<p><b>(D) True</b> (for \\(x_0\\neq1\\)). \\(\\frac{s_n}{c_n}=\\tan\\theta_n\\), and \\(\\tan\\) is increasing on \\(\\left(0,\\frac\\pi2\\right)\\), so \\(\\tan\\theta_n\\ge\\tan\\theta_{n+1}\\).</p>\n<p><b>Caveat:</b> for \\(x_0=1\\), \\(c_n=0\\) and the ratio in (D) is undefined, so strictly (D) holds only for \\(x_0\\neq1\\). The official key ticks (D), reading it for the values where it is defined.</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "56": {
+   "html": "<p><b>Idea:</b> impulse = change in momentum, taken along the normal to the side. The radius is irrelevant.</p>\n<p>Normal components of velocity (take \"away from the side\" as positive):</p>\n\\[v_{\\perp,i}=-1\\cos30^\\circ=-0.866\\ \\mathrm{m/s},\\qquad v_{\\perp,f}=+0.7\\cos45^\\circ=+0.495\\ \\mathrm{m/s}.\\]\n\\[\\Delta p_\\perp=m\\,(v_{\\perp,f}-v_{\\perp,i})=0.005\\times(0.495+0.866)=6.8\\times10^{-3}\\ \\mathrm{kg\\,m/s}.\\]\n\\[F_\\perp=\\frac{\\Delta p_\\perp}{\\Delta t}=\\frac{6.8\\times10^{-3}}{10^{-3}}\\approx6.8\\ \\mathrm{N}\\approx7\\ \\mathrm{N}.\\]\n<p>(A) 2 N comes from subtracting the normal components (\\(0.866-0.495\\)) instead of adding them: the normal velocity reverses direction, so the magnitudes add. (D) 14 N is double the correct value.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "57": {
+   "html": "<p><b>Idea:</b> angular momentum about a fixed point = (orbital part of the centre of mass about P) + (spin about the centre).</p>\n<p><b>Orbital part:</b> the centre moves horizontally at height \\(R\\); P is at height \\(\\tfrac{5R}{2}\\), so the perpendicular distance from P to the line of motion is \\(\\tfrac{5R}{2}-R=\\tfrac{3R}{2}\\), wherever the disc is:</p>\n\\[L_{\\text{orb}}=Mv_0\\cdot\\tfrac{3R}{2}\\quad(\\text{counter-clockwise: the centre passes below P moving right}).\\]\n<p><b>Spin part:</b> rolling without slipping, \\(\\omega=v_0/R\\), clockwise:</p>\n\\[L_{\\text{spin}}=I\\omega=\\tfrac12MR^2\\cdot\\frac{v_0}{R}=\\tfrac12Mv_0R\\quad(\\text{clockwise}).\\]\n<p>They point in opposite directions, so</p>\n\\[L_P=\\tfrac32Mv_0R-\\tfrac12Mv_0R=Mv_0R,\\]\n<p>independent of the horizontal position: constant. (D) \\(2Mv_0R\\) adds the two parts instead of subtracting; (A), (B) wrongly assume the lever arm changes — for motion along a straight line only the perpendicular distance matters.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "58": {
+   "html": "<p><b>Idea:</b> for an ideal gas \\(P=\\dfrac{\\rho RT}{M}\\), so \\(\\rho\\propto\\dfrac PT\\). Evaluate \\(P/T\\) at each state (units \\(P_0/T_0\\)):</p>\n<table><tr><th>State</th><th>\\(T\\)</th><th>\\(P\\)</th><th>\\(\\rho\\propto P/T\\)</th></tr>\n<tr><td>I</td><td>\\(T_0\\)</td><td>\\(P_0\\)</td><td>1</td></tr>\n<tr><td>II</td><td>\\(T_0\\)</td><td>\\(3P_0\\)</td><td>3</td></tr>\n<tr><td>III</td><td>\\(2T_0\\)</td><td>\\(6P_0\\)</td><td>3</td></tr>\n<tr><td>IV</td><td>\\(2T_0\\)</td><td>\\(2P_0\\)</td><td>1</td></tr></table>\n<p><b>The paths:</b></p>\n<ul><li>I→II and III→IV are at constant \\(T\\): \\(\\rho\\) rises 1→3 at \\(T_0\\), then falls 3→1 at \\(2T_0\\) (vertical lines).</li>\n<li>II→III: the line through \\((T_0,3P_0)\\) and \\((2T_0,6P_0)\\) is \\(P=3P_0T/T_0\\), which passes through the origin, so \\(P/T\\) is constant: horizontal line at \\(\\rho=3\\).</li>\n<li>IV→I: the line through \\((2T_0,2P_0)\\) and \\((T_0,P_0)\\) is \\(P=P_0T/T_0\\), also through the origin: horizontal line at \\(\\rho=1\\).</li></ul>\n<p>So the \\(\\rho\\)–\\(T\\) plot is a rectangle with II, III on top, I, IV at the bottom, traversed I→II (up)→III (right)→IV (down)→I (left). That is option (B). (A) has the densities inverted; (C) curves the isochoric lines; (D) ignores the density change.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "59": {
+   "html": "<p><b>Idea:</b> steady radial heat conduction through a cylindrical shell. In steady state the same heat current \\(H\\) (set by the constant power source) crosses every coaxial cylinder of radius \\(r\\):</p>\n\\[H=-k\\,(2\\pi r h)\\,\\frac{dT}{dr}\\quad\\Rightarrow\\quad dT=-\\frac{H}{2\\pi kh}\\,\\frac{dr}{r}.\\]\n<p>Integrate from \\(r_1\\) to \\(r_2\\):</p>\n\\[T_1-T_2=\\frac{H}{2\\pi kh}\\ln\\frac{r_2}{r_1}\\ \\propto\\ \\frac{\\ln(r_2/r_1)}{h}.\\]\n<p>(The ends of the cylinder are ignored, as the question intends.) The shell's thermal resistance is \\(\\frac{\\ln(r_2/r_1)}{2\\pi kh}\\), not \\(\\frac{r_2-r_1}{kA}\\): the area grows with \\(r\\), so the \"flat slab\" forms in (A), (C), (D) do not apply. Note (A) is only the thin-shell approximation of the logarithm.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "60": {
+   "html": "<p><b>Idea:</b> the observer behind the source hears two sounds — direct sound from a receding source, and sound reflected by the wall — and the beat frequency is their difference.</p>\n<p><b>Direct sound</b> (source moving away from the observer):</p>\n\\[f_1=\\frac{v}{v+v_b}\\,f.\\]\n<p><b>Reflected sound.</b> The source approaches the stationary wall, which receives \\(f_w=\\dfrac{v}{v-v_b}f\\). The wall acts as a stationary source of \\(f_w\\), and the observer is stationary, so \\(f_2=f_w\\).</p>\n<p><b>Beat frequency:</b></p>\n\\[f_2-f_1=vf\\left(\\frac{1}{v-v_b}-\\frac{1}{v+v_b}\\right)=\\frac{2v_bv}{v^2-v_b^2}\\,f .\\]\n<p>(A) and (B) are the frequency shifts \\(f_2-f\\) and \\(f-f_1\\) alone, not the difference between the two sounds. (D) has \\(v_b^2\\) in place of \\(v_bv\\) in the numerator.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "61": {
+   "html": "<p><b>Idea:</b> a real image on a screen needs a converging lens; the object and image distances \\(u,\\,v\\) (magnitudes) satisfy</p>\n\\[u+v=18,\\qquad \\frac1u+\\frac1v=\\frac1f=\\frac14 .\\]\n<p>From the second, \\(\\frac{u+v}{uv}=\\frac14\\Rightarrow uv=4\\times18=72\\). So \\(u,v\\) are roots of \\(t^2-18t+72=0\\): \\(t=6\\) or \\(12\\). (A real image is possible because \\(18\\ge4f=16\\).)</p>\n<p>Two lens positions:</p>\n<ul><li>\\(u=6,\\ v=12\\): lens 12 cm from the screen, magnification \\(v/u=2\\) (image twice the size, inverted).</li>\n<li>\\(u=12,\\ v=6\\): lens 6 cm from the screen, magnification \\(\\tfrac12\\).</li></ul>\n<p>(A) pairs the 6 cm position with the wrong magnification (it gives half size). (C) would need \\(f=4.5\\) cm (equal size needs \\(u=v=2f\\)). (D) puts the object 3 cm from the lens, inside the focal length, giving a virtual image that cannot form on a screen.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "62": {
+   "html": "<p><b>Idea:</b> random snapshots sample positions in proportion to the time spent there, i.e. inversely to the speed.</p>\n<p>For \\(x=A\\sin\\omega t\\), the speed is \\(v=\\omega\\sqrt{A^2-x^2}\\). The time spent in \\(dx\\) is \\(dx/v\\), so the probability density is</p>\n\\[p(x)=\\frac{1}{\\pi\\sqrt{A^2-x^2}},\\qquad -A\\lt x\\lt A .\\]\n<p>This is smallest at \\(x=0\\) (where the particle moves fastest) and grows without bound towards the turning points \\(x=\\pm A\\) (where it momentarily stops). The histogram is U-shaped, with a <b>minimum at the mean position</b>.</p>\n<p>(B) is the intuition for a particle in a potential at thermal equilibrium (or the quantum ground state), not classical SHM. It is not sinusoidal (C) or flat (D).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "63": {
+   "html": "<p><b>Set up the nodes:</b> P; top junction T; bottom junction B; Q (ground). Resistors: P–T, P–B, T–B, B–Q, each \\(R\\). The ideal diode runs from T (anode) to Q (cathode).</p>\n<p><b>\\(V_P=+5\\) V.</b> T is pushed above Q, so the diode conducts and acts as a short: T is at 0 V. Then:</p>\n<ul><li>Path P–T–Q: resistance \\(R\\).</li>\n<li>From B to ground there are two resistors, B–T and B–Q, each \\(R\\) to 0 V, giving \\(R/2\\). Path P–B–ground: \\(R+\\tfrac R2=\\tfrac{3R}2\\).</li></ul>\n\\[R_1=\\frac{R\\cdot\\frac{3R}{2}}{R+\\frac{3R}{2}}=\\frac{3R}{5}.\\]\n<p>(Check: the diode current \\(5/R+\\tfrac{5/3}{R}\\gt0\\), so it really is forward-biased.)</p>\n<p><b>\\(V_P=-5\\) V.</b> T would be below Q, so the diode is reverse-biased and open. Now P–T–B is \\(2R\\), in parallel with P–B (\\(R\\)), giving \\(\\tfrac{2R}{3}\\), then in series with B–Q:</p>\n\\[R_2=\\frac{2R}{3}+R=\\frac{5R}{3}.\\]\n<p>(A) swaps the two cases. (C) and (D) mix in the \\(2R/3\\) parallel block alone.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "64": {
+   "html": "<p><b>Field of one wire</b> at distance \\(r=\\tfrac{a}{\\sqrt2}\\) (half a diagonal):</p>\n\\[B_0=\\frac{\\mu_0I}{2\\pi r}=\\frac{\\mu_0I}{\\sqrt2\\,\\pi a}.\\]\n<p><b>Directions</b> (right-hand rule; axes: \\(x\\) to the right, \\(y\\) up, so P bottom-left, Q top-left, R top-right, S bottom-right):</p>\n<ul><li>P (out of page): \\(\\vec B\\) along \\(\\tfrac{1}{\\sqrt2}(-1,1)\\).</li>\n<li>Q (out): along \\(\\tfrac{1}{\\sqrt2}(1,1)\\).</li>\n<li>R (into page): along \\(\\tfrac{1}{\\sqrt2}(-1,1)\\).</li>\n<li>S (into): along \\(\\tfrac{1}{\\sqrt2}(1,1)\\).</li></ul>\n<p>The \\(x\\)-components cancel in pairs; every \\(y\\)-component is \\(+B_0/\\sqrt2\\). So</p>\n\\[B=4\\cdot\\frac{B_0}{\\sqrt2}=4\\cdot\\frac{\\mu_0I}{\\sqrt2\\,\\pi a}\\cdot\\frac{1}{\\sqrt2}=\\frac{2\\mu_0I}{\\pi a},\\]\n<p>pointing parallel to PQ (from P towards Q). Diagonally opposite wires carry opposite currents, so their fields add rather than cancel — that rules out (A). (C) is \\(4B_0\\), adding all four magnitudes as if they were parallel; (D) is \\(2B_0\\), only two of them.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "65": {
+   "html": "<p><b>Idea:</b> build each half-plane from thin line charges of density \\(\\sigma\\,dx'\\), each giving \\(\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}\\) radially.</p>\n<p>For a half-plane at vertical distance \\(h\\) below the point, with the point directly above its edge, a strip at horizontal distance \\(s\\) (behind the edge, \\(x'=-s\\)) gives the field components</p>\n\\[dE_x=\\frac{\\sigma\\,ds}{2\\pi\\varepsilon_0}\\frac{s}{s^2+h^2},\\qquad dE_z=\\frac{\\sigma\\,ds}{2\\pi\\varepsilon_0}\\frac{h}{s^2+h^2}.\\]\n<p><b>\\(z\\)-components:</b> \\(\\int_0^\\infty\\frac{h\\,ds}{s^2+h^2}=\\frac\\pi2\\), so each plate gives \\(\\frac{\\sigma}{4\\varepsilon_0}\\), independent of \\(h\\). The \\(+\\sigma\\) plate (\\(h=d\\)) pushes up, the \\(-\\sigma\\) plate (\\(h=3d\\)) pulls down: they <b>cancel</b>.</p>\n<p><b>\\(x\\)-components:</b> each integral diverges on its own, but the pair converges:</p>\n\\[E_x=\\frac{\\sigma}{2\\pi\\varepsilon_0}\\int_0^\\infty\\left(\\frac{s}{s^2+d^2}-\\frac{s}{s^2+9d^2}\\right)ds=\\frac{\\sigma}{4\\pi\\varepsilon_0}\\ln9=\\frac{\\sigma\\ln3}{2\\pi\\varepsilon_0}\\gt0 .\\]\n<p>The nearer \\(+\\sigma\\) plate's push away from the plates (in \\(+x\\)) wins over the farther \\(-\\sigma\\) plate's pull. So \\(\\vec E\\) is along \\(+\\hat\\imath\\): the outward fringing field at the edge of the capacitor. (A) and (D) miss the cancellation of the \\(z\\)-parts; (C) has the sign reversed.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "66": {
+   "html": "<p><b>Set-up:</b> single-layer tight winding, so the turns per unit length are \\(n=1/d\\). Field inside a long solenoid: \\(B=\\mu_0nI\\).</p>\n<p><b>(A) True.</b> \\(n=\\frac1d\\).</p>\n<p><b>(B) False.</b> Number of turns \\(N=h/d\\), so the wire length is \\(\\ell=N\\cdot2\\pi r=\\frac{2\\pi rh}{d}\\propto\\frac1d\\). The cross-section is \\(\\frac{\\pi d^2}{4}\\propto d^2\\). So</p>\n\\[R_w=\\frac{\\rho_e\\ell}{A}\\propto\\frac{1/d}{d^2}=\\frac1{d^3}.\\]\n<p><b>(C) False.</b> \\(I=\\frac{B}{\\mu_0n}=\\frac{Bd}{\\mu_0}\\propto d\\), not \\(1/d\\).</p>\n<p><b>(D) True.</b> Heat produced per unit time \\(=I^2R_w\\propto d^2\\cdot\\frac1{d^3}=\\frac1d\\).</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "67": {
+   "html": "<p><b>Reading the figure:</b> the curves show the displacement envelope. At the closed end P\\(_3\\) they meet (zero amplitude): a displacement node. At P\\(_2\\) they touch the walls: an antinode. They cross again (a node) and open out to an antinode at the open end P\\(_1\\). So from closed end to open end: node – antinode – node – antinode, i.e. the third harmonic.</p>\n\\[L=\\frac{3\\lambda}{4}\\ \\Rightarrow\\ \\lambda=\\frac{4L}{3}.\\]\n<p><b>(A) False.</b> \\(\\lambda=4L/3\\), not \\(3L/2\\).</p>\n<p><b>(B) True.</b> Air cannot move at the closed end, so P\\(_3\\) is a displacement node with zero displacement.</p>\n<p><b>(C) False.</b> P\\(_2\\) is a displacement antinode, hence a pressure node — but that means the pressure <i>variation</i> is zero there; the pressure itself is atmospheric, not zero.</p>\n<p><b>(D) True.</b> This is the resonance-tube method: with the fork's known \\(f\\) and the measured \\(L\\), \\(v=f\\lambda=\\frac{4fL}{3}\\) (in practice using the difference between successive resonance lengths, \\(\\lambda/2\\), to remove the end correction).</p>\n<p><b>Answer:</b> (B), (D)</p>",
+   "key_used": [
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "68": {
+   "html": "<p><b>Set-up:</b> an isolated system (insulated, no work), heat flows from hot (\\(T_2\\)) to cold (\\(T_1\\)) until a common final temperature \\(T_f\\).</p>\n<p><b>(A) True.</b> The first law only demands energy conservation. A spontaneous return to \\(T_1,T_2\\) would conserve energy (heat flowing back from cold to hot), so it does not violate the first law; it violates the <i>second</i> law.</p>\n<p><b>(B) True.</b> No heat leaves the container and no work is done, so \\(Q_{\\text{lost by hot}}=Q_{\\text{gained by cold}}\\).</p>\n<p><b>(C) True.</b> For an isolated system, entropy increases in a spontaneous process and is maximum at equilibrium.</p>\n<p><b>(D) False.</b> The same heat \\(dQ\\) leaves the hot block at a higher temperature than it enters the cold one, so \\(|dQ|/T_{\\text{hot}}\\lt|dQ|/T_{\\text{cold}}\\): the cold block gains more entropy than the hot block loses. E.g. for equal heat capacities \\(C\\), \\(T_f=\\frac{T_1+T_2}2\\) and</p>\n\\[\\Delta S=C\\ln\\frac{T_f}{T_1}+C\\ln\\frac{T_f}{T_2}=C\\ln\\frac{T_f^2}{T_1T_2}\\gt0\\]\n<p>because \\(\\frac{T_1+T_2}{2}\\gt\\sqrt{T_1T_2}\\).</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "69": {
+   "html": "<p><b>Set-up:</b> starting at the mean position, \\(y=A\\sin\\omega t\\), \\(v=V_m\\cos\\omega t\\), with \\(\\omega=2\\pi/T\\); for \\(0\\le t\\le T/4\\), \\(\\omega t\\) runs from 0 to \\(\\pi/2\\).</p>\n<p><b>(A) True.</b> \\(v=V_m/2\\Rightarrow\\cos\\omega t=\\tfrac12\\Rightarrow\\sin\\omega t=\\tfrac{\\sqrt3}2\\), so \\(y=\\tfrac{\\sqrt3}{2}A\\approx0.87A\\gt A/2\\). (Equivalently \\(v=\\omega\\sqrt{A^2-y^2}\\).)</p>\n<p><b>(B) False.</b> \\(U=\\tfrac12ky^2=\\tfrac12k\\tfrac{A^2}4=\\tfrac14E\\), so \\(K=\\tfrac34E\\): not equal. They are equal at \\(y=A/\\sqrt2\\).</p>\n<p><b>(C) True.</b> \\(|a|=\\omega^2|y|\\) is proportional to displacement, so \\(a(A/2)=2\\,a(A/4)\\).</p>\n<p><b>(D) True.</b> At \\(t=T/8\\), \\(\\omega t=\\pi/4\\) and \\(y=A/\\sqrt2\\approx0.71A\\gt A/2\\). (The particle covers more than half the amplitude in the first half of the quarter-period, because it is fastest near the mean position.)</p>\n<p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "70": {
+   "html": "<p><b>Equation of motion:</b> \\(\\dfrac{d\\vec p}{dt}=\\alpha\\,\\vec\\beta\\times\\vec p\\) (a force like the magnetic Lorentz force, \\(q\\vec v\\times\\vec B\\)).</p>\n<p><b>(A) False.</b> \\([F]=\\mathrm{MLT^{-2}}\\), \\([p]=\\mathrm{MLT^{-1}}\\), so \\([\\alpha\\beta]=\\frac{[F]}{[p]}=\\mathrm{T^{-1}}\\), not \\(\\mathrm{MT^{-1}}\\).</p>\n<p><b>(B) True.</b> \\(\\frac{d}{dt}(\\vec\\beta\\cdot\\vec p)=\\vec\\beta\\cdot(\\alpha\\vec\\beta\\times\\vec p)=0\\), since a cross product is perpendicular to each factor (and \\(\\vec\\beta\\) is constant).</p>\n<p><b>(C) True.</b> \\(\\vec p\\cdot\\frac{d\\vec p}{dt}=\\alpha\\,\\vec p\\cdot(\\vec\\beta\\times\\vec p)=0\\).</p>\n<p><b>(D) True.</b> From (C), \\(\\frac{d}{dt}|\\vec p|^2=2\\,\\vec p\\cdot\\frac{d\\vec p}{dt}=0\\), so \\(|\\vec p|\\) is constant. (The momentum precesses about \\(\\vec\\beta\\) at angular speed \\(\\alpha\\beta\\), which is why \\(\\alpha\\beta\\) has dimension \\(\\mathrm{T^{-1}}\\).)</p>\n<p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  }
+ }
+}

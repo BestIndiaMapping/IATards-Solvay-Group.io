@@ -1,0 +1,751 @@
+{
+ "paper": "2010",
+ "solver": "B",
+ "answers": {
+  "1.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Equilibrium means no net metabolic flux; a living open system at equilibrium is dead."
+  },
+  "1.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Two end-products T and U each partially inhibit the committed step (synthesis of Q): cumulative feedback inhibition."
+  },
+  "1.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "A protein (repressor) blocks synthesis of the enzyme from DNA: repression."
+  },
+  "1.4": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "alpha ∝ 1/λ^4, so blue is scattered most: α_blue > α_green > α_red."
+  },
+  "1.5": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Long path at sunset; red attenuated least, so η_red > η_green > η_blue toward the sun."
+  },
+  "1.6": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "β = exp[(α_b−α_r)L]; path L is longer at sunset, so β_ss > β_nt."
+  },
+  "1.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Ordered outcomes: sum 9 has 25, sum 10 has 27 of 216, so p<q."
+  },
+  "1.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Surface/bulk ∝ σ/(uR) ∝ T^{-1/2}/R, smallest for large R and large T."
+  },
+  "1.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "y^{log_y(xw)} = xw."
+  },
+  "1.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "v2(50!) = 25+12+6+3+1 = 47."
+  },
+  "1.11": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Odd function through origin, flat near 0, blowing up at both ends: tan x."
+  },
+  "1.12": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "The points are antipodal; infinitely many great circles pass through them."
+  },
+  "1.13": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "P rotated 180° gives S and 90° CW gives R (anti-diagonal, tab below); Q has tab on top with main diagonal, a reflection, not a rotation."
+  },
+  "1.14": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "α = 1+1/α gives α = (1+√5)/2."
+  },
+  "1.15": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "x_new = 2(x+6) = 2x+12; σ scales by 2."
+  },
+  "1.16": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Opposite pairs 3–5, 4–6, 1–2 rule out P; R has wrong handedness; folding gives front-2 diagonal running bottom-left to top-right with 3 on top and 6 on right, matching S, not Q."
+  },
+  "1.17": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Definition of Cherenkov radiation."
+  },
+  "1.18": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Rosalind Franklin: X-ray diffraction of DNA."
+  },
+  "1.19": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "A fat soluble, B water soluble, C cures scurvy, D prevents rickets."
+  },
+  "1.20": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "1729 = 1^3+12^3 = 9^3+10^3, smallest such (taxicab)."
+  },
+  "1.21": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Eka-silicon = germanium."
+  },
+  "1.22": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Moon Mineralogy Mapper (spectrometer) on Chandrayaan-1 detected OH/H2O absorption."
+  },
+  "2.1": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Ribozymes exist (i, ii); active site complementary to transition state (iii); enzymes do not change K or act only on irreversible reactions."
+  },
+  "2.2": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Mature mRNA has introns removed but keeps coding exons and non-coding exons (UTRs)."
+  },
+  "2.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Secondary oocyte is arrested in metaphase II at ovulation; meiosis II completes after fertilisation."
+  },
+  "2.4": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "One credit = 1 t CO2-equivalent, credits are tradable, and excess emitters can buy them; limits are not proportional to size/population."
+  },
+  "2.5": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Meselson–Stahl grew E. coli in defined 15NH4Cl medium and used CsCl density-gradient centrifugation; no autoradiography."
+  },
+  "2.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Hormones are not always short-lived (e.g., steroid/thyroid hormones); A, B, C are true (autocrine action exists)."
+  },
+  "2.7": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Lane 3 (B,C) shares a band with every other lane, so lane 3 is the father and lanes 1, 2, 4, 5 are the children."
+  },
+  "2.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "medium",
+   "why": "More unsaturated thylakoid lipids keep membranes fluid at low temperature, so P1 resists chilling-induced photoinhibition."
+  },
+  "2.9": {
+   "key": [
+    "A"
+   ],
+   "confidence": "medium",
+   "why": "Labelled photosynthate exported from mature (source) leaves goes to sinks such as young growing leaves."
+  },
+  "2.10": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Fern sporophyte is dominant and long-lived; moss sporophyte is short-lived and dependent. C is false because mosses lack vascular bundles and most ferns lack vessels."
+  },
+  "2.11": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Mass-specific BMR (mL O2/g/hr) falls with body mass because the surface/volume ratio falls; in endotherms BMR rises as ambient temperature drops."
+  },
+  "2.12": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Anaerobic: both ferment glucose to ethanol; then aerobic: only GE can grow on the ethanol, so GE outgrows and dominates OG."
+  },
+  "2.13": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Single short tail with large headgroup gives cone-shaped molecules, which form micelles (monolayered spheres)."
+  },
+  "2.14": {
+   "key": [
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Cooperative binding: Hb is mostly fully loaded (4 O2) or empty, so about 1/4 of Hb carries 4 O2."
+  },
+  "2.15": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Peptidyl transferase is the rRNA (23S/28S): ribosome is a ribozyme."
+  },
+  "2.16": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "With F1 on the outside, both 1 and 2 have a gradient at transfer (A true). Only exp 2 (acidic inside) drives protons outward through Fo-F1 to make ATP (D true, B false). No gradient in exp 3 (C false)."
+  },
+  "2.17": {
+   "key": [
+    "A"
+   ],
+   "confidence": "medium",
+   "why": "I holds about 400 mOsm over 5–100% seawater, an osmoregulator, so A true and C false (fits estuaries). II's blood osmolality changes widely (B false) and it hyper-regulates at low salinity, so it spends energy (D false)."
+  },
+  "2.18": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "No light in caves means no photosynthesis (detritivores/carnivores), loss of pigment and reduced eyes; antennae are usually elongated, not reduced."
+  },
+  "2.19": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "G0/G1 cells are 2C; S has intermediate DNA; G2 and early M (before division) have 4C. All normal."
+  },
+  "2.20": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "a−b+c+ and a+b+c− are constitutive, so a and c are I/O and b is Z (B, C true). a−b+c− is constitutive while a+b−c− shows no activity, so A false. No cis/trans merodiploid data, so I vs O for a cannot be told (D true)."
+  },
+  "3.1": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "C2^2− is isoelectronic with N2: ...σ*2s² π2p⁴ σ2p²."
+  },
+  "3.2": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "k'/k = (A'/A)exp[(Ea−Ea')/RT] decreases as T rises."
+  },
+  "3.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "2-Methyl-1-butanol is a chiral primary alcohol (gives aldehyde); 2-ethyl-1-butanol is achiral, 2-pentanol is secondary."
+  },
+  "3.4": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "AgCl precipitates; 0.5 M KNO3 remains, i=2, so 1 mol/kg particles and ΔTf = 1.86 K."
+  },
+  "3.5": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "CH3− is the conjugate base of CH4, the weakest acid, so it is the strongest base."
+  },
+  "3.6": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "3E(Fe3+/Fe) = 2x + y via ΔG additivity."
+  },
+  "3.7": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "1,4-addition to the conjugated diene gives 2,5-dibromo-3-hexene."
+  },
+  "3.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Only the two ring-fusion carbons are stereocentres (the CBr2 carbon is not). The methyls are trans (wedge/hash), so there is no mirror plane (cis would be meso): chiral."
+  },
+  "3.9": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Cs > Rb > Na (186 pm) > I (133) > Cl (99)."
+  },
+  "3.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "KE = −E_total and PE = 2E_total: on falling to the ground state E and PE become more negative and KE increases."
+  },
+  "3.11": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "R is the enol form of 1,3-cyclopentanedione P (both C5H6O2); Q is C5H4O2, S is C4H4O3."
+  },
+  "3.12": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "3° alcohol (2,3-dimethylpentan-3-ol) dehydrates via Saytzeff to the tetrasubstituted alkene 2,3-dimethylpent-2-ene (option A)."
+  },
+  "3.13": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "[NiCl4]2− (weak field, sp3) is tetrahedral; the others are square planar."
+  },
+  "3.14": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "White crystalline MgNH4PO4 (·6H2O) is the classic Mg2+ test."
+  },
+  "3.15": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Diatomic N2: Cp/Cv = 7/5."
+  },
+  "3.16": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "O3 oxidises I− to I2, Fe2+ to Fe3+, and manganate to permanganate. KMnO4 (Mn+7) cannot be oxidised further."
+  },
+  "3.17": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "ΔS = ∫dq_rev/T (A). Clausius inequality: the cyclic integral of dq/T < 0 for an irreversible cycle while ΔS_cycle = 0 (D). B and C misuse dq_irr."
+  },
+  "3.18": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "O2− has π*³ (1 unpaired); F2− has σ*2p¹ (1); XeF has 15 valence electrons (1). BN is isoelectronic with C2 (0 by simple MO; really a triplet), so not one."
+  },
+  "3.19": {
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "confidence": "medium",
+   "why": "Pentaerythritol from CH3CHO + 4 HCHO/alkali (aldol + crossed Cannizzaro); 2-ethylhexanol from acetaldehyde via crotonaldehyde, butanal, aldol, then hydrogenation; PhCHO + HCHO/alkali (crossed Cannizzaro) gives benzyl alcohol. Anisole needs CH2N2/HBF4, not HCHO."
+  },
+  "3.20": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "low",
+   "why": "Excess HI cleaves both C–O bonds, so X = 1,5-diiodo-2,4-dimethylhexane (C true, A false). Y is a diene, which adds 2 Cl2 to give a tetrachloride (B true). The heat step is unclear (Cope of a 1,5-diene gives 2-methylhepta-1,5-diene; a conjugating shift would favour the 2,4-diene), so D is judged false but is uncertain."
+  },
+  "4.1": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "With s=a+b, λ=(1+s)(3−s), s∈(0,2): range (3,4], maximum 4 at s=1."
+  },
+  "4.2": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "4b²e/(πab)=1/π gives 16e²(1−e²)=1, so e²=(2±√3)/4 and e=(√3±1)/(2√2)."
+  },
+  "4.3": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "C(n−2,2)/C(n,4)=12/[n(n−1)]=1/20 gives n=16."
+  },
+  "4.4": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Integrand = 1/(x²+4) − 1/(x²+9); integral = π/4 − π/6 = π/12."
+  },
+  "4.5": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Sum of coefficients = value at sin²α=1 (α=π/2), where sin2α = 0."
+  },
+  "4.6": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "X² = X(YX) = (XY)X = YX = X, and Y² = Y likewise, so X²+Y² = X+Y."
+  },
+  "4.7": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Maximising area at fixed perimeter gives rectangle height = radius r: rectangle area 2r² vs semicircle πr²/2, ratio 4:π."
+  },
+  "4.8": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "b=10r² with 1<r<φ (r²<r+1), so 10<b<10φ²≈26.18: b = 11..26, 16 integers."
+  },
+  "4.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Points equidistant from ±1: the imaginary axis."
+  },
+  "4.10": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Intersection at x=1.2, y=±2√6; area = 2∫0^1.2 √(20x) dx ≈ 7.84."
+  },
+  "4.11": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "Degrees satisfy pq=q+r, qr=r+p, rp=p+q, so only p=q=r=2 works (e.g., all x²); sum 6."
+  },
+  "4.12": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Integral ~ x²/2 near 0, so the limit is 1/2."
+  },
+  "4.13": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Determinant = 2+2ω+2ω² = 0, so a homogeneous singular system has infinitely many non-trivial solutions."
+  },
+  "4.14": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "(1−x^101)/(1−x) = 1+…+x^100, so the coefficient = Σ C(100,j) = 2^100."
+  },
+  "4.15": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "2x² ∈ [0,∞), so tan⁻¹ takes values in [0, π/2)."
+  },
+  "4.16": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "f = x² on [0,1], x elsewhere: continuous; derivative jumps at 0 (1 to 0) and at 1 (2 to 1)."
+  },
+  "4.17": {
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "f ≥ 0 iff |a| ≤ 2, so A and B are true. a=1: x²−xy+y²=0 only at the origin (C true). a=±2 gives (x∓y)²=c, a pair of lines, so D false."
+  },
+  "4.18": {
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Standard facts: H is the incentre of the orthic triangle (acute); O is the orthocentre of the medial triangle; I is the orthocentre of the excentral triangle; ABC and DEF share the centroid."
+  },
+  "4.19": {
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "confidence": "high",
+   "why": "General solution ae^x+be^{-x}; no nonzero bounded solution (A false); {cosh x, e^{-x}} also a basis (C); a+b=0 gives infinitely many curves through the origin (D)."
+  },
+  "4.20": {
+   "key": [
+    "A",
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Orthogonality gives ab+bc+ca=0 with nonnegative values, so (a,b,c) is a permutation of (1,0,0): orthonormal basis, |det|=1, a+b+c=1. Not coplanar and the sum is not zero."
+  },
+  "5.1": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "Elastic: car velocity becomes −2v, truck 0."
+  },
+  "5.2": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Gauss: enclosed charge = Q(x³−r³)/R³."
+  },
+  "5.3": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "(I/2)cos²30° = 3I/8."
+  },
+  "5.4": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "C and 2C in series give 2C/3 = (2/3)ε0A/d."
+  },
+  "5.5": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "eV0 = hν − φ: the slope of stopping potential vs frequency is h/e."
+  },
+  "5.6": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Static friction mg sinθ rises (concave) until slipping, then kinetic μk mg cosθ falls: graph II."
+  },
+  "5.7": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "M = μ0(N1/l)N2πr1² ≈ 3.16×10⁻⁴ H; emf = M·dI/dt ≈ 31.6 mV (flux confined to the inner solenoid)."
+  },
+  "5.8": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "τ = P/ω = 12000/(400π/3) = 90/π N m."
+  },
+  "5.9": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "Isobars are straight lines through the origin with different slopes (only III has both through the origin); adiabats V ∝ T^{-3/2} are convex decreasing curves."
+  },
+  "5.10": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "M1 = 40, M2 = 40(1+2.5/25) = 44."
+  },
+  "5.11": {
+   "key": [
+    "B"
+   ],
+   "confidence": "high",
+   "why": "Series: L/k = 0.25/0.6 + 0.05/0.06 = 1.25, so k = 0.30/1.25 = 0.24."
+  },
+  "5.12": {
+   "key": [
+    "C"
+   ],
+   "confidence": "high",
+   "why": "RC charging: half at τln2 = 100 min, 3/4 at 2τln2 = 200 min, so 100 more."
+  },
+  "5.13": {
+   "key": [
+    "D"
+   ],
+   "confidence": "high",
+   "why": "ρg(0.4) = ½ρ v2²(1−1/9) gives v2 = 3 m/s."
+  },
+  "5.14": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "λmin = hc/eV depends only on the tube voltage, not on the target."
+  },
+  "5.15": {
+   "key": [
+    "A"
+   ],
+   "confidence": "high",
+   "why": "r = n²a0/Z: n²/3 = 1.33 gives n=2; E ∝ Z²/n² = 9/4 = 2.25."
+  },
+  "5.16": {
+   "key": [
+    "A",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "δν/ν ≈ vs/v = 20/330 = 2/33 for a moving source (A, as an approximation). Sound speed stays 330 m/s (B false). The echo is weaker than the direct sound (C false). The wavelength in air is unchanged when only the observer moves (D true)."
+  },
+  "5.17": {
+   "key": [
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "I_sphere = 2/5 MR² < I_cyl (A false). f = Mg sinθ·k/(1+k): 1/3 for the cylinder > 2/7 for the sphere (B). The sphere has larger acceleration, so it arrives first and faster (C true, D false)."
+  },
+  "5.18": {
+   "key": [
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Electric and magnetic forces are both along y and cancel only if v = E/B (not given), so the general motion is a cycloid in the xy-plane. Only D holds generally; the E-field does work and v_y oscillates."
+  },
+  "5.19": {
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "confidence": "medium",
+   "why": "Three-body sharing gives a continuous spectrum (A). Two-body decay with recoil neglected gives fixed total e+ energy (M_X−M_Y)c² (B, reading 'energy' as total energy). Neutrinos are ultra-relativistic (C false). Q_EC exceeds Q_β+ by 2m_e c² (D)."
+  },
+  "5.20": {
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "confidence": "high",
+   "why": "P ∝ T² gives VT = const (polytrope n=2): C = 3R/2 − R = R/2 (A); ΔS = (R/2)ln2 (B); W_by = −RΔT, so work RΔT is done on the gas (C). V ∝ 1/T is not a line (D false)."
+  }
+ }
+}

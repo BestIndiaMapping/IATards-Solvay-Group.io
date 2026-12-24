@@ -1,0 +1,152 @@
+{
+ "paper": "2010",
+ "part": "E",
+ "solutions": {
+  "5.1": {
+   "html": "<p><b>Idea:</b> in a head-on elastic collision both momentum and kinetic energy are conserved. Take right as positive: car \\(m_1=m,\\ u_1=+v\\); truck \\(m_2=3m,\\ u_2=-v\\).</p>\n<p>The standard results for a 1D elastic collision are</p>\n\\[v_1=\\frac{(m_1-m_2)u_1+2m_2u_2}{m_1+m_2},\\qquad v_2=\\frac{(m_2-m_1)u_2+2m_1u_1}{m_1+m_2}\\]\n<p>Substituting:</p>\n\\[v_1=\\frac{(m-3m)v+2(3m)(-v)}{4m}=\\frac{-8mv}{4m}=-2v,\\qquad v_2=\\frac{(3m-m)(-v)+2m\\,v}{4m}=0\\]\n<p><b>Check:</b> momentum before \\(=mv-3mv=-2mv\\), after \\(=m(-2v)+0=-2mv\\). Kinetic energy before \\(=\\tfrac12mv^2+\\tfrac32mv^2=2mv^2\\), after \\(=\\tfrac12m(2v)^2=2mv^2\\). Both conserved.</p>\n<p>So the truck stops and the car bounces back to the left at \\(2v\\). (C) is impossible: total momentum is \\(-2mv\\neq0\\), so both cannot stop. (A) would need the truck to carry momentum to the right, the wrong sign.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.2": {
+   "html": "<p><b>Idea:</b> Gauss's law with spherical symmetry: \\(E\\cdot4\\pi x^2=q_{\\text{enc}}/\\epsilon_0\\), i.e. \\(E=Kq_{\\text{enc}}/x^2\\).</p>\n<p>The charge \\(Q\\) was spread uniformly over the whole sphere of radius \\(R\\), so the charge density is</p>\n\\[\\rho=\\frac{Q}{\\tfrac43\\pi R^3}.\\]\n<p>After the cavity of radius \\(r\\) is removed, a Gaussian sphere of radius \\(x\\) (\\(r\\lt x\\lt R\\)) encloses only the shell of material between \\(r\\) and \\(x\\):</p>\n\\[q_{\\text{enc}}=\\rho\\cdot\\tfrac43\\pi\\left(x^3-r^3\\right)=Q\\,\\frac{x^3-r^3}{R^3}.\\]\n<p>Hence</p>\n\\[E=\\frac{KQ}{x^2}\\left(\\frac{x^3-r^3}{R^3}\\right).\\]\n<p>Checks: at \\(x=r\\) the field is zero (no charge inside the cavity); with \\(r=0\\) it reduces to the familiar \\(KQx/R^3\\) inside a solid uniformly charged sphere. (A) counts all of \\(Q\\) as enclosed, (B) counts only the scooped-out part, and (D) would hold only inside the empty cavity.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.3": {
+   "html": "<p><b>Idea:</b> a polaroid passes half the intensity of unpolarised light; after that, Malus's law \\(I=I_0\\cos^2\\theta\\) applies.</p>\n<p>After the first polaroid: \\(I_1=I/2\\), now polarised along the first axis.</p>\n<p>After the second polaroid at \\(30^\\circ\\):</p>\n\\[I_2=\\frac{I}{2}\\cos^2 30^\\circ=\\frac{I}{2}\\cdot\\frac34=\\frac{3I}{8}.\\]\n<p>(A) \\(3I/4\\) forgets the factor \\(1/2\\) at the first polaroid; (D) \\(I/2\\) is the intensity after the first polaroid only.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.4": {
+   "html": "<p><b>Idea:</b> \\(C=\\epsilon_0A/d\\) for a parallel-plate capacitor, and in series \\(\\dfrac1{C_{\\text{eq}}}=\\dfrac1{C_1}+\\dfrac1{C_2}\\).</p>\n<p>Let \\(C=\\epsilon_0A/d\\). Then \\(C_1=C\\) and halving the gap doubles the capacitance: \\(C_2=\\epsilon_0A/(d/2)=2C\\).</p>\n\\[C_{\\text{eq}}=\\frac{C_1C_2}{C_1+C_2}=\\frac{C\\cdot2C}{3C}=\\frac23C=\\frac23\\,\\frac{\\epsilon_0A}{d}.\\]\n<p>Equivalently, series plates of the same area act like one capacitor with gap \\(d+d/2=3d/2\\). A series combination is always smaller than the smallest capacitor (\\(C\\)), which rules out (A), (B) and (C).</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.5": {
+   "html": "<p><b>Idea:</b> Einstein's photoelectric equation relates the stopping potential \\(V_0\\) to the frequency \\(\\nu\\):</p>\n\\[eV_0=h\\nu-\\phi\\quad\\Longrightarrow\\quad V_0=\\frac{h}{e}\\,\\nu-\\frac{\\phi}{e}.\\]\n<p>A plot of \\(V_0\\) against \\(\\nu\\) is a straight line with slope \\(h/e\\) (independent of the metal), so \\(h=e\\times\\text{slope}\\). The intercept gives the work function.</p>\n<p>The intensity only changes the number of photons, hence the saturation current, not the electrons' maximum energy; so plots involving intensity ((B), (C)) contain no information about \\(h\\). Current versus frequency (A) is not a clean linear relation and depends on intensity and voltage too.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.6": {
+   "html": "<p><b>Idea:</b> friction is static (self-adjusting) while the block rests, and kinetic once it slides.</p>\n<p><b>Before slipping</b> (\\(\\tan\\theta\\lt\\mu_s\\)): the block is in equilibrium, so friction balances the component of gravity along the plane:</p>\n\\[f=mg\\sin\\theta,\\]\n<p>which rises from 0 and bends over (concave down), since \\(\\sin\\theta\\) grows ever more slowly.</p>\n<p><b>After slipping</b> (\\(\\tan\\theta\\gt\\mu_s\\)): friction is kinetic,</p>\n\\[f=\\mu_kN=\\mu_k\\,mg\\cos\\theta,\\]\n<p>which <i>decreases</i> as \\(\\theta\\) increases, because the normal force \\(mg\\cos\\theta\\) falls.</p>\n<p>So \\(f\\) rises along a curve to a peak at the slipping angle and then falls: graph (II). (If \\(\\mu_k\\lt\\mu_s\\) there is also a small drop at the peak, which the sketch ignores.) Graph (I) is a straight line that then stays flat, but static friction follows \\(\\sin\\theta\\), not a line, and kinetic friction does not stay constant. Graphs (III) and (IV) start at a non-zero value, but at \\(\\theta=0\\) no friction is needed.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.7": {
+   "html": "<p><b>Idea:</b> Faraday's law. The inner solenoid's field exists only inside it, so the flux through each turn of the outer solenoid is the field of the inner one times the <i>inner</i> cross-section \\(\\pi r_1^2\\).</p>\n<p>Field of the inner solenoid: \\(B=\\mu_0\\dfrac{N_1}{L}I\\). Flux linkage of the outer coil:</p>\n\\[N_2\\Phi=N_2\\,\\mu_0\\frac{N_1}{L}I\\,\\pi r_1^2\\quad\\Longrightarrow\\quad M=\\frac{\\mu_0N_1N_2\\pi r_1^2}{L}.\\]\n<p>Substituting \\(N_1=200,\\ N_2=400,\\ r_1=0.01\\,\\mathrm{m},\\ L=0.10\\,\\mathrm{m}\\):</p>\n\\[M=\\frac{(4\\pi\\times10^{-7})(200)(400)\\,\\pi(10^{-4})}{0.10}=3.16\\times10^{-4}\\,\\mathrm{H}.\\]\n\\[\\varepsilon=M\\frac{dI}{dt}=(3.16\\times10^{-4})(100)=3.16\\times10^{-2}\\,\\mathrm{V}=31.6\\,\\mathrm{mV}.\\]\n<p>The outer radius (2 cm) does not enter: there is no field between the solenoids. Using \\(r_2\\) instead would give 4 times as much, \\(126.4\\,\\mathrm{mV}\\) (C). The emf is not zero (A), since the flux through the outer coil does change.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.8": {
+   "html": "<p><b>Idea:</b> for rotation, power \\(P=\\tau\\omega\\).</p>\n<p>Angular speed:</p>\n\\[\\omega=4000\\ \\frac{\\text{rev}}{\\text{min}}\\times\\frac{2\\pi\\ \\text{rad}}{60\\ \\text{s}}=\\frac{400\\pi}{3}\\ \\mathrm{rad\\,s^{-1}}\\approx419\\ \\mathrm{rad\\,s^{-1}}.\\]\n<p>Torque:</p>\n\\[\\tau=\\frac{P}{\\omega}=\\frac{12000\\times3}{400\\pi}=\\frac{90}{\\pi}\\ \\mathrm{N\\,m}\\approx28.6\\ \\mathrm{N\\,m}.\\]\n<p>Option (B), 90 N m, comes from forgetting the \\(\\pi\\) in the conversion from revolutions to radians.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.9": {
+   "html": "<p><b>Idea:</b> translate each process onto the \\(V\\)–\\(T\\) plane using \\(PV=nRT\\).</p>\n<ul>\n<li><b>Isobars</b> (\\(1\\to2\\), \\(3\\to4\\)): \\(V=\\dfrac{nR}{P}T\\), a straight line through the origin. Its slope \\(nR/P\\) is larger at lower pressure, so the line \\(1\\to2\\) (low \\(P\\)) is steeper than \\(3\\to4\\) (high \\(P\\)).</li>\n<li><b>Adiabats</b> (\\(2\\to3\\), \\(4\\to1\\)): \\(TV^{\\gamma-1}=\\text{const}\\), so \\(V\\propto T^{-1/(\\gamma-1)}\\) (e.g. \\(T^{-3/2}\\) for a monatomic gas): falling curves, not straight lines.</li>\n</ul>\n<p>Directions from the \\(P\\)–\\(V\\) diagram: \\(1\\to2\\) expansion (V and T rise); \\(2\\to3\\) adiabatic compression (V falls, T rises); \\(3\\to4\\) compression at constant P (V and T fall); \\(4\\to1\\) adiabatic expansion (V rises, T falls).</p>\n<p>Now check the graphs. (I): the isobars are parallel lines that do not pass through the origin. (II): the isobars are curved. (IV): the adiabats are straight lines. (III): both isobars point back to the origin, \\(1\\to2\\) is the steeper one, and the adiabats are curved, all with the right directions.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.10": {
+   "html": "<p><b>Idea:</b> magnifying power of an astronomical telescope.</p>\n<p>Normal adjustment (final image at infinity):</p>\n\\[M_1=\\frac{f_o}{f_e}=\\frac{100}{2.5}=40.\\]\n<p>Final image at the near point \\(D=25\\,\\mathrm{cm}\\): the eyepiece works as a simple magnifier with the image at 25 cm, giving</p>\n\\[M_2=\\frac{f_o}{f_e}\\left(1+\\frac{f_e}{D}\\right)=40\\left(1+\\frac{2.5}{25}\\right)=40\\times1.1=44.\\]\n<p>So \\(M_1=40\\) is slightly <i>less</i> than \\(M_2=44\\). Bringing the image to the near point makes it subtend a slightly larger angle. The objective's diameter \\(D\\) affects brightness and resolving power, not magnification, so (D) is false.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.11": {
+   "html": "<p><b>Idea:</b> the layers are in series for heat flow, so their thermal resistances (per unit area) \\(L/k\\) add. The effective conductivity is the one that gives the same total resistance for the total thickness.</p>\n\\[\\frac{L_b}{k_b}+\\frac{L_w}{k_w}=\\frac{0.25}{0.60}+\\frac{0.05}{0.06}=0.4167+0.8333=1.25\\ \\mathrm{m^2\\,K\\,W^{-1}}.\\]\n\\[k_{\\text{eff}}=\\frac{L_b+L_w}{1.25}=\\frac{0.30}{1.25}=0.24\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}.\\]\n<p>The thin wood layer controls the result because of its low conductivity. A thickness-weighted average of the conductivities, \\((0.25\\times0.6+0.05\\times0.06)/0.30=0.51\\) (A), would be right only for layers side by side (in parallel), not one after another.</p>\n<p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "5.12": {
+   "html": "<p><b>Idea:</b> a capacitor charging through a resistance follows</p>\n\\[q(t)=Q\\left(1-e^{-t/\\tau}\\right).\\]\n<p>Half charge: \\(e^{-t_1/\\tau}=\\tfrac12\\Rightarrow t_1=\\tau\\ln2=100\\) min.</p>\n<p>Three-quarters charge: \\(e^{-t_2/\\tau}=\\tfrac14\\Rightarrow t_2=\\tau\\ln4=2\\tau\\ln2=200\\) min.</p>\n<p>Extra time needed: \\(t_2-t_1=200-100=100\\) min.</p>\n<p>Each further halving of the remaining gap takes the same time \\(\\tau\\ln2\\): from empty to 1/2, then 1/2 to 3/4, then 3/4 to 7/8, each 100 min. Option (B), 50 min, wrongly assumes the charge grows linearly.</p>\n<p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.13": {
+   "html": "<p><b>Idea:</b> continuity plus Bernoulli's equation for a horizontal tube. The manometers read static pressure, so the height difference gives the pressure difference.</p>\n<p>Continuity: \\(Av_1=\\dfrac{A}{3}v_2\\Rightarrow v_1=\\dfrac{v_2}{3}\\).</p>\n<p>Bernoulli (same height): \\(P_1-P_2=\\tfrac12\\rho\\left(v_2^2-v_1^2\\right)\\), and \\(P_1-P_2=\\rho gh\\) with \\(h=0.40\\,\\mathrm{m}\\). So</p>\n\\[gh=\\frac12\\left(v_2^2-\\frac{v_2^2}{9}\\right)=\\frac49v_2^2.\\]\n\\[v_2^2=\\frac{9\\times10\\times0.40}{4}=9\\quad\\Rightarrow\\quad v_2=3\\ \\mathrm{m\\,s^{-1}}\\]\n<p>and \\(v_1=1\\,\\mathrm{m\\,s^{-1}}\\) in the wide part. Option (A), \\(1\\,\\mathrm{m\\,s^{-1}}\\), is the speed in the wide part, not the narrow part.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.14": {
+   "html": "<p><b>Idea:</b> the short-wavelength cut-off of the continuous (bremsstrahlung) spectrum comes from an electron giving <i>all</i> its kinetic energy \\(eV\\) to one photon (Duane–Hunt law):</p>\n\\[eV=\\frac{hc}{\\lambda_{\\min}}\\quad\\Rightarrow\\quad\\lambda_{\\min}=\\frac{hc}{eV}.\\]\n<p>This depends only on the accelerating voltage \\(V\\) (here about \\(41\\,\\mathrm{kV}\\)), not on the target material. With the same tube voltage, changing nickel to molybdenum leaves \\(\\lambda_{\\min}=3.0\\times10^{-11}\\,\\mathrm{m}\\).</p>\n<p>The target's atomic number \\(Z\\) changes the <i>characteristic</i> lines (Moseley's law) and the total X-ray intensity. Scaling by \\(Z\\) (as in (B), \\(3.0\\times28/42\\)) confuses the continuous cut-off with those lines.</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.15": {
+   "html": "<p><b>Idea:</b> Bohr model for a one-electron ion of charge \\(Z\\):</p>\n\\[r_n=a_0\\frac{n^2}{Z},\\qquad E_n=-13.6\\,\\mathrm{eV}\\,\\frac{Z^2}{n^2}.\\]\n<p>For Li<sup>2+</sup>, \\(Z=3\\): \\(r_n=a_0n^2/3=1.33\\,a_0\\Rightarrow n^2=4\\), so \\(n=2\\).</p>\n<p>Energy ratio with hydrogen's ground state (\\(Z=1,\\ n=1\\)):</p>\n\\[\\frac{E(\\mathrm{Li^{2+}})}{E(\\mathrm{H})}=\\frac{Z^2/n^2}{1}=\\frac94=2.25.\\]\n<p>(D), 9, is the ratio of the two <i>ground</i> states, which ignores that the Li<sup>2+</sup> state here is excited (\\(n=2\\)).</p>\n<p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "5.16": {
+   "html": "<p><b>Idea:</b> Doppler effect in a medium. The speed of sound is fixed by the air; source motion changes the wavelength, observer motion changes only the rate at which crests are met.</p>\n<p><b>(A) True.</b> For a source moving at \\(v_s=20\\,\\mathrm{m\\,s^{-1}}\\) toward a stationary observer, \\(\\nu'=\\nu\\dfrac{v}{v-v_s}\\), so</p>\n\\[\\frac{\\delta\\nu}{\\nu}=\\frac{v_s}{v-v_s}=\\frac{20}{310}=\\frac{2}{31}\\approx0.065.\\]\n<p>To first order in \\(v_s/v\\) this is \\(v_s/v=20/330=2/33\\approx0.061\\) (an observer behind gets \\(-20/350\\)), so \"approximately 2/33\" is the intended first-order result.</p>\n<p><b>(B) False.</b> Sound travels at \\(330\\,\\mathrm{m\\,s^{-1}}\\) relative to the air whatever the source does, so it is not \\(350\\). (The bullets do move at \\(120\\,\\mathrm{m\\,s^{-1}}\\) relative to the ground, but the statement as a whole is false.)</p>\n<p><b>(C) False.</b> For an observer near the target, the echo has travelled at least as far as the direct sound and has lost energy at the reflection, so it cannot be louder.</p>\n<p><b>(D) True.</b> With the source at rest, the wavelength in the air is \\(\\lambda=v/\\nu\\). A moving observer meets crests more often (higher frequency), but the spacing of the crests in the air is unchanged.</p>\n<p><b>Answer:</b> (A), (D)</p>",
+   "key_used": [
+    "A",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.17": {
+   "html": "<p><b>Idea:</b> for rolling without slipping on an incline of angle \\(\\theta\\), write \\(I=kMR^2\\). Then</p>\n\\[a=\\frac{g\\sin\\theta}{1+k},\\qquad f=Mg\\sin\\theta-Ma=Mg\\sin\\theta\\,\\frac{k}{1+k},\\qquad v_{\\text{bottom}}=\\sqrt{\\frac{2gh}{1+k}}.\\]\n<p>Sphere: \\(k=2/5\\). Cylinder: \\(k=1/2\\).</p>\n<p><b>(A) False.</b> \\(I_{\\text{sphere}}=0.4MR^2\\lt I_{\\text{cyl}}=0.5MR^2\\).</p>\n<p><b>(B) True.</b> \\(f_{\\text{cyl}}=Mg\\sin\\theta\\cdot\\dfrac{1/2}{3/2}=\\dfrac13Mg\\sin\\theta\\), while \\(f_{\\text{sph}}=Mg\\sin\\theta\\cdot\\dfrac{2/5}{7/5}=\\dfrac27Mg\\sin\\theta\\), and \\(\\tfrac13\\gt\\tfrac27\\). The cylinder needs a larger torque for its larger \\(k\\).</p>\n<p><b>(C) True.</b> \\(a_{\\text{sph}}=\\tfrac57g\\sin\\theta\\gt a_{\\text{cyl}}=\\tfrac23g\\sin\\theta\\), so the sphere arrives first.</p>\n<p><b>(D) False.</b> \\(v_{\\text{sph}}=\\sqrt{10gh/7}\\gt v_{\\text{cyl}}=\\sqrt{4gh/3}\\). Less of the energy goes into rotation for the sphere.</p>\n<p><b>Answer:</b> (B), (C)</p>",
+   "key_used": [
+    "B",
+    "C"
+   ],
+   "disagree": false
+  },
+  "5.18": {
+   "html": "<p><b>Idea:</b> Lorentz force \\(\\vec F=q(\\vec E+\\vec v\\times\\vec B)\\) with \\(q=-e\\), \\(\\vec v=v\\hat x\\), \\(\\vec E=E\\hat y\\), \\(\\vec B=B\\hat z\\).</p>\n\\[\\vec F_E=-eE\\,\\hat y,\\qquad \\vec F_B=-e\\,vB(\\hat x\\times\\hat z)=+evB\\,\\hat y.\\]\n<p>The two forces point in opposite directions along \\(y\\).</p>\n<p><b>(A) False in general.</b> The electron goes straight only if \\(v=E/B\\) exactly, and nothing says so. Otherwise it follows a cycloid-like path (circular motion superposed on a drift at speed \\(E/B\\) along \\(x\\)).</p>\n<p><b>(B) False in general.</b> The magnetic force does no work, but the electric force does whenever the electron moves along \\(y\\). Its kinetic energy rises and falls along the path, so the net work is not zero in general.</p>\n<p><b>(C) False.</b> The motion is periodic: \\(v_y\\) oscillates (the electron turns around under the magnetic force) rather than growing without limit.</p>\n<p><b>(D) True.</b> Both forces lie in the \\(xy\\)-plane (\\(\\vec v\\times\\vec B\\) is perpendicular to \\(\\vec B\\), and \\(\\vec E\\) is along \\(y\\)), and the electron starts with \\(v_z=0\\). So \\(v_z\\) stays zero and the electron stays in the \\(xy\\)-plane.</p>\n<p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.19": {
+   "html": "<p><b>Idea:</b> energy and momentum conservation in \\(\\beta^+\\) decay and in electron capture (EC). Using nuclear masses, the energy released in \\(\\beta^+\\) decay is \\(Q_{\\beta^+}=(M_X-M_Y-m_e)c^2\\).</p>\n<p><b>(A) True.</b> The decay has three products. The energy released can be split between the positron and the neutrino in any proportion consistent with momentum conservation, so the positron's kinetic energy is spread continuously from 0 up to a maximum. (This continuous spectrum is exactly why Pauli proposed the neutrino.)</p>\n<p><b>(B) True.</b> With only two bodies and the recoil of Y neglected, the positron would take all of \\(Q_{\\beta^+}\\). Its total energy would then be fixed:</p>\n\\[E_{e^+}=Q_{\\beta^+}+m_ec^2=(M_X-M_Y)c^2,\\]\n<p>the same value every time.</p>\n<p><b>(C) False.</b> A particle with a tiny rest mass but MeV-scale energy has \\(E\\gg mc^2\\), so it moves at almost exactly \\(c\\). It is ultra-relativistic, not slow.</p>\n<p><b>(D) True.</b> \\(\\beta^+\\) emission needs \\(M_X-M_Y\\gt m_e\\). For EC, \\(Q_{\\text{EC}}=(M_X+m_e-M_Y)c^2\\) (ignoring the small K-shell binding energy), and this is greater than \\(2m_ec^2\\gt0\\) whenever \\(\\beta^+\\) is allowed. So EC is then always allowed (though EC can also happen when \\(\\beta^+\\) cannot).</p>\n<p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "5.20": {
+   "html": "<p><b>Idea:</b> rewrite the process as a polytropic \\(PV^n=\\text{const}\\). The stem's \"volume\" for \\(T\\) is a misprint: \\(T\\) is temperature. Helium is monatomic, so \\(C_V=\\tfrac32R\\).</p>\n<p>From \\(P\\propto T^2\\) and \\(PV=RT\\): \\(V=RT/P\\propto T^{-1}\\), so \\(VT=\\text{const}\\). Then \\(P\\propto T^2\\propto V^{-2}\\), a polytropic with \\(n=2\\).</p>\n<p><b>(A) True.</b> For a polytropic process,</p>\n\\[C=C_V+\\frac{R}{1-n}=\\frac32R+\\frac{R}{1-2}=\\frac R2.\\]\n<p><b>(B) True.</b> \\(dS=\\dfrac{dQ}{T}=\\dfrac{C\\,dT}{T}\\), so</p>\n\\[\\Delta S=\\frac R2\\ln\\frac{2T}{T}=0.5R\\ln2.\\]\n<p><b>(C) True.</b> Work done <i>by</i> the gas in a polytropic process is</p>\n\\[W_{\\text{by}}=\\frac{R(T_i-T_f)}{n-1}=-R\\Delta T,\\]\n<p>so the work done <i>on</i> the gas is \\(R\\Delta T\\). Check with the first law: \\(Q=C\\Delta T=\\tfrac12R\\Delta T\\), \\(\\Delta U=\\tfrac32R\\Delta T\\), so \\(W_{\\text{on}}=\\Delta U-Q=R\\Delta T\\).</p>\n<p><b>(D) False.</b> \\(VT=\\text{const}\\) is a rectangular hyperbola on the \\(V\\)–\\(T\\) diagram, not a straight line.</p>\n<p><b>Answer:</b> (A), (B), (C)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "C"
+   ],
+   "disagree": false
+  }
+ }
+}

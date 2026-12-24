@@ -1,0 +1,2394 @@
+{
+ "id": "2022-2",
+ "title": "NEST 2022 (Session 2)",
+ "set": null,
+ "mode": "CBT",
+ "duration_min": 210,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>The paper has four sections: Biology, Chemistry, Mathematics and Physics, each with 17 questions and 50 marks; all four sections are marked Mandatory and all 17 questions of each section are to be attempted.</li><li>In each section, questions in sub-section 1 are MCQ (single correct option): +2.5 for a correct answer, −1 for a wrong answer.</li><li>In each section, questions in sub-section 2 are MSQ (one or more correct options): +4 for a correct answer, 0 for a wrong answer.</li><li>Duration: 210 minutes. Total marks: 200.</li></ol><p>(Reconstructed from the CBT master-sheet header and per-question 'Correct Marks / Wrong Marks' lines; the sheet prints no candidate instructions.)</p>",
+ "constants_html": "",
+ "merit": {
+  "rule": "best_three_of_four",
+  "general": null,
+  "max": 150,
+  "source": "Not printed on the sheet and no NEST 2022 brochure is available on nestexam.in; taken from the official NEST 2023 brochure (https://www.nestexam.in/docs/23/NEST2023-Brochure-Syllabus.pdf), which describes the same 4 x 50 pattern: best three qualifying section scores out of four, total 150. Provisional for 2022."
+ },
+ "sections": [
+  {
+   "name": "Biology",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Section: Biology (17 questions, 50 marks; mandatory). Questions in sub-section 1 are MCQ (single correct): Correct Marks : 2.5 Wrong Marks : 1. Questions in sub-section 2 are MSQ (one or more correct): Correct Marks : 4 Wrong Marks : 0.</p>",
+   "scale": 1,
+   "scale_note": "Q12 is printed with the note 'this question is ignored for all candidates'; the sheet does not say whether its 2.5 marks were awarded to all or the section total reduced/rescaled, so scale is left at 1 and Q12 is marked dropped with dropped_award null."
+  },
+  {
+   "name": "Chemistry",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Section: Chemistry (17 questions, 50 marks; mandatory). Questions in sub-section 1 are MCQ (single correct): Correct Marks : 2.5 Wrong Marks : 1. Questions in sub-section 2 are MSQ (one or more correct): Correct Marks : 4 Wrong Marks : 0.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Section: Mathematics (17 questions, 50 marks; mandatory). Questions in sub-section 1 are MCQ (single correct): Correct Marks : 2.5 Wrong Marks : 1. Questions in sub-section 2 are MSQ (one or more correct): Correct Marks : 4 Wrong Marks : 0.</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 17,
+   "marks": 50,
+   "instructions_html": "<p>Section: Physics (17 questions, 50 marks; mandatory). Questions in sub-section 1 are MCQ (single correct): Correct Marks : 2.5 Wrong Marks : 1. Questions in sub-section 2 are MSQ (one or more correct): Correct Marks : 4 Wrong Marks : 0.</p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {},
+ "questions": [
+  {
+   "num": "1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 2",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The correct path of transmission of electrical impulse in a nerve cell is:</p>",
+   "opts": [
+    [
+     "A",
+     "nerve ending \\(\\Longrightarrow\\) cell body \\(\\Longrightarrow\\) dendrite"
+    ],
+    [
+     "B",
+     "dendrite \\(\\Longrightarrow\\) axon \\(\\Longrightarrow\\) cell body \\(\\Longrightarrow\\) nerve ending"
+    ],
+    [
+     "C",
+     "nerve ending \\(\\Longrightarrow\\) axon \\(\\Longrightarrow\\) cell body \\(\\Longrightarrow\\) dendrite"
+    ],
+    [
+     "D",
+     "dendrite \\(\\Longrightarrow\\) cell body \\(\\Longrightarrow\\) axon \\(\\Longrightarrow\\) nerve ending"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider two spherical cells <b>P</b> and <b>Q</b> with radii of 1 micrometer and 0.01 millimetre respectively. Choose the statement that is correct regarding these cells.</p>",
+   "opts": [
+    [
+     "A",
+     "Cell <b>P</b> has a surface area ten times greater than cell <b>Q</b>."
+    ],
+    [
+     "B",
+     "The surface area to volume ratio of cell <b>P</b> is 10 times greater than that of cell <b>Q</b>."
+    ],
+    [
+     "C",
+     "The volume of cell <b>Q</b> is 100 times larger than cell <b>P</b>."
+    ],
+    [
+     "D",
+     "If the radii of <b>P</b> and <b>Q</b> is doubled then the volume and surface area is also doubled."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 3",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Deoxyribonucleic acid (DNA) is a polymer composed of the nucleotides, deoxyadenosine triphosphate (dATP), deoxyguanosine triphosphate (dGTP), deoxythymidine triphosphate (dTTP) and deoxycytidine triphosphate (dCTP). Two such polymer strands are held together in a DNA duplex. From the following options, the correct representation of a typical Watson-Crick model of DNA duplex structure is:</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_optA.png\" alt=\"Option A: two-nucleotide segments of strand 1 and strand 2 drawn either side of the duplex vertical axis\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_optB.png\" alt=\"Option B: two-nucleotide segments of strand 1 and strand 2 drawn either side of the duplex vertical axis\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_optC.png\" alt=\"Option C: two-nucleotide segments of strand 1 and strand 2 drawn either side of the duplex vertical axis\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_optD.png\" alt=\"Option D: two-nucleotide segments of strand 1 and strand 2 drawn either side of the duplex vertical axis\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a family, the third child showed Down’s syndrome but neither of the parents nor siblings of the affected child manifested symptoms of the syndrome. The possible reason for the Down’s syndrome only in the affected child is:</p>",
+   "opts": [
+    [
+     "A",
+     "spontaneous mutations in the DNA of the child due to environmental factors."
+    ],
+    [
+     "B",
+     "chromosomal segregation defect during ovum development in the mother."
+    ],
+    [
+     "C",
+     "chromosomal segregation defects in the cells of the uterine wall of the mother during foetus development."
+    ],
+    [
+     "D",
+     "DNA replication defects in the child resulting in translocation of chromosomal arms."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 5",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Primers <b>P</b>, <b>Q</b>, <b>R</b> and <b>S</b> have binding sites on the template DNA as depicted in the figure below.</p><p style=\"text-align:center\"><img src=\"img/5_fig.png\" alt=\"Two template strands: upper 5' to 3' with primers P and Q (red arrows pointing right) near the 5' end; lower 3' to 5' with primers S and R (blue arrows pointing left) near the 5' end\"></p><p>In a polymerase chain reaction (PCR) using all four primers together, the possible number of amplified products of different sizes is:</p>",
+   "opts": [
+    [
+     "A",
+     "2"
+    ],
+    [
+     "B",
+     "4"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "1"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 6",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The pedigree shown below represents the inheritance pattern of X-linked recessive color blindness trait (genotype X<sup>c</sup>). In the pedigree, circles represent females and squares represent males. Filled shapes indicate affected individuals while unfilled shapes indicate unaffected individuals. Individual III-1 exhibits Turner syndrome and also manifests color blindness.</p><p style=\"text-align:center\"><img src=\"img/6_pedigree.png\" alt=\"Three-generation pedigree, generations I to III\"></p><p>Genotypes of individual II-3 and III-5, respectively, would be:</p>",
+   "opts": [
+    [
+     "A",
+     "X<sup>c</sup>X and X<sup>c</sup>X/XX"
+    ],
+    [
+     "B",
+     "XX and X<sup>c</sup>X/XX"
+    ],
+    [
+     "C",
+     "X<sup>c</sup>O and X<sup>c</sup>X<sup>c</sup>"
+    ],
+    [
+     "D",
+     "X<sup>c</sup>X and X<sup>c</sup>X<sup>c</sup>"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 7",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Following are statements about different stages involved in plant development.</p><p>(i) Conversion of root apical meristems to root cap cells.<br>(ii) Conversion of leaf mesophyll tissue to callus tissue.<br>(iii) Formation of xylem from vascular cambium.</p><p>Choose the option that correctly matches each statement with the respective process.</p>",
+   "opts": [
+    [
+     "A",
+     "i-differentiation; ii-dedifferentiation; iii-differentiation"
+    ],
+    [
+     "B",
+     "i-redifferentiation; ii-dedifferentiation; iii-differentiation"
+    ],
+    [
+     "C",
+     "i-dedifferentiation; ii-redifferentiation; iii-dedifferentiation"
+    ],
+    [
+     "D",
+     "i-dedifferentiation; ii-differentiation; iii-differentiation"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 7",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Choose the correct set of molecules from the options below which are required along with water and CO<sub>2</sub> to drive photosynthesis in dark conditions in green plants to produce sugars.</p>",
+   "opts": [
+    [
+     "A",
+     "ATP and NADPH"
+    ],
+    [
+     "B",
+     "RuBisCo and phosphoenol pyruvate"
+    ],
+    [
+     "C",
+     "Oxaloacetic acid and Coenzyme A"
+    ],
+    [
+     "D",
+     "ADP and NADP"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 8",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a population undergoing logistic growth where finite resources determine population growth \\((\\frac{dN}{dt})\\), the growth is highest when the population size is:</p>",
+   "opts": [
+    [
+     "A",
+     "close to the carrying capacity (K)."
+    ],
+    [
+     "B",
+     "half of the carrying capacity (K)."
+    ],
+    [
+     "C",
+     "at the start of the log phase."
+    ],
+    [
+     "D",
+     "at equilibrium."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 8",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In order to study the effect of external cues on circadian rhythm, the spontaneous wheel-running activity of flying squirrels in total darkness was recorded over 24 hours for several days. The results are shown below. Active periods appear as broad dark lines. Before these records were taken, the squirrels had been kept on a regular cycle of 12h light/12h dark, as indicated at the top of the figure.</p><p style=\"text-align:center\"><img src=\"img/10_fig.png\" alt=\"Actogram: activity pattern in 12 h light/12 h dark cycle at top; below, activity records for days 1 to 25 in continuous darkness, time axis 12 to 12 hours\"></p><p>Based on the results, the correct statement is:</p>",
+   "opts": [
+    [
+     "A",
+     "There is a slight delay in the period of activity each night as the experiment proceeds."
+    ],
+    [
+     "B",
+     "The pattern and periodicity of the circadian rhythm in the squirrel is maintained throughout the experiment."
+    ],
+    [
+     "C",
+     "The natural circadian rhythm of the squirrel is approximately 12 hours."
+    ],
+    [
+     "D",
+     "On removal of external cues, the natural circadian rhythm is retained for the initial 24 hours."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "11",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 9",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>On an island, black-bellied seed cracker birds feed primarily on seeds of two species of sedge plant. These seeds are similar in size but differ dramatically in their hardness. The distribution of bill size (as measured by the width of the lower section of the bill <i>i.e.</i> mandible) for an adult population of these birds is represented below.</p><p style=\"text-align:center\"><img src=\"img/11_hist.png\" alt=\"Histogram of number of individuals against lower mandible width (mm), with a tall peak near 12.8 mm and a smaller peak near 15.7 mm\"></p><p>This distribution is most likely a result of:</p>",
+   "opts": [
+    [
+     "A",
+     "stabilizing selection"
+    ],
+    [
+     "B",
+     "disruptive selection"
+    ],
+    [
+     "C",
+     "directional selection"
+    ],
+    [
+     "D",
+     "convergent evolution"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "12",
+   "section": "Biology",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [],
+   "key_source": "none: no option marked on the sheet (question ignored for all candidates)",
+   "status": "dropped",
+   "status_note": "Sheet note printed under this question: \"Note: For this question, discrepancy is found in question/answer. So,this question is ignored for all candidates.\" No option is marked correct.",
+   "dropped_award": 0,
+   "stem": "<p>In a particular population of 107 individuals, which is under Hardy-Weinberg equilibrium, 94 people can perform somersaults while the remaining 13 people cannot. Assume that the ability to perform somersaults is a character that is genetically governed, rather than by the environment. If the non-performing 13 people represent the members of the population with the homozygous recessive condition, then the frequencies of the recessive allele, dominant allele and of the heterozygous individuals would respectively be:</p>",
+   "opts": [
+    [
+     "A",
+     "0.12, 0.65 and 0.44"
+    ],
+    [
+     "B",
+     "0.13, 0.94 and 0.22"
+    ],
+    [
+     "C",
+     "0.65, 0.12 and 0.44"
+    ],
+    [
+     "D",
+     "0.12, 0.22 and 0.71"
+    ]
+   ],
+   "flags": [
+    "Officially ignored for all candidates (sheet note). The sheet does not say whether the 2.5 marks were awarded to all or the section rescaled; dropped_award left null and Biology scale left at 1 (see audit.md)."
+   ]
+  },
+  {
+   "num": "13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 11",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a nutrient-poor habitat under study, it was observed that pine trees depend on mycorrhizal fungi associated with the root system for nutrient acquisition from the soil. The mycorrhizae in turn depend on the pine trees for energy in the form of carbon. Voles (a kind of rodent) were found to be present in the habitat and their association with the pine trees and mycorrhizae is depicted in the schematic below.</p><p style=\"text-align:center\"><img src=\"img/13_schematic.png\" alt=\"Cycle: Tree with rootlets having mycorrhizae → Truffle (fruiting body of ectomycorrhizae) → Vole → Fecal pellets with spores → Tree\"></p><p>Based on the given information, choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The three species involved are all in a direct obligate mutualistic relationship with each other."
+    ],
+    [
+     "B",
+     "If the young pine trees invading the field fail to acquire mycorrhizal symbionts, the pine tree population could decrease over time."
+    ],
+    [
+     "C",
+     "A marked decrease in the vole population would have a negative effect on the growth of new pine trees throughout the habitat."
+    ],
+    [
+     "D",
+     "The mycorrhizae share a parasitic relationship with the trees."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A mutation in an autosomal gene, <i>Tum</i>, causes benign tumor in a dominant manner (\\(T\\) and \\(t\\) are two alleles of the gene). A mutation in another autosomal gene <i>Mat</i> (alleles are M and m) determines conversion of the benign tumours caused by the gene <i>Tum</i> to a metastatic one in a recessive manner. A couple, Mr. Y and Mrs. X, both heterozygous for the genes <i>Tum</i> and <i>Mat</i>, have a child together. Based on this information, choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The probability of the child not developing any type of tumor is 1/16"
+    ],
+    [
+     "B",
+     "The probability of the child not developing any type of tumor is 1/4"
+    ],
+    [
+     "C",
+     "The probability of the child developing only benign tumor is 9/16"
+    ],
+    [
+     "D",
+     "The probability of the child developing only benign tumor is 3/4"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "15",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 12",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Four ecological pyramids (<b>I</b> to <b>IV</b>) are shown below.</p><p style=\"text-align:center\"><img src=\"img/15_pyramids.png\" alt=\"Four pyramids I to IV with layers for producers, herbivores, primary carnivores and secondary carnivores, with legend\"></p><p>The correct statement(s) about these pyramids is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "<b>II</b> could be an energy pyramid for a temperate forest if secondary carnivores would have a greater value than primary carnivores."
+    ],
+    [
+     "B",
+     "<b>III</b> represents a biomass pyramid while <b>I</b> represents an energy pyramid for an aquatic ecosystem."
+    ],
+    [
+     "C",
+     "If <b>IV</b> represents a biomass pyramid for a terrestrial ecosystem and if the producers had a total of 75,000 kcal of energy then approximately 750 kcal energy would reach the secondary consumers."
+    ],
+    [
+     "D",
+     "<b>I</b> and <b>II</b> could represent number pyramids for a grassland ecosystem and a tree ecosystem respectively."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "16",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 13",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Schematic <b>P</b> shows restriction enzyme site mapping on a DNA fragment containing gene \\(\\boldsymbol{w}\\) that codes for protein <b>W</b>. Schematic <b>Q</b> shows a plasmid-based vector map and restriction enzyme recognition site sequences in the multiple cloning site (MCS). The oblique lines in the sequences next to each restriction enzyme name show the cleavage sites of the respective restriction enzymes. If the goal of an experimenter is to clone the gene \\(\\boldsymbol{w}\\) into the vector to express the protein <b>W</b>, the correct restriction enzyme pair(s) from the options below that can be used to digest the DNA fragment as well as the vector is/are:</p><p style=\"text-align:center\"><img src=\"img/16_PQ.png\" alt=\"P: DNA fragment with sites BamHI, HindIII, EcoRV, start, gene w, ApaI, EcoRV, BamHI. Q: circular vector with promoter and MCS containing EcoRV(GAT/ATC), HindIII(A/AGCTT), BamHI(G/GATCC), ApaI(GGGCC/C)\"></p>",
+   "opts": [
+    [
+     "A",
+     "<i>Hind</i>III and <i>Apa</i>I"
+    ],
+    [
+     "B",
+     "<i>Hind</i>III and <i>Eco</i>RV"
+    ],
+    [
+     "C",
+     "<i>Eco</i>RV and <i>Apa</i>I"
+    ],
+    [
+     "D",
+     "<i>Bam</i>HI and <i>Eco</i>RV"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "17",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 14",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A tree depicting the evolutionary relationship between animals <b>A</b> to <b>H</b> is shown below.</p><p style=\"text-align:center\"><img src=\"img/17_tree.png\" alt=\"Cladogram of A to H with characters Exoskeleton molting, Vertebrae, Spiny-rayed fins, Lungs, Amniotic egg, Mammary glands\"></p><p>With respect to the evolutionary tree, the correct statement(s) is/are:</p>",
+   "opts": [
+    [
+     "A",
+     "If <b>E</b> is lungfish, <b>G</b> and <b>H</b> could be birds and mammals respectively."
+    ],
+    [
+     "B",
+     "<b>C</b> and <b>D</b> could be flounder fish and salamander respectively."
+    ],
+    [
+     "C",
+     "<b>A</b> and <b>B</b> could be prawn and crab."
+    ],
+    [
+     "D",
+     "<b>F</b> could be ants."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "18",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 15",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the following reaction</p>\\[\\ce{2Na (s) + Cl2 (g) -> 2NaCl (s)}\\]",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{Na (s)}\\) is oxidised and acts as an oxidising agent."
+    ],
+    [
+     "B",
+     "\\(\\ce{Na (s)}\\) is reduced and acts as an oxidising agent."
+    ],
+    [
+     "C",
+     "\\(\\ce{Cl2 (g)}\\) is oxidised and acts as a reducing agent."
+    ],
+    [
+     "D",
+     "\\(\\ce{Cl2 (g)}\\) is reduced and acts as an oxidising agent."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "19",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 15",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a first order reaction, the concentrations of the reactant after 30 and 40 minutes are \\(\\mathrm{C_1}\\) and \\(\\mathrm{C_2}\\), respectively. The initial concentration \\(\\mathrm{C_0}\\) (at \\(t=0\\)) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\((\\mathrm{C_1})^3/(\\mathrm{C_2})^3\\)"
+    ],
+    [
+     "B",
+     "\\((\\mathrm{C_1})^4/(\\mathrm{C_2})^3\\)"
+    ],
+    [
+     "C",
+     "\\((\\mathrm{C_1})^3/(\\mathrm{C_2})^4\\)"
+    ],
+    [
+     "D",
+     "\\((\\mathrm{C_1})^4/(\\mathrm{C_2})^4\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "20",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 16",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the filling of two electrons in the \\(p\\) orbitals as shown in the following three figures</p><p style=\"text-align:center\"><img src=\"img/20_orbitals.png\" alt=\"Figure 1: two parallel up arrows in first two boxes; Figure 2: one up and one down arrow in first two boxes; Figure 3: paired up and down arrows in the first box\"></p><p>The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "Energies of the electronic configurations shown in <b>Figures 1</b> and <b>2</b> are same, which are, however, lower than that of electrons in <b>Figure 3</b>."
+    ],
+    [
+     "B",
+     "Energies of the above three different electronic configurations follow the order: E (<b>Figure 1</b>) &lt; E (<b>Figure 2</b>) &lt; E (<b>Figure 3</b>)."
+    ],
+    [
+     "C",
+     "The number of possibile of electron exchanges in both <b>Figure 1</b> and <b>Figure 2</b> is one."
+    ],
+    [
+     "D",
+     "Electronic configuration in <b>Figure 3</b> is the most stable."
+    ]
+   ],
+   "flags": [
+    "Option C typo \"possibile\" kept as printed."
+   ]
+  },
+  {
+   "num": "21",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two isomers of \\(\\ce{[CoCl3(NH2CH2CH2NHCH2CH2NH2)]}\\) are shown below</p><p style=\"text-align:center\"><img src=\"img/21_isomers.png\" alt=\"Octahedral Isomer-1 and Isomer-2 of the cobalt complex with three Cl and a tridentate N,N,N ligand; key shows the ligand NH(CH2CH2NH2)2\"></p><p>The correct statement about Isomer-1 and Isomer-2 is</p>",
+   "opts": [
+    [
+     "A",
+     "Isomer-1 and Isomer-2 are <i>facial</i> and <i>meridional</i>, respectively."
+    ],
+    [
+     "B",
+     "In Isomer-1 and Isomer-2, all Cl-Co-Cl and N-Co-N bond angles are \\(90^\\circ\\)."
+    ],
+    [
+     "C",
+     "Neutral aqueous solution of both these isomers will react with \\(\\ce{Ag+}\\) ion to give AgCl."
+    ],
+    [
+     "D",
+     "In Isomer-2, two Cl-Co-Cl bond angles are \\(180^\\circ\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "22",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 17",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The low solubility of LiF and CsI in water is due to</p>",
+   "opts": [
+    [
+     "A",
+     "high lattice enthalpy of LiF and CsI."
+    ],
+    [
+     "B",
+     "high hydration enthalpy of LiF and CsI."
+    ],
+    [
+     "C",
+     "high lattice enthalpy of LiF and low hydration enthalpy of CsI."
+    ],
+    [
+     "D",
+     "high hydration enthalpy of LiF and low lattice enthalpy of CsI."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "23",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Hydrolysis of \\(\\ce{PCl3}\\) in the presence of moisture gives the compound <b>X</b> along with fumes of HCl. On heating, <b>X</b> disproportionates to give compound <b>Y</b> and phosphine. On heating, <b>Y</b> gives compound <b>Z</b> and water. The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "The oxidation states of phosphorus in <b>X</b>, <b>Y</b> and <b>Z</b> are +3, +4 and +5, respectively"
+    ],
+    [
+     "B",
+     "The geometry around phosphorus in <b>X</b>, <b>Y</b> and <b>Z</b> is tetrahedral."
+    ],
+    [
+     "C",
+     "Among <b>X</b>, <b>Y</b> and <b>Z</b>, the compounds <b>Y</b> and <b>Z</b> are reducing agents."
+    ],
+    [
+     "D",
+     "The basicities of <b>X</b> and <b>Y</b> are same."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "24",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 18",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>2-Propanamine can be synthesized by</p>",
+   "opts": [
+    [
+     "A",
+     "reaction of isobutyramide with \\(\\ce{Br2}\\)/NaOH."
+    ],
+    [
+     "B",
+     "reduction of isobutyronitrile with \\(\\ce{NaBH4}\\)."
+    ],
+    [
+     "C",
+     "reaction of propanal with methanamine followed by reduction."
+    ],
+    [
+     "D",
+     "ammonolysis of 1-chloro-2-methylpropane."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "25",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 19",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reaction sequence</p><p style=\"text-align:center\"><img src=\"img/25_scheme.png\" alt=\"2'-Methylacetophenone, (i) NaOH/Br2 (ii) H3O+ gives X; (i) KMnO4/KOH/Δ (ii) H3O+ gives Y; P2O5, Δ gives Z\"></p><p>The product <b>Z</b> is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/25_optA.png\" alt=\"2-methylbenzoic acid\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/25_optB.png\" alt=\"2-formylbenzoic acid\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/25_optC.png\" alt=\"2-(1-hydroxyethyl)benzoic acid\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/25_optD.png\" alt=\"phthalic anhydride\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "26",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 20",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider following reactions carried out under identical conditions.</p><table><tbody><tr><td><b>Hexanal</b> + <b>HCN</b> \\(\\longrightarrow\\) <b>P1</b></td></tr><tr><td><b>Cyclohexanone</b> + <b>HCN</b> \\(\\longrightarrow\\) <b>P2</b></td></tr><tr><td><b>Benzaldehyde</b> + <b>HCN</b> \\(\\longrightarrow\\) <b>P3</b></td></tr></tbody></table><p>The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "These reactions involve nucleophilic substitution."
+    ],
+    [
+     "B",
+     "Cyclohexanone is more reactive than hexanal."
+    ],
+    [
+     "C",
+     "Both <b>P1</b> and <b>P3</b> are chiral."
+    ],
+    [
+     "D",
+     "Hexanal is less reactive than benzaldehyde."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "27",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 20",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Among the following, the correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "For \\(\\Psi(\\mathbf{r})\\) denoting the normalized wavefunction of a one-electron system, the value of \\(|\\Psi(\\mathbf{r})|^2\\) at any point \\(\\mathbf{r}\\) cannot exceed one since the integral of \\(|\\Psi(\\mathbf{r})|^2\\) over the whole space is one."
+    ],
+    [
+     "B",
+     "The ionization potential of He atom is greater than that of \\(\\mathrm{He^+}\\) ion."
+    ],
+    [
+     "C",
+     "If the ionization potential of the hydrogen atom is 13.6 eV, the first excited state energy of the \\(\\mathrm{He^+}\\) ion will be 13.6 eV."
+    ],
+    [
+     "D",
+     "According to the prediction of simple molecular orbital theory, the bond orders of \\(\\mathrm{He_2^+}\\) ion and \\(H_2^+\\) ion are the same."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "28",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider one mole of a real gas obeying the van der Waals equation. The correct statement regarding the variation of volume with the van der Waals constants \\(a\\) and \\(b\\), at constant temperature and pressure, is</p>",
+   "opts": [
+    [
+     "A",
+     "The volume will increase with the increase in the value of \\(a\\)."
+    ],
+    [
+     "B",
+     "The volume will decrease with the increase in the value of \\(b\\)."
+    ],
+    [
+     "C",
+     "The volume will always increase with the increase in the values of both \\(a\\) and \\(b\\)."
+    ],
+    [
+     "D",
+     "The volume will decrease if the value of \\(a\\) increases but the value of \\(b\\) decreases."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "29",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 21",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A certain amount of an ideal gas is expanded against a constant external pressure of 1 atmosphere from an initial volume of 1 L to a final volume of 10 L at a constant temperature of 300 K till the pressure of the gas becomes equal to 1 atmosphere. The correct statement is</p>",
+   "opts": [
+    [
+     "A",
+     "The work done by the gas is 10 L atm."
+    ],
+    [
+     "B",
+     "The work done by the gas is (300 x 2.303 x 0.082) L atm."
+    ],
+    [
+     "C",
+     "The entropy change in the process is (2.303 x 0.082) L atm \\(\\mathrm{K^{-1}}\\)."
+    ],
+    [
+     "D",
+     "The entropy change in the process is (2.303/30) L atm \\(\\mathrm{K^{-1}}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "30",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 22",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The oxidation of sodium borohydride with iodine forms a colourless toxic gas <b>X</b> which catches fire spontaneously on exposure to air. <b>X</b> undergoes hydrolysis to yield a white crystalline solid <b>Y</b>. The correct statement(s) about <b>X</b> and <b>Y</b> is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The oxidation state of the central atom in <b>X</b> and <b>Y</b> is +3."
+    ],
+    [
+     "B",
+     "The compound <b>X</b> has both terminal and bridging hydrogens."
+    ],
+    [
+     "C",
+     "The compound <b>Y</b> forms a layered type structure through hydrogen bonding interaction."
+    ],
+    [
+     "D",
+     "The compound <b>X</b> reacts with ammonia to form benzene."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "31",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 22",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the reaction sequences starting from compound <b>E</b>, shown below, and products formed therein,</p><p style=\"text-align:center\"><img src=\"img/31_scheme.png\" alt=\"E = 4-nitrotoluene. E with Cl2 (1 equivalent), hv gives F; F with aq. KOH/Δ gives G. E with Cl2/FeCl3 gives H; H with (i) aq. KOH/Δ, high pressure (ii) H3O+ gives I; I with H2/Pd gives J; J with NaNO2/HCl, 0-5 °C gives K; K with H2O/Δ gives L\"></p><p>The correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "Compound <b>G</b> and compound <b>I</b> are structural isomers."
+    ],
+    [
+     "B",
+     "Electrophilic aromatic bromination of compound <b>L</b> can take place even in the absence of \\(\\ce{FeBr3}\\)."
+    ],
+    [
+     "C",
+     "The presence of the -NO<sub>2</sub> group in compound <b>H</b> facilitates its conversion to compound <b>I</b>."
+    ],
+    [
+     "D",
+     "Conversion of compound <b>J</b> to compound <b>K</b> involves nitration of <b>J</b>."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "32",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 23",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The ozonolysis of the compound <b>X</b>, shown below, gives <b>P</b> and formaldehyde. <b>P</b> is in equilibrium with <b>Q</b>. In <b>Q</b>, all the carbon-carbon bond lengths are equal.</p><p style=\"text-align:center\"><img src=\"img/32_X.png\" alt=\"X: 1,3,5-trimethylidenecyclohexane\"></p><p>The correct statement(s) regarding <b>P</b> and <b>Q</b> is/are</p>",
+   "opts": [
+    [
+     "A",
+     "<b>Q</b> turns blue litmus paper red."
+    ],
+    [
+     "B",
+     "<b>P</b> forms a silver mirror with Tollens’ reagent."
+    ],
+    [
+     "C",
+     "<b>Q</b> is aromatic."
+    ],
+    [
+     "D",
+     "<b>P</b> on reduction with \\(\\ce{NH2-NH2}\\)/KOH yields 1,3,5-cyclohexanetriol."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "33",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 24",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the UV-Visible light of intensity, \\(\\mathbf{I_0}\\), traversing through an aqueous solution of an organic compound placed in a cuvette of length \\(\\boldsymbol{d}\\) cm. The compound absorbs UV-Visible light, and hence the intensity of the light emerging out of the cuvette (also called as the transmitted light) reduces to \\(\\mathbf{I}\\) (with \\(\\mathbf{I} &lt; \\mathbf{I_0}\\)). The magnitude of the reduction of the intensity of the transmitted light depends on the wavelength of the light (\\(\\boldsymbol{\\lambda}\\)) and the concentration of the solution (\\(\\boldsymbol{c}\\)). The quantity \\(log(\\mathbf{I_0}/\\mathbf{I})\\) is called absorbance, which is equal to \\(\\boldsymbol{\\epsilon c d}\\), where \\(\\epsilon\\) is the molar extinction coefficient. Absorbance depends on \\(\\boldsymbol{\\lambda}\\). A part of the plot of \\(log(\\mathbf{I_0}/\\mathbf{I})\\) vs. \\(\\boldsymbol{\\lambda}\\) for the compound is shown below.</p><p style=\"text-align:center\"><img src=\"img/33_plot.png\" alt=\"Plot of log(I0/I) against λ (nm) from 600 to 660 nm with a sharp peak near 640 nm\"></p><p>The correct plot(s) describing the phenomenon mentioned above is/are</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/33_optA.png\" alt=\"I/I0 against c (M): decaying curve\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/33_optB.png\" alt=\"I/I0 against c (M): rising curve that saturates\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/33_optC.png\" alt=\"ε (M⁻¹ cm⁻¹) against λ (nm): sharp peak near 640 nm\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/33_optD.png\" alt=\"ε (M⁻¹ cm⁻¹) against λ (nm): horizontal line\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "34",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 25",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a chemical reaction, between two species, with activation energy \\(E_a\\) and heat of reaction \\(\\Delta H\\), the correct statement(s) is/are</p>",
+   "opts": [
+    [
+     "A",
+     "The minimum possible value of \\(E_a\\) is always zero, irrespective of the nature of the species."
+    ],
+    [
+     "B",
+     "The minimum possible value of \\(E_a\\) is always \\(\\Delta H\\) for an endothermic reaction."
+    ],
+    [
+     "C",
+     "Since \\(E_a\\) is a kinetic parameter, while \\(\\Delta H\\) is a thermodynamic parameter, the minimum possible value of \\(E_a\\) has no relation with \\(\\Delta H\\)."
+    ],
+    [
+     "D",
+     "\\(E_a\\) is always zero for atom–atom reactions."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "35",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(C_1\\) and \\(C_2\\) be two circles with positive radii such that the distance between their centers is equal to the sum of their radii. Then the number of tangents common to both the circles \\(C_1\\) and \\(C_2\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "2"
+    ],
+    [
+     "B",
+     "3"
+    ],
+    [
+     "C",
+     "4"
+    ],
+    [
+     "D",
+     "1"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "36",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(a_1, a_2, \\ldots, a_{2022}\\) be positive integers such that \\(a_i + a_{i+1} = b+1\\) for \\(1 \\le i \\le 2021\\), where \\(b\\) is a constant. If \\(a_{202}=2\\), then \\(a_{22}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1\\)"
+    ],
+    [
+     "B",
+     "\\(2\\)"
+    ],
+    [
+     "C",
+     "\\(b-1\\)"
+    ],
+    [
+     "D",
+     "\\(b\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "37",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The probabilities of getting a head for one coin is \\(\\frac{1}{4}\\) and for an another coin is \\(\\frac{2}{3}\\). If both the coins are tossed simultaneously, then the probability of getting a head and a tail is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{12}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{7}{12}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{2}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{6}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "38",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(\\alpha\\) and \\(\\beta\\) satisfy the equation \\(\\sin\\alpha + \\sin\\beta = \\sqrt{3}(\\cos\\alpha - \\cos\\beta)\\), then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\sin 3\\alpha + \\sin 3\\beta = 0.\\)"
+    ],
+    [
+     "B",
+     "\\(\\sin 3\\alpha + \\sin 3\\beta = 1.\\)"
+    ],
+    [
+     "C",
+     "\\(\\sin 3\\alpha - \\sin 3\\beta = 0.\\)"
+    ],
+    [
+     "D",
+     "\\(\\sin 3\\alpha - \\sin 3\\beta = 1.\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "39",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of \\(\\displaystyle \\lim_{n\\to\\infty} \\int_0^1 (n+1)\\sin\\left(x^2 + \\frac{\\pi}{2} - 1\\right) x^n\\, dx\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(1\\)"
+    ],
+    [
+     "B",
+     "\\(0\\)"
+    ],
+    [
+     "C",
+     "\\(\\sin\\left(\\dfrac{\\pi}{2}-1\\right)\\)"
+    ],
+    [
+     "D",
+     "\\(\\infty\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "40",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(f:\\mathbb{R}\\to\\mathbb{R}\\) be defined by \\(f(x)=\\min(x^3,x^2)\\), where \\(\\min(x^3,x^2)\\) is the minimum of \\(x^3\\) and \\(x^2\\). Then \\(f\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "continuous everywhere except at \\(x=1\\)."
+    ],
+    [
+     "B",
+     "differentiable everywhere except at \\(x=1\\)."
+    ],
+    [
+     "C",
+     "differentiable everywhere."
+    ],
+    [
+     "D",
+     "differentiable everywhere except at \\(x=0,1\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "41",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 28",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Assume that the roots of \\(x^3+2x^2+x+1=0\\) are \\(\\alpha\\), \\(\\beta\\) and \\(\\gamma\\). If \\(\\alpha+\\beta\\), \\(\\beta+\\gamma\\), \\(\\gamma+\\alpha\\) are roots of \\(x^3+ax^2+bx+c=0\\) then the value of \\(c\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "-1"
+    ],
+    [
+     "B",
+     "0"
+    ],
+    [
+     "C",
+     "1"
+    ],
+    [
+     "D",
+     "2"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "42",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(a, b\\) and \\(c\\) be real numbers such that \\(ab+bc+ca \\ne 0\\). Then the equation</p>\\[\\sin\\theta = \\frac{a^2+b^2+c^2}{ab+bc+ca}\\]<p>has a solution for \\(\\theta\\)</p>",
+   "opts": [
+    [
+     "A",
+     "if \\(a+b+c=0\\)."
+    ],
+    [
+     "B",
+     "if and only if \\(a^2+b^2+c^2&lt;1\\)."
+    ],
+    [
+     "C",
+     "if and only if \\(a, b\\) and \\(c\\) all lie in the interval \\((-1,1)\\)."
+    ],
+    [
+     "D",
+     "if and only if \\(a=b=c\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "43",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 29",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let</p>\\[a = 2^{202}, \\quad b = 22^{20} \\quad \\text{and} \\quad c = 20^{22}.\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(a&lt;b&lt;c\\)"
+    ],
+    [
+     "B",
+     "\\(b&lt;a&lt;c\\)"
+    ],
+    [
+     "C",
+     "\\(c&lt;b&lt;a\\)"
+    ],
+    [
+     "D",
+     "\\(b&lt;c&lt;a\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "44",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(x \\in \\mathbb{R}\\), let \\(\\{x\\} = x - [x]\\) denote the fractional part of \\(x\\). Suppose \\(\\mathcal{R}\\) is a relation defined on \\(\\mathbb{N}\\) by \\((a,b)\\in\\mathcal{R}\\) if and only if \\(\\left\\{\\dfrac{a^2}{8}\\right\\} = \\left\\{\\dfrac{b^2}{8}\\right\\}\\). Then the number of equivalence classes of \\(\\mathcal{R}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "1"
+    ],
+    [
+     "B",
+     "2"
+    ],
+    [
+     "C",
+     "3"
+    ],
+    [
+     "D",
+     "8"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "45",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 30",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the set of lines in the plane at a unit distance from origin and intersecting both \\(X\\)-axis and \\(Y\\)-axis. Let \\(S\\) be the set of mid points of segments of these lines joining their point of intersection with \\(X\\)-axis and \\(Y\\)-axis. Then \\(S\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\left\\{(x,y) : \\dfrac{1}{x^2}+\\dfrac{1}{y^2}=4\\right\\}.\\)"
+    ],
+    [
+     "B",
+     "\\(\\left\\{(x,y) : \\dfrac{1}{x^2}-\\dfrac{1}{y^2}=4\\right\\}.\\)"
+    ],
+    [
+     "C",
+     "\\(\\{(x,y) : x^2+y^2=4\\}.\\)"
+    ],
+    [
+     "D",
+     "\\(\\{(x,y) : y^2=4x\\}.\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "46",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Three people are to be selected for one post of principal and two posts of vice-principal from the 6 candidates called for an interview. All the 6 candidates are eligible for the post of vice-principals but only 2 of them are eligible for the post of principal. The number of possible ways to make the selection is</p>",
+   "opts": [
+    [
+     "A",
+     "30"
+    ],
+    [
+     "B",
+     "12"
+    ],
+    [
+     "C",
+     "18"
+    ],
+    [
+     "D",
+     "20"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "47",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 31",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Suppose \\(a\\) is a real number and \\(f\\) is defined as</p>\\[f(x) = \\begin{cases} |x|^a \\sin(|x|^{-3}) &amp; \\text{if } x \\ne 0,\\\\ 0 &amp; \\text{if } x = 0.\\end{cases}\\]<p>Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(f\\) is continuous everywhere."
+    ],
+    [
+     "B",
+     "\\(f'(0)\\) exists if and only if \\(a&gt;1\\)."
+    ],
+    [
+     "C",
+     "if \\(a=4\\), then \\(f'\\) is continuous at 0."
+    ],
+    [
+     "D",
+     "\\(f'\\) exists and is continuous on \\(\\mathbb{R}\\) if and only if \\(a&gt;4\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "48",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P\\) be a \\(3\\times 3\\) matrix with real entries such that \\(P^2=-P\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P\\) is a diagonal matrix."
+    ],
+    [
+     "B",
+     "the sum of the diagonal entries is 0 or \\(-3\\)."
+    ],
+    [
+     "C",
+     "if \\(P^{-1}\\) exists then \\(\\left(P^{-1}\\right)^2 = -P^{-1}\\)."
+    ],
+    [
+     "D",
+     "if \\(P^{-1}\\) does not exist then \\(P^k=0\\) for some natural number \\(k\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "49",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 32",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(A_1, A_2, \\ldots\\) be subsets of a set \\(X\\) such that \\(A_{j+1}\\subset A_j\\) for all \\(j\\). If \\(A=\\cap_{j=1}^{\\infty} A_j\\), then</p>",
+   "opts": [
+    [
+     "A",
+     "if all \\(A_j\\)’s are nonempty then \\(A\\) is nonempty."
+    ],
+    [
+     "B",
+     "if all \\(A_j\\)’s are infinite then \\(A\\) is infinite."
+    ],
+    [
+     "C",
+     "if there exists \\(j_0\\) such that \\(A_j\\)’s are nonempty finite subsets for all \\(j\\ge j_0\\), then \\(A\\) is nonempty."
+    ],
+    [
+     "D",
+     "if all \\(A_j\\)’s are infinite and \\(A\\) is nonempty then \\(A\\) is infinite."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "50",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 33",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\vec{P}, \\vec{Q}\\) and \\(\\vec{R}\\) be three non-zero vectors in the three dimensional right handed rectangular coordinate system. Then</p>",
+   "opts": [
+    [
+     "A",
+     "if \\(\\vec{P}, \\vec{Q}\\) and \\(\\vec{P}+\\vec{Q}\\) are unit vectors then \\(|\\vec{P}-\\vec{Q}| = \\dfrac{\\sqrt{3}}{2}\\)."
+    ],
+    [
+     "B",
+     "the vectors \\(\\vec{P}\\times(\\vec{Q}\\times\\vec{R}), \\vec{Q}\\times(\\vec{R}\\times\\vec{P})\\) and \\(\\vec{R}\\times(\\vec{P}\\times\\vec{Q})\\) are coplanar."
+    ],
+    [
+     "C",
+     "if \\(\\vec{P}\\times\\vec{Q}=\\vec{R}\\) and \\(\\vec{Q}\\times\\vec{R}=\\vec{P}\\) then \\(\\vec{P}, \\vec{Q}\\) and \\(\\vec{R}\\) are orthogonal in pairs and \\(|\\vec{P}|=|\\vec{R}|\\)."
+    ],
+    [
+     "D",
+     "if \\(\\vec{P}, \\vec{Q}\\) and \\(\\vec{R}\\) are unit vectors then the angle between \\(\\vec{P}+\\vec{Q}+\\vec{R}\\) and any of \\(\\vec{P}, \\vec{Q}\\) and \\(\\vec{R}\\) is the same."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "51",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 33",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For \\(n\\in\\mathbb{N}\\), a complex number \\(\\omega\\) is called an \\(n\\)-th root of unity if \\(\\omega^n=1\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "the product of all the distinct \\(n\\)-th roots of unity is \\((-1)^n\\)."
+    ],
+    [
+     "B",
+     "if \\(\\omega\\) is a 10-th roots of unity different from 1 then \\[\\sum_{j=0}^{4} |z_1+\\omega^{2j}z_2|^2 = 5(|z_1|^2+|z_2|^2) \\quad \\text{for any } z_1, z_2 \\in \\mathbb{C}.\\]"
+    ],
+    [
+     "C",
+     "if \\(n\\ge 5\\) and \\(\\omega\\) is an \\(n\\)-th root of unity different from 1 then \\[\\sum_{j=0}^{n-1} |z_1+\\omega^{j}z_2|^2 = n(|z_1|^2+|z_2|^2) \\quad \\text{for any } z_1, z_2 \\in \\mathbb{C}.\\]"
+    ],
+    [
+     "D",
+     "if \\(n\\ge 5\\) then the complex conjugate of an \\(n\\)-th roots of unity is an \\(n\\)-th root of unity."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "52",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 34",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In natural units, the speed of light is set to unity, <i>i.e.</i> \\(c=1\\). In this unit the energy is measured in</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\mathrm{m{\\cdot}s^{-1}}\\)"
+    ],
+    [
+     "B",
+     "\\(\\mathrm{kg{\\cdot}s^{-1}}\\)"
+    ],
+    [
+     "C",
+     "\\(\\mathrm{kg{\\cdot}m^{-1}}\\)"
+    ],
+    [
+     "D",
+     "\\(\\mathrm{kg}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "53",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 34",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A body of weight \\(W\\) is lifted through a height \\(h\\) by application of force \\(F\\) over a time \\(\\Delta t\\) using a lever. Choose the correct option.</p>",
+   "opts": [
+    [
+     "A",
+     "When \\(W\\) is kept between the fulcrum and \\(F\\), it needs a force greater than \\(W\\) to lift it by \\(h\\)."
+    ],
+    [
+     "B",
+     "If the fulcrum is between \\(W\\) and \\(F\\), the mechanical advantage is always greater than when it is kept at any one end of the lever."
+    ],
+    [
+     "C",
+     "If \\(F\\) is applied at a point on the lever between the fulcrum and \\(W\\), then the body will be lifted by maximum distance."
+    ],
+    [
+     "D",
+     "Irrespective of the position of the fulcrum, \\(F\\) must always be directed in the direction of the lift."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "54",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 35",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The maximum angle to the horizontal at which a stone is thrown, such that the distance between the stone and the point of projection is always increasing, is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\pi/4\\)"
+    ],
+    [
+     "B",
+     "\\(\\sin^{-1}\\left(2\\sqrt{2}/3\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(\\sin^{-1}\\left(\\sqrt{2}/3\\right)\\)"
+    ],
+    [
+     "D",
+     "\\(\\sin^{-1}\\left(2/3\\right)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "55",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 35",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A person of weight \\(W\\) is crouching on the ground, ready to jump. At \\(t=0\\), she starts to jump vertically up in the air. The normal reaction \\(N\\) of the ground as a function of time is best described by the plot</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/55_optA.png\" alt=\"N against t: starts at W, dips smoothly to zero at one instant, rises back to W and stays at W\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/55_optB.png\" alt=\"N against t: starts at W, falls to zero, stays zero for a while, rises back to W and stays at W\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/55_optC.png\" alt=\"N against t: rises from W to a peak, falls to zero, stays zero, rises to a second peak above W, then settles at W\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/55_optD.png\" alt=\"N against t: rises from W to a peak, falls to zero, stays zero, then rises back to W and stays at W\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "56",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A horizontal cylinder, closed at one end, is rotated with a constant angular velocity \\(\\omega\\) about a vertical axis passing through the open end of the cylinder as shown in the figure. The outside air pressure is \\(P_0\\), temperature is \\(T\\) and the molar mass of the air is \\(\\mu\\). Assume air to be an ideal gas and the temperature \\(T\\) remaining constant everywhere. The air pressure inside the cylinder is best described by</p><p style=\"text-align:center\"><img src=\"img/56_fig.png\" alt=\"Horizontal cylinder with vertical rotation axis (ω) through its open right end where pressure is P0; pressure P at distance x from the axis\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(P = P_0\\left[1+\\log\\left(1+\\dfrac{\\mu\\omega^2x^2}{2RT}\\right)\\right]\\)"
+    ],
+    [
+     "B",
+     "\\(P = P_0\\left(1+\\dfrac{\\mu\\omega^2x^2}{2RT}\\right)\\)"
+    ],
+    [
+     "C",
+     "\\(P = P_0\\left[1+\\exp\\left(-\\dfrac{2RT}{\\mu\\omega^2x^2}\\right)\\right]\\)"
+    ],
+    [
+     "D",
+     "\\(P = P_0\\exp\\left(\\dfrac{\\mu\\omega^2x^2}{2RT}\\right)\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "57",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 37",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A smaller soap bubble of radius \\(r\\) is inside a larger soap bubble of radius \\(R\\). The smaller bubble bursts and the radius of the external bubble changes to \\(Q\\). Assume the air inside the bubbles to be ideal gas and the process to be isothermal. If the external pressure is \\(P\\), the surface tension of the soap solution is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{PQ}{4}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{P\\,(Q-R-r)}{12}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{P\\,(Q^2-R^2)}{4\\,(R+r-Q)}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{P\\,(Q^3-R^3)}{4\\,(R^2+r^2-Q^2)}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "58",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 38",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Two identical drops of water are falling through air with a terminal velocity \\(v\\). If the drops merge during the fall, then the terminal velocity of the combined drop is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2^{1/3}\\,v\\)"
+    ],
+    [
+     "B",
+     "\\(\\sqrt{2}\\,v\\)"
+    ],
+    [
+     "C",
+     "\\(2^{2/3}\\,v\\)"
+    ],
+    [
+     "D",
+     "\\(2\\,v\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "59",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 38",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an oil drop experiment, negatively charged droplets of equal mass \\((2.93\\times10^{-15}\\,\\mathrm{kg})\\) are studied as they fall through vacuum. An electric field of magnitude \\(5.92\\times10^{4}\\,\\mathrm{N/C}\\), pointing downwards, is present. It is observed that a droplet of charge \\(Q_1\\) remains suspended while another with charge \\(Q_2\\) falls through \\(0.125\\,\\mathrm{m}\\) from rest in \\(0.25\\,\\mathrm{s}\\). The \\(Q_1/Q_2\\) is closest to,</p>",
+   "opts": [
+    [
+     "A",
+     "1.67"
+    ],
+    [
+     "B",
+     "1.95"
+    ],
+    [
+     "C",
+     "1.24"
+    ],
+    [
+     "D",
+     "2.22"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "60",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 39",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A glass prism, of angle \\(\\beta\\), is placed in front of two mutually perpendicular mirrors, as shown in the figure below. The refractive index of the material of the prism is (taking \\(n_{\\mathrm{air}}=1\\)),</p><p style=\"text-align:center\"><img src=\"img/60_fig.png\" alt=\"Prism of angle β and index n above a horizontal mirror and beside a vertical mirror; ray reflects off the horizontal mirror at angle α, off the vertical mirror at Φ/2, and passes through the prism with angles Φ marked at both faces\"></p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{\\sin(\\alpha)}{\\sin(\\beta/2)}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{\\sin(2\\alpha)}{\\sin(\\beta/2)}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{\\sin(\\alpha/2)}{\\sin(\\beta/2)}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right)}{\\sin(\\beta/2)}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "61",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In steady state, the charge (in micro Coulomb) stored in the capacitor \\(C = 2\\mu\\mathrm{F}\\) in the circuit below is</p><p style=\"text-align:center\"><img src=\"img/61_circuit.png\" alt=\"Circuit with R1 = 8 Ω, R2 = 3 Ω, R3 = 5 Ω, batteries E1 = 12 V, E2 = 2 V, E3 = 4 V, and capacitor C = 2 μF in series with E2 in the middle branch\"></p>",
+   "opts": [
+    [
+     "A",
+     "6"
+    ],
+    [
+     "B",
+     "12"
+    ],
+    [
+     "C",
+     "18"
+    ],
+    [
+     "D",
+     "24"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "62",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 40",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of radioactive nuclei in a sample is halved every 69 sec. Then, on an average the number of nuclei decaying per second is approximately</p>",
+   "opts": [
+    [
+     "A",
+     "1 in 70"
+    ],
+    [
+     "B",
+     "1 in 140"
+    ],
+    [
+     "C",
+     "1 in 100"
+    ],
+    [
+     "D",
+     "1 in 35"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "63",
+   "section": "Physics",
+   "type": "single",
+   "pos": 2.5,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A hot metal block at temperature \\(\\theta_H\\), kept in a room at lower temperature \\(\\theta_R\\), cools as per Newton’s law of cooling. In 22 minutes, the difference of temperature with the room reduces to \\((\\theta_H-\\theta_R)/3\\). Time taken in minutes to reduce the difference to \\((\\theta_H-\\theta_R)/6\\) is closest to</p>",
+   "opts": [
+    [
+     "A",
+     "27"
+    ],
+    [
+     "B",
+     "30"
+    ],
+    [
+     "C",
+     "33"
+    ],
+    [
+     "D",
+     "36"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "64",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 41",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A planet of mass \\(M\\) and radius \\(R\\) is surrounded by a thin layer of atmosphere of height \\(H\\) and of constant density \\(\\rho\\), having pressure \\(P\\) and temperature \\(T\\). The atmosphere consists of ideal gas molecules of only one type, each of mass \\(m\\) with root-mean-square speed \\(v_{\\mathrm{rms}}\\). Taking acceleration due to gravity to be constant within the atmosphere, at height \\(h&lt;H\\) from the surface</p>",
+   "opts": [
+    [
+     "A",
+     "\\(P = \\dfrac{\\rho G M h}{R^2}\\)"
+    ],
+    [
+     "B",
+     "\\(T = \\dfrac{G M m h}{k_B R^2}\\)"
+    ],
+    [
+     "C",
+     "\\(\\rho = \\dfrac{3M}{4\\pi R^3}\\)"
+    ],
+    [
+     "D",
+     "\\(v_{rms} = \\dfrac{1}{R}\\sqrt{3GMh}\\)"
+    ]
+   ],
+   "flags": [
+    "Key doubtful but kept: for height h above the surface, hydrostatics gives P = ρg(H−h) with g = GM/R², not ρgh; options A, B and D (all keyed correct) hold only if h is read as depth below the top of the atmosphere. Official green ticks are A, B, D."
+   ]
+  },
+  {
+   "num": "65",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 42",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A person is dropping identical tennis balls from rest at a rate of 1 ball per second. When the 6th ball is about to be dropped, the 1st ball has just reached the ground. At this instant,</p>",
+   "opts": [
+    [
+     "A",
+     "the center of mass of all 6 balls is in between the 2nd and 3rd ball from the ground."
+    ],
+    [
+     "B",
+     "the difference between the velocities of any two consecutive balls is always constant."
+    ],
+    [
+     "C",
+     "the separations between three successive balls from the ground in the 4th second are in the ratio 5:3."
+    ],
+    [
+     "D",
+     "the distance between two consecutive balls increases linearly every second."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "66",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 42",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A bead of mass \\(m\\) and charge \\(-q\\) is constrained to move along a line. A charge of \\(+Q\\) is kept at \\(d\\) distance away from the line as shown in the figure. The charged bead is released from rest at a point far away from \\(O\\). Select the correct option(s).</p><p style=\"text-align:center\"><img src=\"img/66_fig.png\" alt=\"Bead −q on a horizontal line; +Q at distance d below point O on the line; θ is the angle at +Q between the perpendicular and the line to the bead\"></p>",
+   "opts": [
+    [
+     "A",
+     "The component of the force on the bead due to \\(+Q\\) along the line is proportional to \\(\\sin\\theta\\)."
+    ],
+    [
+     "B",
+     "The maximum magnitude of acceleration occurs in the range \\(\\pi/6&lt;\\theta&lt;\\pi/4\\)."
+    ],
+    [
+     "C",
+     "The bead will come to rest at \\(O\\)."
+    ],
+    [
+     "D",
+     "Instead of far away point, if the bead is released from rest close to \\(O\\), it will undergo simple harmonic motion."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "67",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "B",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 43",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Both the ends of a massless wire of length \\(2L\\) and radius \\(r\\) are fixed to rigid supports such that the wire stays straight horizontally without any tension. A mass \\(m\\) is attached to the center of the wire and the center point is found to be lowered by distance \\(l\\) under the weight. Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The wire makes an angle \\(\\tan^{-1}(l/L)\\) with the vertical."
+    ],
+    [
+     "B",
+     "The Young’s modulus of the wire is \\(\\dfrac{mgL\\sqrt{L^2+l^2}}{2\\pi r^2 l\\left(\\sqrt{L^2+l^2}-L\\right)}\\)."
+    ],
+    [
+     "C",
+     "The elongation in the wire can be removed by decreasing the temperature by \\(\\left(\\sqrt{L^2+l^2}-L\\right)/\\alpha\\), where \\(\\alpha\\) is the coefficient of thermal expansion."
+    ],
+    [
+     "D",
+     "If the tension in the wire is equal to \\(mg\\), then the wire makes an angle of \\(\\pi/3\\) with the vertical."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "68",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 4,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "green ticks / green option IDs on the CBT master sheet (NEST2022 18th June 2022 Shift 2), PDF page 44",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A hollow thin-walled glass tube of length \\(L\\), is open at one end while the other end is closed by a hollow thin-walled glass hemisphere of radius \\(R\\). The axis of the tube is along the \\(x-\\)axis with the open end at the origin, as shown in the figure. A net positive charge \\(Q\\) is distributed uniformly over the entire surface with surface charge density \\(\\sigma\\). The magnitude of the electric field at \\(O\\) due to the hemisphere is \\(\\sigma/4\\epsilon_0\\). Choose the correct statement(s).</p><p style=\"text-align:center\"><img src=\"img/68_fig.png\" alt=\"Tube of length L along the x-axis from the Y-axis, closed by a hemisphere of radius R; point O at the centre of the hemisphere's base\"></p>",
+   "opts": [
+    [
+     "A",
+     "If \\(L=R\\), then the direction of electric field at \\(O\\) is \\(-\\hat{\\imath}\\)."
+    ],
+    [
+     "B",
+     "The surface charge density \\(\\sigma = \\dfrac{Q}{2\\pi R(L+2R)}\\)"
+    ],
+    [
+     "C",
+     "At a point \\(x &gt;&gt; L,\\, R\\), the magnitude of the electric field is proportional to \\(1/x^2\\)."
+    ],
+    [
+     "D",
+     "When \\(L=\\sqrt{3}R\\), the electric field at \\(O\\) is zero."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

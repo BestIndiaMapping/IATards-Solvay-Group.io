@@ -1,0 +1,2662 @@
+{
+ "id": "2011",
+ "title": "NEST 2011",
+ "set": "A",
+ "mode": "OMR",
+ "duration_min": 180,
+ "total_marks": 200,
+ "calculator": false,
+ "language": "English",
+ "general_instructions_html": "<ol><li>This question booklet contains 5 sections, with mark distribution as follows.<table><tbody><tr><td>Section 1</td><td>General</td><td>50 marks</td><td>Compulsory</td></tr><tr><td>Section 2</td><td>Biology</td><td>50 marks</td><td rowspan=\"4\">Choose any three sections</td></tr><tr><td>Section 3</td><td>Chemistry</td><td>50 marks</td></tr><tr><td>Section 4</td><td>Mathematics</td><td>50 marks</td></tr><tr><td>Section 5</td><td>Physics</td><td>50 marks</td></tr></tbody></table><p style=\"text-align:center\">Total = 50 + 3 × 50 = 200 marks</p></li><li>Section 1 is a <b>General</b> section and is <b>compulsory.</b></li><li>Sections 2 to 5 are subject sections (<b>Biology</b>, <b>Chemistry</b>, <b>Mathematics</b> and <b>Physics</b>). <b>Choose any three.</b> That is, omit any one of the four subject sections.</li><li>Carefully read and follow the instructions given in each section.</li><li>Each question has four options. Some questions (as specified in the question paper) have more than one correct option.</li><li>Calculators, log tables, cell phones, etc. are not permitted in the examination hall.</li></ol>",
+ "constants_html": "",
+ "merit": {
+  "rule": "general_plus_best_three",
+  "general": "General",
+  "max": 200,
+  "source": "Paper p.2, General instructions 1–3: \"Section 1 General 50 marks Compulsory; Sections 2–5 … Choose any three sections. Total = 50 + 3 × 50 = 200 marks.\" \"Section 1 is a General section and is compulsory.\" \"Sections 2 to 5 are subject sections … Choose any three. That is, omit any one of the four subject sections.\" (The paper asks the candidate to choose three; best-three is the CBT implementation of that choice.)"
+ },
+ "sections": [
+  {
+   "name": "General",
+   "count": 19,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 19 questions.<br>For each question, <b>only one</b> of the four options is a correct answer. For questions 1.1 to 1.12, a correct answer will earn 3 marks. For questions 1.13 to 1.19, a correct answer will earn 2 marks. For this <b>GENERAL</b> section, a wrong answer or an unattempted question will earn 0 mark.</i></p><p><i>For the rest of the questions in this section, each correct answer will earn 2 marks.</i> (printed before 1.13)</p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Biology",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.<br>For questions 2.1 to 2.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 mark.</i></p><p><i>For questions 2.11 to 2.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Chemistry",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.<br>For questions 3.1 to 3.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 mark.</i></p><p><i>For questions 3.11 to 3.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Mathematics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.<br>For questions 4.1 to 4.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 mark.</i></p><p><i>For questions 4.11 to 4.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  },
+  {
+   "name": "Physics",
+   "count": 14,
+   "marks": 50,
+   "instructions_html": "<p><i>This section contains 14 questions.<br>For questions 5.1 to 5.10 <b>only one</b> of the 4 options is correct. A correct answer will earn 3 marks, a wrong answer will earn (−1) mark, and an unattempted question will earn 0 mark.</i></p><p><i>For questions 5.11 to 5.14 <b>one or more than one</b> of the 4 options may be correct. Your answer is regarded correct <b>only if you choose all the correct option(s) and no incorrect option(s)</b>. A correct answer will earn 5 marks, a wrong answer or an unattempted question will earn 0 mark.</i></p>",
+   "scale": 1,
+   "scale_note": ""
+  }
+ ],
+ "passages": {
+  "P1": "<p><i>Read the following passage carefully and answer questions 1.1 to 1.3.</i></p><p>Black holes are astronomical objects that exert such a strong gravitational force that no particle – not even light – can come out of its surface; hence they are invisible to external observers. If a black hole absorbs an in-falling material of total energy \\(E\\), its mass increases by \\(E/c^2\\), in accordance with Einstein’s well-known mass-energy equivalence relation. The total energy of the black hole and the in-falling material is thus conserved. This is like the first law of thermodynamics. It is also known that in any physical process, the surface area \\(A\\) of the black hole never decreases. Now, according to the second law of thermodynamics, the entropy of the universe never decreases. Thus, the surface area of a black hole is taken to be proportional to its entropy.</p><p>A black hole can be either a rotating one or a non-rotating one. The surface area of a rotating black hole is given by \\[A = 4\\pi\\left[\\frac{2G^2M^2}{c^4}+\\frac{2GM}{c^2}\\sqrt{\\frac{G^2M^2}{c^4}-\\frac{L^2}{M^2c^2}}\\,\\right]\\] where \\(M\\) is the mass of the black hole, \\(c\\) the speed of light, \\(G\\) the universal gravitational constant and \\(L\\) the angular momentum of the black hole about the axis of rotation. According to the second law of thermodynamics, energy extraction from a black hole is possible with maximum efficiency when the entropy of the black hole remains constant. The mechanism of this process is difficult but the process satisfies both the laws of thermodynamics.</p>",
+  "P2": "<p><i>Read the following passage carefully and answer questions 1.4 to 1.6.</i></p><p>The phenomenon of twins is rare among human species. Statistically, there are about 40 twins in 1000 live births. Generally, twins are born when two separate eggs of a woman are fertilised by two sperms at the same time. These are called fraternal twins. In rarer cases, a single fertilised egg divides into two and the two parts develop into independent embryos. Such twins are called identical twins. The frequency of identical twins is about 3 per 1000 live births. Statistically, the genetic match between two fraternal twins is no different from that of any two siblings. The third type of twin is half-identical twin. In this case, a single egg divides into two before it is fertilised by two different sperms. In some very rare cases, identical twins are joined together and they are called Siamese twins. In any case, each fertilised egg gets 50% genetic material from father and 50% from mother.</p><p>Studies on identical twins are useful because they can throw light on whether a trait in a person can be attributed to genetics or environment. For example, some diseases are supposed to have genetic origin. In these cases, there would be strong correlation in observations made on identical twins whereas the correlation would be less in observations made on fraternal twins or siblings. However, the studies based on identical twins are only indicative of trends and not conclusive because of small sample sizes.</p>"
+ },
+ "questions": [
+  {
+   "num": "1.1",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Consider a non-rotating black hole \\(B_1\\) and a rotating black hole \\(B_2\\), both having the same mass \\(M\\). Choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "The entropy of \\(B_2\\) is less than the entropy of \\(B_1\\)."
+    ],
+    [
+     "B",
+     "The entropy of \\(B_2\\) is more than the entropy of \\(B_1\\)."
+    ],
+    [
+     "C",
+     "The entropy of \\(B_2\\) is the same as that of \\(B_1\\)."
+    ],
+    [
+     "D",
+     "The sum of the entropies of \\(B_1\\) and \\(B_2\\) will always remain constant."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.2",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>Assume that the process of energy extraction from a black hole takes place with maximum efficiency. Choose the correct statement.</p>",
+   "opts": [
+    [
+     "A",
+     "Both the mass and angular momentum of the black hole will remain constant in the process."
+    ],
+    [
+     "B",
+     "Both the mass and angular momentum of the black hole will decrease in the process."
+    ],
+    [
+     "C",
+     "Only the mass of the black hole will decrease by \\(E/c^2\\) (where \\(E\\) is total energy extracted), while angular momentum of the black hole will remain constant."
+    ],
+    [
+     "D",
+     "Both the mass and surface area of the black hole will decrease in the process."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.3",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P1",
+   "stem": "<p>A rotating black hole of initial mass \\(M_0\\) has angular momentum \\(L = GM_0^2/c\\). After an energy extraction process it has turned into a non-rotating black hole. The maximum energy that can be extracted out of the process is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\left(1-\\frac{1}{\\sqrt{2}}\\right)M_0c^2\\)"
+    ],
+    [
+     "B",
+     "\\(M_0c^2\\)"
+    ],
+    [
+     "C",
+     "\\(\\frac{1}{2}M_0c^2\\)"
+    ],
+    [
+     "D",
+     "zero"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.4",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In the country of Raritania, 10,000 live births took place on April 1, which is its independence day. The government decided that a pair of randomly chosen children born on this day will receive full free education. The probability that the chosen pair will be a twin is about</p>",
+   "opts": [
+    [
+     "A",
+     "\\(4\\times10^{-2}\\)"
+    ],
+    [
+     "B",
+     "\\(1.6\\times10^{-3}\\)"
+    ],
+    [
+     "C",
+     "\\(4\\times10^{-5}\\)"
+    ],
+    [
+     "D",
+     "\\(4\\times10^{-6}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.5",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>In a study, three samples X, Y and Z of equal sizes are taken from a large eye hospital. X consists of pairs of identical twins, Y consists of pairs of fraternal twins and Z of sibling pairs who are not twins. P, Q, R and S are four diseases of the eye. Table below gives the number of pairs in each sample where both members test positive for a disease as indicated in the first column.</p><table><thead><tr><th>Diseases</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody><tr><td>P</td><td>14</td><td>9</td><td>12</td></tr><tr><td>Q</td><td>59</td><td>36</td><td>31</td></tr><tr><td>R</td><td>7</td><td>11</td><td>8</td></tr><tr><td>S</td><td>23</td><td>12</td><td>7</td></tr></tbody></table><p>Based on the table, which of the diseases are most likely to have a genetic origin?</p>",
+   "opts": [
+    [
+     "A",
+     "P &amp; Q"
+    ],
+    [
+     "B",
+     "R &amp; S"
+    ],
+    [
+     "C",
+     "Q &amp; S"
+    ],
+    [
+     "D",
+     "P &amp; R"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.6",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "passage": "P2",
+   "stem": "<p>Which of the following characteristics need not be the same for identical twins?</p>",
+   "opts": [
+    [
+     "A",
+     "Colour of eyes"
+    ],
+    [
+     "B",
+     "Blood group"
+    ],
+    [
+     "C",
+     "Palm fingerprint pattern"
+    ],
+    [
+     "D",
+     "Sex"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.7",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>10 drops of a liquid haloalkane having density of 2 g/mL and molecular mass 150 g/mol have volume of 5 mL. The number of molecules in one drop of haloalkane is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2.0\\times10^{21}\\)"
+    ],
+    [
+     "B",
+     "\\(4.0\\times10^{21}\\)"
+    ],
+    [
+     "C",
+     "\\(2.5\\times10^{23}\\)"
+    ],
+    [
+     "D",
+     "\\(6.0\\times10^{23}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.8",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An astronaut camps on the moon for a period of one month as per the earth’s calendar. What would be the path of the earth seen by the astronaut in the lunar sky?</p>",
+   "opts": [
+    [
+     "A",
+     "The earth remains approximately at a fixed altitude and direction."
+    ],
+    [
+     "B",
+     "The earth completes one revolution parallel to the lunar horizon in one month."
+    ],
+    [
+     "C",
+     "The earth completes one revolution from east (direction of rising sun) to west (direction of setting sun) in one month."
+    ],
+    [
+     "D",
+     "The earth completes one circle around the Pole Star in one month but never goes below the horizon."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.9",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A pole fixed on the ground is leaning away from the vertical. When the Sun is directly overhead, the length of its shadow is \\(7.5\\,\\mathrm{m}\\). An observer standing \\(30\\,\\mathrm{m}\\) away from the base of the pole in the direction of the shadow, measures the angle of elevation of the top of the pole to be \\(30^{o}\\). Find the length of the pole. Ignore the height of the observer.</p>",
+   "opts": [
+    [
+     "A",
+     "\\(7.5\\,\\mathrm{m}\\)"
+    ],
+    [
+     "B",
+     "\\(15\\,\\mathrm{m}\\)"
+    ],
+    [
+     "C",
+     "\\(22.5\\,\\mathrm{m}\\)"
+    ],
+    [
+     "D",
+     "\\(30\\,\\mathrm{m}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.10",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A number written as 213 in quadral system (number system with base 4) will be represented in hexal system (number system with base 6) as</p>",
+   "opts": [
+    [
+     "A",
+     "23"
+    ],
+    [
+     "B",
+     "39"
+    ],
+    [
+     "C",
+     "103"
+    ],
+    [
+     "D",
+     "303"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.11",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure shows the graphs of three curves labelled P, Q and R in the first quadrant, corresponding to the following functions \\(f(x)\\): &nbsp; <i>(i)</i> \\(e^x\\), <i>(ii)</i> \\(10^x\\) and <i>(iii)</i> \\(x\\log(x)\\).</p><p style=\"text-align:center\"><img src=\"img/1_11_graph.png\" alt=\"Graph of f(x) against x from 0 to 10 showing curves P and Q rising steeply from near the origin (P steepest) and curve R rising slowly from x = 1\"></p><p>Choose the correct identification of the curves.</p>",
+   "opts": [
+    [
+     "A",
+     "P \\(\\to\\) (i), Q \\(\\to\\) (ii), R \\(\\to\\) (iii)"
+    ],
+    [
+     "B",
+     "P \\(\\to\\) (ii), Q \\(\\to\\) (i), R \\(\\to\\) (iii)"
+    ],
+    [
+     "C",
+     "P \\(\\to\\) (ii), Q \\(\\to\\) (iii), R \\(\\to\\) (i)"
+    ],
+    [
+     "D",
+     "P \\(\\to\\) (iii), Q \\(\\to\\) (ii), R \\(\\to\\) (i)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.12",
+   "section": "General",
+   "type": "single",
+   "pos": 3,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>There are five bulbs P, Q, R, S and T. The “on” and “off” states of the bulbs P, Q and R are represented by 1 and 0 respectively in the following table.</p><table><thead><tr><th>P</th><th>Q</th><th>R</th><th>S</th><th>T</th></tr></thead><tbody><tr><td>1</td><td>1</td><td>1</td><td></td><td></td></tr><tr><td>1</td><td>0</td><td>1</td><td></td><td></td></tr><tr><td>0</td><td>1</td><td>1</td><td></td><td></td></tr><tr><td>0</td><td>0</td><td>0</td><td></td><td></td></tr></tbody></table><p>The following information is given:</p><ul><li>S is on when at least one of P and Q is off .</li><li>T is on when both R and S are on.</li></ul><p>Choose the correct statement:</p>",
+   "opts": [
+    [
+     "A",
+     "If S and T are on, Q must be on."
+    ],
+    [
+     "B",
+     "If P, Q and R are on, T must be on."
+    ],
+    [
+     "C",
+     "If T is on and P is off, R must be off."
+    ],
+    [
+     "D",
+     "If P, R, S and T are on, Q must be off."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.13",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following is thought <b>NOT</b> to be associated with the Homo Erectus?</p>",
+   "opts": [
+    [
+     "A",
+     "Use of fire"
+    ],
+    [
+     "B",
+     "Hunting"
+    ],
+    [
+     "C",
+     "Use of tools"
+    ],
+    [
+     "D",
+     "Language with script"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.14",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The priority-dispute regarding the discovery of calculus in mathematics involved:</p>",
+   "opts": [
+    [
+     "A",
+     "Newton and Leibnitz"
+    ],
+    [
+     "B",
+     "Fermat and Gauss"
+    ],
+    [
+     "C",
+     "Newton and Gauss"
+    ],
+    [
+     "D",
+     "Leibnitz and Fermat"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.15",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The existence of dark energy is inferred by the observation of</p>",
+   "opts": [
+    [
+     "A",
+     "rotation curves of galaxies."
+    ],
+    [
+     "B",
+     "accelerated expansion of the universe."
+    ],
+    [
+     "C",
+     "existence of microwave background radiation."
+    ],
+    [
+     "D",
+     "Hawking radiation from black holes."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.16",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>When a person is bitten by a red ant, the burning sensation is due to</p>",
+   "opts": [
+    [
+     "A",
+     "formic acid."
+    ],
+    [
+     "B",
+     "acetic acid."
+    ],
+    [
+     "C",
+     "carbonic acid."
+    ],
+    [
+     "D",
+     "ammonium acetate."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.17",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Taking into account the abundances of different elements in the country used for nuclear energy production, the Indian nuclear energy programme is likely to eventually rely on</p>",
+   "opts": [
+    [
+     "A",
+     "Uranium–235"
+    ],
+    [
+     "B",
+     "Uranium–238"
+    ],
+    [
+     "C",
+     "Thorium–232"
+    ],
+    [
+     "D",
+     "Plutonium–239"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.18",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following is <b>NOT</b> a correct example of natural selection?</p>",
+   "opts": [
+    [
+     "A",
+     "Emergence of vegetarianism in human society"
+    ],
+    [
+     "B",
+     "Long necks of giraffes"
+    ],
+    [
+     "C",
+     "Opposable thumb in great apes"
+    ],
+    [
+     "D",
+     "Appearance of drug resistant bacterium"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "1.19",
+   "section": "General",
+   "type": "single",
+   "pos": 2,
+   "neg": 0,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 26",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following is <b>NOT</b> an operating system?</p>",
+   "opts": [
+    [
+     "A",
+     "Linux"
+    ],
+    [
+     "B",
+     "MS Windows"
+    ],
+    [
+     "C",
+     "MS Word"
+    ],
+    [
+     "D",
+     "MS DOS"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.1",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In plants when one sperm fertilizes the egg and the other fertilizes the polar bodies, the process is referred to as double fertilization. This results in the formation of</p>",
+   "opts": [
+    [
+     "A",
+     "diploid zygote and diploid endosperm."
+    ],
+    [
+     "B",
+     "diploid zygote and triploid endosperm."
+    ],
+    [
+     "C",
+     "diploid zygote and tetraploid endosperm."
+    ],
+    [
+     "D",
+     "tetraploid zygote and tetraploid endosperm."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.2",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Sequence of the coding strand in a transcription unit is 5′-ACGGTTACAAGCT-3′. What would be the sequence of mRNA transcribed from this transcription unit?</p>",
+   "opts": [
+    [
+     "A",
+     "5′-UGCCAAUGUUCGU-3′"
+    ],
+    [
+     "B",
+     "3′-ACGGUUACAAGCU-5′"
+    ],
+    [
+     "C",
+     "3′-UCGAACAUUGGCA-5′"
+    ],
+    [
+     "D",
+     "5′-UCGGAAUCUUGCA-3′"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.3",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>What is the type of linkage between \\(\\beta-\\) and \\(\\gamma-\\) phosphates in nucleoside triphosphates?</p>",
+   "opts": [
+    [
+     "A",
+     "Phosphoester"
+    ],
+    [
+     "B",
+     "Phosphodiester"
+    ],
+    [
+     "C",
+     "Phosphotriester"
+    ],
+    [
+     "D",
+     "Phosphoanhydride"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.4",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Following is a pedigree analysis of inheritance of a trait in a family:</p><p style=\"text-align:center\"><img src=\"img/2_4_pedigree.png\" alt=\"Pedigree over three generations: first generation, affected male with unaffected female, and unaffected male with affected female; second generation children include an affected female, two unaffected males and an affected male from the first couple, who marries an affected female (who has an unaffected sister) from the second couple; third generation, an affected female and an unaffected female\"></p><p>The above inheritance pattern is due to a</p>",
+   "opts": [
+    [
+     "A",
+     "dominant allele."
+    ],
+    [
+     "B",
+     "recessive allele."
+    ],
+    [
+     "C",
+     "co-dominant allele."
+    ],
+    [
+     "D",
+     "imprinted allele."
+    ]
+   ],
+   "flags": [
+    "Pedigree figure is the embedded original image; its right edge is clipped in the source PDF itself (the affected first-generation female on the right is partly cut off), but the filled symbol is still recognisable."
+   ]
+  },
+  {
+   "num": "2.5",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Whittaker had proposed a five-kingdom system for classification of living organisms, which are (i) Monera, (ii) Protista, (iii) Plantae, (iv) Fungi and (v) Animalia. However, based on molecular methods of taxonomy, this has now been revised to a three-domain system. These three domains are:</p>",
+   "opts": [
+    [
+     "A",
+     "Monera, Prostista and Eukarya."
+    ],
+    [
+     "B",
+     "Bacteria, Protista and Eukarya."
+    ],
+    [
+     "C",
+     "Bacteria, Archaea and Eukarya."
+    ],
+    [
+     "D",
+     "Bacteria, Plantae and Animalia."
+    ]
+   ],
+   "flags": [
+    "Option A spelling \"Prostista\" is as printed."
+   ]
+  },
+  {
+   "num": "2.6",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In an individual X, the pituitary gland was found to function normally, while the adrenal glands were atrophied. In another individual Y, both the pituitary and adrenal glands were underdeveloped. If adrenocorticotropic hormone (ACTH) is administered to these individuals as a remedial measure, it will be effective in</p>",
+   "opts": [
+    [
+     "A",
+     "individual X alone."
+    ],
+    [
+     "B",
+     "individual Y alone."
+    ],
+    [
+     "C",
+     "both X and Y."
+    ],
+    [
+     "D",
+     "neither X nor Y."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.7",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The animal cloning technique adopted in the case of ‘Dolly’ the sheep involved the</p>",
+   "opts": [
+    [
+     "A",
+     "transfer of a somatic cell nucleus into an enucleated oocyte."
+    ],
+    [
+     "B",
+     "transfer of the nucleus of an oocyte into an enucleated somatic cell."
+    ],
+    [
+     "C",
+     "transfer of a sperm nucleus into an oocyte."
+    ],
+    [
+     "D",
+     "fusion of somatic and oocyte nuclei."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.8",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Meiosis does not <b>always</b> result in the formation of four genetically identical haploid cells, because of</p>",
+   "opts": [
+    [
+     "A",
+     "homologous pairing."
+    ],
+    [
+     "B",
+     "recombination."
+    ],
+    [
+     "C",
+     "non-disjunction."
+    ],
+    [
+     "D",
+     "anaphase separation."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.9",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which statement is <b>NOT TRUE</b> for CAM plants?</p>",
+   "opts": [
+    [
+     "A",
+     "CAM plants operate photosynthesis differently from C3 plants to prevent water-loss."
+    ],
+    [
+     "B",
+     "CAM plants open their stomata during the night and close them during the day."
+    ],
+    [
+     "C",
+     "Carbon dioxide incorporated into organic acids during the night is then used by CAM plants during the day for photosynthesis."
+    ],
+    [
+     "D",
+     "Calvin cycle does not operate in the CAM plants."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.10",
+   "section": "Biology",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following statements is <b>NOT TRUE</b> for RNA ?</p>",
+   "opts": [
+    [
+     "A",
+     "RNA can form high-energy ester bonds with amino acids and act as a bridge to convert genetic information into protein molecules."
+    ],
+    [
+     "B",
+     "RNA has a reactive 2′-OH group and acts as a biocatalyst as seen in the case of ribozyme."
+    ],
+    [
+     "C",
+     "RNA cannot serve as genetic material."
+    ],
+    [
+     "D",
+     "RNA is less stable than DNA."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.11",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Coleoptiles are the growing part of shoots in monocot plants. Peter Boysen-Jensen performed the famous experiment on phototropism of shoots in monocot plants. Later, Frits Went extended the experiments. Some of the essential observations of their experiments are listed below:</p><p>I. Shoots of young rice plants bent in response to light.</p><p>II. If the tip of a growing rice coleoptile was removed, the response of bending towards light was not seen.</p><p>III. If a non-permeable substance was inserted between the tip and the rest of the shoot, then the response of bending towards light was not seen.</p><p>IV. If an agar piece was inserted between the tip and the rest of the shoot, the bending response towards light was seen.</p><p>V. If the agar pieces (which were inserted between the tip and the rest of the shoot and exposed to light as in item IV above) were collected and kept on decapitated coleoptiles in the dark, such plants showed bending of shoots in the dark.</p><p>Which of the following statements is/are <b>CORRECT</b> for the above experiment?</p>",
+   "opts": [
+    [
+     "A",
+     "The bending of shoot can be induced in another decapitated coleoptile plant after transferring the tip of light- exposed coleoptile."
+    ],
+    [
+     "B",
+     "The diffusion of a substance present in the tip is induced by light."
+    ],
+    [
+     "C",
+     "An agar piece not inserted in the coleoptile, when placed on a decapitated shoot, will cause its bending."
+    ],
+    [
+     "D",
+     "The substance that causes bending is stable and not destroyed by light."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.12",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The larvae (caterpillars) of a species of insect that feed on leaves of a tree were used in this investigation. The larvae were fed for 30 days on either green leaves or yellow leaves. The bar-diagram below shows the mean mass of the larvae, after feeding them for 30 days.</p><p style=\"text-align:center\"><img src=\"img/2_12_chart.png\" alt=\"Bar chart of mean mass (mg) of larvae before the experiment and after 30 days feeding: male larvae fed on green leaves 32 and 75; male larvae fed on yellow leaves 30 and 50; female larvae fed on green leaves 45 and 105; female larvae fed on yellow leaves 43 and 92\"></p><p>Study the above chart and choose the <b>CORRECT</b> statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "Female larvae, on an average, have higher mass than male larvae."
+    ],
+    [
+     "B",
+     "Yellow leaves may have some chemicals that contribute to the differential increase in mass between male and female larvae after feeding."
+    ],
+    [
+     "C",
+     "The increase in the mean mass of the larvae is governed by more than one factor."
+    ],
+    [
+     "D",
+     "The proportionate increase after feeding, the mean mass in female larvae is always more, compared to that of males."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.13",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The graphs show the levels of blood glucose in two persons, 1 and 2, before and after ingesting 50g of glucose.</p><p style=\"text-align:center\"><img src=\"img/2_13_graphs.png\" alt=\"Two graphs of blood glucose (mg/100 ml) against time (h), with a dashed renal threshold line near 180 and an arrow marking 50 g glucose at about 1.5 h. Person 1: about 80, rising to about 160 near 3 h, back to about 80. Person 2: about 240, rising to about 440 near 3.5 to 4 h, back to about 235\"></p><p>Which of the statements below is/are <b>CORRECT</b>?</p>",
+   "opts": [
+    [
+     "A",
+     "The low blood glucose levels in person 1 could be due to renal malfunction."
+    ],
+    [
+     "B",
+     "Insulin levels are likely to be low in person 2."
+    ],
+    [
+     "C",
+     "Glucose will be found in the urine of person 2."
+    ],
+    [
+     "D",
+     "Blood glucose in person 2 could be brought to normal levels by administration of glucagon."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "2.14",
+   "section": "Biology",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Protein synthesis most often starts at AUG as a start codon and terminates at UAA, UAG and UGA as stop codons. Each codon specifies only one amino acid in all organisms. State which of the following statements is/are <b>CORRECT</b>.</p>",
+   "opts": [
+    [
+     "A",
+     "The above information is consistent with the fact that the genetic code is universal."
+    ],
+    [
+     "B",
+     "Protein coding RNA from viruses, mammals or plants can be translated in bacteria."
+    ],
+    [
+     "C",
+     "In higher organisms, protein synthesis begins with methionine."
+    ],
+    [
+     "D",
+     "Use of more than one termination codon is more effective than a single termination codon in ensuring termination of protein synthesis."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.1",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Kinetic energy (\\(E_k\\)) of a molecule is related to its velocity (\\(v\\)) by the expression, \\(E_k = \\frac{1}{2}mv^2\\). \\(E_k\\) follows Boltzmann distribution as schematically given below.</p><p style=\"text-align:center\"><img src=\"img/3_1_graph.png\" alt=\"Fraction of molecules against kinetic energy E_k for two temperatures T1 less than T2: the T1 curve has a taller peak at lower energy, the T2 curve is flatter with its peak shifted to higher energy and a longer tail\"></p><p>During a chemical reaction, only the reactant molecules that possess a minimum energy (\\(E_a\\)), called activation energy, give the products. For the reaction, \\(\\ce{2N2O5 -> 4NO2 + O2}\\), the rate constant dependence on temperature is given by \\(k = A\\mathrm{e}^{-E_a/RT}\\). Choose the <b>INCORRECT</b> statement:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(E_a\\) may be altered in the presence of a catalyst."
+    ],
+    [
+     "B",
+     "\\(E_a\\) decreases with increase in temperature."
+    ],
+    [
+     "C",
+     "Fraction of molecules with energy higher than the activation energy increases with temperature."
+    ],
+    [
+     "D",
+     "Rate constant increases with increase in temperature."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.2",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The observed structure of xenon compounds may be explained on the basis of VSEPR theory. Choose the <b>INCORRECT</b> statement:</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{XeF2}\\) is linear with three lone pairs on the central atom."
+    ],
+    [
+     "B",
+     "\\(\\ce{XeF4}\\) is square planar with two lone pairs on the central atom."
+    ],
+    [
+     "C",
+     "\\(\\ce{XeOF4}\\) is square pyramidal with one lone pair on the central atom."
+    ],
+    [
+     "D",
+     "\\(\\ce{XeF6}\\) is octahedral with no lone pair on the central atom."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.3",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a gas obeying van der Waals equation, the van der Waals molar intermolecular attraction (\\(U_{\\mathrm{inter,m}}\\)) is given by \\(U_{\\mathrm{inter,m}} = -a/V_{\\mathrm{m}}\\), where, \\(a\\) is a positive constant and \\(V_{\\mathrm{m}}\\) is the molar volume. The plot of \\(U_{\\mathrm{inter,m}}\\) versus \\(V_{\\mathrm{m}}\\) for diethyl ether (\\(\\ce{(C2H5)2O}\\)) is shown below.</p><p style=\"text-align:center\"><img src=\"img/3_3_graph.png\" alt=\"Plot of U_inter,m in kJ/mol (from -40 to 40) against V_m in cm3/mol (from 40 to 200): the curve falls steeply from 40 near V_m = 55 to a minimum of about -35 near V_m = 80, then rises slowly to about -16 at V_m = 197\"></p><p>Given that \\(V_{\\mathrm{m}}\\) is \\(110\\,\\mathrm{cm^3/mol}\\) at \\(35^\\circ\\mathrm{C}\\) and 1 atm, the \\(\\Delta U_{\\mathrm{m}}\\) and \\(\\Delta H_{\\mathrm{m}}\\) of vaporization of diethyl ether at \\(35^\\circ\\mathrm{C}\\) respectively are</p>",
+   "opts": [
+    [
+     "A",
+     "27 kJ/mol and 27 kJ/mol"
+    ],
+    [
+     "B",
+     "27 kJ/mol and −27 kJ/mol"
+    ],
+    [
+     "C",
+     "−27 kJ/mol and −27 kJ/mol"
+    ],
+    [
+     "D",
+     "−27 kJ/mol and 27 kJ/mol"
+    ]
+   ],
+   "flags": [
+    "Key A (27 and 27) treats ΔH ≈ ΔU; strictly ΔH = ΔU + RT ≈ 29.6 kJ/mol, but A is the only option with both values positive. Official key kept."
+   ]
+  },
+  {
+   "num": "3.4",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In the nuclear reaction \\[\\ce{^{23}_{11}Na + X -> Y + ^{1}_{0}n}\\] X and Y are</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{^{1}_{1}H}\\) and \\(\\ce{^{23}_{12}Mg}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{^{4}_{2}He}\\) and \\(\\ce{^{27}_{13}Al}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{^{1}_{1}H}\\) and \\(\\ce{^{24}_{12}Mg}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{^{2}_{1}H}\\) and \\(\\ce{^{23}_{12}Mg}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.5",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The relation between the radius (\\(r\\)) of an atom and edge length (\\(a\\)) of the body centered cubic cell of closed pack structure is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(r=\\sqrt{2}a\\)"
+    ],
+    [
+     "B",
+     "\\(r=\\frac{\\sqrt{3}}{2}a\\)"
+    ],
+    [
+     "C",
+     "\\(r=\\frac{\\sqrt{3}}{4}a\\)"
+    ],
+    [
+     "D",
+     "\\(r=\\frac{1}{2}a\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.6",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Lewis acidity of boron halides follow the order (\\(\\approx\\) meaning approximately equal to)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{BF3} \\approx \\ce{BBr3} \\approx \\ce{BCl3}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{BF3} \\lt  \\ce{BCl3} \\lt  \\ce{BBr3}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{BCl3} \\approx \\ce{BBr3} \\lt  \\ce{BF3}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{BBr3} \\lt  \\ce{BCl3} \\lt  \\ce{BF3}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.7",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Among \\(\\ce{Mn^2+}\\), \\(\\ce{V^2+}\\), \\(\\ce{Ni^2+}\\), and \\(\\ce{Ti^2+}\\), the cation having the highest hydration energy to form aqua complex \\(\\ce{[M(H2O)6]^2+}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\ce{Mn^2+}\\)"
+    ],
+    [
+     "B",
+     "\\(\\ce{V^2+}\\)"
+    ],
+    [
+     "C",
+     "\\(\\ce{Ni^2+}\\)"
+    ],
+    [
+     "D",
+     "\\(\\ce{Ti^2+}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.8",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The compound which would react fastest with ammonia is</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_8_optA.png\" alt=\"benzyl bromide: benzene ring with a CH2Br group\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_8_optB.png\" alt=\"iodobenzene: benzene ring with I\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_8_optC.png\" alt=\"1-fluorobutane: four-carbon chain ending in F\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_8_optD.png\" alt=\"1-bromocyclohexene: cyclohexene ring with Br on a double-bond carbon\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.9",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The main product of the following reaction is</p><p style=\"text-align:center\"><img src=\"img/3_9_reaction.png\" alt=\"2-methylpropene (isobutylene, skeletal formula) reacting with Br2 over H2O to give ?\"></p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/3_9_optA.png\" alt=\"skeletal formula: Br on the central quaternary carbon bearing two methyls, and Br on the CH2\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/3_9_optB.png\" alt=\"skeletal formula: Br on the central quaternary carbon bearing two methyls, and OH on the CH2\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/3_9_optC.png\" alt=\"skeletal formula: OH on the central quaternary carbon bearing two methyls, and Br on the CH2\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/3_9_optD.png\" alt=\"skeletal formula: OH on the central quaternary carbon bearing two methyls, and OH on the CH2\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.10",
+   "section": "Chemistry",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The IUPAC name of the compound \\(\\ce{CH3CH=CH-COOCH3}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "pent-3-en-2-one"
+    ],
+    [
+     "B",
+     "butenyl ethanoate"
+    ],
+    [
+     "C",
+     "methyl butanoate"
+    ],
+    [
+     "D",
+     "methyl 2-butenoate"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.11",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following reactions</p><p style=\"text-align:center\"><img src=\"img/3_11_reactions.png\" alt=\"Four reactions: (a) 4-oxocyclohexane-1-carbaldehyde with [Ag(NH3)2]+; (b) methylenecyclohexane with Reagents R giving cyclohexanecarbaldehyde; (c) 3-chloro-3-methylpentane with KCN in aq. EtOH giving 3-cyano-3-methylpentane; (d) 3-chloro-3,4-dimethylhexane with KOH, EtOH, heat giving alkenes X (3,4-dimethylhex-3-ene), Y (2-ethyl-3-methylpent-1-ene type, exocyclic C=CH2) and Z (3,4-dimethylhex-2-ene)\"></p><p>Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "The product of reaction (a) is cyclohexan-1,4-dione."
+    ],
+    [
+     "B",
+     "The reagents R in reaction (b) are in the following order:<br>(i) \\(\\ce{BH3}\\) (ii) \\(\\ce{H2O2/OH-}\\) (iii) PCC."
+    ],
+    [
+     "C",
+     "Reaction (c) is an \\(\\mathrm{S_N}1\\) type reaction."
+    ],
+    [
+     "D",
+     "The major product of reaction (d) is X."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.12",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The standard equilibrium constant \\(K_P^\\circ\\) is positive and follows the relation \\[K_P^\\circ = \\mathrm{e}^{-\\Delta G^\\circ/RT}.\\] Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{d(\\ln K_P^\\circ)}{dT} = \\dfrac{\\Delta H^\\circ}{RT^2}\\) and the sign of \\(\\Delta H^\\circ\\) determines whether \\(K_P^\\circ\\) increases or decreases as T increases."
+    ],
+    [
+     "B",
+     "Only the sign of \\(\\Delta S^\\circ\\) determines the temperature dependence of \\(K_P^\\circ\\)."
+    ],
+    [
+     "C",
+     "At low \\(T\\), equilibrium position is determined by internal energy change (\\(\\Delta U^\\circ\\))."
+    ],
+    [
+     "D",
+     "At high \\(T\\), equilibrium position is determined by the entropy change (\\(\\Delta S^\\circ\\))."
+    ]
+   ],
+   "flags": [
+    "Option C symbol \"ΔU°\" is overprinted in the PDF (glyphs overlap); read from the text layer as ΔU° and consistent with the words \"internal energy change\"."
+   ]
+  },
+  {
+   "num": "3.13",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the following compounds and choose the correct statement(s).</p><p style=\"text-align:center\"><img src=\"img/3_13_compounds.png\" alt=\"Four compounds: I, 2-methylbutan-1-ol (skeletal); II, 1-chloro-2,4,6-trinitrobenzene; III, pent-1-yne (skeletal, terminal triple bond); IV, phenylacetaldehyde (benzene ring with CH2CHO)\"></p>",
+   "opts": [
+    [
+     "A",
+     "Optically active I reacts with \\(\\ce{HCl/ZnCl2}\\) to form a racemate of the corresponding alkyl chloride."
+    ],
+    [
+     "B",
+     "II on warming with water gives 2,4,6-trinitrophenol."
+    ],
+    [
+     "C",
+     "III on reaction with sodium metal forms a sodium salt."
+    ],
+    [
+     "D",
+     "IV on treatment with conc. KOH gives a mixture of potassium salt of a carboxylic acid and an alcohol."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "3.14",
+   "section": "Chemistry",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Aluminium and copper are two important metals required on a large scale. Aluminium is extracted from its oxide ore bauxite through separation of alumina (Bayer process) followed by electrolysis of alumina. Copper is extracted from its sulphide ore copper pyrites. The concentrated ore is heated in a reverberatory furnace with silica and the copper matte obtained is heated in a Bessemer furnace with a blast of air to obtain copper. Choose the correct statement(s).</p>",
+   "opts": [
+    [
+     "A",
+     "Copper is formed due to autoreduction of copper oxide and copper sulphide."
+    ],
+    [
+     "B",
+     "Aluminium is difficult to obtain by chemical reduction due to its strong electropositive nature and high affinity with oxygen."
+    ],
+    [
+     "C",
+     "In the Bayer process sodium carbonate can replace sodium hydroxide."
+    ],
+    [
+     "D",
+     "Copper can be extracted from a copper oxide ore by heating with coke."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.1",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(X = \\{1, 2, 3, \\ldots, 25\\}\\). If a student selects a function randomly from the set of all functions from \\(X\\) onto \\(X\\), then what is the probability that the selected function maps prime numbers to prime numbers ?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{9!}{25!}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{16!}{25!}\\)"
+    ],
+    [
+     "C",
+     "\\(1\\big/\\binom{25}{9}\\)"
+    ],
+    [
+     "D",
+     "\\(9!\\big/\\binom{25}{9}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.2",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A pole is fixed vertically on a plane. An ant while walking on the plane, observes that its angle of elevation to the top of the pole is \\(45^\\circ\\). Then it walks \\(1\\,\\mathrm{m}\\) straight towards the pole, turns left and then moves \\(2\\,\\mathrm{m}\\) further. If it finds the angle of elevation is again \\(45^\\circ\\), then the height of the pole is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2.5\\,\\mathrm{m}\\)."
+    ],
+    [
+     "B",
+     "\\(2\\,\\mathrm{m}\\)."
+    ],
+    [
+     "C",
+     "\\(\\sqrt{2}\\,\\mathrm{m}\\)."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\sqrt{3}}{2}\\,\\mathrm{m}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.3",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The interval in which the function \\[f(x)=\\log_{\\frac{1}{2}}\\left(x^2-2x-8\\right)\\] is monotonically increasing, is</p>",
+   "opts": [
+    [
+     "A",
+     "\\((4,+\\infty)\\)."
+    ],
+    [
+     "B",
+     "\\((-\\infty,-2)\\)."
+    ],
+    [
+     "C",
+     "\\((-\\infty,4)\\)."
+    ],
+    [
+     "D",
+     "\\((-2,+\\infty)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.4",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The number of non-congruent triangles with sides of length \\(a, b, c\\) where \\(a, b, c\\) belong to \\(\\{0, 1, 2, \\cdots, 9\\}\\); so that the 3 digit number \\(10^2a + 10b + c\\) lies between 200 and 300, is</p>",
+   "opts": [
+    [
+     "A",
+     "24."
+    ],
+    [
+     "B",
+     "16."
+    ],
+    [
+     "C",
+     "8."
+    ],
+    [
+     "D",
+     "4."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.5",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(\\{a_n\\}\\) be a sequence of numbers satisfying the relation \\(\\left(3-a_{n+1}\\right)\\left(6+a_n\\right)=18\\) for all \\(n\\ge 0\\) and \\(a_0=3\\). Then \\[\\lim_{n\\to\\infty}\\frac{1}{2^{n+2}}\\sum_{j=0}^{n}\\frac{1}{a_j}\\] is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{1}{18}\\)."
+    ],
+    [
+     "B",
+     "\\(\\dfrac{1}{6}\\)."
+    ],
+    [
+     "C",
+     "\\(\\dfrac{1}{4}\\)."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{1}{3}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.6",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Define a binary operation \\(\\star\\) on the set of all 3-dimensional vectors by \\[\\vec{u}\\star\\vec{v} = (\\vec{u}\\cdot\\vec{v})(\\vec{u}\\times\\vec{v}).\\] Suppose \\(\\vec{a}\\), \\(\\vec{b}\\) and \\(\\vec{c}\\) are any three non-coplanar vectors satisfying \\(\\vec{a}\\cdot\\vec{b}\\times\\vec{c}\\neq 0\\). If \\(\\vec{a}\\star(\\vec{b}\\star\\vec{c}) = (\\vec{a}\\star\\vec{b})\\star\\vec{c}\\), then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\vec{a}\\cdot\\vec{b}=\\vec{b}\\cdot\\vec{c}\\)."
+    ],
+    [
+     "B",
+     "\\(\\vec{a}\\times\\vec{b}=\\vec{b}\\times\\vec{c}\\)."
+    ],
+    [
+     "C",
+     "\\(\\left|\\vec{a}\\cdot\\vec{b}\\right|=\\left|\\vec{a}\\cdot\\vec{c}\\right|\\)."
+    ],
+    [
+     "D",
+     "\\(\\left|\\vec{a}\\cdot\\vec{b}\\right|=\\left|\\vec{b}\\cdot\\vec{c}\\right|\\)."
+    ]
+   ],
+   "flags": [
+    "Reconstructed symbol line: in the PDF the condition \"a⋆(b⋆c) = (a⋆b)⋆c, then\" is overprinted (vector arrows and letters overlap); reconstructed from the visible glyphs and the text layer.",
+    "Key looks doubtful: expanding both sides gives (b·c)²[(a·c)b − (a·b)c] = (a·b)²[(a·c)b − (b·c)a]; with a, b, c independent this forces two of a·b, b·c, a·c to vanish. D follows only when a·c ≠ 0 (then a·b = b·c = 0); e.g. a·c = b·c = 0, a·b ≠ 0 satisfies the condition but violates D. Official key D kept."
+   ]
+  },
+  {
+   "num": "4.7",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The interval \\((-1, 1)\\) is the range of</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{x}{1+|x|}\\)."
+    ],
+    [
+     "B",
+     "\\(\\cos x-\\sin x\\)."
+    ],
+    [
+     "C",
+     "\\(x^4+4x^3+1\\)."
+    ],
+    [
+     "D",
+     "\\(\\dfrac{|x|}{1+x}\\), where \\(x\\neq -1\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.8",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The value of the integral \\(\\int_0^1 e^{x^2}dx\\) lies in the interval</p>",
+   "opts": [
+    [
+     "A",
+     "\\((e, e^2)\\)."
+    ],
+    [
+     "B",
+     "\\((e^2, \\infty)\\)."
+    ],
+    [
+     "C",
+     "\\((1, e)\\)."
+    ],
+    [
+     "D",
+     "\\((1/e, 1)\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.9",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(P\\) and \\(A\\) be \\(3\\times 3\\) real matrices such that \\(PAP^t = -A^t\\), where \\(P^t\\) denotes the transpose of \\(P\\). Then the determinant of \\(P\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(-1\\)."
+    ],
+    [
+     "B",
+     "1."
+    ],
+    [
+     "C",
+     "any positive real number."
+    ],
+    [
+     "D",
+     "any real number."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.10",
+   "section": "Mathematics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Which of the following function is differentiable everywhere ?</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\begin{cases}\\dfrac{|x-a|}{x-a}, & \\text{if } x\\neq a\\\\ 1, & \\text{if } x=a.\\end{cases}\\)"
+    ],
+    [
+     "B",
+     "\\((x-a)\\,|x-a|\\)."
+    ],
+    [
+     "C",
+     "\\((x-a)+|x-a|\\)."
+    ],
+    [
+     "D",
+     "\\(|x-a|^{1/3}\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.11",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>For a function \\(f(x)\\), let \\(\\left.\\frac{d^i\\left(f(x)\\right)}{dx^i}\\right|_{x=a}\\) denotes its \\(i\\)-th derivative with respect to \\(x\\) evaluated at \\(x=a\\). Consider the matrix \\(A=(a_{i,j})_{n\\times m}\\) of \\(n(>1)\\) rows and \\(m(>1)\\) columns, with \\[a_{i,j}=\\left(\\left.\\frac{d^ix^n}{dx^i}\\right|_{x=1}\\right)\\Big/\\left(\\left.\\frac{d^jy^m}{dy^j}\\right|_{y=1}\\right).\\] Let \\(p_i=\\max\\{a_{i,j} : j=1,2,\\ldots,m\\}\\), \\(q_j=\\min\\{a_{i,j} : i=1,2,\\ldots,n\\}\\), \\(p=\\min\\{p_i : i=1,2,\\ldots,n\\}\\) and \\(q=\\max\\{q_j : j=1,2,\\ldots,m\\}\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(p>q\\)."
+    ],
+    [
+     "B",
+     "\\(a_{1,1}\\lt a_{2,2}\\lt \\cdots\\lt a_{m,m}\\), if \\(n>m\\)."
+    ],
+    [
+     "C",
+     "\\(a_{n,m}=a_{n-1,m-1}=\\cdots=a_{n-\\ell+1,m-\\ell+1}\\), where \\(\\ell=\\min\\{n,m\\}\\)."
+    ],
+    [
+     "D",
+     "\\(A\\) is a symmetric matrix, if \\(m=n\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.12",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "C",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Consider the equation \\(x^2+bx+c=0\\), where \\(b, c\\) are integers. Suppose it has an integer solution \\(p\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(p\\) is odd, if \\(c\\) is odd."
+    ],
+    [
+     "B",
+     "\\(c\\) is odd, if \\(p\\) is odd."
+    ],
+    [
+     "C",
+     "\\(b+c\\) is odd, if \\(p\\) is odd."
+    ],
+    [
+     "D",
+     "\\(b\\) is even, if \\(b+c\\) is even."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.13",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>Let \\(O\\) be the origin and let \\(A\\), \\(C\\) be the intersection points of the ellipse \\(\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1\\) with the \\(x\\)-axis and \\(B\\), \\(D\\) be with \\(y\\)-axis such that \\(A, B, C, D\\) are in anti-clockwise direction. Let \\(K\\), \\(L\\) be the foci of the ellipse such that \\(K\\) lies between \\(A\\) and \\(O\\), and \\(L\\) between \\(O\\) and \\(C\\). Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(DL\\) is the median of the triangle \\(DOC\\)."
+    ],
+    [
+     "B",
+     "triangle \\(DKL\\) is equilateral."
+    ],
+    [
+     "C",
+     "\\(\\angle KDC = 90^\\circ\\)."
+    ],
+    [
+     "D",
+     "\\(DL\\) bisects \\(\\angle KDC\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "4.14",
+   "section": "Mathematics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>If \\(\\omega\\) is a complex cube root of unity, then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\omega\\) is a zero of \\(x^2+x+1\\)."
+    ],
+    [
+     "B",
+     "\\(\\pm\\omega^2\\) are zeros of \\(x^4+x+1\\)."
+    ],
+    [
+     "C",
+     "\\(\\pm\\omega^2\\) are the only common zeros of \\(x^{12}-1\\) and \\(x^4+x^2+1\\)."
+    ],
+    [
+     "D",
+     "\\(\\pm\\omega\\) and \\(\\pm\\omega^2\\) are the only common zeros of \\(x^{12}-1\\) and \\(x^4+x^2+1\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.1",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The distance between the objective and eyepiece of a compound microscope is \\(0.12\\,\\mathrm{m}\\) and their focal lengths are the same. When an object is placed \\(0.025\\,\\mathrm{m}\\) in front of the objective, the image formed by the eyepiece is at infinity. The focal length of the lenses is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0.02\\,\\mathrm{m}\\)"
+    ],
+    [
+     "B",
+     "\\(0.03\\,\\mathrm{m}\\)"
+    ],
+    [
+     "C",
+     "\\(0.10\\,\\mathrm{m}\\)"
+    ],
+    [
+     "D",
+     "\\(0.12\\,\\mathrm{m}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.2",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A wheel is spinning about its axis with constant angular acceleration. With time, the linear acceleration of a point on its rim</p>",
+   "opts": [
+    [
+     "A",
+     "remains constant in magnitude and the direction becomes increasingly radial."
+    ],
+    [
+     "B",
+     "remains constant in magnitude and the direction becomes increasingly tangential."
+    ],
+    [
+     "C",
+     "increases in magnitude and the direction becomes increasingly tangential."
+    ],
+    [
+     "D",
+     "increases in magnitude and the direction becomes increasingly radial."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.3",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The inner wire of a straight coaxial cable has radius \\(a\\) while the outer wire has radii \\(3a\\) and \\(5a\\). The cable carries equal and opposite currents of magnitude \\(i\\) (distributed uniformly across the cross-section) on the inner and outer wires (see figure).</p><p style=\"text-align:center\"><img src=\"img/5_3_fig.png\" alt=\"Coaxial cable cross-section: inner wire of radius a carrying current i one way, outer conducting shell between radii 3a and 5a carrying current i the other way; point P lies inside the outer shell at distance 4a from the axis; the inner wire diameter 2a is marked\"></p><p>The magnitude of the magnetic field at point P inside the cable at a distance \\(4a\\) from the axis is</p>",
+   "opts": [
+    [
+     "A",
+     "\\(\\dfrac{9\\mu_0 i}{128\\pi a}\\)"
+    ],
+    [
+     "B",
+     "\\(\\dfrac{7\\mu_0 i}{128\\pi a}\\)"
+    ],
+    [
+     "C",
+     "\\(\\dfrac{23\\mu_0 i}{128\\pi a}\\)"
+    ],
+    [
+     "D",
+     "\\(\\dfrac{\\mu_0 i}{32\\pi a}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.4",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A tube of length \\(1\\,\\mathrm{m}\\), closed at one end, resonates at a frequency of \\(249\\,\\mathrm{Hz}\\). The speed of sound in air is \\(332\\,\\mathrm{ms^{-1}}\\). The total number of possible frequencies for resonance within the range \\(1\\,\\mathrm{kHz}\\) to \\(2\\,\\mathrm{kHz}\\) is</p>",
+   "opts": [
+    [
+     "A",
+     "4"
+    ],
+    [
+     "B",
+     "5"
+    ],
+    [
+     "C",
+     "6"
+    ],
+    [
+     "D",
+     "7"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.5",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A clock having a circular metal rim of uniform resistivity is mounted on a non-conducting dial. The hand showing the hour is also made of the same metal. The clock hand makes contact with the rim as it moves. A circuit node P is fixed to the metal rim at the 12 o’clock position as shown. Another node Q is connected to the central pivot.</p><p style=\"text-align:center\"><img src=\"img/5_5_clock.png\" alt=\"Clock face with metal rim; node P attached to the rim at the 12 o clock position; node Q attached to the central pivot; the hour hand touches the rim\"></p><p>Which one of the following graphs describes the equivalent resistance \\(R\\), between the nodes P and Q, as a function of time over a 24 hour cycle, starting from midnight?</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/5_5_optA.png\" alt=\"Graph of R against hour 0 to 24: straight-line zigzag rising from a nonzero minimum at 0 to peaks at 6 and 18, minima at 12 and 24\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/5_5_optB.png\" alt=\"Graph of R against hour 0 to 24: two rounded arches with maxima at 6 and 18 and sharp cusp minima (nonzero) at 0, 12 and 24\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/5_5_optC.png\" alt=\"Graph of R against hour 0 to 24: four rounded arches with cusp minima at 0, 6, 12, 18 and 24\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/5_5_optD.png\" alt=\"Graph of R against hour 0 to 24: maxima at 0, 12 and 24 with sharp cusp minima at 6 and 18\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.6",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A spherical dewdrop, when deformed slightly, oscillates about its equilibrium shape. The physically relevant variables to describe the frequency of this oscillation \\(f\\) are its mass \\(M\\), radius \\(R\\) and a third variable \\(Q\\), where \\(Q\\) could be either the universal gravitational constant \\(G\\) or the surface tension \\(S\\). One must decide the relevant variable \\(Q\\) and employ dimensional analysis to express \\(f\\) as \\[f = kM^xR^yQ^z,\\] where \\(k\\) is a dimensionless constant. Then</p>",
+   "opts": [
+    [
+     "A",
+     "\\(x=-1/2\\), \\(y=0\\) and \\(z=1/2\\)"
+    ],
+    [
+     "B",
+     "\\(x=1/2\\), \\(y=-3/2\\) and \\(z=1/2\\)"
+    ],
+    [
+     "C",
+     "\\(x=1/2\\), \\(y=0\\) and \\(z=-1/2\\)"
+    ],
+    [
+     "D",
+     "\\(x=-1/2\\), \\(y=-3/2\\) and \\(z=1/2\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.7",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A solid aluminium cube of side \\(0.1\\,\\mathrm{m}\\) is heated for 2 minutes in a furnace at temperature \\(1000\\,\\mathrm{K}\\) such that the cube’s temperature increases by \\(5\\,\\mathrm{K}\\). A larger aluminium cube of side \\(0.2\\,\\mathrm{m}\\) is put in the furnace at temperature \\(2000\\,\\mathrm{K}\\) for 1 minute. Assuming that the furnace behaves like a blackbody, the increase in temperature of the larger cube will be</p>",
+   "opts": [
+    [
+     "A",
+     "\\(2.5\\,\\mathrm{K}\\)."
+    ],
+    [
+     "B",
+     "\\(5\\,\\mathrm{K}\\)."
+    ],
+    [
+     "C",
+     "\\(10\\,\\mathrm{K}\\)."
+    ],
+    [
+     "D",
+     "\\(20\\,\\mathrm{K}\\)."
+    ]
+   ],
+   "flags": [
+    "Key looks doubtful: with heat absorbed ∝ T_furnace⁴ × area × time and heat capacity ∝ volume, ΔT scales by 2⁴ × 4 × ½ ÷ 8 = 4, giving 20 K (option D), not 5 K. Official key B kept."
+   ]
+  },
+  {
+   "num": "5.8",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The figure shows the cross-section of a conical flask having a circular base of diameter \\(0.20\\,\\mathrm{m}\\). The slanted surface of the cone makes an angle of \\(60^\\circ\\) with the base. When 2.0 litres (1 litre \\(=10^{-3}\\,\\mathrm{m^3}\\)) of water is poured in the flask, the level of water is \\(0.25\\,\\mathrm{m}\\) above the base.</p><p style=\"text-align:center\"><img src=\"img/5_8_fig.png\" alt=\"Cross-section of a conical flask with a narrow vertical neck; base diameter 0.20 m; slanted side at 60 degrees to the base; water filled to 0.25 m above the base, up into the neck\"></p><p>What is the magnitude of the total vertical force exerted by the water on the slanted surface of the flask? (Take acceleration due to gravity \\(g=10\\,\\mathrm{ms^{-2}}\\) and ignore atmospheric pressure.)</p>",
+   "opts": [
+    [
+     "A",
+     "\\(0\\,\\mathrm{N}\\)"
+    ],
+    [
+     "B",
+     "\\(20.0\\,\\mathrm{N}\\)"
+    ],
+    [
+     "C",
+     "\\(58.5\\,\\mathrm{N}\\)"
+    ],
+    [
+     "D",
+     "\\(78.5\\,\\mathrm{N}\\)"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.9",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>In a photoelectric setup, three metals M<sub>1</sub>, M<sub>2</sub> and M<sub>3</sub> with work functions \\(\\phi_1\\), \\(\\phi_2\\) and \\(\\phi_3\\) respectively (\\(0\\lt \\phi_1\\lt \\phi_2\\lt \\phi_3\\)), are illuminated with light of frequency \\(\\nu\\) and wavelength \\(\\lambda\\). The currents \\(i\\) and voltages \\(V\\) are registered. The stopping potential and cutoff wavelength are denoted by \\(V_0\\) and \\(\\lambda_0\\), respectively. Which plot below could be a possible outcome of the experiment?</p>",
+   "opts": [
+    [
+     "A",
+     "<img src=\"img/5_9_optA.png\" alt=\"Plot of current i against voltage V: three saturating curves; M3 has the highest saturation current and its curve starts furthest left (most negative V), then M2, then M1 lowest and starting closest to zero\">"
+    ],
+    [
+     "B",
+     "<img src=\"img/5_9_optB.png\" alt=\"Plot of V0 against frequency nu: three straight lines starting on the nu axis at increasing intercepts for M1, M2, M3, with decreasing slopes (M1 steepest, M3 least steep)\">"
+    ],
+    [
+     "C",
+     "<img src=\"img/5_9_optC.png\" alt=\"Plot of lambda0 against phi: points M1, M2, M3 on a dotted straight line through the origin, lambda0 increasing with phi\">"
+    ],
+    [
+     "D",
+     "<img src=\"img/5_9_optD.png\" alt=\"Plot of V0 against lambda: three curves falling from high values and approaching zero; curves labelled M3, M2, M1 from left to right at the top\">"
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.10",
+   "section": "Physics",
+   "type": "single",
+   "pos": 3,
+   "neg": 1,
+   "key": [
+    "B"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A satellite GeoSAT is in a circular geostationary orbit of radius \\(R_G\\), above a point P on the equator. Another satellite ComSAT is in a lower circular orbit of radius \\(0.81R_G\\). At 7 P.M on January 1, ComSAT is sighted directly above P. On which day among the following can ComSAT be sighted directly above P between 7 P.M. and 8 P.M.?</p>",
+   "opts": [
+    [
+     "A",
+     "January 3"
+    ],
+    [
+     "B",
+     "January 9"
+    ],
+    [
+     "C",
+     "January 15"
+    ],
+    [
+     "D",
+     "January 21"
+    ]
+   ],
+   "flags": [
+    "Key B is the only option near a pass: the relative period over P is about 2.68–2.69 days, so the third pass after Jan 1, 7 P.M. falls on Jan 9 at roughly 8:10–8:40 P.M. (sidereal vs solar day), slightly after 8 P.M. Intended answer clearly B; official key kept."
+   ]
+  },
+  {
+   "num": "5.11",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A long horizontal wire \\(PQ\\) of mass \\(m\\) and carrying a steady current \\(i_1\\) is free to move in the vertical plane. It is in equilibrium at a height \\(d\\) above another horizontal long wire \\(RS\\) of mass \\(m\\) and carrying a current \\(i_2\\). The wire \\(RS\\) is fixed and not free to move. Which of the following statements is/are correct?</p>",
+   "opts": [
+    [
+     "A",
+     "The magnetic force on the lower wire is in the vertically downward direction."
+    ],
+    [
+     "B",
+     "The magnitude of the magnetic force per unit length on the upper wire is \\(\\dfrac{\\mu_0 i_1 i_2}{2\\pi d}\\)"
+    ],
+    [
+     "C",
+     "If the upper wire as a whole is displaced slightly upward, it will perform simple harmonic motion with time period \\(T=2\\pi\\sqrt{d/g}\\)."
+    ],
+    [
+     "D",
+     "If the current in the upper wire is reversed, the wire will no longer be in equilibrium."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.12",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>The electron in the \\(\\mathrm{Li^{2+}}\\) ion is replaced by a meson which has the same charge as the electron. Such an ion is called a \\(\\mathrm{Li^{2+}}\\) mesic ion. Let \\(E_{\\mathrm{B}}\\) be the binding energy of the hydrogen atom, and \\(r_{\\mathrm{B}}\\) the Bohr radius. You may take the mass of a meson to be 200 times the mass of electron. Which of the following statements is/are true for the \\(\\mathrm{Li^{2+}}\\) mesic ion?</p>",
+   "opts": [
+    [
+     "A",
+     "The binding energy is \\(1800E_{\\mathrm{B}}\\)."
+    ],
+    [
+     "B",
+     "The radius of the meson in the ground state is \\(r_{\\mathrm{B}}/1800\\)."
+    ],
+    [
+     "C",
+     "The angular momentum in the ground state is \\(200h/2\\pi\\), where \\(h\\) is Planck’s constant."
+    ],
+    [
+     "D",
+     "The Balmer series will be in the infrared wavelengths."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.13",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "B",
+    "C"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>A particle of mass \\(m\\) that moves along the \\(x\\)-axis has potential energy \\(V(x)=a+bx^2\\), where \\(a\\) and \\(b\\) are positive constants. Its initial velocity is \\(v_0\\) at \\(x=0\\). It will execute simple harmonic motion. Then</p>",
+   "opts": [
+    [
+     "A",
+     "the acceleration of the particle at its extreme position is zero."
+    ],
+    [
+     "B",
+     "at its extreme position the particle will have total energy \\(a+mv_0^2/2\\)."
+    ],
+    [
+     "C",
+     "its time period will be determined by the values of \\(b\\) and \\(m\\)."
+    ],
+    [
+     "D",
+     "the equilibrium position of the particle is determined by \\(a\\)."
+    ]
+   ],
+   "flags": []
+  },
+  {
+   "num": "5.14",
+   "section": "Physics",
+   "type": "multi",
+   "pos": 5,
+   "neg": 0,
+   "key": [
+    "A",
+    "D"
+   ],
+   "key_source": "official key 'KEY TO SET : A', PDF page 27",
+   "status": "live",
+   "status_note": "",
+   "dropped_award": null,
+   "stem": "<p>An ideal gas initially occupies volume \\(V_0\\) at pressure \\(P_0\\). Its volume and pressure are changed to \\(2V_0\\) and \\(P_0/2\\) through a certain process which is represented by a straight line on \\(P\\)–\\(V\\) diagram. Which of the following statements is/are correct?</p>",
+   "opts": [
+    [
+     "A",
+     "The process is represented by a parabola on the \\(V\\)–\\(T\\) diagram, where \\(T\\) represents its temperature."
+    ],
+    [
+     "B",
+     "The net work done by the gas in this process is \\(P_0V_0/4\\)."
+    ],
+    [
+     "C",
+     "The internal energy of the gas remains constant throughout the process."
+    ],
+    [
+     "D",
+     "The net heat supplied to the gas in this process is more than the heat needed in an isothermal process from (\\(V_0\\), \\(P_0\\)) to (\\(2V_0\\), \\(P_0/2\\))."
+    ]
+   ],
+   "flags": []
+  }
+ ]
+}

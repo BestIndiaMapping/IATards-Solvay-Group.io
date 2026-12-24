@@ -1,0 +1,223 @@
+{
+ "paper": "2016",
+ "part": "A",
+ "solutions": {
+  "1.1": {
+   "html": "<p><b>Idea:</b> triangle inequality. Each side must be shorter than the sum of the other two and longer than their difference.</p>\n<p>With \\(AB = 10\\) and \\(BC = 15\\):</p>\n\\[ 15 - 10 \\lt AC \\lt 15 + 10 \\quad\\Rightarrow\\quad 5 \\lt AC \\lt 25 \\]\n<p>The integer values are \\(6, 7, \\dots, 24\\), which is \\(24 - 6 + 1 = 19\\) values.</p>\n<p>(A) 5 is the lower bound itself, and \\(AC = 5\\) would make a flat (degenerate) triangle. (C) 21 counts both ends 5 and 25 as well, and (D) 25 is just the upper bound. Both ends are excluded because the inequalities are strict.</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.2": {
+   "html": "<p><b>Measure the pieces</b> on a grid of side 1 (the leg of the small triangle):</p>\n<ul>\n<li>a small right isosceles triangle with legs 1 (area \\(\\tfrac12\\)) and two \\(45^\\circ\\) corners;</li>\n<li>a pentagon: a \\(2\\times 2\\) square with a \\(1\\times1\\) corner cut off along the diagonal (area \\(3\\tfrac12\\)). It has three \\(90^\\circ\\) and two \\(135^\\circ\\) corners, and none sharper than \\(90^\\circ\\);</li>\n<li>a right isosceles triangle with hypotenuse 2 and height 1 (area 1) and two \\(45^\\circ\\) corners.</li>\n</ul>\n<p>Total area is 5, and all four figures have area 5. So area alone doesn't decide, and we have to check how the pieces fit.</p>\n<ul>\n<li>(B) house: pentagon + small triangle in its corner give the \\(2\\times2\\) square, and the big triangle sits on top as the roof. Possible.</li>\n<li>(D) \\(2\\times3\\) rectangle with a \\(1\\times1\\) step missing: the pentagon goes at the bottom with its cut corner up. The big triangle (hypotenuse vertical) and the small triangle fill the region left above the cut. Possible.</li>\n<li>(A) \\(2\\times3\\) with a V-notch: pentagon at the bottom with its cut at the top-left. The big triangle fills the cut corner together with the left half of the top strip, and the small triangle fills the right half. Possible.</li>\n<li>(C) has <b>three</b> \\(45^\\circ\\) corners (top, right tip, bottom-left tip). A \\(45^\\circ\\) corner can only be filled by the \\(45^\\circ\\) corner of a triangle, because the pentagon has no corner smaller than \\(90^\\circ\\). Those three tips are more than 2 units apart, so no single triangle can reach two of them. Three tips would need three triangles, and we have only two. Impossible.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.3": {
+   "html": "<p>LIGO (Laser Interferometer Gravitational-Wave Observatory) uses two 4 km laser interferometers in the USA. In February 2016 it announced the first direct detection of <b>gravitational waves</b>. The signal, GW150914, was recorded on 14 September 2015 and came from two black holes merging about 1.3 billion light-years away. This confirmed a prediction of Einstein's general relativity, and it won the 2017 Nobel Prize in Physics.</p>\n<p>The other options have nothing to do with LIGO. The human genome was sequenced by the Human Genome Project (finished in 2003).</p><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.4": {
+   "html": "<p>These lines are from Milton's <i>Paradise Lost</i>, Book I. They describe the fallen angel Mammon, who taught men to dig for wealth. The images show what is meant:</p>\n<ul>\n<li>\"ransacked the centre\" and \"rifled the bowels of their mother Earth for treasures\";</li>\n<li>\"opened into the hill a spacious wound\";</li>\n<li>\"digged out ribs of gold\".</li>\n</ul>\n<p>Every one of these is digging into the earth for gold, which is <b>mining</b>. Laying railway tracks, clearing forests and warfare do not involve digging out buried treasure.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.5": {
+   "html": "<p>Let the missing digit be \\(a\\). The product is \\((10a + 7)(70 + a)\\). Try each possible digit:</p>\n<table><tr><th>\\(a\\)</th><td>1</td><td>2</td><td>3</td><td>4</td><td>8</td><td>9</td></tr>\n<tr><th>product</th><td>\\(17\\times71=1207\\)</td><td>\\(27\\times72=1944\\)</td><td>\\(37\\times73=2701\\)</td><td>\\(47\\times74=3478\\)</td><td>\\(87\\times78=6786\\)</td><td>\\(97\\times79=7663\\)</td></tr></table>\n<p>Only 2701 appears among the options.</p>\n<p><b>Quick checks:</b> the product's last digit is the last digit of \\(7a\\). For 807 that needs \\(a=1\\), but \\(17\\times71 = 1207\\). For 1844 it needs \\(a = 2\\), but \\(27\\times 72 = 1944\\). For 6686 it needs \\(a=8\\), but \\(87\\times78=6786\\). The tempting options are near misses.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.6": {
+   "html": "<p><b>Newton's law of cooling:</b> \\(\\dfrac{dT}{dt} = -k\\,(T - T_s)\\), so \\(T - T_s\\) changes exponentially:</p>\n\\[ T(t) = T_s + (T_0 - T_s)\\,e^{-kt} \\]\n<ul>\n<li><b>0 to 30 min</b> (\\(T_s = 0\\,^\\circ\\)C): \\(T = 50\\,e^{-kt}\\). The fall is fastest at the start, when the difference is 50, and slows as \\(T\\) approaches 0. The curve is concave up, and it never reaches 0 in finite time.</li>\n<li><b>After 30 min</b> (\\(T_s = 25\\,^\\circ\\)C): \\(T = 25 - (25 - T_{30})\\,e^{-k(t-30)}\\). The rise is fastest just after the glass is taken out and slows as \\(T\\) approaches 25. The curve levels off smoothly towards 25 (concave down).</li>\n</ul>\n<p>Panel (B) shows exactly this.</p>\n<ul>\n<li>(A) Straight lines mean a constant rate, which contradicts the law.</li>\n<li>(C) The cooling part gets steeper as \\(T\\) drops. That is backwards, because the rate should fall as \\(T\\) approaches 0.</li>\n<li>(D) The warming part speeds up near 25 and then stops abruptly. The rate should actually be smallest near 25.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.7": {
+   "html": "<p><b>Set up one door.</b> If he arrives at a door with \\(n\\) bars, he gives \\(n/2\\), gets 1 back and leaves with</p>\n\\[ f(n) = \\frac{n}{2} + 1. \\]\n<p>Working backwards, he had \\(n = 2(m - 1)\\) bars before a door where he leaves with \\(m\\).</p>\n<p>He ends with \\(m = 2\\). Before the 7th door he had \\(2(2-1) = 2\\), and before the 6th again 2, and so on through all seven doors. So he started with <b>2</b>. Note that 2 is the fixed point of \\(f\\): \\(f(2) = 1 + 1 = 2\\).</p>\n<p><b>Check the others:</b></p>\n<ul>\n<li>6 goes \\(6 \\to 4 \\to 3 \\to 2.5\\), which is not a whole number of bars.</li>\n<li>66 goes \\(66\\to 34\\to 18\\to 10\\to 6\\to 4\\to 3\\to 2.5\\), which also fails.</li>\n<li>130 goes \\(130\\to66\\to34\\to18\\to10\\to6\\to4\\to3\\), ending with 3 after seven doors, not 2.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.8": {
+   "html": "<p>An <b>antibody</b> (immunoglobulin) is a Y-shaped protective protein made by plasma cells, which develop from B lymphocytes, in response to a foreign substance such as a bacterium. It binds the bacterium's antigens and marks it for destruction. It does this by neutralisation, by agglutination, and by activating complement and phagocytes.</p>\n<ul>\n<li>(B) An antigen is the foreign molecule that <i>triggers</i> antibody production, not the protein we make in response.</li>\n<li>(A) Haemoglobin carries oxygen.</li>\n<li>(D) Serum albumin keeps up the blood's osmotic pressure and carries molecules. Neither of them is made in response to infection.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.9": {
+   "html": "<p><b>Linear scale conversion.</b> The methanol range of \\(160\\,^\\circ\\)C (from \\(-96\\) to \\(64\\)) is mapped onto \\(200\\,^\\circ\\)M. So:</p>\n\\[ M = \\frac{200}{160}\\,(C + 96) = 1.25\\,(C + 96) \\]\n<ul>\n<li>Water melts at \\(0\\,^\\circ\\)C: \\(M = 1.25 \\times 96 = 120\\,^\\circ\\)M.</li>\n<li>Water boils at \\(100\\,^\\circ\\)C: \\(M = 1.25 \\times 196 = 245\\,^\\circ\\)M.</li>\n</ul>\n<p>(A) just copies the methanol fixed points. (B) and (C) come from using the wrong offset or the wrong scale factor.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.10": {
+   "html": "<p>The Chicxulub crater, about 180 km across and buried under Mexico's Yucatán Peninsula, marks the asteroid impact at the Cretaceous–Paleogene (K–Pg) boundary. That event wiped out the non-avian dinosaurs and about three-quarters of all species. Radiometric dating puts it at about <b>66 million years ago</b>, traditionally quoted as 65 million years, which is the option given.</p>\n<p>100 and 78 million years ago fall within the Cretaceous, when dinosaurs were still thriving. 43 million years ago is in the Eocene, long after they had gone.</p><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "1.11": {
+   "html": "<p><b>How to read the table:</b> for the <i>home</i> team,</p>\n<ul>\n<li>when it wins the toss, its record is H.T. Won : H.T. Lost;</li>\n<li>when it loses the toss, it wins exactly the matches the guest lost, so its record is G.T. Lost : G.T. Won.</li>\n</ul>\n<p>Compare the home team's winning fraction in the two cases:</p>\n<table><tr><th>Host</th><th>won toss</th><th>lost toss</th><th>difference</th></tr>\n<tr><td>Australia</td><td>28/34 = 0.82</td><td>27/31 = 0.87</td><td>0.05</td></tr>\n<tr><td>India</td><td>15/19 = 0.79</td><td>20/25 = 0.80</td><td><b>0.01</b></td></tr>\n<tr><td>Sri Lanka</td><td>14/19 = 0.74</td><td>15/27 = 0.56</td><td>0.18</td></tr>\n<tr><td>South Africa</td><td>21/31 = 0.68</td><td>16/24 = 0.67</td><td><b>0.01</b></td></tr>\n<tr><td>New Zealand</td><td>8/14 = 0.57</td><td>8/17 = 0.47</td><td>0.10</td></tr>\n<tr><td>West Indies</td><td>7/21 = 0.33</td><td>6/20 = 0.30</td><td>0.03</td></tr></table>\n<p>India and South Africa have almost the same success rate whether or not they win the toss. (The same holds for the win:loss ratios: India 3.75 vs 4.0, South Africa 2.1 vs 2.0.) Sri Lanka and New Zealand do clearly better after winning the toss. Australia does somewhat better after losing it.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.12": {
+   "html": "<p>The home team's losses are <b>H.T. Lost</b> when it wins the toss and <b>G.T. Won</b> when it loses the toss.</p>\n<table><tr><th>Host</th><th>losses (won toss)</th><th>losses (lost toss)</th></tr>\n<tr><td>Australia</td><td>6</td><td>4</td></tr>\n<tr><td>India</td><td>4</td><td>5</td></tr>\n<tr><td>South Africa</td><td>10</td><td>8</td></tr>\n<tr><td>West Indies</td><td><b>14</b></td><td><b>14</b></td></tr></table>\n<p>West Indies loses exactly as often, 14 times, whether it wins or loses the toss. In both cases those losses are most of its decided home matches: 14 of 21 and 14 of 20, about two-thirds. No other team's loss count is the same in both cases. \"Equally frequently\" is read here as the number of losses, which is how the key reads it.</p>\n<p>India and South Africa have similar <i>fractions</i> of losses too. That idea, overall consistency, was what question 1.11 asked about. Their loss counts (4 vs 5, 10 vs 8) are not equal.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "1.13": {
+   "html": "<p>The passage says: \"In Milgram's first set of experiments, 26 out of 40 teachers administered the final 450 V shock.\"</p>\n\\[ \\frac{26}{40}\\times 100\\% = 65\\% \\]\n<p>(A) 3% is what the polled students and professors <i>predicted</i> (\"three or less out of 100\"). (B) 26 is the number of teachers, not a percentage. (C) 40 is the number of participants.</p><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "1.14": {
+   "html": "<p>The word-pair \"learning task\" was only a cover story. The learner was an actor, and no shocks were actually given. What Milgram measured was how far an ordinary volunteer would go in giving what he believed were painful, dangerous shocks simply because an authority figure kept ordering him to continue. His book's title, <i>Obedience to Authority</i>, says this directly.</p>\n<ul>\n<li>(A) The learning was fake.</li>\n<li>(C) No real shocks were given.</li>\n<li>(D) The teachers did show stress, but that was an observation made during the experiment, not its purpose.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "1.15": {
+   "html": "<p>The passage says: \"After the voltage was increased beyond 135 V, the actor would start to <b>bang on the wall</b> that separated him from the teacher and would complain about his heart condition.\" So the learner's first response was to bang on the wall.</p>\n<p>Sweating, stuttering, lip-biting and nervous laughter are listed as signs of stress shown by the <i>teachers</i>, not by the learner. That makes (B), (C) and (D) traps.</p><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.1": {
+   "html": "<p><b>Look at I's family, not J's.</b> I and the affected woman are sisters, and their parents are both unaffected. For an autosomal recessive disease, the affected sister is \\(aa\\), so each parent gave her an \\(a\\). Both parents must therefore be carriers, \\(Aa \\times Aa\\).</p>\n<p>Their children are \\(AA : Aa : aa = 1 : 2 : 1\\). I is unaffected, so she is not \\(aa\\), and only the \\(AA\\) and \\(Aa\\) classes remain:</p>\n\\[ P(\\text{I is } Aa \\mid \\text{unaffected}) = \\frac{2}{1 + 2} = \\frac{2}{3} \\approx 0.67 \\]\n<p>The fact that J has no recessive allele only matters for J's children, who must all be \\(Aa\\). It says nothing about I.</p>\n<ul>\n<li>(B) 0.5 forgets to exclude the \\(aa\\) class.</li>\n<li>(C) 0.25 is the chance of being affected.</li>\n<li>(D) 0 wrongly carries J's genotype over to I.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.2": {
+   "html": "<p>In eukaryotes, pre-mRNA is spliced in the <b>nucleus</b> by the spliceosome. Introns are removed and exons are joined before the mature mRNA is exported to the cytoplasm. Pairing \"cytoplasm\" with exon splicing is therefore the incorrect match.</p>\n<p>The other pairs are correct:</p>\n<ul>\n<li>(A) Transcriptional repression, as by the lac repressor, is a means of gene regulation.</li>\n<li>(B) Phosphorylation is a common post-translational modification.</li>\n<li>(D) Enhancers are DNA elements that increase transcription when activator proteins bind to them.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.3": {
+   "html": "<p><b>Read the arrows:</b></p>\n<ul>\n<li><b>Y</b> exchanges carbon with the atmosphere in <i>both</i> directions, taking in CO<sub>2</sub> and releasing it. That is photosynthesis plus respiration, so Y is a <b>producer</b>.</li>\n<li><b>X</b> gets its carbon from Y and releases CO<sub>2</sub>, so X is a <b>consumer</b> that eats Y.</li>\n<li><b>Z</b> receives carbon from both Y and X (dead remains and wastes) and returns it as CO<sub>2</sub>. Some of this material ends up as fossil fuels. So Z is a <b>decomposer</b>.</li>\n</ul>\n<p>Grass is a producer, goats are consumers that eat grass, and fungi are decomposers, so option (B) fits.</p>\n<ul>\n<li>(A) Here X, the consumer, is rice plants, and the locusts are made the producer.</li>\n<li>(C) Horses cannot fix CO<sub>2</sub>, and shrubs are not decomposers.</li>\n<li>(D) Saprophytic fungi cannot photosynthesise.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.4": {
+   "html": "<p><b>Biology of the seed:</b> castor is an oil-storing (endospermic) seed. While it germinates in the dark there is no photosynthesis. The stored lipid is broken down by \\(\\beta\\)-oxidation and the glyoxylate cycle and turned into sugar (sucrose), which is sent to the growing embryo. That sugar is then used for respiration and for building new tissue.</p>\n<p><b>Match the curves:</b></p>\n<ul>\n<li><b>II</b> starts high, at about 25 g, stays steady and then falls to almost zero after day 5. This is the stored <b>lipid</b> being used up.</li>\n<li><b>III</b> starts near zero and rises as II falls, peaking around day 9. It then falls as respiration and growth use it up. This is <b>sugar</b>, made from the lipid.</li>\n<li><b>I</b> is the largest curve and is nearly flat, rising slightly between days 6 and 8 and then falling. This is the <b>total dry mass</b>. The small rise happens because turning fat into carbohydrate adds oxygen atoms, since sugars are much richer in oxygen than fats. The later fall is respiration with no photosynthesis to replace the carbon lost as CO<sub>2</sub>.</li>\n</ul>\n<ul>\n<li>(A) Embryo mass should rise steadily, and endosperm mass should fall, not rise.</li>\n<li>(B) The endosperm's dry mass should fall, and lipid does not rise from zero.</li>\n<li>(D) Total dry mass cannot start near zero, because the seed's reserves are there from day 0.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.5": {
+   "html": "<p><b>Total magnification</b> \\(= 15 \\times 10 = 150\\).</p>\n<p>The cell spans 60 divisions of the eyepiece scale, and each division is 10 µm, so the magnified image measures</p>\n\\[ 60 \\times 10\\ \\mu\\text{m} = 600\\ \\mu\\text{m}. \\]\n<p>The actual size is the image size divided by the magnification:</p>\n\\[ \\frac{600\\ \\mu\\text{m}}{150} = 4.0\\ \\mu\\text{m} \\]\n<p>The question intends the eyepiece reading to be taken as the size of the final image, which the total magnification relates to the object. (In a real microscope an eyepiece graticule is calibrated against a stage micrometer for each objective.)</p>\n<ul>\n<li>(D) 24 µm comes from \\(600/25\\), which adds the magnifications instead of multiplying them.</li>\n<li>(A) and (B) come from other wrong combinations.</li>\n</ul><p><b>Answer:</b> (C)</p>",
+   "key_used": [
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.6": {
+   "html": "<p><b>Identify the products</b> by energy cost and water loss:</p>\n<ul>\n<li><b>M</b> (high toxicity, cheapest to make, needs a lot of water to flush out) is <b>ammonia</b>. Ammonotelic animals are mostly aquatic: bony fish such as goldfish, and tadpoles.</li>\n<li><b>N</b> (moderate energy cost, moderate water loss) is <b>urea</b>. Ureotelic animals include mammals such as rats, cats, dogs and humans, and adult amphibians.</li>\n<li><b>O</b> (most expensive to make, almost no water lost, excreted as a paste) is <b>uric acid</b>. Uricotelic animals include birds, reptiles such as lizards and snakes, and insects.</li>\n</ul>\n<p>Goldfish – rat – lizard is ammonia – urea – uric acid, so (D) is correct.</p>\n<ul>\n<li>(A) Humans are ureotelic and pigeons are uricotelic.</li>\n<li>(B) Cockroaches are uricotelic.</li>\n<li>(C) Crows are uricotelic and dogs are ureotelic.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.7": {
+   "html": "<p><b>Idea:</b> the coding (sense) strand has the same sequence as the mRNA, with T in place of U. It is read 5'→3', one codon at a time. Each option is written 3'→5', so reverse it first and then translate.</p>\n<p><b>(A)</b> reversed is 5'-aaa cgc agc tgc tat tat tgg cat aaa-3'. That reads AAA (Lys), CGC (Arg), AGC (Ser), TGC (Cys), TAT (Tyr), TAT (Tyr), TGG (Trp), CAT (His), AAA (Lys) = <b>KRSCYYWHK</b>. This matches the peptide.</p>\n<p><b>The traps:</b></p>\n<ul>\n<li><b>(B)</b> shows the right codons in the right order but labelled 3'→5'. Read correctly from its 5' end, it is aaa tac ggt tat tat cgt cga cgc aaa, which gives K-Y-G-Y-Y-R-R-R-K.</li>\n<li><b>(C)</b> read 5'→3' gives F-A-S-T-M-L-M-M-F. Taken as a template strand, its mRNA would contain a stop codon.</li>\n<li><b>(D)</b> taken as a template strand gives mRNA AAG CGC AGU UGC GAC GAC UAA…, which is K-R-S-C-D-D-<i>stop</i>. That is not the peptide.</li>\n</ul><p><b>Answer:</b> (A)</p>",
+   "key_used": [
+    "A"
+   ],
+   "disagree": false
+  },
+  "2.8": {
+   "html": "<p><b>Principle (Ouchterlony double diffusion):</b> when two neighbouring wells react with the antibodies from the central well, the precipitin lines show how the two antigens are related.</p>\n<ul>\n<li>The lines <b>join smoothly</b> into a continuous corner when the two antigens are the same (identity).</li>\n<li>The lines <b>cross</b> when the antigens are different (non-identity), because each antigen–antibody pair precipitates on its own.</li>\n</ul>\n<p><b>Read the plate:</b></p>\n<ul>\n<li>The lines facing M and N, both X, meet at a smooth corner. This is identity, as expected.</li>\n<li>The line facing P meets M's line at a smooth corner, so <b>P is identical to M</b> and contains X.</li>\n<li>The line facing O crosses both N's line and P's line, with spurs extending past each other. So <b>O is not X</b>. The only other antibody in the central well is anti-Y, so the precipitate at O must be Y.</li>\n</ul>\n<p>So O has Y and P has X, which is option (D).</p>\n<ul>\n<li>(A) would make P cross M.</li>\n<li>(B) would make O join N smoothly.</li>\n<li>(C) is the reverse of what the plate shows.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.9": {
+   "html": "<p><b>What makes a good drug:</b> it should kill all the cancer cells at a dose that leaves normal cells alive. That needs a wide gap, a therapeutic window, between the two killing curves.</p>\n<p>Approximate concentration ranges read from the graph:</p>\n<table><tr><th>Compound</th><th>cancer cells die (nM)</th><th>normal cells die (nM)</th><th>window</th></tr>\n<tr><td>X (1 vs 4)</td><td>7 – 10</td><td>8 – 13</td><td>none: the curves overlap</td></tr>\n<tr><td>Y (2 vs 5)</td><td>11 – 18</td><td>32 – 46</td><td>about 18 – 32 nM</td></tr>\n<tr><td>Z (3 vs 6)</td><td>18 – 28</td><td>26 – 39</td><td>none: normal cells start dying before all cancer cells are dead</td></tr></table>\n<p>With <b>Y</b>, any dose between about 18 and 32 nM kills 100% of the cancer cells and 0% of the normal cells. So Y is the best candidate.</p>\n<ul>\n<li>(A) X is potent but kills normal cells almost as easily as cancer cells.</li>\n<li>(C) A mixture with X brings in X's toxicity to normal cells at low doses.</li>\n<li>(D) Z's curves overlap, so it cannot clear the tumour without harming normal cells.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  },
+  "2.10": {
+   "html": "<p><b>Reading a cladogram:</b> a trait marked at a point on the main line is shared by every group that branches off <i>after</i> that point and is missing in every group that branches off before it.</p>\n<ul>\n<li><b>M</b> is in salamander, lizard, mouse and chimp but not salmon. Lungs fit, along with the other tetrapod features.</li>\n<li><b>N</b> is in lizard, mouse and chimp but not salamander. Claws fit (amphibians lack true claws), and so does the amniotic egg.</li>\n<li><b>O</b> is in mouse and chimp but not lizard. Fur (hair) fits, and so do mammary glands.</li>\n<li><b>P</b> is in chimp only. An opposable thumb fits, and so do flat nails.</li>\n</ul>\n<p>So (D) is correct.</p>\n<ul>\n<li>(A) Nails at M would give them to the salamander, and jaws are shared with the salmon too.</li>\n<li>(B) The vertebral column is in the salmon too, mice are not bipedal, and mice also have mammary glands.</li>\n<li>(C) The vertebral column and jaws are also in the salmon, so they would have to be marked before the salmon branches off.</li>\n</ul><p><b>Answer:</b> (D)</p>",
+   "key_used": [
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.11": {
+   "html": "<p><b>Complementation test:</b> two recessive mutants are crossed.</p>\n<ul>\n<li>If the diploid grows (+), the mutations are in <b>different genes</b>. Each parent supplies a working copy of the gene the other lacks.</li>\n<li>If the diploid cannot grow (−), the mutations are in the <b>same gene</b>, because neither parent has a working copy.</li>\n</ul>\n<p>From the table:</p>\n<ul>\n<li>m1 × m3 is −, so they are in the same gene.</li>\n<li>m2 × m4 is −, so they are in the same gene.</li>\n<li>m1 × m2, m1 × m4, m2 × m3 and m3 × m4 are all +, so these pairs are in different genes.</li>\n</ul>\n<p>That gives two complementation groups, {m1, m3} and {m2, m4}, which means <b>two genes</b>.</p>\n<ul>\n<li>(A) False. Only two genes are affected, not three.</li>\n<li>(B) True. m1 and m3 fail to complement each other.</li>\n<li>(C) True. m2 and m4 are in the same gene, so they block the same enzyme step of lysine synthesis. They should show the same defect, for example building up the same intermediate.</li>\n<li>(D) True. m1 × m2 grows, so they are in different genes.</li>\n</ul><p><b>Answer:</b> (B), (C), (D)</p>",
+   "key_used": [
+    "B",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.12": {
+   "html": "<p><b>Key facts:</b></p>\n<ul>\n<li>Sex is set by incubation temperature: temperature-dependent sex determination.</li>\n<li>Adults live at most 5 years, so the 50 + 50 founders are all dead before the 10-year study ends. After that the population survives only if the lab-hatched offspring include <b>both</b> sexes.</li>\n<li>From the graphs, at 31 °C both P and Q give about 100% males. At 33 °C P gives about 50% males and Q gives 0% (all female). At 35 °C P gives 0% males (all female) and Q gives about 100% males.</li>\n</ul>\n<ul>\n<li><b>(A) True.</b> At 33 °C, P produces both sexes and keeps breeding. Q produces only females, so once the founder males die no more eggs are fertilised and Q dies out. P therefore has more males (Q ends with none).</li>\n<li><b>(B) False.</b> At 31 °C both species produce only males. Neither has an advantage, and both lose their females once the founders die, ending with no animals at all. \"More males in P\" is not true.</li>\n<li><b>(C) True.</b> This follows from (B). With all-male offspring, reproduction stops when the founder females die, so neither species lasts the 10 years.</li>\n<li><b>(D) True.</b> Alternating 31 °C and 35 °C gives P all-male batches in some years and all-female batches in others. Those cohorts can mate, so P persists. Q gives males at both temperatures, so it dies out. P therefore has more males.</li>\n</ul><p><b>Answer:</b> (A), (C), (D)</p>",
+   "key_used": [
+    "A",
+    "C",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.13": {
+   "html": "<p><b>The data:</b> birds with above-average body mass survived the cold spell better than smaller ones. Larger bodies have a smaller surface-to-volume ratio and more reserves, so they lose heat more slowly.</p>\n<ul>\n<li><b>(A) True.</b> Survival differs with a heritable trait, so the environment is selecting some individuals over others. That is natural selection.</li>\n<li><b>(B) False.</b> Disruptive selection would favour <i>both</i> extremes (very small and very large) over the average. Here only the large end was favoured.</li>\n<li><b>(C) True.</b> Selection favours one extreme, so the population's average mass shifts towards larger birds. That is directional selection.</li>\n<li><b>(D) False.</b> Stabilizing selection would favour average-sized birds and remove both extremes.</li>\n</ul><p><b>Answer:</b> (A), (C)</p>",
+   "key_used": [
+    "A",
+    "C"
+   ],
+   "disagree": false
+  },
+  "2.14": {
+   "html": "<p><b>Reading the diagram:</b></p>\n<ul>\n<li>Midge larvae eat <i>D. rosea</i>: + for the predator, − for the prey.</li>\n<li>Larval salamanders eat the larger <i>D. pulex</i>.</li>\n<li>The two <i>Daphnia</i> species harm each other (− −). That is competition.</li>\n<li>The dashed arrows show the salamander's <i>indirect</i> effects on <i>D. rosea</i> and the midge.</li>\n</ul>\n<ul>\n<li><b>(A) True.</b> The salamander eats <i>D. pulex</i>, which competes with <i>D. rosea</i>. Fewer competitors means more <i>D. rosea</i>, so the indirect effect is positive (the enemy of my competitor helps me).</li>\n<li><b>(B) True.</b> The larger <i>D. pulex</i> would otherwise be the stronger competitor. Predation on it holds its numbers down, so <i>D. rosea</i> is not pushed out and the two species can coexist. This is the keystone-predator effect.</li>\n<li><b>(C) False.</b> More resources would ease competition and support <i>more</i> <i>Daphnia</i>, and so more food for midge larvae and salamanders. Their numbers would rise, not fall.</li>\n<li><b>(D) True.</b> More <i>D. pulex</i> outcompetes and reduces <i>D. rosea</i>, which is the midge larvae's prey. So the midge population falls.</li>\n</ul><p><b>Answer:</b> (A), (B), (D)</p>",
+   "key_used": [
+    "A",
+    "B",
+    "D"
+   ],
+   "disagree": false
+  },
+  "2.15": {
+   "html": "<p><b>Pathway logic (epistasis):</b> pigment needs two steps. Precursor (white) → P1 (grey) needs enzyme X, and then P1 → P2 (black) needs enzyme Y. Active enzyme Z, from at least one \\(Z\\) allele, blocks the first step completely. A dominant allele is enough for each enzyme to be active.</p>\n<ul>\n<li><b>Male \\(XXyyZZ\\):</b> he makes enzyme X, but enzyme Z (\\(ZZ\\)) blocks the precursor → P1 step. No P1 is formed, so no P2 either. Whatever he has for Y, he stays <b>white</b>.</li>\n<li><b>Female \\(xxYYzz\\):</b> there is no inhibitor (\\(zz\\)), but with \\(xx\\) she has no working enzyme X, so no P1 is made. Enzyme Y has no substrate to act on. She is also <b>white</b>.</li>\n</ul>\n<ul>\n<li>(A) and (C) forget that Y needs P1, which neither animal can make.</li>\n<li>(D) ignores the inhibition by Z in the male.</li>\n</ul><p><b>Answer:</b> (B)</p>",
+   "key_used": [
+    "B"
+   ],
+   "disagree": false
+  }
+ }
+}
