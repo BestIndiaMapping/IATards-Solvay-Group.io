@@ -1049,7 +1049,9 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
-function csvCell(value){return '"'+String(value??'').replace(/"/g,'""')+'"';}
+function csvCell(value){
+ return '"'+String(value??'').replace(/"/g,'""')+'"';
+}
 function exportAnswers(){
  const id=attemptId||(attemptId='IAT26-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase());
  const exportedAt=Date.now();
@@ -1060,33 +1062,45 @@ function exportAnswers(){
  if(timeTrackingQuestion!==null&&timeTrackingStart){
   liveTimes[timeTrackingQuestion]=(liveTimes[timeTrackingQuestion]||0)+Math.max(0,exportedAt-timeTrackingStart);
  }
- const columns=['Record Type','Category','Field','Attempt ID','Exam','Question Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Time Spent (ms)','Visited','Marked for Review','Value'];
- const rows=[columns];
- const summary=(category,field,value)=>rows.push(['SUMMARY',category,field,id,'IAT 2026','','','','','','','','','','',value]);
+ const rows=[];
+ const add=(...values)=>rows.push(values);
+ const stamp=value=>value?new Date(value).toLocaleString():'Not recorded';
+ const duration=value=>{
+  const s=Math.max(0,Math.floor(Number(value)||0));
+  const h=Math.floor(s/3600),m=Math.floor((s%3600)/60),sec=s%60;
+  return h? h+'h '+m+'m '+sec+'s' : m? m+'m '+sec+'s' : sec+'s';
+ };
  const visitedCount=visited.size;
  const answeredCount=Object.keys(answers).filter(n=>answers[n]).length;
  const notVisitedCount=Q.filter(q=>!visited.has(q.n)).length;
  const notAnsweredCount=Q.filter(q=>visited.has(q.n)&&!answers[q.n]).length;
  const markedAnsweredCount=Q.filter(q=>marked.has(q.n)&&!!answers[q.n]).length;
  const markedUnansweredCount=Q.filter(q=>marked.has(q.n)&&!answers[q.n]).length;
- summary('ATTEMPT METADATA','Attempt ID',id);
- summary('ATTEMPT METADATA','Attempt Status',finished?'Completed':sessionStarted?'In Progress':'Not Started');
- summary('ATTEMPT METADATA','Started At',attemptStartedAt?new Date(startedAt).toISOString():'');
- summary('ATTEMPT METADATA','Exported At',new Date(exportedAt).toISOString());
- summary('ATTEMPT METADATA','Total Questions',Q.length);
- summary('ATTEMPT METADATA','Current Question Position',sessionStarted?current+1:'');
- summary('ATTEMPT METADATA','Elapsed Time (seconds)',elapsedSeconds);
- summary('ATTEMPT METADATA','Remaining Time (seconds)',remainingSeconds);
- summary('SESSION TRACKING','Questions Visited',visitedCount);
- summary('SESSION TRACKING','Questions Not Visited',notVisitedCount);
- summary('SESSION TRACKING','Questions Answered',answeredCount);
- summary('SESSION TRACKING','Visited but Unanswered',notAnsweredCount);
- summary('SESSION TRACKING','Marked for Review',marked.size);
- summary('SESSION TRACKING','Marked and Answered',markedAnsweredCount);
- summary('SESSION TRACKING','Marked and Unanswered',markedUnansweredCount);
- summary('SESSION TRACKING','Tab-away Incidents',tabAwayCount);
- summary('SESSION TRACKING','Tab-away Penalty (marks)',misconductDeduction);
- summary('SESSION TRACKING','Exam Forfeited',examForfeited?'Yes':'No');
+
+ // Section 1: a compact, human-readable attempt summary.
+ add('IAT 2026 — ATTEMPT REPORT');
+ add('Attempt details');
+ add('Attempt ID',id);
+ add('Exam','IAT 2026');
+ add('Status',finished?'Completed':sessionStarted?'In Progress':'Not Started');
+ add('Started at',stamp(attemptStartedAt||startedAt));
+ add('Exported at',stamp(exportedAt));
+ add('Elapsed time',duration(elapsedSeconds));
+ add('Time remaining',duration(remainingSeconds));
+ add('');
+ add('Session activity');
+ add('Total questions',Q.length);
+ add('Questions visited',visitedCount);
+ add('Questions not visited',notVisitedCount);
+ add('Questions answered',answeredCount);
+ add('Visited but unanswered',notAnsweredCount);
+ add('Marked for review',marked.size);
+ add('Marked and answered',markedAnsweredCount);
+ add('Marked and unanswered',markedUnansweredCount);
+ add('Tab-away incidents',tabAwayCount);
+ add('Tab-away penalty (marks)',misconductDeduction);
+ add('Exam forfeited',examForfeited?'Yes':'No');
+
  if(finished){
   const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
   const bonus=Q.filter(q=>Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n));
@@ -1096,30 +1110,40 @@ function exportAnswers(){
   const unanswered=scorable.length-correct-wrong;
   const score=correct*4-wrong+bonus.length*4-misconductDeduction;
   const maximum=(scorable.length+bonus.length)*4;
-  summary('SCORING SUMMARY','Total Score',score);
-  summary('SCORING SUMMARY','Maximum Score',maximum);
-  summary('SCORING SUMMARY','Correct',correct);
-  summary('SCORING SUMMARY','Incorrect',wrong);
-  summary('SCORING SUMMARY','Unanswered (Scored Questions)',unanswered);
-  summary('SCORING SUMMARY','Dropped Questions Awarded +4',bonus.length);
-  summary('SCORING SUMMARY','Excluded from Automatic Scoring',excluded.length);
+  add('');
+  add('Scoring summary');
+  add('Total score',score);
+  add('Maximum score',maximum);
+  add('Correct answers',correct);
+  add('Incorrect answers',wrong);
+  add('Unanswered (scored questions)',unanswered);
+  add('Dropped questions awarded +4',bonus.length);
+  add('Excluded from automatic scoring',excluded.length);
  }
+
+ // Section 2: a conventional question-by-question table, readable in
+ // spreadsheet apps and straightforward to import without JSON conversion.
+ add('');
+ add('QUESTION-BY-QUESTION RESPONSE LOG');
+ add('Attempt ID','Display position','Original question','Subject','Your answer','Correct answer','Result','Marks','Time spent (seconds)','Visited','Marked for review','Explanation / note');
  Q.forEach((q,i)=>{
   const choice=answers[q.n]||'';
   const key=answerKeyLabel(q.n);
   const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
   const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
-  const result=finished?(bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect'):statusLabel(q.n);
+  const result=finished?(bonus?'Dropped — +4 award':excluded?'Excluded — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect'):statusLabel(q.n);
   const marks=finished?(bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1):'';
   const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
-  rows.push(['QUESTION','QUESTION RESPONSE','Response Log',id,'IAT 2026',i+1,q.n,q.subj,choice,key,result,marks,liveTimes[q.n]||0,visited.has(q.n)?'Yes':'No',marked.has(q.n)?'Yes':'No',note]);
+  const secondsSpent=Math.round((liveTimes[q.n]||0)/100)/10;
+  add(id,i+1,q.n,q.subj,choice,key,result,marks,secondsSpent,visited.has(q.n)?'Yes':'No',marked.has(q.n)?'Yes':'No',note);
  });
+
  const csv='\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
  const url=URL.createObjectURL(blob);
  const a=document.createElement('a');
  a.href=url;
- a.download='IAT-2026_'+id+'_'+(finished?'result':'responses')+'.csv';
+ a.download='IAT-2026_'+id+'_attempt-report.csv';
  document.body.appendChild(a);a.click();a.remove();
  setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
