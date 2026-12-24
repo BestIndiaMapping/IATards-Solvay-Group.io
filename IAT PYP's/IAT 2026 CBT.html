@@ -825,6 +825,7 @@ function shuffleWithinSections(){
 }
 shuffleWithinSections();
 let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false,sessionStarted=false,examDeadline=null;
+let attemptId=null,attemptStartedAt=null;
 let tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
 const IAT2026_SESSION_KEY='solvay_iat_2026_session_v1';
 const questionTimeMs={};let timeTrackingQuestion=null,timeTrackingStart=0;
@@ -840,7 +841,7 @@ function saveSession(){
   localStorage.setItem(IAT2026_SESSION_KEY,JSON.stringify({
    version:1,started:true,deadline:examDeadline,seconds,current,
    order:Q.map(q=>q.n),answers,visited:[...visited],marked:[...marked],questionTimeMs:times,
-   tabAwaySince,tabAwayCount,misconductDeduction,examForfeited
+   tabAwaySince,tabAwayCount,misconductDeduction,examForfeited,attemptId,attemptStartedAt
   }));
  }catch(error){console.warn('IAT 2026 session could not be saved in this browser.',error);}
 }
@@ -860,6 +861,8 @@ function restoreSavedSession(){
  }
  const resume=confirm('An unfinished IAT 2026 attempt was found on this device. Resume your saved attempt?\\n\\nYour original timer will continue from when you left.');
  if(!resume){clearSavedSession();return;}
+ attemptId=typeof saved.attemptId==='string'&&saved.attemptId?saved.attemptId:('IAT26-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase());
+ attemptStartedAt=Number.isFinite(saved.attemptStartedAt)?saved.attemptStartedAt:(saved.deadline-10800000);
  const byId=new Map(Q.map(q=>[q.n,q]));
  Q.splice(0,Q.length,...saved.order.map(n=>byId.get(n)));
  current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;
@@ -1046,20 +1049,79 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+function csvCell(value){return '"'+String(value??'').replace(/"/g,'""')+'"';}
 function exportAnswers(){
- const rows=finished
-  ? [['Exam Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Explanation / note'],...Q.map((q,i)=>{
-     const key=answerKeyLabel(q.n);const choice=answers[q.n]||'';
-     const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
-     const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
-     const result=bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
-     const marks=bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1;
-     const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
-     return [i+1,q.n,q.subj,choice,key,result,marks,note];
-   })]
-  : [['Exam Position','Original Question','Subject','Your Answer','Status'],...Q.map((q,i)=>[i+1,q.n,q.subj,answers[q.n]||'',statusLabel(q.n)])];
- let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=finished?'iat_mock_test_1_october_2025_result_sheet.csv':'iat_mock_test_1_october_2025_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ const id=attemptId||(attemptId='IAT26-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase());
+ const exportedAt=Date.now();
+ const startedAt=attemptStartedAt||(examDeadline?examDeadline-10800000:exportedAt);
+ const elapsedSeconds=examDeadline?Math.max(0,Math.min(10800,Math.floor((exportedAt-startedAt)/1000))):0;
+ const remainingSeconds=sessionStarted?Math.max(0,Math.ceil((examDeadline-exportedAt)/1000)):seconds;
+ const liveTimes={...questionTimeMs};
+ if(timeTrackingQuestion!==null&&timeTrackingStart){
+  liveTimes[timeTrackingQuestion]=(liveTimes[timeTrackingQuestion]||0)+Math.max(0,exportedAt-timeTrackingStart);
+ }
+ const columns=['Record Type','Category','Field','Attempt ID','Exam','Question Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Time Spent (ms)','Visited','Marked for Review','Value'];
+ const rows=[columns];
+ const summary=(category,field,value)=>rows.push(['SUMMARY',category,field,id,'IAT 2026','','','','','','','','','','',value]);
+ const visitedCount=visited.size;
+ const answeredCount=Object.keys(answers).filter(n=>answers[n]).length;
+ const notVisitedCount=Q.filter(q=>!visited.has(q.n)).length;
+ const notAnsweredCount=Q.filter(q=>visited.has(q.n)&&!answers[q.n]).length;
+ const markedAnsweredCount=Q.filter(q=>marked.has(q.n)&&!!answers[q.n]).length;
+ const markedUnansweredCount=Q.filter(q=>marked.has(q.n)&&!answers[q.n]).length;
+ summary('ATTEMPT METADATA','Attempt ID',id);
+ summary('ATTEMPT METADATA','Attempt Status',finished?'Completed':sessionStarted?'In Progress':'Not Started');
+ summary('ATTEMPT METADATA','Started At',attemptStartedAt?new Date(startedAt).toISOString():'');
+ summary('ATTEMPT METADATA','Exported At',new Date(exportedAt).toISOString());
+ summary('ATTEMPT METADATA','Total Questions',Q.length);
+ summary('ATTEMPT METADATA','Current Question Position',sessionStarted?current+1:'');
+ summary('ATTEMPT METADATA','Elapsed Time (seconds)',elapsedSeconds);
+ summary('ATTEMPT METADATA','Remaining Time (seconds)',remainingSeconds);
+ summary('SESSION TRACKING','Questions Visited',visitedCount);
+ summary('SESSION TRACKING','Questions Not Visited',notVisitedCount);
+ summary('SESSION TRACKING','Questions Answered',answeredCount);
+ summary('SESSION TRACKING','Visited but Unanswered',notAnsweredCount);
+ summary('SESSION TRACKING','Marked for Review',marked.size);
+ summary('SESSION TRACKING','Marked and Answered',markedAnsweredCount);
+ summary('SESSION TRACKING','Marked and Unanswered',markedUnansweredCount);
+ summary('SESSION TRACKING','Tab-away Incidents',tabAwayCount);
+ summary('SESSION TRACKING','Tab-away Penalty (marks)',misconductDeduction);
+ summary('SESSION TRACKING','Exam Forfeited',examForfeited?'Yes':'No');
+ if(finished){
+  const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
+  const bonus=Q.filter(q=>Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n));
+  const excluded=Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n));
+  const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
+  const wrong=scorable.filter(q=>answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])).length;
+  const unanswered=scorable.length-correct-wrong;
+  const score=correct*4-wrong+bonus.length*4-misconductDeduction;
+  const maximum=(scorable.length+bonus.length)*4;
+  summary('SCORING SUMMARY','Total Score',score);
+  summary('SCORING SUMMARY','Maximum Score',maximum);
+  summary('SCORING SUMMARY','Correct',correct);
+  summary('SCORING SUMMARY','Incorrect',wrong);
+  summary('SCORING SUMMARY','Unanswered (Scored Questions)',unanswered);
+  summary('SCORING SUMMARY','Dropped Questions Awarded +4',bonus.length);
+  summary('SCORING SUMMARY','Excluded from Automatic Scoring',excluded.length);
+ }
+ Q.forEach((q,i)=>{
+  const choice=answers[q.n]||'';
+  const key=answerKeyLabel(q.n);
+  const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+  const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+  const result=finished?(bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect'):statusLabel(q.n);
+  const marks=finished?(bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1):'';
+  const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
+  rows.push(['QUESTION','QUESTION RESPONSE','Response Log',id,'IAT 2026',i+1,q.n,q.subj,choice,key,result,marks,liveTimes[q.n]||0,visited.has(q.n)?'Yes':'No',marked.has(q.n)?'Yes':'No',note]);
+ });
+ const csv='\\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\\r\\n');
+ const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download='IAT-2026_'+id+'_'+(finished?'result':'responses')+'.csv';
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
 function toggleConstants(){ $('constantsModal').classList.toggle('open') }
@@ -1172,6 +1234,8 @@ $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
  if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
  clearSavedSession();
+ attemptId='IAT26-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,10).toUpperCase();
+ attemptStartedAt=Date.now();
  tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;
  sessionStarted=true;
  examDeadline=Date.now()+seconds*1000;
