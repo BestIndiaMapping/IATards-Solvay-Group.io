@@ -929,21 +929,147 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
-function exportAnswers(){
- const rows=finished
-  ? [['Exam Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Explanation / note'],...Q.map((q,i)=>{
-     const key=answerKeyLabel(q.n);const choice=answers[q.n]||'';
-     const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
-     const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
-     const result=bonus?'DROPPED':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
-     const marks=bonus?'+3':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?3:-1;
-     const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
-     return [i+1,q.n,q.subj,choice,key,result,marks,note];
-   })]
-  : [['Exam Position','Original Question','Subject','Your Answer','Status'],...Q.map((q,i)=>[i+1,q.n,q.subj,answers[q.n]||'',statusLabel(q.n)])];
- let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=finished?'nest_2026_mock_result_sheet.csv':'nest_2026_mock_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+let nestExportAttemptId='';
+function csvCell(value){
+ return '"'+String(value??'').replace(/"/g,'""')+'"';
 }
+
+function exportAnswers(){
+ if(!nestExportAttemptId){
+  const stamp=new Date().toISOString().replace(/[-:T.Z]/g,'').slice(0,14);
+  const suffix=Math.random().toString(36).slice(2,7).toUpperCase();
+  nestExportAttemptId='NEST-2026-'+stamp+'-'+suffix;
+ }
+ const exportedAt=new Date().toISOString();
+ const total=Q.length;
+ const answered=Q.filter(q=>Boolean(answers[q.n])).length;
+ const visitedCount=Q.filter(q=>visited.has(q.n)).length;
+ const markedCount=Q.filter(q=>marked.has(q.n)).length;
+ const notVisited=total-visitedCount;
+ const notAnswered=total-answered;
+
+ const timeFor=q=>{
+  const running=(timeTrackingQuestion===q.n&&timeTrackingStart)
+   ?Math.max(0,Date.now()-timeTrackingStart):0;
+  return ((questionTimeMs[q.n]||0)+running)/1000;
+ };
+
+ const headers=[
+  'Record Type','Attempt ID','Exported At','Exam','Status',
+  'Field','Value','Subject','Exam Position','Original Question',
+  'Your Answer','Correct Answer','Response Status','Result',
+  'Marks','Time Spent (seconds)','Visited','Marked for Review',
+  'Explanation / Note'
+ ];
+ const rows=[headers];
+
+ const addMeta=(field,value)=>rows.push([
+  'Attempt Summary',nestExportAttemptId,exportedAt,'NEST 2026',
+  finished?'Submitted':'In Progress',field,value
+ ]);
+
+ addMeta('Total questions',total);
+ addMeta('Questions visited',visitedCount);
+ addMeta('Questions not visited',notVisited);
+ addMeta('Questions answered',answered);
+ addMeta('Questions unanswered',notAnswered);
+ addMeta('Marked for review',markedCount);
+ addMeta('Export type',finished?'Final result and response report':'In-progress response report');
+
+ if(finished){
+  const per={};
+
+  ranges.forEach(sec=>{
+   const qs=Q.filter(q=>q.subj===sec.name);
+   let correct=0,incorrect=0,bonus=0,excluded=0;
+
+   qs.forEach(q=>{
+    if(Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)){bonus++;return;}
+    if(Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)){excluded++;return;}
+    const choice=answers[q.n];
+    if(!choice)return;
+    if(isAnswerCorrect(q.n,choice))correct++;else incorrect++;
+   });
+
+   const unanswered=qs.length-correct-incorrect-bonus-excluded;
+   per[sec.name]={
+    correct,incorrect,unanswered,bonus,excluded,
+    score:correct*3-incorrect+bonus*3
+   };
+  });
+
+  const ranked=Object.entries(per).sort((a,b)=>b[1].score-a[1].score);
+  const counted=ranked.slice(0,3).map(([name])=>name);
+  const finalScore=counted.reduce((sum,name)=>sum+per[name].score,0);
+
+  const allCorrect=Object.values(per).reduce((sum,x)=>sum+x.correct,0);
+  const allIncorrect=Object.values(per).reduce((sum,x)=>sum+x.incorrect,0);
+  const allBonus=Object.values(per).reduce((sum,x)=>sum+x.bonus,0);
+  const allExcluded=Object.values(per).reduce((sum,x)=>sum+x.excluded,0);
+
+  addMeta('Correct answers (scorable)',allCorrect);
+  addMeta('Incorrect answers (scorable)',allIncorrect);
+  addMeta('Dropped questions awarded +3',allBonus);
+  addMeta('Excluded questions (not auto-scored)',allExcluded);
+  addMeta('Final NEST score (best 3 of 4 subjects)',finalScore+' / 180');
+  addMeta('Subjects counted',counted.join(' + '));
+
+  ranges.forEach(sec=>{
+   const x=per[sec.name];
+   rows.push([
+    'Subject Score',nestExportAttemptId,exportedAt,'NEST 2026','Submitted',
+    'Subject breakdown','',sec.name,'','','','','',
+    'Correct: '+x.correct+'; Incorrect: '+x.incorrect+
+    '; Unanswered: '+x.unanswered+'; Dropped: '+x.bonus+
+    '; Excluded: '+x.excluded,
+    x.score,'','','',''
+   ]);
+  });
+ }
+
+ rows.push(['','','','','','','','','','','','','','','','','','','']);
+ rows.push([
+  'Question Response Log',nestExportAttemptId,exportedAt,'NEST 2026',
+  finished?'Submitted':'In Progress','Question-by-question responses'
+ ]);
+
+ Q.forEach((q,i)=>{
+  const choice=answers[q.n]||'';
+  const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+  const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+  const key=finished?answerKeyLabel(q.n):'';
+
+  let result=finished
+   ?(bonus?'DROPPED':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect')
+   :'Not evaluated';
+
+  let marks=finished
+   ?(bonus?3:excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?3:-1)
+   :'';
+
+  const note=finished?(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||''):'';
+
+  rows.push([
+   'Question',nestExportAttemptId,exportedAt,'NEST 2026',
+   finished?'Submitted':'In Progress','', '',q.subj,i+1,q.n,
+   choice,key,statusLabel(q.n),result,marks,
+   timeFor(q).toFixed(1),visited.has(q.n)?'Yes':'No',
+   marked.has(q.n)?'Yes':'No',note
+  ]);
+ });
+
+ const csv='\uFEFF'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
+ const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;
+ a.download='NEST_2026_'+nestExportAttemptId+'_attempt-report.csv';
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+
 function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
 function toggleConstants(){ $('constantsModal').classList.toggle('open') }
 let calcExpr='',calcMemoryValue=0,calcLastValue=0,calcJustEvaluated=false,calcAngle='DEG',calcAwaitSeparator='';
