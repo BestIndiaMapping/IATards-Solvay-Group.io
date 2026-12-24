@@ -382,6 +382,12 @@ body.dark .solution-table td { border-color:#506176; }
 .q22-card .choice .option-text mjx-container { max-width:100%; overflow-x:auto; overflow-y:visible; vertical-align:middle; }
 .q22-card .choice .option-text mjx-container[display="true"] { display:block; text-align:left; margin:3px 0 !important; }
 .q22-card .choice .option-text img { max-width:100%; height:auto; object-fit:contain; }
+
+/* Shared session, review and results enhancements */
+.modal-card.results-modal-card{width:calc(100vw - 30px);max-width:1600px;height:calc(100vh - 30px);max-height:calc(100vh - 30px);overflow-y:auto;overscroll-behavior:contain}
+.feedback-embed{width:100%;height:720px;border:1px solid var(--border);border-radius:6px;background:#fff}
+.feedback-section{margin:22px 0 14px;padding-top:14px;border-top:1px solid var(--border)}
+@media(max-width:760px){.modal-card.results-modal-card{width:calc(100vw - 20px);height:calc(100vh - 20px);max-height:calc(100vh - 20px);padding:12px}.feedback-embed{height:680px}}
 </style>
 
 </head><body>
@@ -673,7 +679,8 @@ Test and/or to disciplinary action, which may include ban from future Tests / Ex
 <tr><td>1 ångström</td><td>Å</td><td>1 × 10⁻¹⁰</td><td>m</td></tr>
 </tbody></table></div><div class="constant-note">Some values are exact by SI definition; others are rounded reference values. Approximate quantities such as g, water density and speed of sound depend on local conditions. For numerical problems, follow any value or approximation explicitly supplied in the question.</div><div class="constant-modal-actions"><button class="btn primary" onclick="toggleConstants()">Close</button></div></div></div></div>
 <div class="modal image-modal" id="imageModal" onclick="this.classList.remove('open')"><img id="zoomImage" alt="Enlarged question figure"></div>
-<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and contributor solution notes are revealed after submission. INC OPT questions are excluded from automatic scoring; DROPPED questions receive the +4 award specified in the source solutions.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div></div></div>
+<div class="modal" id="submitReviewModal" onclick="if(event.target===this)closeSubmitReview()"><div class="modal-card" style="max-width:760px;max-height:90vh;overflow:auto"><h2>Submit Examination</h2><p style="color:var(--muted)">Review your responses before final submission.</p><div id="submitReviewContent"></div><div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px"><button class="btn" type="button" onclick="closeSubmitReview()">Return to Exam</button><button class="btn primary" type="button" onclick="confirmSubmitTest()">Submit Test</button></div></div></div>
+<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and contributor solution notes are revealed after submission. INC OPT questions are excluded from automatic scoring; DROPPED questions receive the +4 award specified in the source solutions.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div><section class="feedback-section"><h3>Share your feedback</h3><p class="result-note">Feedback is optional. Please do not include personal information.</p><iframe class="feedback-embed" title="Solvay Group feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSdazfNsBZYGhaILLYUCzHhuKckf5tlDfUBeyz9giV6_AWO82Q/viewform?embedded=true" loading="lazy">Loading feedback form…</iframe></section></div></div>
 <div class="modal" id="instructionsModal" onclick="if(event.target===this)showInstructions(false)"><div class="modal-card instructions-modal-card"><div><p align="left" style="
     width: 100%;
     border-collapse: collapse;
@@ -824,10 +831,56 @@ function shuffleWithinSections(){
 }
 shuffleWithinSections();
 let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false;
+let sessionStarted=false,examDeadline=0,tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
+
 const questionTimeMs={};let timeTrackingQuestion=null,timeTrackingStart=0;
 function accrueQuestionTime(){if(timeTrackingQuestion!==null&&timeTrackingStart){questionTimeMs[timeTrackingQuestion]=(questionTimeMs[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);}timeTrackingQuestion=Q[current]?.n??null;timeTrackingStart=Date.now();}
 function formatTimeMs(ms){const s=Math.floor((ms||0)/1000),m=Math.floor(s/60),r=s%60;return `${m}:${String(r).padStart(2,'0')}`;}
 function questionTime(n){return questionTimeMs[n]||0;}
+const SESSION_KEY="solvay_session_iat_2019_cbt_html_v1";
+const PAPER_KEY=SESSION_KEY+'_paper';
+function updateExamTimer(){const h=String(Math.floor(seconds/3600)).padStart(2,'0');const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');const ss=String(seconds%60).padStart(2,'0');$('timer').textContent=`${h}:${m}:${ss}`;}
+function savePaper(){try{localStorage.setItem(PAPER_KEY,JSON.stringify(Q));}catch(error){console.warn('Question paper could not be saved for reload recovery.',error);}}
+function saveSession(){
+ if(!sessionStarted||finished||!examDeadline)return;
+ try{const times={...questionTimeMs};if(timeTrackingQuestion!==null&&timeTrackingStart)times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);
+  localStorage.setItem(SESSION_KEY,JSON.stringify({version:1,started:true,deadline:examDeadline,seconds,current,order:Q.map(q=>q.n),answers,visited:[...visited],marked:[...marked],questionTimeMs:times,tabAwaySince,tabAwayCount,misconductDeduction,examForfeited}));
+ }catch(error){console.warn('Exam session could not be saved in this browser.',error);}
+}
+function clearSavedSession(){try{localStorage.removeItem(SESSION_KEY);localStorage.removeItem(PAPER_KEY);}catch(error){}}
+function showSubmitReview(){
+ const counts={'answered':0,'not-answered':0,'not-visited':0,'marked':0,'marked-answered':0};Q.forEach(q=>counts[status(q.n)]++);
+ const attempted=counts.answered+counts['marked-answered'];
+ const subjects=[...new Set(Q.map(q=>q.subj||q.subject||q.section||'Other'))];
+ const rows=subjects.map(name=>{const qs=Q.filter(q=>(q.subj||q.subject||q.section||'Other')===name);const done=qs.filter(q=>!!answers[q.n]).length;const markedCount=qs.filter(q=>marked.has(q.n)).length;return '<tr><td>'+esc(name)+'</td><td>'+qs.length+'</td><td>'+done+'</td><td>'+markedCount+'</td></tr>';}).join('');
+ $('submitReviewContent').innerHTML='<div class="result-summary" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))"><div class="result-stat"><strong>'+attempted+'</strong><span>Attempted</span></div><div class="result-stat"><strong>'+counts['not-answered']+'</strong><span>Visited, not answered</span></div><div class="result-stat"><strong>'+counts['not-visited']+'</strong><span>Not visited</span></div><div class="result-stat"><strong>'+counts.marked+'</strong><span>Marked for review</span></div><div class="result-stat"><strong>'+counts['marked-answered']+'</strong><span>Answered &amp; marked</span></div></div><h3 style="margin:16px 0 8px">Section-wise question count</h3><div style="overflow:auto"><table class="result-table" style="min-width:0"><thead><tr><th>Section</th><th>Questions in this exam</th><th>Attempted</th><th>Marked</th></tr></thead><tbody>'+rows+'</tbody></table></div><p class="result-note">Section counts reflect the exact paper currently loaded, including any customised section sizes. You can return to the exam without submitting.</p>';
+ $('submitReviewModal').classList.add('open');
+}
+function closeSubmitReview(){$('submitReviewModal').classList.remove('open')}
+function confirmSubmitTest(){closeSubmitReview();finishTest(true)}
+function processTabReturn(){
+ if(!sessionStarted||finished||tabAwaySince===null)return;const away=Date.now()-tabAwaySince;tabAwaySince=null;if(away<120000){saveSession();return;}
+ tabAwayCount=Math.min(4,tabAwayCount+1);
+ if(tabAwayCount===1)alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');
+ else if(tabAwayCount===2){misconductDeduction+=2;alert('TAB-AWAY PENALTY: This is your second incident. 2 marks have been deducted. A fourth incident cancels the exam.');}
+ else if(tabAwayCount===3){misconductDeduction+=2;alert('TAB-AWAY PENALTY: Another 2 marks have been deducted (4 marks total). Your next qualifying incident cancels the exam.');}
+ else{examForfeited=true;saveSession();alert('EXAM CANCELLED: This is your fourth qualifying tab-away incident. Your attempt has been forfeited.');finishTest(true);return;}
+ saveSession();
+}
+function restoreSavedSession(){
+ let saved;try{const raw=localStorage.getItem(SESSION_KEY);if(!raw)return;saved=JSON.parse(raw);}catch(error){clearSavedSession();return;}
+ if(!saved||saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||!Array.isArray(saved.order)){clearSavedSession();return;}
+ if(!Q.length){try{const paper=JSON.parse(localStorage.getItem(PAPER_KEY)||'null');if(Array.isArray(paper))Q.splice(0,Q.length,...paper);}catch(error){}}
+ const ids=Q.map(q=>q.n);if(!ids.length||saved.order.length!==ids.length||new Set(saved.order).size!==ids.length||saved.order.some(n=>!ids.includes(n))){clearSavedSession();return;}
+ if(!confirm('An unfinished exam was found on this device. Resume your saved attempt? Your original timer will continue.')){clearSavedSession();return;}
+ const byId=new Map(Q.map(q=>[q.n,q]));Q.splice(0,Q.length,...saved.order.map(n=>byId.get(n)));
+ current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;answers={};for(const [n,a] of Object.entries(saved.answers||{})){if(ids.includes(Number(n))&&['A','B','C','D'].includes(a))answers[n]=a;}
+ visited=new Set(Array.isArray(saved.visited)?saved.visited.filter(n=>ids.includes(n)):[]);marked=new Set(Array.isArray(saved.marked)?saved.marked.filter(n=>ids.includes(n)):[]);
+ for(const [n,ms] of Object.entries(saved.questionTimeMs||{}))if(ids.includes(Number(n))&&Number.isFinite(ms)&&ms>=0)questionTimeMs[n]=ms;
+ sessionStarted=true;tabAwaySince=Number.isFinite(saved.tabAwaySince)?saved.tabAwaySince:null;tabAwayCount=Math.max(0,Math.min(4,Number(saved.tabAwayCount)||0));misconductDeduction=Math.max(0,Number(saved.misconductDeduction)||0);examForfeited=saved.examForfeited===true;examDeadline=saved.deadline;seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+ $('preexamInstructions').classList.remove('active');$('preexamOverview').classList.remove('active');render();if(seconds<=0){finishTest(true);return;}startExamClock();processTabReturn();
+}
+
 const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 
@@ -935,7 +988,7 @@ function goTo(n){current=Math.max(0,Math.min(Q.length-1,n));render()}function ne
 function markAndNext(){if(finished)return;marked.add(Q[current].n);if(current<Q.length-1)current++;render()}
 function finishTest(auto=false){
  if(finished){$('summaryModal').classList.add('open');return;}
- if(!auto && !confirm('Submit and evaluate your answers now? Your responses will be locked after submission.'))return;
+ if(!auto){showSubmitReview();return;}
   accrueQuestionTime();timeTrackingQuestion=null;timeTrackingStart=0;
  const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
  const excluded=Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n));
@@ -943,8 +996,8 @@ function finishTest(auto=false){
  const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
  const wrong=scorable.filter(q=>answers[q.n] && !isAnswerCorrect(q.n,answers[q.n])).length;
  const unanswered=scorable.length-correct-wrong;
- const score=correct*4-wrong+bonus.length*4, maximum=(scorable.length+bonus.length)*4;
- finished=true;
+ const score=correct*4-wrong+bonus.length*4-misconductDeduction, maximum=(scorable.length+bonus.length)*4;
+ finished=true;sessionStarted=false;clearSavedSession();
  render();
  $('summaryText').innerHTML=`<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) = ${score} marks.</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
  clearMathTypeset($('resultRows'));$('resultRows').innerHTML=Q.map((q,i)=>{
@@ -1082,37 +1135,36 @@ document.querySelectorAll('input[name="interfaceMode"]').forEach(radio=>{
 });
 $('preexamInstructions').querySelector('.preexam-footer .preexam-next').addEventListener('click',showExamOverview);
 $('preexamOverview').querySelector('.preexam-footer .preexam-next:not(#beginExamButton)').addEventListener('click',showGeneralInstructions);
-$('preexamAgree').addEventListener('change',e=>{$('beginExamButton').disabled=!e.target.checked;});
+function updateBeginButtonState(){$('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value;}
+$('preexamAgree').addEventListener('change',updateBeginButtonState);$('preexamLanguage').addEventListener('change',updateBeginButtonState);updateBeginButtonState();
 $('beginExamButton').addEventListener('click',beginExam);
 function beginExam(){
- if(!$('preexamAgree').checked)return;
- $('preexamInstructions').classList.remove('active');
- $('preexamOverview').classList.remove('active');
- render();
- startExamClock();
+ if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
+ clearSavedSession();tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;
+ sessionStarted=true;examDeadline=Date.now()+seconds*1000;savePaper();
+ $('preexamInstructions').classList.remove('active');$('preexamOverview').classList.remove('active');
+ saveSession();render();startExamClock();
 }
 function startExamClock(){
- if(examClock)return;
- examClock=setInterval(()=>{
-  if(!finished&&seconds>0){
-   seconds--;
-   const h=String(Math.floor(seconds/3600)).padStart(2,'0');
-   const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
-   const ss=String(seconds%60).padStart(2,'0');
-   $('timer').textContent=`${h}:${m}:${ss}`;
-  }else if(!finished){
-   $('timer').textContent='00:00:00';
-   clearInterval(examClock);
-   finishTest(true);
-  }
+ if(examClock)return;updateExamTimer();
+ let saveTick=0;examClock=setInterval(()=>{if(finished){clearInterval(examClock);examClock=null;return;}
+  seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));updateExamTimer();
+  if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}
+  if(++saveTick%5===0)saveSession();
  },1000);
 }
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
 </script>
 <script>window.addEventListener('wheel', function(event) {
+  // Keep the exam page fixed, but allow scrolling inside the results modal.
+  if (event.target.closest && event.target.closest('#summaryModal .results-modal-card')) return;
   event.preventDefault();
-}, { passive: false });</script>
+}, { passive: false });
+document.addEventListener('visibilitychange',()=>{if(!sessionStarted||finished)return;if(document.visibilityState==='hidden'){if(tabAwaySince===null)tabAwaySince=Date.now();saveSession();}else if(document.visibilityState==='visible')processTabReturn();});
+window.addEventListener('beforeunload',saveSession);
+restoreSavedSession();
+</script>
 </body></html>
 
 
