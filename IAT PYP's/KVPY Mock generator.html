@@ -1017,21 +1017,234 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+
+let kvpyExportAttemptId = '';
+
 function exportAnswers(){
- const rows=finished
-  ? [['Exam Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Explanation / note'],...Q.map((q,i)=>{
-     const key=answerKeyLabel(q.n);const choice=answers[q.n]||'';
-     const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
-     const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
-     const result=bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
-     const marks=bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1;
-     const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
-     return [i+1,q.orig||q.n,q.subj,choice,key,result,marks,note];
-   })]
-  : [['Exam Position','Original Question','Subject','Your Answer','Status'],...Q.map((q,i)=>[i+1,q.orig||q.n,q.subj,answers[q.n]||'',statusLabel(q.n)])];
- let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=finished?'solvay_random_pyq_result_sheet.csv':'solvay_random_pyq_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+
+ if(!kvpyExportAttemptId){
+  const stamp=new Date().toISOString().replace(/[-:TZ.]/g,'').slice(0,14);
+  const suffix=Math.random().toString(36).slice(2,7).toUpperCase();
+  kvpyExportAttemptId='KVPY-'+stamp+'-'+suffix;
+ }
+
+ function csvCell(value){
+  let s=value==null?'':String(value);
+  if(typeof value==='string' && /^[=+\-@\t\r]/.test(s))s="'"+s;
+  return '"'+s.replace(/"/g,'""')+'"';
+ }
+
+ const exportedAt=new Date().toISOString();
+ const candidate=$('mockCandidate')?.value||'';
+ const attemptStatus=examForfeited?'Forfeited':finished?'Submitted':'In Progress';
+
+ const total=Q.length;
+ const answered=Q.filter(q=>!!answers[q.n]).length;
+ const visitedCount=Q.filter(q=>visited.has(q.n)).length;
+ const markedCount=Q.filter(q=>marked.has(q.n)).length;
+
+ const headers=[
+  'Record Type','Attempt ID','Candidate','Exported At',
+  'Exam','Attempt Status','Field','Value',
+  'Exam Position','Original Question','Internal Question ID',
+  'Source Question ID','Subject','Your Answer','Correct Answer',
+  'Result','Marks','Time Spent (seconds)',
+  'Visited','Marked for Review','Explanation / Note'
+ ];
+
+ const rows=[headers];
+
+ function addSummary(field,value){
+  const row=[
+   'Attempt Summary',kvpyExportAttemptId,candidate,exportedAt,
+   'KVPY Random Mock',attemptStatus,field,value
+  ];
+  rows.push([...row,...Array(headers.length-row.length).fill('')]);
+ }
+
+ // SESSION SUMMARY
+ addSummary('Total questions',total);
+ addSummary('Questions visited',visitedCount);
+ addSummary('Questions not visited',total-visitedCount);
+ addSummary('Questions answered',answered);
+ addSummary('Questions unanswered',total-answered);
+ addSummary('Marked for review',markedCount);
+ addSummary('Time remaining at export (seconds)',seconds);
+ addSummary('Tab-away incidents',tabAwayCount);
+ addSummary('Misconduct deduction',misconductDeduction);
+ addSummary('Exam forfeited',examForfeited?'Yes':'No');
+
+ // FINAL SCORING SUMMARY
+ if(finished){
+
+  const scorable=Q.filter(q=>
+   Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)
+  );
+
+  const excluded=Q.filter(q=>
+   Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)
+  );
+
+  const bonus=Q.filter(q=>
+   Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)
+  );
+
+  const correct=scorable.filter(q=>
+   isAnswerCorrect(q.n,answers[q.n])
+  ).length;
+
+  const wrong=scorable.filter(q=>
+   answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])
+  ).length;
+
+  const unanswered=scorable.length-correct-wrong;
+
+  const rawScore=correct*4-wrong+bonus.length*4;
+  const finalScore=rawScore-misconductDeduction;
+  const maximum=(scorable.length+bonus.length)*4;
+
+  addSummary('Scorable questions',scorable.length);
+  addSummary('Correct answers',correct);
+  addSummary('Incorrect answers',wrong);
+  addSummary('Unanswered scorable questions',unanswered);
+  addSummary('Dropped questions awarded +4',bonus.length);
+  addSummary('Excluded questions',excluded.length);
+  addSummary('Raw score before penalties',rawScore);
+  addSummary('Misconduct deduction',misconductDeduction);
+  addSummary('Final score',finalScore+' / '+maximum);
+
+  // SUBJECT-WISE BREAKDOWN
+  ranges.forEach(sec=>{
+
+   const qs=Q.filter(q=>q.subj===sec.name);
+
+   const sq=qs.filter(q=>
+    Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)
+   );
+
+   const b=qs.filter(q=>
+    Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)
+   );
+
+   const e=qs.filter(q=>
+    Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)
+   );
+
+   const c=sq.filter(q=>
+    isAnswerCorrect(q.n,answers[q.n])
+   ).length;
+
+   const w=sq.filter(q=>
+    answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])
+   ).length;
+
+   const u=sq.length-c-w;
+   const score=c*4-w+b.length*4;
+
+   const row=[
+    'Subject Summary',kvpyExportAttemptId,candidate,exportedAt,
+    'KVPY Random Mock',attemptStatus,
+    'Subject breakdown',
+    'Correct: '+c+'; Incorrect: '+w+
+    '; Unanswered: '+u+'; Dropped: '+b.length+
+    '; Excluded: '+e.length,
+    '', '', '', '', sec.name, '', '', '', score, '', '', '', ''
+   ];
+
+   rows.push(row);
+  });
+ }
+
+ // QUESTION-BY-QUESTION RESPONSE LOG
+ Q.forEach((q,i)=>{
+
+  const choice=answers[q.n]||'';
+  const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+  const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+
+  const key=finished?answerKeyLabel(q.n):'';
+
+  let result='Not evaluated';
+  let marks='';
+
+  if(finished){
+   if(bonus){
+    result='DROPPED — +4 award';
+    marks=4;
+   }else if(excluded){
+    result='INC OPT — not auto-scored';
+    marks='';
+   }else if(!choice){
+    result='Unanswered';
+    marks=0;
+   }else if(isAnswerCorrect(q.n,choice)){
+    result='Correct';
+    marks=4;
+   }else{
+    result='Incorrect';
+    marks=-1;
+   }
+  }
+
+  const running=
+   timeTrackingQuestion===q.n&&timeTrackingStart
+   ?Math.max(0,Date.now()-timeTrackingStart):0;
+
+  const timeSpent=
+   ((questionTimeMs[q.n]||0)+running)/1000;
+
+  const note=finished
+   ?(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'')
+   :'';
+
+  rows.push([
+   'Question Response',
+   kvpyExportAttemptId,
+   candidate,
+   exportedAt,
+   'KVPY Random Mock',
+   attemptStatus,
+   '',
+   '',
+   i+1,
+   q.orig||q.n,
+   q.n,
+   q.sourceId||'',
+   q.subj,
+   choice,
+   key,
+   result,
+   marks,
+   timeSpent.toFixed(1),
+   visited.has(q.n)?'Yes':'No',
+   marked.has(q.n)?'Yes':'No',
+   note
+  ]);
+
+ });
+
+ // CSV GENERATION
+ const csv='\uFEFF'+rows.map(row=>
+  row.map(csvCell).join(',')
+ ).join('\r\n');
+
+ const blob=new Blob([csv],{
+  type:'text/csv;charset=utf-8;'
+ });
+
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+
+ a.href=url;
+ a.download='KVPY_'+kvpyExportAttemptId+'_attempt-report.csv';
+
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
+
 function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
 function toggleConstants(){ $('constantsModal').classList.toggle('open') }
 let calcExpr='',calcMemoryValue=0,calcLastValue=0,calcJustEvaluated=false,calcAngle='DEG',calcAwaitSeparator='';

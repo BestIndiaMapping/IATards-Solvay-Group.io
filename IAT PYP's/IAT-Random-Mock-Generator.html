@@ -999,21 +999,289 @@ function filterResultRows(filter){document.querySelectorAll('#resultRows tr').fo
 function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
 function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
 function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+
+let iatMockExportAttemptId = '';
+
 function exportAnswers(){
- const rows=finished
-  ? [['Exam Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Explanation / note'],...Q.map((q,i)=>{
-     const key=answerKeyLabel(q.n);const choice=answers[q.n]||'';
-     const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
-     const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
-     const result=bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
-     const marks=bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1;
-     const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
-     return [i+1,q.n,q.subj,choice,key,result,marks,note];
-   })]
-  : [['Exam Position','Original Question','Subject','Your Answer','Status'],...Q.map((q,i)=>[i+1,q.n,q.subj,answers[q.n]||'',statusLabel(q.n)])];
- let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=finished?'iat_mock_test_1_october_2025_result_sheet.csv':'iat_mock_test_1_october_2025_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+ if(!Q.length)return;
+
+ // Keep the same report ID if the user exports more than once.
+ if(!iatMockExportAttemptId){
+  iatMockExportAttemptId='IAT-'+Date.now()+'-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ }
+
+ const exportedAt=new Date().toISOString();
+ const candidate=$('mockCandidate')?.value.trim()||'Candidate';
+
+ const csvCell=value=>'"'+String(value??'').replace(/"/g,'""')+'"';
+ const rows=[];
+
+ const headers=[
+  'Record Type','Section / Subject','Metric','Value',
+  'Exam Position','Generated Question','Source Year','Subject',
+  'Source Question','Source Question ID','Source Label',
+  'Your Answer','Correct Answer','Response Status',
+  'Result','Marks','Time Spent','Visited',
+  'Marked for Review','Explanation / Note'
+ ];
+
+ function addRow(values=[]){
+  const row=Array(20).fill('');
+  values.forEach((v,i)=>{if(i<20)row[i]=v??'';});
+  rows.push(row);
+ }
+
+ // -------------------------
+ // ATTEMPT SUMMARY
+ // -------------------------
+
+ const sourceYears=[...new Set(
+  Q.map(q=>Number(q.sourceYear)).filter(Number.isFinite)
+ )].sort((a,b)=>a-b);
+
+ const scorable=Q.filter(q=>
+  Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)
+ );
+
+ const bonus=Q.filter(q=>
+  Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)
+ );
+
+ const excluded=Q.filter(q=>
+  Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)
+ );
+
+ const correct=scorable.filter(q=>
+  isAnswerCorrect(q.n,answers[q.n])
+ ).length;
+
+ const wrong=scorable.filter(q=>
+  answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])
+ ).length;
+
+ const unanswered=scorable.length-correct-wrong;
+
+ const rawScore=correct*4-wrong+bonus.length*4;
+ const finalScore=rawScore-misconductDeduction;
+ const maximum=(scorable.length+bonus.length)*4;
+
+ const answered=Q.filter(q=>Boolean(answers[q.n])).length;
+ const visitedCount=Q.filter(q=>visited.has(q.n)).length;
+ const unvisited=Q.length-visitedCount;
+
+ addRow(['REPORT','IAT Random Mock Generator','']);
+ addRow(['ATTEMPT SUMMARY','','','']);
+ addRow(['Attempt ID','','',iatMockExportAttemptId]);
+ addRow(['Candidate','','',candidate]);
+ addRow(['Exported At','','',exportedAt]);
+ addRow(['Attempt Status','','',finished?'Submitted':'In Progress']);
+ addRow(['Source Years Used','','',sourceYears.join(', ')||'Not available']);
+ addRow(['Total Questions','','',Q.length]);
+ addRow(['Answered Questions','','',answered]);
+ addRow(['Unanswered Questions','','',Q.length-answered]);
+ addRow(['Visited Questions','','',visitedCount]);
+ addRow(['Not Visited Questions','','',unvisited]);
+ addRow(['Marked for Review','','',marked.size]);
+ addRow(['Remaining Time (seconds)','','',seconds]);
+ addRow(['Tab-Away Incidents','','',tabAwayCount]);
+ addRow(['Misconduct Deduction','','',misconductDeduction]);
+ addRow(['Exam Forfeited','','',examForfeited?'Yes':'No']);
+
+ if(finished){
+  addRow(['Answer-Key-Scored Questions','','',scorable.length]);
+  addRow(['Correct Answers','','',correct]);
+  addRow(['Incorrect Answers','','',wrong]);
+  addRow(['Unanswered Scored Questions','','',unanswered]);
+  addRow(['Dropped Questions (+4 each)','','',bonus.length]);
+  addRow(['Excluded Questions','','',excluded.length]);
+  addRow(['Raw Score','','',rawScore]);
+  addRow(['Final Score','','',finalScore]);
+  addRow(['Maximum Available Marks','','',maximum]);
+ }else{
+  addRow(['Scoring Summary','','','Not available until submission']);
+ }
+
+ // -------------------------
+ // SOURCE YEAR BREAKDOWN
+ // -------------------------
+
+ addRow([]);
+ addRow(['SOURCE YEAR BREAKDOWN','','','']);
+
+ for(const year of sourceYears){
+  const yearQuestions=Q.filter(q=>Number(q.sourceYear)===year);
+  const yearAnswered=yearQuestions.filter(q=>Boolean(answers[q.n])).length;
+
+  addRow([
+   'SOURCE YEAR',String(year),'Questions',yearQuestions.length
+  ]);
+
+  addRow([
+   'SOURCE YEAR',String(year),'Answered',yearAnswered
+  ]);
+
+  addRow([
+   'SOURCE YEAR',String(year),'Unanswered',yearQuestions.length-yearAnswered
+  ]);
+ }
+
+ // -------------------------
+ // SUBJECT-WISE SUMMARY
+ // -------------------------
+
+ addRow([]);
+ addRow(['SUBJECT SUMMARY','','','']);
+
+ for(const section of ranges){
+  const subjectQuestions=Q.filter(q=>q.subj===section.name);
+  const subjectScorable=subjectQuestions.filter(q=>
+   Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)
+  );
+  const subjectBonus=subjectQuestions.filter(q=>
+   Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)
+  );
+  const subjectExcluded=subjectQuestions.filter(q=>
+   Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n)
+  );
+
+  const subjectCorrect=subjectScorable.filter(q=>
+   isAnswerCorrect(q.n,answers[q.n])
+  ).length;
+
+  const subjectWrong=subjectScorable.filter(q=>
+   answers[q.n]&&!isAnswerCorrect(q.n,answers[q.n])
+  ).length;
+
+  const subjectUnanswered=subjectScorable.length-subjectCorrect-subjectWrong;
+  const subjectRaw=subjectCorrect*4-subjectWrong+subjectBonus.length*4;
+  const subjectMaximum=(subjectScorable.length+subjectBonus.length)*4;
+
+  const subjectYears=[...new Set(
+   subjectQuestions.map(q=>Number(q.sourceYear)).filter(Number.isFinite)
+  )].sort((a,b)=>a-b);
+
+  addRow(['SUBJECT',section.name,'Total Questions',subjectQuestions.length]);
+  addRow(['SUBJECT',section.name,'Source Years',subjectYears.join(', ')]);
+  addRow(['SUBJECT',section.name,'Answer-Key-Scored',subjectScorable.length]);
+  addRow(['SUBJECT',section.name,'Correct',subjectCorrect]);
+  addRow(['SUBJECT',section.name,'Incorrect',subjectWrong]);
+  addRow(['SUBJECT',section.name,'Unanswered',subjectUnanswered]);
+  addRow(['SUBJECT',section.name,'Dropped (+4)',subjectBonus.length]);
+  addRow(['SUBJECT',section.name,'Excluded',subjectExcluded.length]);
+
+  if(finished){
+   addRow(['SUBJECT',section.name,'Raw Marks',subjectRaw]);
+   addRow(['SUBJECT',section.name,'Maximum Marks',subjectMaximum]);
+  }
+ }
+
+ // -------------------------
+ // INDIVIDUAL QUESTION LOG
+ // -------------------------
+
+ addRow([]);
+ addRow(['QUESTION RESPONSE LOG','','','']);
+ addRow(headers);
+
+ Q.forEach((q,i)=>{
+  const choice=answers[q.n]||'';
+  const key=finished?answerKeyLabel(q.n):'';
+
+  const isBonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+  const isExcluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+  const hasKey=Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n);
+
+  let result='';
+  let marks='';
+
+  if(!finished){
+   result=statusLabel(q.n);
+  }else if(isBonus){
+   result='DROPPED — award';
+   marks='+4';
+  }else if(isExcluded){
+   result='Excluded — not auto-scored';
+   marks='—';
+  }else if(!hasKey){
+   result='No answer key — not scored';
+   marks='—';
+  }else if(!choice){
+   result='Unanswered';
+   marks='0';
+  }else if(isAnswerCorrect(q.n,choice)){
+   result='Correct';
+   marks='+4';
+  }else{
+   result='Incorrect';
+   marks='-1';
+  }
+
+  // Include time spent on the currently open question as well.
+  let timeMs=questionTime(q.n);
+
+  if(timeTrackingQuestion===q.n&&timeTrackingStart){
+   timeMs+=Math.max(0,Date.now()-timeTrackingStart);
+  }
+
+  const totalSeconds=Math.floor(timeMs/1000);
+  const timeSpent=Math.floor(totalSeconds/60)+':'+
+   String(totalSeconds%60).padStart(2,'0');
+
+  const sourceQuestion=q.sourceQuestionNumber??'';
+  const sourceLabel=q.sourceQuestionLabel||q.orig||'';
+  const note=finished
+   ?(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'')
+   :'';
+
+  addRow([
+   'QUESTION',
+   '',
+   '',
+   '',
+   i+1,
+   q.n,
+   q.sourceYear??'',
+   q.subj||'',
+   sourceQuestion,
+   q.generatedSourceId||'',
+   sourceLabel,
+   choice,
+   key,
+   statusLabel(q.n),
+   result,
+   marks,
+   timeSpent,
+   visited.has(q.n)?'Yes':'No',
+   marked.has(q.n)?'Yes':'No',
+   note
+  ]);
+ });
+
+ // -------------------------
+ // DOWNLOAD CSV
+ // -------------------------
+
+ const csv='\uFEFF'+rows
+  .map(row=>row.map(csvCell).join(','))
+  .join('\r\n');
+
+ const blob=new Blob([csv],{
+  type:'text/csv;charset=utf-8;'
+ });
+
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+
+ a.href=url;
+ a.download=`IAT_Random_Mock_${iatMockExportAttemptId}_${finished?'Result':'Progress'}.csv`;
+
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
+
 function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
 function toggleConstants(){ $('constantsModal').classList.toggle('open') }
 let calcExpr='',calcMemoryValue=0,calcLastValue=0,calcJustEvaluated=false,calcAngle='DEG',calcAwaitSeparator='';
