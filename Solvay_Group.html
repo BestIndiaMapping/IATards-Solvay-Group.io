@@ -1,0 +1,536 @@
+<!DOCTYPE HTML>
+<!--
+	Stellar by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+
+	<link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css">
+<html>
+	<head>
+		<title>IAT Solvay group - Main Page</title>
+		<meta charset="utf-8" />
+		<meta name="google-site-verification" content="k1UWf-ZTuV1o2QlbWQjMyalNP0-WD136zEnVvJEy2qA" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="Main site/html5up-stellar/assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="Main site/html5up-stellar/assets/css/noscript.css" /></noscript>
+	</head>
+<style>
+	.SM{
+    color: black;
+      text-decoration: none;
+      border-radius: 6px;
+      background-color: aliceblue;
+      display: flex;
+      width: 250px;
+      align-items: center;
+      justify-content: space-evenly;
+}
+.SM2[open] .D {
+    opacity: 1;
+    transform: translateX(0);}
+	.SM:hover{
+border-color: 2px rgb(250, 249, 188);
+text-shadow: 0 0 3px rgb(134, 178, 255);
+box-shadow:0 0 3px rgb(134, 178, 255) ;
+}
+.SM2
+{
+    list-style: none;
+    margin-top: 58px;
+    position: fixed;
+    z-index: 9999000;
+    top: 0;
+    left: 0;
+    margin-left: 20px; 
+    width: 150px;
+    height: 100%;
+    overflow: auto;
+
+    border-radius: 0 10px 10px 0;
+    transition: width 0.25s ease-in-out;
+}
+.SM2 summary {
+    list-style: none;
+	padding-left: 10px;
+}
+
+.SM2 summary::-webkit-details-marker {
+    display: none;
+}
+
+.SM2 summary::marker {
+    content: "";
+}
+.Menu{
+    color: white; 
+    transition: width 0.35s ease-in-out;
+    min-width: 130px;
+    cursor: pointer;
+    z-index: 99;
+    position: relative;
+  background: rgba(164, 164, 164, 0.4);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+}
+.Menu:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+	
+}
+
+.SM2[open]{
+width: 350px;
+background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
+border-right: 3px solid #58585877;
+margin-left: 0px;
+margin-top: 0%;
+color: black;
+box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
+}
+.SM2[open] .Menu{
+    border: none;
+	background:none;
+  	backdrop-filter:none;
+}
+.Detanim{interpolate-size: allow-keywords;}
+.Detanim::details-content{
+    block-size: 0;
+  opacity: 0;
+  overflow-y: clip;
+  transition: 
+    block-size 0.35s ease-in-out,
+    opacity 0.35s ease,
+    content-visibility 0.35s allow-discrete;
+}
+.Detanim[open]::details-content{
+
+    block-size: auto;
+  opacity: 1;
+}
+
+.SM2[open] .Menu{
+     color: rgb(0, 0, 0); border-radius: 6px;
+     margin-top: 0%;
+     
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }}
+
+@keyframes details{
+    0%{
+        size: 0%;opacity: 0;
+    }
+    100%{
+        size: 100%;opacity: 1;
+    }
+}
+@keyframes Anim
+{
+    0%
+    {
+        background: transparent;
+        opacity: 0;
+        left:-10000px;
+        top:0px;
+    }
+    100%
+    {
+        background-color:rgba(23, 23, 23, 0);
+        left:0px;
+        top:0px;
+        opacity: 1;
+    }
+}
+	.hhhh{
+		text-align: left !important;
+		
+	}
+	.alpha{
+		text-decoration: underline;
+		text-decoration-color: transparent;
+		transition: text-decoration 0.35s ease-in-out;
+	}
+	.alpha:hover{
+		text-decoration-color: rgb(103, 103, 103);
+	}
+	.glass2{
+		background-color: #dddddd;
+		transition: box-shadow 0.25s ease-in-out, background-color 0.25s ease-in-out, backdrop-filter 0.25s ease-in-out;
+		border-radius: 8px;
+		box-shadow:none ;
+		position: relative;
+	}
+	.glass2:hover {
+	position: relative;
+	background: rgba(255, 255, 255, 0.15);
+	backdrop-filter: blur(4px) saturate(120%);
+	-webkit-backdrop-filter: blur(4px) saturate(120%);
+	border-radius: 8px;
+	box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+				inset 0 1px 6px rgba(255, 255, 255, 0.25);}
+	.glass {
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 2rem;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+}
+
+</style>
+	<body class="is-preload " style="font-family:Latin Modern Roman;">
+
+		<!-- Wrapper -->
+			<div id="wrapper" >
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<span class="logo"><h1 style="color:white;">The IATtards Solvay Group</h1></span>
+						
+						
+
+					</header>
+					<details class="SM2" style="list-style: none; background-color: transparent; text-align: left;"> <summary style="padding-left: 0;"><div style="padding: 5px;" class="Menu">☰ Menu</div></summary><br>
+						
+    <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
+    <br>
+    <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
+   		<img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;">View our reddit: r/IATards</a><br>
+   	<a href="https://discord.gg/mQGPjVYQgf"
+   	target="_blank"
+   	class="SM" style="color:black !important;">
+   	<img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png"
+        style="width: 55px;
+               height: 55px;">
+   Join Our Discord: r/IATards
+	</a><br>
+    </div>
+    <br>
+<div class="D"><details style="list-style: none;" class="Detanim">
+    
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Credits where due</summary>
+     <ul>
+        <li>u/Profprac for leading and organising</li>
+        <li>u/ASClasher for designing the websites and CBT's (Hey thats me!)</li>
+        <li>u/Image_Similar and  u/Luna_Carina for allowing association of the project as the official portal for Solvay</li>
+     </ul>
+    </details></div>
+<br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">
+        <a href="https://github.com/BestIndiaMapping/Solvay-IAT-Mocks---CBT-interface.io" target="_blank" style="text-decoration: none;color: black;" >Github Repository</a>
+    </summary>
+
+    </details>
+</div><br>
+<div class="D">
+    <details style="list-style: none; text-decoration:none; color:black;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Usefull Links</summary><br>
+        <p style="margin-left:15px;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="text-decoration:none; color:black;">Preview of Exam Interface</a></p><br>
+        <p style="margin-left:15px;"><a href="https://www.tcsion.com/OnlineAssessment/ScientificCalculator/Calculator.html" target="_blank" style="text-decoration:none; color:black;">Preview of calculator</a></p>
+        
+    </details>
+</div><br>
+<div class="D">
+    <details style="list-style: none; text-decoration:none; color:black;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">CBT Mock Tests</summary><br>
+        <p style="margin-left:15px;"><a href="CBT Test.html" target="_blank" style="text-decoration:none; color:black;">Check out Our CBT Tests</a></p><br>
+         <p style="margin-left:15px;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/IAT%20PYP's/IAT%20PYP%20Mock%20test%20display%20skeleton.html" target="_blank" style="text-decoration:none; color:black;">Check out Our PYP CBT's</a></p><br>
+    </details>
+</div>
+
+<br>
+</details>
+<div>
+				<!-- Nav -->
+					<nav id="nav" style="z-index: 999;">
+						<ul>
+							<li class="glass2"><a href="#intro" class="active">Introduction</a></li>
+							<li class="glass2"><a href="#first">Name and History</a></li>
+							<li class="glass2"><a href="#second">Membership Eligibility</a></li>
+							<li class="glass2"><a href="#cta">Members and Mock tests</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Introduction -->
+							<section id="intro" class="main">
+								<div class="spotlight">
+									<div class="content">
+										<p class="alpha">The IATtards Solvay Group (Formerly: IATtards Mocking Committee), or informally, Solvay Group is a group of ex-IATtards, ex-NESTtards who specifically create material within the IATtards sphere for aspirants and students in general and, promote collaboration between the research institutes.</p>
+										
+									</div>
+									<span class="image"><img src="https://preview.redd.it/72mpmbas9log1.jpeg?width=1280&height=926&format=pjpg&auto=webp&s=cf33421495ee682c1e6e3781890cf3910a424727" alt="" /></span>
+								</div>
+							</section>
+
+						<!-- First Section -->
+							<section id="first" class="main special">
+								<header class="major">
+									<h2>Name and History</h2>
+								</header>
+								<p>Founded in October 2025 as a way to support students in their academic journey in the pure, basic and applied sciences. The founding members were:<br><b><i> u/ProfPrac, u/soy_lovelace55, u/LongJumpingWallaby14, u/Luna_Carina, u/Xamot113, u/ExpertCobbler8984.</b></i>
+<br>
+The IATtards Solvay Group was named after the legendary picture of the 1927 Solvay Conference, named after the Belgian chemist and industrialist Ernest Solvay.</p>
+								<footer class="major">
+									<ul class="actions special">
+										<li class="glass2"><a href="https://en.wikipedia.org/wiki/Solvay_Conference" class="button" style="z-index: 999;">Learn More About The Original Solvay Conference</a></li>
+									</ul>
+								</footer>
+							</section>
+
+						<!-- Second Section -->
+							<section id="second" class="main special">
+								<header class="major">
+									<h2>Eligibility</h2>
+									<p>Following are the criteria for participation in the solvay group</p>
+								</header>
+								<ul class="statistics">
+									<li class="style1">
+										Student at IISERs/IIEST/IIT/IACS/NISER/CEBS, Other INI's and selected Institutes
+									</li>
+									<li class="style2">
+										Should be doing a Science degree
+									</li>
+									<li class="style3">
+										Degrees not directly mentioned will be verified by administrators
+									</li>
+									<li class="style4">
+										All participation requestes to be verified by Administration - They have final say
+									</li>
+									
+									
+								</ul>
+								<p>
+									<p class="hhhh">
+										<ol style="text-align: left;">
+									<li>Membership of the Solvay Group shall be restricted to persons fulfilling any one of the following conditions:–</li>
+								
+
+									<ol type="a" style="text-align: left;">
+										<li type="a">A verified student enrolled in IISERs/IISc/NISER/CEBS/IACS/IIEST;</li>
+										<li type="a">A verified student enrolled in an Institute of National Importance;</li>
+										<li type="a">A verified student enrolled in an institution in the following list:
+											<ol type="i">
+												<li type="i">Punjab University, Chandigarh</li>
+												<li type="i">Calcutta University, Kolkata</li>
+												<li type="i">Presidency University, Kolkata</li>
+												<li type="i">Jadavpur University, Kolkata</li>
+												<li type="i">University of Mumbai, Mumbai</li>
+												<li type="i">University of Hyderabad, Hyderabad</li>
+												<li type="i">University of Madras, Chennai</li>
+											</ol>
+											Institutes under this list is not limited to these and will be considered on a case-by-case basis.
+										</li>
+									</ol>
+									<li>Persons seeking eligibility under clauses (b) or (c) of sub-section (1) must additionally be enrolled in, or possess a degree in, any of the following disciplines or courses:–
+										<ol>
+											<li type="a">BS, BSc, BS-MS, MSc, or equivalent degrees in Physics, Chemistry, Mathematics, Biology, Geology, Environmental Sciences, Earth Sciences, Climate Sciences, Statistics, Economics, Material Sciences, Computational Sciences, or related disciplines;</li>
+											<li type="a">BTech, BE, or equivalent degrees in Engineering Physics, Chemical Engineering, Material Sciences, Mathematics and Computing, Bioengineering, or related disciplines.</li>
+										</ol>
+									</li>
+									<li>Eligibility of degrees or disciplines not expressly specified under sub-section (4) shall be determined by the Administration on a case-to-case basis.</li>
+									<li>Admission to the Solvay Group shall remain subject to approval by the Administration, notwithstanding fulfillment of eligibility requirements under this section.</li>
+
+									</ol>
+									</p>
+								</p>
+							</section>
+
+						<!-- Get Started -->
+							<section id="cta" class="main special">
+								<header class="major">
+									<h2>The IATtards Mock Series</h2>
+								</header>
+								<p><b>IATards Mock Series</b> is a monthly question bank series for the IAT and NEST, where the questions are made by people who have cleared said exams or are pursuing basic sciences in the undergraduate or higher level.</p>
+								<p style="text-align: left;"><br>
+									<h3>Mock Repository</h3>
+
+(Codes of coordinators in square brackets)
+
+<i>For any discrepancies, queries or errors, contact the mods or ask in the Discord Server's #doubt-forum channel.</i><br>
+
+<p><b style="text-align: left;">IAT Mocks:</b></p>
+
+    <li style="text-align: left;">Full Mock - 1 <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 1 - CBT.html">CBT</a> (October 2025) [PRC (IISERT)] - <a href="https://www.dropbox.com/scl/fi/3ssdnt7iokshmpgf1krj0/IATtardsMockPCMBFull-1solutions.pdf?rlkey=wx7gqaeki4ouwc7a8h8dfh6sz&e=1&st=03hhnpss&dl=0">Solutions</a></li>
+    <li style="text-align: left;">Full Mock - 2 <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 2 - CBT.html">CBT</a> [SOY (IACS)] - Solutions (WIP)</li>
+    <li style="text-align: left;">Full Mock - 3 (March/April 2026) [PRC (IISERT)] - Solutions (WIP)</li>
+<br>
+<p><b style="text-align: left;">NEST Mocks:</b></p>
+
+   <li style="text-align: left;">Full Mock - 1 (March/April 2026) [ABN (CEBS), LJW (NISER)] -  Solutions (WIP)</li> 
+
+								</p>
+								<header class="major">
+								<h2>Members</h2>
+								<p></header>
+									<style>
+
+  table {
+    border-collapse: collapse;
+  }
+  th, td {
+    border: 1px solid;
+    padding: 6px 10px;
+    text-align: left;
+  }
+</style>
+
+<table style="background-color: aliceblue;">
+  <thead>
+    <tr>
+      <th>Reddit Username</th>
+      <th>Aliases</th>
+      <th>Institute</th>
+      <th>Generation</th>
+      <th>Years Active</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ProfPrac</td>
+      <td>Prac, Prof</td>
+      <td>IISER Tirupati</td>
+      <td>I</td>
+      <td>2025 -</td>
+      <td>Founding Member</td>
+    </tr>
+    <tr>
+      <td>soy_lovelace55</td>
+      <td>storggade</td>
+      <td>IACS Kolkata</td>
+      <td>I</td>
+      <td>2025 -</td>
+      <td>Founding Member</td>
+    </tr>
+    <tr>
+      <td>LongJumpingWallaby14</td>
+      <td>magnetic_monopole</td>
+      <td>NISER Bhubaneswar</td>
+      <td>I</td>
+      <td>2025 -</td>
+      <td>Founding Member</td>
+    </tr>
+    <tr>
+      <td>Luna_Carina</td>
+      <td>miele</td>
+      <td>IISER Bhopal</td>
+      <td>I</td>
+      <td>2025 -</td>
+      <td>Founding Member</td>
+    </tr>
+    <tr>
+      <td>Xamot113</td>
+      <td>Section</td>
+      <td>IISER Kolkata</td>
+      <td>I</td>
+      <td>2025 -</td>
+      <td>Founding Member</td>
+    </tr>
+    <tr>
+      <td>Novus-primus</td>
+      <td>Nova</td>
+      <td>IISER Mohali</td>
+      <td>I</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Absolute-Cinema26</td>
+      <td>Staleingrad</td>
+      <td>IISc Bangalore</td>
+      <td>I</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>blubs_SD</td>
+      <td>spinodino</td>
+      <td>IISER Tirupati</td>
+      <td>I</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>WhyAreAllNamesTaken</td>
+      <td>Opt</td>
+      <td>IISER Pune</td>
+      <td>I</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>altaccount</td>
+      <td>IISER Berhampur</td>
+      <td>I</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>cracker</td>
+      <td>IIIT Delhi</td>
+      <td>II</td>
+      <td>2026 -</td>
+      <td></td>
+    </tr>
+	  <tr>
+		  <td>ASClasher</td>
+      <td>BestIndiaMapping</td>
+      <td>Delhi University, SVC</td>
+      <td>II</td>
+      <td>2026- </td>
+      <td></td>
+	  </tr>
+  </tbody>
+</table>
+</p>
+								<footer class="major">
+									<ul class="actions special">
+										<li><a href="Main site/html5up-stellar/generic.html" class="button primary">Start Exploring</a></li>
+										<li><a href="Main site/html5up-stellar/generic 2.html" class="button primary">Index & FAQ's</a></li>
+										<li><a href="CBT Test.html" class="button">Check out our mock tests</a></li>
+										<li><a href="IAT PYP's/IAT PYP Mock test display skeleton.html" class="button">Check out our IAT And KVPY PYQ mocks</a></li>
+									</ul>
+								</footer>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+					
+</div>
+			</div>
+
+		<!-- Scripts -->
+			<script src="Main site/html5up-stellar/assets/js/jquery.min.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/jquery.scrollex.min.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/jquery.scrolly.min.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/browser.min.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/breakpoints.min.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/util.js"></script>
+			<script src="Main site/html5up-stellar/assets/js/main.js"></script>
+
+	</body>
+</html>

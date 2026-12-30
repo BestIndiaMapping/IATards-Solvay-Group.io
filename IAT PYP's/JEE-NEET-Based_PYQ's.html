@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html>
+    <title> JEE/NEET based IAT Mock test Generator.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <head>
+    
+<style>
+.top-container {
+  background-color: #f1f1f1;
+  padding: 30px;
+  text-align: left;
+  height: 130%;
+  font-family: "Latin Modern Roman", serif;
+  animation: animat 0.35s ease-in;
+}
+@keyframes animat{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+
+.header {
+  padding: 10px 16px;
+  background: #5182ad;
+  color: #f1f1f1;
+  height: fit-content;
+  min-height: 15vh;
+  z-index: 999999;
+  box-shadow: 0px 0px 12px black;
+
+  position: sticky;
+  top: 0;
+}
+.SM2[open].header{
+    height: 30%;
+}
+.content{
+      background: rgba(36, 124, 239, 0.646);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+              height: 100%;
+}
+
+
+
+
+
+.sticky + .content {
+  padding-top: 102px;
+}
+.tests{
+    font-size: 3vh;  width: 75%; height: 12vh; display: flex; flex-direction: row;border: 1px solid rgb(148, 148, 148); padding-top: 3.5vh; padding-left: 3vh;border-radius: 4px;
+    transition: border 0.1s ease-in-out;
+}
+.tests:hover{
+border:2px solid white ;box-shadow: 0 6px 16px rgba(0, 0, 0, 0.393);
+}
+@keyframes Anim
+{
+    0%
+    {
+        background: transparent;
+        opacity: 0;
+        left:-10000px;
+        top:0px;
+    }
+    100%
+    {
+        background-color:rgba(23, 23, 23, 0);
+        left:0px;
+        top:0px;
+        opacity: 1;
+    }
+}
+</style>
+<style>
+body{
+    overscroll-behavior: none;scroll-behavior: smooth;font-family: "Latin Modern Roman", serif; height: 100%;
+}
+h1{
+    font-family: "Latin Modern Roman", serif;
+}
+h2{
+    font-family: "Latin Modern Roman", serif;
+}
+h3{
+    font-family: "Latin Modern Roman", serif;
+}
+html{
+    
+    background-size: 400% 400%;overscroll-behavior: none;
+}
+   .P1:hover, .P2:hover{
+    box-shadow: 0 1px 8px #ffffff;
+    transform: translateY(-10px)
+
+}
+.D{
+    Margin-left: 0%;
+    margin-right: 60%; 
+    margin-top: 0%;
+    padding: 2%;
+    background-color: rgba(255, 255, 255, 0);
+    border-left: 0px solid #58585877;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    flex-shrink: 0;
+        opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.25s ease, transform 0.35s ease;
+    }
+.SM{
+    color: black;
+      text-decoration: none;
+      border-radius: 6px;
+      background-color: aliceblue;
+      display: flex;
+      width: 250px;
+      align-items: center;
+      justify-content: space-evenly;
+}
+.SM2[open] .D {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.P1{
+    border: 0px solid rgb(91, 170, 202);
+    margin-left: 2%;
+    min-height: 150px;
+    border-radius: 10px;
+    background: linear-gradient(180deg,rgb(243, 253, 255) 85%, rgb(255, 251, 229) 100%);
+    font-family: "Latin Modern Roman", serif;
+    font-size: 35px;
+    font-weight: 200;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 5px 0 #26758d;
+    width: 75%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+
+.SM:hover{
+border-color: 2px rgb(250, 249, 188);
+text-shadow: 0 0 3px rgb(134, 178, 255);
+box-shadow:0 0 3px rgb(134, 178, 255) ;
+}
+.SM2
+{
+    list-style: none;
+    position: relative;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    margin-left: 20px; 
+    width: 150px;
+    height: 100%;
+    overflow: auto;
+
+    border-radius: 0 10px 10px 0;
+    transition: width 0.25s ease-in-out;
+}
+.SM2 summary {
+    list-style: none;
+}
+
+.SM2 summary::-webkit-details-marker {
+    display: none;
+}
+
+.SM2 summary::marker {
+    content: "";
+}
+.Menu{
+    color: white; 
+    transition: width 0.35s ease;
+    min-width: 130px;
+    cursor: pointer;
+    margin-top: 6%;
+    position: sticky;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+}
+.Menu3{
+    color: white; 
+    min-width: 130px;
+    cursor: pointer;
+    
+    position: sticky;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+}
+.Menu:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+
+}
+
+.SM2[open]{
+width: 350px;
+background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
+border-right: 8px solid #58585877;
+margin-left: 0px;
+margin-top: 0%;
+color: black;
+box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
+position: fixed;
+}
+.SM2[open] .Menu{
+    border: none;
+    margin-top: 0;
+}
+.Detanim{interpolate-size: allow-keywords;}
+.Detanim::details-content{
+    block-size: 0;
+  opacity: 0;
+  overflow-y: clip;
+  transition: 
+    block-size 0.35s ease-in-out,
+    opacity 0.35s ease,
+    content-visibility 0.35s allow-discrete;
+}
+.Detanim[open]::details-content{
+
+    block-size: auto;
+  opacity: 1;
+}
+
+.SM2[open] .Menu{
+     color: rgb(0, 0, 0); border-radius: 6px;
+     margin-top: 0%;
+     
+}
+.A::backdrop{
+    background-color: rgba(0, 0, 0, 0.54);
+    backdrop-filter: blur(8px) saturate(120%);
+    animation: animati 0.35s ease-in-out;
+}
+.A{
+    overflow-y: auto;
+}
+@keyframes animati{
+    from{opacity: 0;}
+    to{opacity: 1;}
+}
+button{
+    cursor: pointer;
+}
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }}
+
+@keyframes details{
+    0%{
+        size: 0%;opacity: 0;
+    }
+    100%{
+        size: 100%;opacity: 1;
+    }
+}
+.opacity{
+    opacity: 0.5;
+}
+.close{
+    margin-left: 90%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;
+  }
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 100%;
+    }
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+.info{
+    font-size: small; font-family: monospace; margin-left: 8vh; margin-top: -2.5vh;z-index: 99;
+
+}
+
+.glass {
+  position: relative;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 2rem;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+              font-family: "Latin Modern Roman", serif;
+}
+.glass2 {
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);font-size: 4vh; color: aliceblue;
+height: 20%;max-height: 40%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:fixed;top: 0%;box-shadow: 0 0 9px black;
+}
+.Tests{
+    display: flex; gap: 180px;
+}
+ @media (max-width: 767px) {
+.SM{
+    color: black !important;}
+     
+.SM2[open]{
+width: 350px;
+background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
+border-right: 8px solid #58585877;
+margin-left: 0px;
+margin-top: 0%;
+color: black;
+box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);color:white;}
+.Menu{
+    color: white; 
+    transition: width 0.35s ease-in-out;
+    min-width: 130px;
+    align-self: center;
+    margin-top: 20px;
+    position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+
+font-size: 30px;
+} 
+.glass2 {
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+max-height: 60%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:relative;top: 0%;box-shadow: 0 0 9px black;
+font-size: 3vh; color: aliceblue;
+}
+ }
+ 
+
+.Menu2{
+    color: white; 
+    cursor: pointer;
+  background: rgba(164, 164, 164, 0.4);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+  width: 60px; height: 7%; position: relative; font-size: 30px; margin-left: 30%;margin-top: -0.3%;
+  padding-bottom: 0;
+ 
+}
+.Menu2:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+}
+@media (max-width: 767px) {
+  html {
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 100%;
+    /* clip prevents horizontal overflow without creating a second scroll container */
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: auto;
+  }
+
+  body {
+    position: static !important;
+    width: 100%;
+    max-width: 100%;
+    height: auto !important;
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    overflow: visible !important;
+    touch-action: pan-y;
+  }
+
+  body:has(dialog[open]) {
+    overflow-y: hidden !important;
+  }
+
+  dialog[open] {
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .top-container {
+    height: auto !important;
+    min-height: 772px;
+    padding: 24px 18px 34px !important;
+    box-sizing: border-box;
+  }
+
+  .top-container > p:first-child {
+    margin-top: 5rem !important;
+  }
+
+  .top-container h1 {
+    font-size: clamp(2.35rem, 10vw, 3.5rem) !important;
+    line-height: 1.08;
+    overflow-wrap: anywhere;
+  }
+
+  .top-container h2 {
+    font-size: clamp(1.55rem, 7vw, 2.2rem) !important;
+    line-height: 1.15;
+  }
+
+  .top-container p {
+    padding-right: 0 !important;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .top-container br {
+    display: none;
+  }
+
+  .header {
+    padding: 8px 10px;
+    min-height: 0;
+  }
+  .Pypgrid{
+    display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)) !important; width: 100%; gap: 25px;
+  }
+  .pyp-card{
+    width: 100% !important; 
+
+  }
+  .Searchbar{
+    display: none;
+  }
+  .Headtitle{
+    font-size: large !important;margin-left: -3% !important;width: 300%;margin-right: -20%;text-align: center;
+  }
+  .Menu{
+    font-size: 2vh; width: 80px !important;
+    color: white; 
+    transition: width 0.35s ease;
+    min-width: 100px;
+    cursor: pointer;
+    margin-top: 30%;
+    position: sticky;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+              padding: 0% !important;
+              margin-left: -17%;
+              display: flex;
+  }
+  .SM2:not([open]) {
+  overflow: visible;
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+}
+.SM2{
+    z-index: 999999999999999999999 !important;
+}
+.SM2[open].header{
+    z-index: 999999  !important;
+}
+.Home{
+    padding-inline: 5px
+    ;
+}
+.tests{
+    font-size: 2vh;  width: 100%; height: 12vh; display: flex; flex-direction: row;border: 1px solid rgb(148, 148, 148); padding-top: 1vh; padding-left: 3vh;border-radius: 4px;
+    transition: border 0.1s ease-in-out;
+}
+.A{
+    overflow-y: auto; height: 95% !important; margin-top: 10%;
+    width: 95% !important;
+}
+.info{
+    margin-top: 3vh;
+}
+.RMG{
+    font-size: x-large !important;width: 90%  !important;margin-left: 5% !important;
+}
+.SM2[open] .Menu{
+    border: none;
+    margin-top: 0;
+    margin-left: 0%;
+    font-size: 4vh;
+    min-width: 110%;
+    color: white;
+  }
+  .SM2[open] summary{
+    color: white !important;
+  }
+  .close{
+    margin-left: 70%; z-index: 99;background:linear-gradient(90deg,rgba(212, 102, 102, 0.7) 75%, rgba(254, 151, 151, 0.7) 100%) ;font-size: x-large;
+  }
+}
+  
+</style>
+</head>
+<body style="background-color: #7aacd7;" >
+
+<div class="header" id="myHeader"><div style="display: flex; flex-direction: row; align-items:first baseline;">
+<details class="SM2" style="list-style: none; background-color: transparent;"> <summary><div style="padding: 5px;" class="Menu">☰ Menu</div></summary><br><br>
+    <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
+    <br>
+    <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
+   
+   
+   <img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center; color:black !important;"><p> View our reddit: r/IATards</p></a><br>
+   <a href="https://discord.gg/kuUpZxvdcM"
+   target="_blank"
+   class="SM" style="color:black !important;">
+   <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png"
+        style="width: 55px;
+               height: 55px;">
+
+   Join Our Discord: r/IATards
+
+</a><br>
+    </div>
+    <br>
+<div class="D"><details style="list-style: none;" class="Detanim">
+    
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Credits where due</summary>
+     <ul>
+        <li>u/Profprac for leading and organising</li>
+        <li>u/ASClasher for designing the websites and CBT's (Hey thats me!)</li>
+        <li>u/Image_Similar for allowing association of the project as the official portal for Solvay</li>
+     </ul>
+    </details></div>
+    <br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;"><a href="https://www.reddit.com/r/IATtards/wiki/resources/solvay-group/" style="text-decoration: none;" target="_blank">About Solvay</a></summary>
+    </details>
+</div>
+<br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">
+        <a href="https://github.com/BestIndiaMapping/Solvay-IAT-Mocks---CBT-interface.io" target="_blank" style="text-decoration: none;" >Github Repository</a>
+    </summary>
+
+    </details>
+</div><br>
+<div class="D">
+    <details style="list-style: none; text-decoration:none; color:black;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Usefull Links</summary><br>
+        <p style="margin-left:15px;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/IAT-Solvay-cbt/Interface.png" target="_blank" style="text-decoration:none; color:black;">Preview of Exam Interface</a></p><br>
+        <p style="margin-left:15px;"><a href="https://www.tcsion.com/OnlineAssessment/ScientificCalculator/Calculator.html" target="_blank" style="text-decoration:none; color:black;">Preview of calculator</a></p>
+        
+    </details>
+</div>
+<br>
+</details><p style="align-self: center; margin-left: 27%; font-size: x-large;display: flex; flex-direction: column;" class="Headtitle">
+IAT PYQ Mock Test - CBT</p>
+<div class="Menu2 Home" style="text-align: center; z-index: 9999999; align-self: center;"><a href="https://bestindiamapping.github.io/IATards-Solvay-Group.io/">
+	🏠︎</a>
+</div>
+
+</div>
+
+</div>
+<br><br><br><br>
+<div style="min-height: 40vh; width: 80%;margin-left: 10%; display: flex;flex-direction: row;background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%) " class="glass" >
+    <div style="width: 65%; ">
+<p><h2 style="padding: 2%;margin-left: 2%;">JEE Mains + NEET based PYQ</h2><p style="padding: 2%;margin-left: 2%;">The Paper takes a large (~2000) question bank to make a 60 question 3 hour IAT paper. The PCM is taken from JEE and Biology from NEET. This is not meant to appropritate the style of IAT, but provide exams in the format of IAT</p><p style="padding: 2%;margin-left: 2%;">Papers used - <ul><li>JEE Mains 2025, 2024, 2023, 2022, 2021 (Only MCQ's)</li><li>All NEET Biology PYQ's as closely relevant to IAT as possible.</li></ul></p></div><div class="glass" style="margin-left: 10%; width: 30%;"><a href="JEE-NEETbased.html"><button style="margin-inline: 20%;margin-block: 45%;" class="glass"><h3>Generate the Mock test Now</h3></button></a></div>
+</div>
+<br><br><br>
+<div style="min-height: 40vh; width: 80%;margin-left: 10%; display: flex;flex-direction: row; background:radial-gradient(rgba(184, 178, 255, 0.788) 0%, rgba(114, 36, 239, 0.646) 90%)" class="glass" >
+    <div style="width: 65%; ">
+<p><h2 style="padding: 2%;margin-left: 2%;">Hight Difficulty IAT Paper</h2><p style="padding: 2%;margin-left: 2%;">The Paper takes a considerably smaller question set (3 years JEE Adv + 3 years INBO). This is not meant to appropritate the style of IAT, but provide exams in the format of IAT With a much higher level of questions in all 4 subjects</p><p style="padding: 2%;margin-left: 2%;">Papers used - <ul><li>JEE Advance 2026, 2025, 2024 (both papers, only MCQ's)</li><li>INBO 2026, 2025, 2024 MCQ's.</li></ul></p></div><div class="glass" style="margin-left: 10%; width: 30%;"><a href="Hardest_Mock_Test.html"><button style="margin-inline: 20%;margin-block: 45%;" class="glass"><h3>Generate the Mock test Now</h3></button></a></div>
+</div>
+<br><br><br><br>
+
+
+
+
+
+<script>
+// window.onscroll = function() {myFunction()};
+
+// var header = document.getElementById("myHeader");
+// var sticky = header.offsetTop;
+
+// function myFunction() {
+//   if (window.pageYOffset > sticky) {
+//     header.classList.add("sticky");
+//   } else {
+//     header.classList.remove("sticky");
+//   }
+// }
+</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const searchInput = document.getElementById("query");
+    const pypCards = document.querySelectorAll(".pyp-card");
+
+    searchInput.addEventListener("input", function () {
+
+        const searchText = searchInput.value
+            .toLowerCase()
+            .trim();
+
+        pypCards.forEach(function (card) {
+
+            const cardText = card.textContent.toLowerCase();
+
+            if (cardText.includes(searchText)) {
+                card.style.display = "";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+    </body>
+</html>
